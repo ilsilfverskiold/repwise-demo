@@ -94,6 +94,7 @@ export function buildCoachView(data: CoachData, state: CoachState) {
     const d = byId.get(a.leadId)!;
     return {
       id: a.leadId,
+      href: `/deals/${d.slug}`,
       name: d.name,
       sub: `${d.role} · ${d.company} · ${money(d.valueK)} · ${repName.get(d.repId)} · ${PIPELINE_STAGES[d.stageIndex - 1]}`,
       touchpoints: `${d.activityCount} touchpoints`,
@@ -122,7 +123,7 @@ export function buildCoachView(data: CoachData, state: CoachState) {
     detect: m.detect,
     deals: [
       ...m.l.map((d) => ({ key: `l-${d.id}`, label: `${d.company} · lost`, dot: BAD, href: `#pm-${d.id}`, opensPm: d.id })),
-      ...m.o.map((d) => ({ key: `o-${d.id}`, label: `${d.company} · open`, dot: WARN, href: "#act", opensPm: null })),
+      ...m.o.map((d) => ({ key: `o-${d.id}`, label: `${d.company} · open`, dot: WARN, href: `/deals/${d.slug}`, opensPm: null })),
     ],
   }));
 
@@ -147,6 +148,7 @@ export function buildCoachView(data: CoachData, state: CoachState) {
       });
       return {
         id: d.id,
+        href: `/deals/${d.slug}`,
         name: d.name,
         company: `${d.role} · ${d.company}`,
         rep: repName.get(d.repId) ?? d.repId,
@@ -237,6 +239,7 @@ export function buildCoachView(data: CoachData, state: CoachState) {
         const days = d.closedAt ? Math.round((Date.parse(d.closedAt) - Date.parse(d.createdAt)) / 86_400_000) : null;
         return {
           id: d.id,
+          href: `/deals/${d.slug}`,
           name: d.name,
           company: `${d.role} · ${d.company}`,
           rep: repName.get(d.repId) ?? d.repId,
@@ -255,7 +258,7 @@ export function buildCoachView(data: CoachData, state: CoachState) {
           repeatOn: (avoided?.open ?? [])
             .map((id) => byId.get(id))
             .filter(inRep)
-            .map((o) => ({ key: o.id, label: `${o.company} · open`, dot: WARN })),
+            .map((o) => ({ key: o.id, label: `${o.company} · open`, dot: WARN, href: `/deals/${o.slug}` })),
         };
       }),
   };

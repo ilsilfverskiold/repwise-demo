@@ -1,4 +1,5 @@
 // The lower sections of the Deal Coach screen. Pure presentation: all numbers come from coach-view.ts.
+import Link from "next/link";
 import type { CoachEvidence } from "@/lib/coach-types";
 import { BAD, GOOD, WARN, WARN_T, type CoachView } from "./coach-view";
 import s from "./coach.module.css";
@@ -64,7 +65,7 @@ export function Mistakes({ view, onOpenPm }: { view: CoachView; onOpenPm: (id: s
               </div>
               <div className={s.dealChips}>
                 {m.deals.map((dl) => (
-                  <a
+                  <Link
                     key={dl.key}
                     href={dl.href}
                     className={s.dealChip}
@@ -72,7 +73,7 @@ export function Mistakes({ view, onOpenPm }: { view: CoachView; onOpenPm: (id: s
                   >
                     <span className={s.chipDot} style={{ background: dl.dot }} />
                     {dl.label}
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -165,6 +166,9 @@ export function Postmortems({
                     <span className={s.blockText}>{pm.lesson}</span>
                   </div>
                   {pm.evidence && <Quote evidence={pm.evidence} />}
+                  <Link href={pm.href} className={s.openDeal}>
+                    Open the deal review <i className="ph ph-arrow-right" />
+                  </Link>
                 </div>
               )}
             </div>

@@ -56,9 +56,9 @@ export default function DealCoach({ data }: { data: CoachData }) {
             <span className={`${s.tab} ${s.tabDisabled}`} title="Not part of this build yet">
               Recovery queue
             </span>
-            <span className={`${s.tab} ${s.tabDisabled}`} title="Not part of this build yet">
+            <Link href={view.actNow[0]?.href ?? `/deals/${data.deals[0]?.slug}`} className={s.tab} title="Open the most urgent deal">
               Deal review
-            </span>
+            </Link>
           </div>
           <nav className={s.nav}>
             {NAV.map(([href, label]) => (
@@ -166,7 +166,9 @@ function ActNow({ view, onToggle }: { view: CoachView; onToggle: (id: string) =>
                 <div className={s.actTop}>
                   <div className={s.actWho}>
                     <span className={s.actName}>
-                      {a.name}
+                      <Link href={a.href} className={s.dealLink}>
+                        {a.name}
+                      </Link>
                       <span className={s.badge}>{a.touchpoints}</span>
                     </span>
                     <span className={s.actSub}>{a.sub}</span>

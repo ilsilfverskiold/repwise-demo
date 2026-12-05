@@ -994,3 +994,25 @@
     font-size: 28px;
   }
 }
+
+/* Links into the deal pages */
+.dealLink {
+  color: inherit;
+}
+.dealLink:hover {
+  color: var(--color-accent-700);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.openDeal {
+  grid-column: 1 / -1;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--color-accent-700);
+}
+.openDeal:hover {
+  color: var(--color-accent-800);
+}

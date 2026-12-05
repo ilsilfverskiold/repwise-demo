@@ -1,4 +1,5 @@
 // "Why deals were won": one card per won deal, with the move to repeat and the open deals it applies to.
+import Link from "next/link";
 import { GOOD, type CoachView } from "./coach-view";
 import { Head, Quote } from "./sections";
 import s from "./coach.module.css";
@@ -19,7 +20,9 @@ export function Wins({ view }: { view: CoachView }) {
           <article key={it.id} className={`${s.card} ${w.win}`}>
             <div className={w.head}>
               <span className={w.who}>
-                <span className={w.name}>{it.name}</span>
+                <Link href={it.href} className={`${w.name} ${s.dealLink}`}>
+                  {it.name}
+                </Link>
                 <span className={`${s.small} ${s.ellipsis}`}>{it.company}</span>
               </span>
               <span className={`${w.value} ${s.num}`}>{it.value}</span>
@@ -50,10 +53,10 @@ export function Wins({ view }: { view: CoachView }) {
               {!!it.repeatOn.length && (
                 <div className={s.dealChips}>
                   {it.repeatOn.map((o) => (
-                    <a key={o.key} href="#act" className={s.dealChip}>
+                    <Link key={o.key} href={o.href} className={s.dealChip}>
                       <span className={s.chipDot} style={{ background: o.dot }} />
                       {o.label}
-                    </a>
+                    </Link>
                   ))}
                 </div>
               )}

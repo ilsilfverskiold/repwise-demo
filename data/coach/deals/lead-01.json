@@ -1,0 +1,54 @@
+{
+  "verdict": "Likely to close: the CEO has decided and commercial terms were accepted on 3 Dec. Two things to coach. A concession was given away without a trade at the negotiation lunch, and legal started late enough that the 18 Dec signature depends on one call on 10 Dec. After signature, the main risk moves to buyer adoption.",
+  "mainContact": { "attitude": "supportive", "influence": "high", "read": "Prepared, punctual and pushing the deal. Prefers phone." },
+  "reads": {
+    "s-01-1": "Decided. Keep her involved through signature.",
+    "s-01-2": "Concern is the past ERP overrun, not price. Joined late in 2 of 3 meetings.",
+    "s-01-3": "Adoption depends on her. Fears buyers lose control.",
+    "s-01-4": "Small team, busy in January. Wants fixed scope.",
+    "s-01-5": "Never met. Attitude unknown and she controls the signature date."
+  },
+  "linkedinRead": "Most of his recent posts describe the exact pains we solve: fresh waste, buyer retirements and manual ordering. The 8 September post on knowledge transfer drew his highest engagement and came four days after the deep-dive.",
+  "findings": [
+    {
+      "id": "f1", "sev": "problem", "rubric": "Negotiation discipline", "type": "Process", "stage": "Negotiation · 19 Nov",
+      "title": "Quarterly billing and the uplift were given away without a trade",
+      "text": "The rep planned to trade quarterly billing, the CFO’s top request, for a signature date, a case study or a reference. At the lunch the VP offered it, plus the waived 3% uplift, before the CFO had argued for it. Nothing was asked in return: roughly €10k over three years, and the one bargaining card in the deal.",
+      "ev": [["a-01-011", "repNotes", "Brief Johan BEFORE"], ["a-01-012", "voiceMemo", "gave the quarterly billing"], ["a-01-010", "transcript", "expensive loan"]],
+      "nowLabel": "Fix on this deal", "now": "If Fjällgård asks for anything more, including on the DPA, tie it to signature before 18 December or a case study after go-live.",
+      "next": "Before any joint meeting on terms, agree out loud who speaks first and what each concession is traded for. Applies to managers joining deals too."
+    },
+    {
+      "id": "f2", "sev": "watch", "rubric": "Close plan", "type": "Process", "stage": "Negotiation · now",
+      "title": "Legal review started after terms were agreed; signature date is tight",
+      "text": "The customer’s lawyer was named on 27 November and first reviewed the agreement on 3 December. Her call is on 10 December, which leaves 8 days to the signature needed for the 11 January kickoff. The champion asked in September to hear about unusual terms early.",
+      "ev": [["a-01-004", "transcript", "rather know now than in December"], ["a-01-013", "body", "signature by 18 December"], ["a-01-014", "body", "10 December works for her"]],
+      "nowLabel": "Fix on this deal", "now": "On the 10 December call, agree a written close plan: DPA comments by 12 December, final text 15 December, e-signature by Annika on 17 December.",
+      "next": "Ask for the customer’s legal contact at proposal and send the DPA with the first proposal, not after terms are agreed."
+    },
+    {
+      "id": "f3", "sev": "watch", "rubric": "User buy-in", "type": "Personal data", "stage": "Qualified → after signature",
+      "title": "Buyer adoption is the biggest risk after signature",
+      "text": "The Head of Purchasing and her eight buyers fear losing control and, underneath, their jobs. She warmed up when overrides were shown, but no change plan is part of the contract yet.",
+      "ev": [["a-01-004", "repNotes", "button pushers"], ["a-01-006", "voiceMemo", "being replaced"], ["a-01-007", "repNotes", "still needed"]],
+      "nowLabel": "Fix on this deal", "now": "Add a buyer change plan to the kickoff agenda, led by Lina Karlsson, with override tracking framed as learning, not policing.",
+      "next": "Meet the end-user lead before the demo and include a change plan in every proposal where users fear replacement."
+    },
+    {
+      "id": "f4", "sev": "good", "rubric": "Objection handling", "type": "Personal data", "stage": "Demo → negotiation",
+      "title": "Found the CFO’s real objection early and built the case around it",
+      "text": "The rep read that the CFO’s concern was the 40% ERP overrun, not price. The ROI used only half the backtest result, included every known cost and a contingency, and the fixed fee went into the contract. The CFO dropped the 15% discount request.",
+      "ev": [["a-01-006", "voiceMemo", "problem is our price"], ["a-01-008", "body", "Break-even"], ["a-01-012", "voiceMemo", "uncrossed his arms"]],
+      "nowLabel": "Keep doing", "now": "Send Peter a one-page summary of the implementation plan and fixed fee before kickoff, so the first project update confirms the case.",
+      "next": "Add to the playbook: for any CFO burned by a past IT project, build the ROI on half the measured result and put the fixed fee in the contract."
+    },
+    {
+      "id": "f5", "sev": "good", "rubric": "Multi-threading", "type": "Personal data", "stage": "Discovery → proposal",
+      "title": "Strong champion, and the buying group was reached early",
+      "text": "The champion was prepared from the first call and shared the decision process. Four of five stakeholders were met in meetings by the proposal stage, including the CEO who signs.",
+      "ev": [["a-01-003", "repNotes", "dream champion"], ["a-01-011", "repNotes", "does NOT want Averly"]],
+      "nowLabel": "Keep doing", "now": "Ask Henrik to confirm Annika’s signing slot for the week of 14 December.",
+      "next": "Target referrals from reference customers: this deal came from one and reached the economic buyer in 10 weeks."
+    }
+  ]
+}

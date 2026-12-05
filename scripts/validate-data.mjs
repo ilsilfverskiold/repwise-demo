@@ -287,6 +287,31 @@ if (!onlySlugs.length && fs.existsSync(coachDir)) {
   }
 }
 
+// ---------- curated deal reviews (data/coach/deals/<lead id>.json) ----------
+const dealsDir = path.join(DATA, "coach", "deals");
+if (!onlySlugs.length && fs.existsSync(dealsDir)) {
+  const leadById = new Map(leads.map((l) => [l.id, l]));
+  const field = (a, f) =>
+    f === "transcript" ? (a.transcript ?? []).map((t) => t.text).join("\n") : f === "voiceMemo" ? (a.voiceMemo?.transcript ?? "") : f === "repNotes" ? (a.repNotes ?? "") : (a[f] ?? "");
+  for (const f of fs.readdirSync(dealsDir).filter((f) => f.endsWith(".json"))) {
+    const W = `coach/deals/${f}`;
+    const r = readJson(path.join(dealsDir, f));
+    const l = leadById.get(f.replace(/\.json$/, ""));
+    if (!r) continue;
+    if (!l) {
+      err(W, "file name is not a lead id");
+      continue;
+    }
+    for (const fd of r.findings ?? [])
+      for (const [id, fl, m] of fd.ev ?? []) {
+        const a = l.activities.find((x) => x.id === id);
+        if (!a) err(W, `${fd.id}: activity ${id} not found`);
+        else if (!field(a, fl).toLowerCase().includes(m.toLowerCase())) err(W, `${fd.id}: "${m}" is not in ${id} ${fl}`);
+      }
+    for (const id of Object.keys(r.reads ?? {})) if (!l.stakeholders.some((s) => s.id === id)) err(W, `reads: ${id} is not a stakeholder of ${l.id}`);
+  }
+}
+
 // ---------- output ----------
 if (!flags.has("--quiet")) {
   if (report.length) console.table(report);
