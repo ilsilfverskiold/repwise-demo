@@ -1,0 +1,22 @@
+{
+  "id": "a-18-008",
+  "leadId": "lead-18",
+  "type": "email",
+  "date": "2026-08-03T09:41:00+01:00",
+  "title": "Daniel writes to Kerry with a summary and offers a short intro call",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel congratulates Kerry, summarises where things stood with Owen (chilled waste, the backtest, the indicative price, a decision planned for Graham's September budget round) and offers a 30-minute intro call in two proposed slots. No reply.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": ["mat-fresh-module"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-18-inbound",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Kerry Bates", "email": "kerry.bates@brackenridgefs.example" }],
+  "cc": [],
+  "subject": "Re: Website enquiry: Brackenridge Foodservice Ltd (Leeds)",
+  "body": "Hi Kerry,\n\nThank you for letting me know, and congratulations on the new role, even if it arrived at short notice. I hope term finished without too much drama.\n\nSo you don't have to piece it together from Owen's notes, here is where things stood, in five lines:\n1. The problem: about £1.3M of chilled stock written off a year, roughly half of it in school holiday weeks.\n2. What we showed Owen in May: forecasts that know the school calendar and bank holidays, and ordering that accounts for use-by dates. A quick test on 312 of your chilled lines improved forecast accuracy from 58% to 74%, and cut over-ordering of yoghurt in last October's half term by about two thirds.\n3. Indicative price: €84,000 a year (about £72,000) plus a fixed implementation fee of about €25,000. Works with NAV as it is.\n4. Owen's plan was to take it to Graham in the September budget round.\n5. Nobody else at Brackenridge has seen it yet, so there is nothing to undo.\n\nIf it's useful, I'd suggest 30 minutes on Teams so you can decide whether it's worth your time at all. Thursday 13 August at 10:00 or Tuesday 18 August at 14:00? I've attached the product sheet for the shelf-life part, which is the short version.\n\nIf the honest answer is 'not now', that's fine too. A one-line reply saves us both a follow-up.\n\nBest regards,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Tideline_Fresh_Product_Sheet.pdf", "materialId": "mat-fresh-module" }
+  ]
+}

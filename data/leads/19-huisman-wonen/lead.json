@@ -1,0 +1,467 @@
+{
+  "id": "lead-19",
+  "slug": "19-huisman-wonen",
+  "person": {
+    "id": "p-19",
+    "firstName": "Joost",
+    "lastName": "van Dalen",
+    "fullName": "Joost van Dalen",
+    "pronouns": "he/him",
+    "title": "Head of Supply Chain",
+    "department": "Supply Chain",
+    "seniority": "Head",
+    "email": "joost.vandalen@huismanwonen.example",
+    "phone": "+31 6 0000 4127",
+    "location": "Utrecht, Netherlands",
+    "timezone": "Europe/Amsterdam",
+    "languages": [
+      "Dutch (native)",
+      "English (fluent)",
+      "German (good)"
+    ],
+    "ageRange": "43-47",
+    "buyingRole": "champion",
+    "budgetAuthority": "Owns the supply-chain opex budget, in which about EUR 150,000 a year was earmarked for planning software from H2 2026. Presented himself as the decision maker with the COO. In reality, Huisman Wonen's public supplier policy requires a formal tender run by Procurement for any purchase above EUR 100,000 total value, so he could not award this contract directly.",
+    "reportsTo": "Sander Mulder, COO (not met)",
+    "communicationStyle": "Confident, fast and direct in the Dutch way. Finishes other people's sentences. Likes to be the one who 'handles the internals' and says yes before the details are checked. Prefers Teams and short emails; reachable on WhatsApp in the evening.",
+    "preferredChannel": "video",
+    "motivations": [
+      "Deliver his part of the private-equity owner's working-capital target (EUR 10M released by end of 2027)",
+      "Cut live-plant write-offs (EUR 3.1M in 2025) and raise plant availability in peak spring weeks",
+      "Move store ordering from category min/max and store managers' gut feel to central replenishment",
+      "Be seen by the PE board as the person who modernised planning"
+    ],
+    "concerns": [
+      "Implementation load on his team during the spring garden season",
+      "Store managers who order plants on top of the system",
+      "Different assortments and holidays in the 14 Flemish stores",
+      "IT capacity: S/4HANA went live in 2023 and Ruud's team guards every change"
+    ],
+    "rapportNotes": [
+      "Cycles on the Utrechtse Heuvelrug most Sunday mornings; rides a gravel bike he calls 'the second wife'",
+      "Daughter studies in Leuven, so he knows the Flemish stores 'from the parent run'",
+      "FC Utrecht season ticket since 2009",
+      "Ran the Rotterdam marathon in 2025 in 3:48 and will not stop mentioning it",
+      "Met Daniel at the coffee bar of the retail supply chain summit in Utrecht in March, complaining about a panel on autonomous forklifts"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/joost-van-dalen",
+      "headline": "Head of Supply Chain at Huisman Wonen | Store replenishment, garden season and getting the right plant in the right store",
+      "about": "I run supply chain for a home and garden chain with 62 stores in the Netherlands and Flanders: two distribution sites, a live-plant hub and about 24,000 products, a good part of which are alive and would like to stay that way. Before Huisman I ran logistics for a garden and pet retailer and spent five years as a consultant telling other people how to do it. I like simple processes, honest numbers and teams that are allowed to decide. Weekends: gravel bike, FC Utrecht and too much coffee.",
+      "location": "Utrecht, Netherlands",
+      "connections": 2140,
+      "followers": 2890,
+      "experience": [
+        {
+          "title": "Head of Supply Chain",
+          "company": "Huisman Wonen B.V.",
+          "location": "Amersfoort, Netherlands",
+          "start": "2022-01",
+          "end": null,
+          "description": "Responsible for replenishment, distribution and the live-plant chain for 62 stores in the Netherlands and Belgium. Led the supply-chain side of the S/4HANA go-live in 2023 and the opening of the Bleiswijk plant hub."
+        },
+        {
+          "title": "Logistics Manager",
+          "company": "Dekker Tuin & Dier B.V.",
+          "location": "Zwolle, Netherlands",
+          "start": "2016-03",
+          "end": "2021-12",
+          "description": "Ran the distribution centre and store deliveries for a garden and pet retail chain of 38 stores. Introduced cross-docking for live plants."
+        },
+        {
+          "title": "Senior Consultant, Supply Chain",
+          "company": "Van Rijn Logistics Advisory",
+          "location": "Utrecht, Netherlands",
+          "start": "2011-09",
+          "end": "2016-02",
+          "description": "Network design, warehouse selection and inventory projects for Dutch and Belgian retailers and wholesalers."
+        },
+        {
+          "title": "Distribution Planner",
+          "company": "Brabant Retail Logistiek B.V.",
+          "location": "Tilburg, Netherlands",
+          "start": "2006-02",
+          "end": "2011-08",
+          "description": "Store delivery planning and replenishment for non-food retail clients."
+        }
+      ],
+      "education": [
+        {
+          "school": "Erasmus University Rotterdam",
+          "degree": "MSc",
+          "field": "Business Administration (Supply Chain Management)",
+          "startYear": 2003,
+          "endYear": 2005
+        }
+      ],
+      "skills": [
+        "Supply Chain Management",
+        "Retail Replenishment",
+        "Distribution",
+        "Inventory Management",
+        "SAP S/4HANA",
+        "Live Plants Logistics",
+        "Demand Planning",
+        "Network Design",
+        "Change Management",
+        "Team Leadership",
+        "Working Capital"
+      ],
+      "certifications": [
+        "APICS CSCP"
+      ],
+      "languages": [
+        "Dutch",
+        "English",
+        "German"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-03-20",
+          "type": "post",
+          "text": "Back from two days at the retail supply chain summit in Utrecht. Best session: the coffee bar, where I had the most useful forecasting conversation of the year with a man from London who agreed that autonomous forklifts are not our biggest problem. Plants that die in the store are.",
+          "reactions": 143,
+          "comments": 21
+        },
+        {
+          "date": "2026-05-26",
+          "type": "post",
+          "text": "Second Whit Monday is the busiest garden day of the year in the Netherlands. 62 stores, 41,000 plants sold in one day, and only three stores ran out of lavender. Proud of the team. Next year: zero.",
+          "reactions": 266,
+          "comments": 34
+        },
+        {
+          "date": "2026-09-29",
+          "type": "comment",
+          "text": "Procurement is not the enemy. Surprises are. Lesson learned this summer, the hard way.",
+          "reactions": 88,
+          "comments": 14
+        },
+        {
+          "date": "2026-11-24",
+          "type": "post",
+          "text": "Christmas trees: 19,000 Nordmann firs on their way to 62 stores. Every year we try to forecast the weekend the Dutch decide it's tree time. Every year it's a different weekend.",
+          "reactions": 175,
+          "comments": 26
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Conversation at the retail supply chain summit, Utrecht, 2026-03-19",
+      "Discovery meeting 2026-04-07",
+      "Qualification meeting 2026-04-28",
+      "Amersfoort HQ demo 2026-05-26",
+      "Voice memo 2026-05-26",
+      "Meeting with Ilse de Graaf 2026-07-08"
+    ]
+  },
+  "company": {
+    "id": "c-19",
+    "name": "Huisman Wonen",
+    "legalName": "Huisman Wonen B.V.",
+    "domain": "huismanwonen.example",
+    "website": "https://www.huismanwonen.example",
+    "industry": "Retail",
+    "subIndustry": "Home and garden retail (garden centre, home decoration and furnishing)",
+    "description": "Huisman Wonen is a home and garden retail chain with 62 stores, 48 in the Netherlands and 14 in Flanders, selling live plants, garden furniture, home decoration, textiles and seasonal ranges such as Christmas. Founded in 1968 as a single garden centre in Amersfoort, it has been owned since 2023 by Kroonberg Partners, a mid-market private-equity fund. About 24,000 active SKUs are supplied from a distribution centre in Nijkerk and a live-plant hub in Bleiswijk. Its supplier code and purchasing policy, published on the corporate website and updated in March 2026, states that any purchase or contract above EUR 100,000 in total value is awarded through a formal tender run by central Procurement.",
+    "founded": 1968,
+    "hq": {
+      "address": "Nijverheidsweg-Noord 120",
+      "city": "Amersfoort",
+      "country": "Netherlands"
+    },
+    "locations": [
+      "Amersfoort (HQ)",
+      "Nijkerk (distribution centre: garden furniture, decoration, hard goods)",
+      "Bleiswijk (live-plant hub, cross-dock from growers)",
+      "48 stores in the Netherlands",
+      "14 stores in Flanders, Belgium"
+    ],
+    "employees": 1400,
+    "employeeGrowthYoY": 4,
+    "revenue": {
+      "amount": 310000000,
+      "currency": "EUR",
+      "year": 2025
+    },
+    "ownership": "Private-equity owned (Kroonberg Partners, since 2023)",
+    "fiscalYearEnd": "31 December",
+    "customers": "Consumers; about 9 million store visits a year plus a web shop with click-and-collect",
+    "salesChannels": [
+      "62 stores (Netherlands and Flanders)",
+      "Web shop with click-and-collect and home delivery (about 9% of revenue)"
+    ],
+    "skuCount": 24000,
+    "warehouses": 2,
+    "stores": 62,
+    "techStack": {
+      "erp": "SAP S/4HANA (live since 2023)",
+      "wms": "Third-party WMS at the Nijkerk distribution centre",
+      "ecommerce": "Adobe Commerce (Magento)",
+      "bi": "Power BI",
+      "planning": "SAP min/max per store set by category managers; seasonal pre-season buys in Excel; store managers order live plants on top",
+      "other": [
+        "Grower availability feeds via EDI to the Bleiswijk hub",
+        "Store handhelds for gap scanning",
+        "Microsoft Entra ID for single sign-on"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 52000000,
+        "currency": "EUR"
+      },
+      "turnsPerYear": 3.5,
+      "serviceLevel": "On-shelf availability about 93% on core lines; about 88% on live plants in peak spring weeks",
+      "wasteOrObsolescence": "Live-plant write-offs EUR 3.1M in 2025; seasonal markdowns (garden furniture, Christmas) about EUR 6M"
+    },
+    "painPoints": [
+      "Live plants: EUR 3.1M written off in 2025, while plant availability drops to about 88% in peak spring weeks",
+      "Store min/max levels in SAP are set by category managers once a season and do not react to weather",
+      "Store managers order plants on top of the system, creating double stock in some stores and gaps in others",
+      "EUR 52M of inventory against a private-equity target of EUR 10M working capital released by end of 2027",
+      "Pre-season buys for garden furniture and Christmas planned in Excel; about EUR 6M of markdowns a year",
+      "Flemish stores have different holidays and assortments, planned by hand"
+    ],
+    "strategicInitiatives": [
+      "Kroonberg Partners value-creation plan: EUR 10M working capital released by end of 2027",
+      "Central store replenishment for all ranges, starting with live plants",
+      "Expansion in Flanders from 14 to 20 stores by 2028",
+      "Supplier code and purchasing policy refresh (March 2026): formal tenders above EUR 100,000"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-01-20",
+        "headline": "Huisman Wonen opens three more stores in Flanders",
+        "summary": "The chain opens stores in Mechelen, Aalst and Hasselt, taking its Belgian network to 14 stores, with six more planned by 2028.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-03-05",
+        "headline": "Huisman Wonen publishes updated supplier code and purchasing policy",
+        "summary": "The updated policy on the company website covers sustainability requirements for growers and suppliers and states that purchases and contracts above EUR 100,000 in total value are awarded through a formal tender run by central Procurement, with at least three suppliers invited.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-10-14",
+        "headline": "Huisman Wonen reports record garden season despite a late spring",
+        "summary": "Like-for-like garden sales rose 6% in the second quarter. Management points to plant availability and working capital as priorities for 2027.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/huisman-wonen",
+      "followers": 18400,
+      "employeesOnLinkedIn": 610,
+      "tagline": "Wonen en tuinieren, sinds 1968. Home and garden since 1968."
+    },
+    "dataSources": [
+      "Company website",
+      "Huisman Wonen supplier code and purchasing policy (public, company website, updated March 2026)",
+      "Company LinkedIn page",
+      "Discovery meeting 2026-04-07",
+      "Qualification meeting 2026-04-28",
+      "Regional business press and trade press"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-19-1",
+      "fullName": "Marieke Bos",
+      "pronouns": "she/her",
+      "title": "Finance Controller, Supply Chain and Operations",
+      "email": "marieke.bos@huismanwonen.example",
+      "buyingRole": "influencer",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Owns the business case and the earmarked budget line for Joost's area; confirmed about EUR 150,000 a year from H2 2026. Quiet, sharp, does the arithmetic before the slide is finished. On 2026-04-28 she started to mention the purchasing policy ('for anything above a hundred thousand there's the purchasing policy, it goes via Ilse's team') before Joost cut in. Supportive throughout."
+    },
+    {
+      "id": "s-19-2",
+      "fullName": "Ruud Hendriksen",
+      "pronouns": "he/him",
+      "title": "IT Manager, Business Applications",
+      "email": "ruud.hendriksen@huismanwonen.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "neutral",
+      "influence": "medium",
+      "notes": "Runs SAP S/4HANA and the application landscape. At the demo asked about the S/4HANA connector, change transports, SSO with Entra ID and EU hosting; satisfied with the answers. Neutral, process-minded, wants everything documented."
+    },
+    {
+      "id": "s-19-3",
+      "fullName": "Ilse de Graaf",
+      "pronouns": "she/her",
+      "title": "Procurement Manager",
+      "email": "ilse.degraaf@huismanwonen.example",
+      "buyingRole": "procurement",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Runs central Procurement and the tender process under the supplier policy. First appeared on 2026-07-08, in what Tideline expected to be a commercial negotiation, and explained that above EUR 100,000 total value a formal tender is mandatory and splitting into a pilot is not allowed. Polite, precise and firm. Confirmed on 2026-09-15 that a tender is planned for Q1 2027 and that Tideline will be invited."
+    }
+  ],
+  "deal": {
+    "id": "deal-19",
+    "name": "Huisman Wonen: Enterprise",
+    "ownerId": "tm-daniel",
+    "supportingTeam": [
+      "tm-priya",
+      "tm-johan"
+    ],
+    "stage": "closed_lost",
+    "probability": 0,
+    "forecastCategory": "omitted",
+    "createdAt": "2026-03-24",
+    "expectedCloseDate": "2026-07-31",
+    "closedAt": "2026-09-15",
+    "source": "event",
+    "sourceDetail": "Daniel met Joost van Dalen at a retail supply chain summit in Utrecht on 2026-03-19 (coffee bar, after a panel on autonomous forklifts). First activity is Daniel's follow-up email on 2026-03-24.",
+    "tier": "enterprise",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "fresh",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 145000,
+      "implementation": 60000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 205000
+    },
+    "budget": {
+      "status": "earmarked",
+      "statedAmount": "'We have around 150k a year for this' (EUR)",
+      "maxAnnualEur": 150000,
+      "statedBy": "Joost van Dalen (qualification meeting 2026-04-28); Marieke Bos confirmed it is earmarked in the 2026 supply-chain plan from H2",
+      "fiscalTiming": "Calendar year; earmarked in the 2026 plan from H2, and in the 2027 plan",
+      "notes": "Money was never the problem: EUR 145,000 a year fits the earmark. But EUR 145,000 a year (EUR 205,000 in year one) is far above the EUR 100,000 total-value threshold in Huisman Wonen's public supplier policy, so the purchase had to be tendered regardless of who held the budget."
+    },
+    "meddic": {
+      "metrics": [
+        "Live-plant write-offs EUR 3.1M in 2025",
+        "Plant availability about 88% in peak spring weeks; core lines about 93%",
+        "Inventory EUR 52M; PE target EUR 10M working capital released by end of 2027",
+        "Backtest on a sample of 1,180 articles in 12 stores (2026-05-26): store-week accuracy 56% (four-week moving average) versus 72% (Tideline); plant write-offs about 21% lower in simulation"
+      ],
+      "economicBuyer": "Presented by Joost as himself together with COO Sander Mulder (never met). Under the supplier policy, a tender committee run by Procurement with the CFO's sign-off.",
+      "decisionCriteria": [
+        "Plant availability and write-offs at store level",
+        "Working-capital impact for the PE owner's plan",
+        "Integration with SAP S/4HANA without uncontrolled changes; SSO with Entra ID; EU hosting",
+        "Ability to handle the Flemish stores' assortments and holidays",
+        "Live before the 2027 spring season"
+      ],
+      "decisionProcess": "As described by Joost until July: he decides with the COO, Marieke Bos reviews the business case, target signature 31 July 2026. Actual process, surfaced 2026-07-08: above EUR 100,000 total value the supplier policy requires a formal tender run by Procurement (Ilse de Graaf) with at least three suppliers, a scoring committee and the CFO's sign-off. Tender planned for Q1 2027.",
+      "paperProcess": "Formal tender under the public supplier code and purchasing policy (updated March 2026), run by Ilse de Graaf; splitting a purchase to stay below the threshold is not allowed. Not mapped until negotiation: on 2026-04-28 Joost said 'I'll sort the paperwork, don't worry about procurement'.",
+      "identifiedPain": [
+        "Live plants dying in stores while other stores run out",
+        "Store min/max that ignores weather and season",
+        "Store managers ordering on top of the system",
+        "Working-capital pressure from the PE owner",
+        "Pre-season buys in Excel and markdowns"
+      ],
+      "champion": "Joost van Dalen (Head of Supply Chain): strong, confident champion who did not control the buying process.",
+      "competition": [
+        "Status quo: SAP min/max and Excel",
+        "Unknown participants in the Q1 2027 tender"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (SAP min/max and planners' Excel)",
+        "status": "chosen",
+        "notes": "Stays in place until a tender is run in Q1 2027."
+      },
+      {
+        "name": "Other tender participants (unknown)",
+        "status": "active",
+        "notes": "Ilse de Graaf said at least three suppliers will be invited to the Q1 2027 tender; names not shared."
+      }
+    ],
+    "risks": [
+      "Buying process never mapped: Joost said 'I'll sort the paperwork, don't worry about procurement' on 2026-04-28",
+      "Public supplier policy (updated March 2026) requires a formal tender above EUR 100,000 total value; the deal is EUR 145,000 a year",
+      "Procurement absent from the demo and the proposal; first met at what was meant to be the negotiation (2026-07-08)",
+      "Champion overstates his authority; COO and CFO never met",
+      "PE-owned, 1,400 employees: formal governance should have been assumed",
+      "Tender timing (Q1 2027) pushes any go-live past the 2027 spring season"
+    ],
+    "nextStep": null,
+    "outcome": {
+      "result": "lost",
+      "date": "2026-09-15",
+      "reason": "Buying process unknown until negotiation",
+      "details": "Joost van Dalen was a strong, confident champion with a real pain (EUR 3.1M of plant write-offs) and an earmarked budget of about EUR 150,000 a year. On 28 April, asked how Huisman Wonen usually buys software of this size, he cut across Marieke Bos as she began to mention the purchasing policy and said 'I'll sort the paperwork, don't worry about procurement'. Huisman Wonen's supplier policy, public on its website since March 2026, requires a formal tender for anything above EUR 100,000. Procurement was not at the Amersfoort demo on 26 May (Daniel's voice memo: 'which I noted and then did nothing about'), and the proposal of 16 June (EUR 145,000 a year plus EUR 60,000 implementation) went to Joost and Marieke only. On 8 July, in what Daniel and Johan Berg expected to be the commercial negotiation, Procurement Manager Ilse de Graaf explained that the contract must be tendered and cannot be split into a pilot. On 15 September she confirmed a tender in Q1 2027 to which Tideline will be invited. The opportunity was closed as lost; the tender will be a new opportunity.",
+      "lessons": [
+        "Map the paper process by the qualified stage, especially above 1,000 employees: who signs, which policy applies above which amount, and who in procurement and legal must be involved",
+        "Treat 'don't worry about procurement' as a red flag, not reassurance: it was said on 2026-04-28 with a public supplier policy one click away",
+        "Read the prospect's published supplier or purchasing policy before qualification; Huisman Wonen's EUR 100,000 tender threshold had been on its website since March 2026",
+        "When procurement is missing from a demo or a proposal at this deal size, ask for them by name before sending the proposal",
+        "If a tender is unavoidable, engage early to help shape the requirements instead of discovering it at negotiation",
+        "Do not bring the VP Sales to a negotiation until procurement has confirmed it is one"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-03-24",
+      "exitedAt": "2026-04-07",
+      "triggerActivityId": "a-19-001",
+      "changedBy": "tm-daniel",
+      "note": "Met Joost van Dalen at the retail supply chain summit in Utrecht on 19 March; follow-up email sent."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-04-07",
+      "exitedAt": "2026-04-28",
+      "triggerActivityId": "a-19-002",
+      "changedBy": "tm-daniel",
+      "note": "Discovery with Joost: 62 stores, 24,000 SKUs, EUR 3.1M plant write-offs, SAP min/max, PE working-capital target. Enterprise tier signalled."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-04-28",
+      "exitedAt": "2026-05-26",
+      "triggerActivityId": "a-19-003",
+      "changedBy": "tm-daniel",
+      "note": "Joost and Marieke: budget about EUR 150k a year, earmarked from H2. Paper process: Joost 'will sort the paperwork'. Demo in Amersfoort booked."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-05-26",
+      "exitedAt": "2026-06-16",
+      "triggerActivityId": "a-19-004",
+      "changedBy": "tm-daniel",
+      "note": "Amersfoort demo with Priya for Joost, Marieke and Ruud. Backtest 56% to 72%. Proposal requested for mid-June. Procurement not present."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-06-16",
+      "exitedAt": "2026-07-08",
+      "triggerActivityId": "a-19-005",
+      "changedBy": "tm-daniel",
+      "note": "Proposal sent (doc-19-proposal): Enterprise EUR 145,000 a year plus EUR 60,000 implementation, target signature 31 July."
+    },
+    {
+      "stage": "negotiation",
+      "enteredAt": "2026-07-08",
+      "exitedAt": "2026-09-15",
+      "triggerActivityId": "a-19-006",
+      "changedBy": "tm-daniel",
+      "note": "Meeting set up by Joost to 'finalise' with Procurement and Johan Berg. Ilse de Graaf: above EUR 100,000 the supplier policy requires a formal tender."
+    },
+    {
+      "stage": "closed_lost",
+      "enteredAt": "2026-09-15",
+      "exitedAt": null,
+      "triggerActivityId": "a-19-007",
+      "changedBy": "tm-daniel",
+      "note": "Ilse de Graaf: tender planned for Q1 2027, Tideline will be invited. No direct award. Reason: buying process unknown until negotiation."
+    }
+  ]
+}

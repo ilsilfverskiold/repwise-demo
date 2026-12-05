@@ -1,0 +1,424 @@
+{
+  "id": "lead-18",
+  "slug": "18-brackenridge-foodservice",
+  "person": {
+    "id": "p-18",
+    "firstName": "Owen",
+    "lastName": "Pritchard",
+    "fullName": "Owen Pritchard",
+    "pronouns": "he/him",
+    "title": "Operations Manager",
+    "department": "Operations",
+    "seniority": "Manager",
+    "email": "owen.pritchard@brackenridgefs.example",
+    "phone": "+44 7700 900 318",
+    "location": "Leeds, United Kingdom",
+    "timezone": "Europe/London",
+    "languages": [
+      "English (native)"
+    ],
+    "ageRange": "39-43",
+    "buyingRole": "champion",
+    "budgetAuthority": "None formally. Anything above GBP 10,000 goes to Graham Whitlock (Managing Director and owner). Owen said there was 'money in the ops budget' but never gave a figure; the ops budget is set by Graham each September.",
+    "reportsTo": "Graham Whitlock, Managing Director",
+    "communicationStyle": "Chatty, warm and quick to say yes. Talks in rugby and football analogies, calls from the transport office with lorries reversing in the background. Replies to email within the hour. Protective of his relationship with Graham: prefers to brief him himself, on one page, and keeps vendors out of the room.",
+    "preferredChannel": "phone",
+    "motivations": [
+      "Cut chilled waste (about GBP 1.3M a year, half of it in school holiday weeks) and hit Graham's target of a third less by FY2028",
+      "Get the eight buyers off their personal Excel sheets and NAV reorder points last set in 2022",
+      "Raise order-line fill rate from 95.4% towards 98% for pub customers",
+      "Be the person who modernised planning at Brackenridge; ambitious for a Head of Operations role"
+    ],
+    "concerns": [
+      "Graham is wary of systems projects and consultants after an 18-month telematics rollout in 2023",
+      "Two senior buyers attached to their own sheets",
+      "IT is Owen plus one contractor; NAV 2018 is on-premises and the Business Central upgrade is only 'talk'",
+      "Looking like he has been 'sold to' if he brings a vendor to Graham"
+    ],
+    "rapportNotes": [
+      "Leeds Rhinos season-ticket holder; knows the fixture list by heart because home games move pub demand",
+      "Two kids: Maisie (9) and Alfie (6); Alfie's football on Saturday mornings",
+      "Walked the Yorkshire Three Peaks with ten people from the depot in June for a children's hospice",
+      "Has an allotment in Roundhay; very proud of his leeks",
+      "Came up through the warehouse; started as a transport planner in Bradford"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/owen-pritchard",
+      "headline": "Head of Operations at Calder Vale Foodservice | Chilled and ambient foodservice logistics",
+      "about": "I've spent close to twenty years getting food from depots to kitchens across Yorkshire: pubs, restaurants, schools, care homes. Started as a transport planner, ran cold-chain warehouses, and these days I look after depots, transport and stock. I care about three things: the right stock on the van, nothing in the skip, and drivers home on time. I'm a big believer that most waste is a planning problem wearing a hi-vis jacket. Outside work: Rhinos, my allotment and whatever my kids have signed me up for.",
+      "location": "Leeds, England, United Kingdom",
+      "connections": 870,
+      "followers": 1040,
+      "experience": [
+        {
+          "title": "Head of Operations",
+          "company": "Calder Vale Foodservice Ltd",
+          "location": "Wakefield, United Kingdom",
+          "start": "2026-07",
+          "end": null,
+          "description": "Responsible for two depots, transport and stock for a foodservice wholesaler serving pubs, restaurants and contract caterers across West Yorkshire."
+        },
+        {
+          "title": "Operations Manager",
+          "company": "Brackenridge Foodservice Ltd",
+          "location": "Leeds, United Kingdom",
+          "start": "2021-02",
+          "end": "2026-07",
+          "description": "Ran the Leeds depot and Harrogate cross-dock, a fleet of 48 vehicles and the ordering side of the buying team. Brought chilled waste reporting by reason code and week; supported two council school-meals contracts."
+        },
+        {
+          "title": "Transport and Warehouse Manager",
+          "company": "Holbeck Cold Chain Ltd",
+          "location": "Leeds, United Kingdom",
+          "start": "2015-05",
+          "end": "2021-01",
+          "description": "Managed a multi-temperature warehouse and 30 vehicles for retail and foodservice clients. Introduced handheld scanning for chilled picking."
+        },
+        {
+          "title": "Transport Planner",
+          "company": "Pennine Fresh Distribution",
+          "location": "Bradford, United Kingdom",
+          "start": "2008-09",
+          "end": "2015-04",
+          "description": "Route planning and driver scheduling for chilled deliveries to independent grocers and caterers."
+        }
+      ],
+      "education": [
+        {
+          "school": "Sheffield Hallam University",
+          "degree": "BSc",
+          "field": "Logistics and Supply Chain Management",
+          "startYear": 2004,
+          "endYear": 2008
+        }
+      ],
+      "skills": [
+        "Warehouse Operations",
+        "Cold Chain Logistics",
+        "Transport Planning",
+        "Inventory Management",
+        "Foodservice Distribution",
+        "Fleet Management",
+        "Team Leadership",
+        "Lean Operations",
+        "Microsoft Dynamics NAV",
+        "Microsoft Excel",
+        "Health and Safety"
+      ],
+      "certifications": [
+        "IOSH Managing Safely"
+      ],
+      "languages": [
+        "English"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-04-03",
+          "type": "post",
+          "text": "Easter bank holiday forecast: sunny Friday, rain Monday. Which means every pub in Yorkshire wants burgers on Thursday and sends the coleslaw back on Tuesday. Planning in foodservice is basically meteorology with a forklift.",
+          "reactions": 64,
+          "comments": 12
+        },
+        {
+          "date": "2026-05-15",
+          "type": "comment",
+          "text": "Spot on. We pulled our chilled write-offs by week and half of it landed in school holiday weeks. The schools publish their calendars a year in advance. That's not a forecasting problem, that's a reading problem.",
+          "reactions": 41,
+          "comments": 7
+        },
+        {
+          "date": "2026-06-15",
+          "type": "post",
+          "text": "Ten of us from the Leeds depot did the Yorkshire Three Peaks on Saturday for the children's hospice. 24 miles, 11 hours 40, one lost boot (Gaz), £3,180 raised. Proud of this lot.",
+          "reactions": 188,
+          "comments": 31
+        },
+        {
+          "date": "2026-07-14",
+          "type": "post",
+          "text": "Some personal news. After five and a half brilliant years at Brackenridge Foodservice, I've started as Head of Operations at Calder Vale Foodservice in Wakefield. Massive thanks to the team in Leeds and Harrogate, the best depot crew in Yorkshire. New lanyard, same leeks.",
+          "reactions": 312,
+          "comments": 87
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Website form and note 2026-04-14",
+      "Discovery meeting 2026-04-22",
+      "Qualification meeting 2026-05-07",
+      "Demo 2026-05-28",
+      "Call 2026-06-25",
+      "LinkedIn post 2026-07-14 (new role at Calder Vale Foodservice)",
+      "Email from Kerry Bates 2026-07-20"
+    ]
+  },
+  "company": {
+    "id": "c-18",
+    "name": "Brackenridge Foodservice",
+    "legalName": "Brackenridge Foodservice Limited",
+    "domain": "brackenridgefs.example",
+    "website": "https://www.brackenridgefs.example",
+    "industry": "Wholesale distribution",
+    "subIndustry": "Foodservice wholesale (chilled, frozen and ambient) for pubs, restaurants and schools",
+    "description": "Brackenridge Foodservice is a family-owned foodservice wholesaler in Leeds supplying about 2,100 pubs, restaurants, cafés, contract caterers and some 180 school kitchens across West and North Yorkshire. It stocks about 6,800 lines, roughly 40% of them chilled, from a main multi-temperature depot in Leeds and a cross-dock in Harrogate, with a fleet of 48 vehicles. Founded in 1979 by the Whitlock family with one van; Graham Whitlock, the founder's son, has been Managing Director since 2011.",
+    "founded": 1979,
+    "hq": {
+      "address": "Unit 4, Cross Green Approach",
+      "city": "Leeds",
+      "country": "United Kingdom"
+    },
+    "locations": [
+      "Leeds (HQ and main depot: ambient, chilled, frozen; trade counter)",
+      "Harrogate (cross-dock for North Yorkshire routes)"
+    ],
+    "employees": 340,
+    "employeeGrowthYoY": 2,
+    "revenue": {
+      "amount": 120000000,
+      "currency": "GBP",
+      "year": 2025
+    },
+    "ownership": "Privately owned by the Whitlock family",
+    "fiscalYearEnd": "30 September",
+    "customers": "About 2,100 trade accounts: independent pubs and small pub groups, restaurants and cafés, contract caterers, and about 180 school kitchens under two council contracts",
+    "salesChannels": [
+      "Online trade ordering portal (about 45% of orders)",
+      "Telesales team",
+      "Field account managers for pub groups and school contracts",
+      "Trade counter at the Leeds depot"
+    ],
+    "skuCount": 6800,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "Microsoft Dynamics NAV 2018 (on-premises); a move to Business Central discussed for 2027",
+      "wms": "NAV warehouse module with handheld scanners for chilled picking",
+      "ecommerce": "Trade ordering portal built by a local agency, feeding NAV",
+      "bi": "Excel and a handful of Power BI reports maintained by finance",
+      "planning": "Eight buyers' personal Excel order sheets on top of NAV reorder points last reviewed in 2022",
+      "other": [
+        "Vehicle telematics (rolled out 2023)",
+        "School term calendars received from the councils as PDFs",
+        "IT run by Owen Pritchard with one external contractor"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 7200000,
+        "currency": "GBP"
+      },
+      "turnsPerYear": 12.8,
+      "serviceLevel": "Order-line fill rate 95.4% against a 98% target; substitutions on about 3% of lines",
+      "wasteOrObsolescence": "Chilled waste about 4.6% of chilled purchases (about GBP 1.3M in FY2024/25), roughly half of it in school holiday weeks"
+    },
+    "painPoints": [
+      "About GBP 1.3M of chilled stock written off a year (4.6% of chilled purchases), roughly half of it in school holiday weeks when 180 school kitchens stop ordering",
+      "Order-line fill rate 95.4% against a 98% target, plus about 3% substitutions that annoy pub customers",
+      "Eight buyers order from personal Excel sheets; NAV reorder points last reviewed by a consultant in 2022",
+      "Demand swings with weather, bank holidays, Leeds Rhinos home games and big televised fixtures",
+      "Two senior buyers hold most of the knowledge of the chilled range",
+      "Graham Whitlock's target after the FY2024/25 results: a third less chilled waste by FY2028"
+    ],
+    "strategicInitiatives": [
+      "Cut chilled waste by a third by FY2028",
+      "Grow school and contract-catering business after winning two council contracts in February 2026",
+      "Move from NAV 2018 to Business Central (under discussion for 2027)",
+      "Fleet electrification: 12 electric vans added in 2026"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-02-10",
+        "headline": "Brackenridge Foodservice wins school-meals supply contracts with two Yorkshire councils",
+        "summary": "The Leeds wholesaler will supply chilled, frozen and ambient products to about 70 additional school kitchens from the summer term, taking its school business to around 180 kitchens.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-05-19",
+        "headline": "Brackenridge adds 12 electric vans to its Leeds fleet",
+        "summary": "The company is replacing a quarter of its city-centre delivery vans with electric models, supported by new charging points at the Cross Green depot.",
+        "source": "Company LinkedIn page"
+      },
+      {
+        "date": "2026-08-11",
+        "headline": "Brackenridge Foodservice confirms Kerry Bates as Operations Manager",
+        "summary": "Kerry Bates, previously Transport Manager, steps up to lead the Leeds and Harrogate depots, transport and stock control following Owen Pritchard's departure in July.",
+        "source": "Company LinkedIn page"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/brackenridge-foodservice",
+      "followers": 2310,
+      "employeesOnLinkedIn": 142,
+      "tagline": "Feeding Yorkshire's kitchens since 1979"
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Website form 2026-04-14",
+      "Discovery meeting 2026-04-22",
+      "Qualification meeting 2026-05-07",
+      "Regional business press"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-18-1",
+      "fullName": "Graham Whitlock",
+      "pronouns": "he/him",
+      "title": "Managing Director",
+      "email": "graham.whitlock@brackenridgefs.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "Founder's son, owner-MD since 2011. Signs anything above GBP 10,000; sets the ops budget each September. Per Owen: wary of systems projects and consultants after the 2023 telematics rollout, wants 'one page, numbers, done', no slide decks. Never met and never on an email. Daniel asked to involve him on 2026-05-07, 2026-05-28 and 2026-06-25; each time Owen kept him out ('leave Graham to me, he trusts my calls')."
+    },
+    {
+      "id": "s-18-2",
+      "fullName": "Kerry Bates",
+      "pronouns": "she/her",
+      "title": "Operations Manager (from July 2026; previously Transport Manager)",
+      "email": "kerry.bates@brackenridgefs.example",
+      "buyingRole": "influencer",
+      "attitude": "unknown",
+      "influence": "medium",
+      "notes": "Took over Owen's role and inbox after he left on 3 July 2026. Emailed once on 2026-07-20 to say she would pick it up 'when things settle'. Did not answer Daniel's emails of 3 and 28 August. Never involved before July; no view on Tideline."
+    }
+  ],
+  "deal": {
+    "id": "deal-18",
+    "name": "Brackenridge Foodservice: Growth + Fresh",
+    "ownerId": "tm-daniel",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "closed_lost",
+    "probability": 0,
+    "forecastCategory": "omitted",
+    "createdAt": "2026-04-14",
+    "expectedCloseDate": "2026-10-30",
+    "closedAt": "2026-08-28",
+    "source": "inbound_website",
+    "sourceDetail": "Owen Pritchard filled in the website demo-request form on 2026-04-14 with a note about GBP 1.3M of chilled waste, half of it in school holiday weeks.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "fresh"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 84000,
+      "implementation": 25000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 109000
+    },
+    "budget": {
+      "status": "unknown",
+      "statedAmount": "No figure. Owen: 'there's money in the ops budget, I'd need to check with Graham'",
+      "maxAnnualEur": null,
+      "statedBy": "Owen Pritchard (discovery meeting 2026-04-22)",
+      "fiscalTiming": "Fiscal year ends 30 September; Graham Whitlock sets the FY2026/27 budgets in September",
+      "notes": "Indicative price given on 2026-05-07: Growth EUR 72,000 plus Fresh EUR 12,000 = EUR 84,000 a year (about GBP 72,000) and about EUR 25,000 implementation including a file-based NAV connector. Owen said it 'sounds doable' and 'less than we bin in a bad month', but never confirmed a budget line and never tested the number with Graham."
+    },
+    "meddic": {
+      "metrics": [
+        "Chilled waste about GBP 1.3M a year (4.6% of about GBP 28.5M chilled purchases), half in school holiday weeks",
+        "Order-line fill rate 95.4% against a 98% target; about 3% substitutions",
+        "Graham's target: a third less chilled waste by FY2028",
+        "Quick backtest on 312 chilled lines (2026-05-28): accuracy 58% for a four-week moving average versus 74% for Tideline"
+      ],
+      "economicBuyer": "Graham Whitlock (Managing Director and owner). Never met.",
+      "decisionCriteria": [
+        "A one-page business case for Graham: cost, saving, time to live",
+        "Not 'another telematics': short project, little load on IT (Owen plus one contractor)",
+        "Works with NAV 2018 now and Business Central later",
+        "Buyers keep control and can see why a number is what it is"
+      ],
+      "decisionProcess": "As described by Owen: he would build the case and take it to Graham himself 'after the summer', in the September budget round; Graham decides alone above GBP 10,000. Never confirmed with Graham.",
+      "paperProcess": "Only as described by Owen on 2026-05-07: Graham signs, the financial controller pays, and Graham's solicitor reads 'anything big'. Never confirmed with anyone else.",
+      "identifiedPain": [
+        "Chilled waste in school holiday weeks and after bank holidays",
+        "Fill rate below target; substitutions for pub customers",
+        "Buyers' personal spreadsheets and outdated NAV reorder points",
+        "Knowledge concentrated in two senior buyers"
+      ],
+      "champion": "Owen Pritchard (Operations Manager) until he left on 3 July 2026. Enthusiastic, but no budget authority and kept the economic buyer to himself.",
+      "competition": [
+        "Status quo: buyers' Excel sheets and NAV reorder points"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (buyers' Excel and NAV reorder points)",
+        "status": "chosen",
+        "notes": "No other vendor was ever mentioned. After Owen left, nobody at Brackenridge owned the project and nothing changed."
+      }
+    ],
+    "risks": [
+      "Single-threaded: Owen was the only person at Brackenridge who ever attended a meeting",
+      "Economic buyer Graham Whitlock never met; Owen declined three requests to involve him ('leave Graham to me, he trusts my calls')",
+      "No budget figure; 'money in the ops budget' was never confirmed with Graham",
+      "Decision pushed to 'after the summer' (September budget round)",
+      "Champion left the business on 3 July 2026; his successor Kerry Bates had no history with the project and stopped replying",
+      "Graham wary of systems projects and consultants after the 2023 telematics rollout"
+    ],
+    "nextStep": null,
+    "outcome": {
+      "result": "lost",
+      "date": "2026-08-28",
+      "reason": "Single-threaded: champion left",
+      "details": "Every meeting, from discovery on 22 April to the demo on 28 May and the call on 25 June, was with Owen Pritchard alone. Owen was a genuine champion with a clear pain (GBP 1.3M of chilled waste, half of it in school holiday weeks) but no budget authority, and he kept the owner-MD Graham Whitlock to himself: asked on 7 May to bring Graham in before the demo, he said 'leave Graham to me, he trusts my calls'. He planned to take the case to Graham 'after the summer'. Owen left for a competitor, Calder Vale Foodservice, on 3 July. His successor Kerry Bates wrote on 20 July that she would pick it up when things settled, then did not answer two emails. Daniel closed the file on 28 August. Nobody at Brackenridge other than Owen ever saw the demo or the backtest.",
+      "lessons": [
+        "Get a second contact, ideally the economic buyer, before the demo: the warning was visible at qualification on 2026-05-07 ('leave Graham to me, he trusts my calls') and was noted but not acted on",
+        "Treat 'I'll handle the boss' as a qualification gap, not a courtesy: without the economic buyer's view, budget, criteria and timing are all second-hand",
+        "Offer the champion something to take upwards that makes him look good, such as a 20-minute session for Graham co-presented with Owen, instead of asking permission to go around him",
+        "Multi-thread below and beside the champion too (the senior buyers, finance): if the champion leaves, someone else should already know the deal",
+        "Watch the champion's LinkedIn on long, quiet deals: Owen's new role was public on 14 July, a week before his successor wrote"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-04-14",
+      "exitedAt": "2026-04-22",
+      "triggerActivityId": "a-18-001",
+      "changedBy": "tm-daniel",
+      "note": "Website demo request from Owen Pritchard (Operations Manager)."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-04-22",
+      "exitedAt": "2026-05-07",
+      "triggerActivityId": "a-18-003",
+      "changedBy": "tm-daniel",
+      "note": "Discovery with Owen alone. GBP 1.3M chilled waste, half in school holiday weeks; fill rate 95.4% against 98%. Budget: 'money in the ops budget', no figure. Graham Whitlock (MD, owner) decides above GBP 10k."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-05-07",
+      "exitedAt": "2026-05-28",
+      "triggerActivityId": "a-18-004",
+      "changedBy": "tm-daniel",
+      "note": "Indicative price (EUR 84k + ~25k) landed with Owen. Asked to bring Graham in before the demo; Owen: 'leave Graham to me'. Single-threaded, moved on anyway."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-05-28",
+      "exitedAt": "2026-08-28",
+      "triggerActivityId": "a-18-005",
+      "changedBy": "tm-daniel",
+      "note": "Demo with Priya on Teams, Owen alone. Quick backtest on 312 chilled lines: 58% to 74% accuracy. Graham did not join."
+    },
+    {
+      "stage": "closed_lost",
+      "enteredAt": "2026-08-28",
+      "exitedAt": null,
+      "triggerActivityId": "a-18-009",
+      "changedBy": "tm-daniel",
+      "note": "Owen left Brackenridge on 3 July; successor Kerry Bates did not re-engage. File closed. Reason: single-threaded, champion left."
+    }
+  ]
+}

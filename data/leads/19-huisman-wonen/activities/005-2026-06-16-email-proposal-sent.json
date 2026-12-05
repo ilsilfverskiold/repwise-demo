@@ -1,0 +1,22 @@
+{
+  "id": "a-19-005",
+  "leadId": "lead-19",
+  "type": "email",
+  "date": "2026-06-16T16:05:00+01:00",
+  "title": "Daniel sends the proposal to Joost and Marieke",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel sends the proposal (doc-19-proposal) to Joost with Marieke in copy: Enterprise at EUR 145,000 a year plus EUR 60,000 implementation (EUR 205,000 in year one), or EUR 133,400 a year on three years, with the baseline clause, a mid-January go-live and signature by 31 July. He proposes a review on 23 June. Procurement is not addressed.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-19-proposal"],
+  "threadId": "thr-19-utrecht",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Joost van Dalen", "email": "joost.vandalen@huismanwonen.example" }],
+  "cc": [{ "name": "Marieke Bos", "email": "marieke.bos@huismanwonen.example" }],
+  "subject": "Re: Utrecht follow-up: forecasting for 62 stores",
+  "body": "Hi Joost, hi Marieke,\n\nI'm keeping this on our original thread from March, so the whole history is in one place. As promised, the proposal is attached.\n\nThe short version:\n1. Tideline Enterprise, with the shelf-life module for the plants and the scenario module for pre-season buys included: EUR 145,000 a year.\n2. Fixed implementation fee of EUR 60,000, invoiced half at kickoff and half at go-live.\n3. Option A, one year: EUR 205,000 in year one. Option B, three years at 8% off: EUR 133,400 a year.\n4. Baseline clause, as Marieke asked: we agree and freeze the 2025 baseline before kickoff and report against it every quarter, weather shown separately.\n5. Timeline: signature by 31 July, kickoff 7 September, parallel run in 12 stores over Christmas, go-live 15 January 2027, ahead of the spring pre-season.\n\nPriya's backtest write-up went to you both on 2 June. Ruud will receive the integration design from Priya separately this week, so he has it before anything is signed.\n\nCould we take 30 minutes to go through it together? I'd suggest Tuesday 23 June at 15:00 your time on Teams. If anyone else should have a copy before then, please forward it freely.\n\nBest regards,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Huisman_Wonen_2026-06-16.pdf", "documentId": "doc-19-proposal" }
+  ]
+}

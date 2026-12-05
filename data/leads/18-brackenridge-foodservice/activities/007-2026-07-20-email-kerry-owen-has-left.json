@@ -1,0 +1,20 @@
+{
+  "id": "a-18-007",
+  "leadId": "lead-18",
+  "type": "email",
+  "date": "2026-07-20T11:08:00+01:00",
+  "title": "Kerry Bates: Owen has left the business",
+  "ownerId": "tm-daniel",
+  "summary": "Kerry Bates, who has taken over Owen Pritchard's inbox and role, writes that Owen left Brackenridge at the start of July. She has seen from his notes that he planned to take something to Graham, has not had time to look at it, and will pick it up when things settle.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-18-inbound",
+  "direction": "inbound",
+  "from": { "name": "Kerry Bates", "email": "kerry.bates@brackenridgefs.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [],
+  "subject": "Re: Website enquiry: Brackenridge Foodservice Ltd (Leeds)",
+  "body": "Hi Daniel,\n\nI'm replying on this thread because it's the only one with your name on it that I could find in Owen Pritchard's inbox, which I've inherited along with his desk.\n\nOwen has left the business. His last day was 3 July. I was Transport Manager and I'm covering his role for now.\n\nI can see from his notes that you'd been talking about forecasting software for the buyers and that he was planning to take something to Graham after the summer. To be honest I haven't had a chance to look at it properly. We're short-handed and the school contracts are keeping us busy until term finishes this week.\n\nI'll pick it up when things settle and come back to you.\n\nKind regards,\nKerry\n\nKerry Bates\nOperations (acting)\nBrackenridge Foodservice Ltd\nUnit 4, Cross Green Approach, Leeds\n+44 7700 900 327",
+  "attachments": []
+}

@@ -1,0 +1,49 @@
+{
+  "id": "doc-19-proposal",
+  "leadId": "lead-19",
+  "type": "proposal",
+  "title": "Tideline for Huisman Wonen: store replenishment and live-plant planning across 62 stores (proposal)",
+  "version": "1.0",
+  "date": "2026-06-16",
+  "authorId": "tm-daniel",
+  "status": "sent",
+  "summary": "Tideline Enterprise (Forecast, Replenish, Connect, Fresh and Scenario included) at EUR 145,000 a year plus a fixed EUR 60,000 implementation: EUR 205,000 in year one on a one-year term, or EUR 133,400 a year on a three-year term at 8% off. Annual billing in advance, implementation 50/50, CPI cap 5%. Signature by 31 July 2026, kickoff 7 September, go-live by 15 January 2027 ahead of the spring pre-season. Addressed to Joost van Dalen and Marieke Bos; approval route as agreed with Joost (Joost and the COO, legal review of the contract). Never accepted: on 8 July Procurement confirmed a formal tender is required above EUR 100,000.",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "body": "Huisman Wonen sells live plants, home decoration and seasonal ranges through 62 stores in the Netherlands and Flanders, supplied from the Nijkerk distribution centre and the Bleiswijk plant hub. Two numbers carry the business case. First, live plants: EUR 3.1M written off in 2025, while availability of the bestsellers falls to about 88% in peak spring weeks. Second, stock: EUR 52M of inventory against the Kroonberg Partners plan to release EUR 10M of working capital by the end of 2027.\n\nToday store min/max levels in SAP S/4HANA are set by category twice a year and do not react to weather, and store managers order plants on top of the system. Tideline replaces this with store-level forecasts that include weather and holidays, shelf-life aware replenishment for live plants, and order proposals that the replenishment team approves and store managers can adjust with a reason, instead of ordering on top.\n\nOn a sample of 1,180 articles in 12 stores (18 months), Priya Raman's backtest of 26 May showed store-week forecast accuracy of 72% against 56% for a four-week moving average, and in simulation about 21% lower plant write-offs and about 12% less stock at the same availability. For the full chain we plan with a range of 15-25% lower plant write-offs."
+    },
+    {
+      "heading": "Objectives agreed with Huisman Wonen",
+      "body": "1. Reduce live-plant write-offs by 15-25% in the first full season after go-live (EUR 0.45M-0.8M at 2025 volumes).\n2. Raise plant availability in peak spring weeks from about 88% towards 93%, and keep core availability at or above 93%.\n3. Reduce inventory in the plant and decoration ranges by 8-12% at the same availability, as a measurable contribution to the EUR 10M working-capital target.\n4. Replace store managers' extra orders with adjustments to the system's proposal, with a reason, in all 62 stores.\n5. Plan pre-season buys for garden furniture and Christmas in a scenario workspace that shows stock and markdown risk in euros.\n\nMeasurement: before kickoff Tideline and Huisman Wonen agree and freeze a baseline (2025 write-offs by month, stock by category, availability by store type). The Customer Success Manager reports against it every quarter, with weather effects shown separately."
+    },
+    {
+      "heading": "Proposed solution",
+      "body": "Forecast: machine-learning forecasts per article, store and day, including weather (Netherlands and Flanders), Dutch and Belgian holidays, promotions and seasonality. Every forecast shows its drivers in the 'Why this number?' view and a range, so planners and store managers see how sure the model is.\n\nReplenish: proposals from the Bleiswijk hub and the Nijkerk DC to the stores, with safety stock per article and store against a service-level target, supplier lead-time variability, and pack and pallet constraints. The approval queue shows exceptions first. Store managers see the proposal for their store and adjust it with a reason; override accuracy is tracked.\n\nFresh (included in Enterprise): sellable-life rules for live plants (for example 12 days in store), ordering that only counts stock that will still be sellable, and suggestions to transfer or mark down plants before they are written off. Write-off reporting by reason, store and week.\n\nScenario (included in Enterprise): stock projections in euros by week and category, service-level what-ifs, and pre-season buy planning for garden furniture and Christmas.\n\nConnect: the standard SAP S/4HANA connector, read-only for sales, stock, open orders, master data and prices; write-back of approved proposals as purchase requisitions or stock transport orders, tested in Huisman Wonen's quality system and released through its normal transports. Single sign-on with Microsoft Entra ID and SCIM user provisioning. EU-only hosting (Sweden, disaster recovery in the Netherlands), ISO 27001 and SOC 2 Type II. An integration design for Ruud Hendriksen accompanies this proposal."
+    },
+    {
+      "heading": "Scope",
+      "body": "In scope: all 62 stores, the Nijkerk DC and the Bleiswijk plant hub; about 24,000 active articles; live plants, decoration, garden furniture and seasonal ranges; web-shop demand from Adobe Commerce as an additional channel; users without per-seat fees, including store managers.\n\nNot in scope: supplier collaboration through the Supplier Portal (available at EUR 9,000 a year); grower capacity planning; store labour planning."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "Subscription: Tideline Enterprise at EUR 145,000 per year. Includes Forecast, Replenish and Connect, the Fresh and Scenario modules, unlimited articles and locations, SSO and SCIM, Premium SLA (99.9% availability, one-hour response on priority 1), a dedicated Customer Success Manager and Solutions Architect, and a sandbox environment.\n\nImplementation (fixed price): EUR 60,000, covering the S/4HANA connector and write-back, store and hub configuration for 62 stores, sellable-life rules for plants, weather and holiday calendars for both countries, model build and backtest on the full chain, training for the replenishment team and a pilot group of store managers, and hypercare until the end of the first spring peak.\n\nOption A, one-year term: EUR 145,000 subscription plus EUR 60,000 implementation, EUR 205,000 in year one.\n\nOption B, three-year term: 8% off the subscription for the full term, EUR 133,400 per year, EUR 400,200 over three years, plus EUR 60,000 implementation.\n\nPayment: subscription invoiced annually in advance, net 30 days. Implementation invoiced 50% at kickoff and 50% at go-live. Annual price adjustment linked to CPI, capped at 5%. Prices exclude VAT."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "Based on Tideline's 12-week playbook, extended for 62 stores and the Christmas peak.\n\n7 September 2026: kickoff in Amersfoort; S/4HANA connector configured in the quality system.\nBy 2 October: connectors live, 24 months of history loaded, data quality report.\nBy 13 November: models built and backtested on the full chain; sellable-life rules and store attributes agreed with the replenishment team.\nNovember-December: parallel run in 12 pilot stores (including three in Flanders) through the Christmas season; write-back tested and released by Ruud's team.\n15 January 2027: go-live for all stores, ahead of the spring pre-season and the first garden weeks in March.\nMay 2027: first review of plant write-offs and availability against the frozen baseline, after Whitsun."
+    },
+    {
+      "heading": "Decision and contracting route",
+      "body": "As agreed with Joost van Dalen: recommendation by Joost van Dalen (Head of Supply Chain) with the business case reviewed by Marieke Bos (Finance Controller); signature by Joost van Dalen and Sander Mulder (COO); Huisman Wonen's legal counsel reviews Tideline's standard Master Subscription Agreement, Data Processing Agreement and SLA schedule (about two weeks). Integration design reviewed by Ruud Hendriksen before signature."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "1. Signature by 31 July 2026, so that kickoff can take place on 7 September.\n2. Joost van Dalen is project owner; the replenishment team (two plant planners) is available about one day a week during the build and more during the parallel run.\n3. Ruud Hendriksen's team configures the S/4HANA connector and handles transports to production within the agreed timeline.\n4. Weather data for the Netherlands and Flanders is provided by Tideline's standard weather feed.\n5. Travel to Amersfoort and Bleiswijk for workshops is included."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "Review of this proposal with Joost and Marieke in the week of 22 June. Integration design walkthrough with Ruud. Contract documents to Huisman Wonen's legal counsel. Signature by 31 July 2026 for a kickoff on 7 September.\n\nThis proposal is valid until 31 July 2026.\n\nDaniel Okafor, Senior Account Executive, Tideline. daniel.okafor@tideline.example, +44 7700 900 412."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "a-19-001",
+  "leadId": "lead-19",
+  "type": "email",
+  "date": "2026-03-24T09:18:00+00:00",
+  "title": "Daniel follows up with Joost after the Utrecht summit",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel follows up on his conversation with Joost van Dalen at the retail supply chain summit in Utrecht: live-plant write-offs, store min/max in SAP and the private-equity owner's working-capital target. He proposes a 45-minute Teams discovery on 7 April and attaches the one-pager.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-19-utrecht",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Joost van Dalen", "email": "joost.vandalen@huismanwonen.example" }],
+  "cc": [],
+  "subject": "Utrecht follow-up: forecasting for 62 stores",
+  "body": "Hi Joost,\n\nGood to meet you at the summit in Utrecht last Thursday, and thank you for rescuing me from the panel on autonomous forklifts. The coffee bar was the better session.\n\nI wrote down three things you said, so you can tell me if I got them wrong:\n1. Live plants are the expensive problem: they die in one store while the next one has sold out.\n2. Store min/max in SAP is set by category once a season and doesn't know about the weather. Store managers then order on top.\n3. Your owner wants working capital out of the business by the end of 2027, and the plant problem and the stock problem are the same problem.\n\nThat is very close to what Tideline does: store-level forecasts that include weather and holidays, shelf-life aware ordering for the things that are alive, and replenishment proposals your team approves rather than retypes.\n\nWould 45 minutes on Teams work for a proper conversation? I'd suggest Tuesday 7 April at 10:00 your time, after Easter. No slides, mostly questions. I've attached a one-pager in case you want something to forward in the meantime.\n\nBest regards,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" }
+  ]
+}

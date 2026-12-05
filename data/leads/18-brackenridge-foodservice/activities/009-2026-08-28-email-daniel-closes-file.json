@@ -1,0 +1,20 @@
+{
+  "id": "a-18-009",
+  "leadId": "lead-18",
+  "type": "email",
+  "date": "2026-08-28T15:12:00+01:00",
+  "title": "Daniel closes the file politely",
+  "ownerId": "tm-daniel",
+  "summary": "With no reply from Kerry since 20 July, Daniel says he will close the file on Tideline's side, leaves the backtest summary and his contact details, and invites her to get in touch if chilled waste comes back up the list. No reply. Deal closed lost.",
+  "stageAtTime": "closed_lost",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-18-inbound",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Kerry Bates", "email": "kerry.bates@brackenridgefs.example" }],
+  "cc": [],
+  "subject": "Re: Website enquiry: Brackenridge Foodservice Ltd (Leeds)",
+  "body": "Hi Kerry,\n\nI haven't heard back since your note in July, which I read as 'not now'. Completely understood: new role, a short-handed depot and the summer holidays.\n\nSo I'll close the file on our side rather than keep filling your inbox. Nothing is pending and nothing needs a reply.\n\nIf chilled waste comes back up the list, for the budget round or before next year's school holidays, the work Owen started is still here: the backtest on 312 of your chilled lines and an indicative price. Picking it up again would take a 30-minute call, not a restart.\n\nWishing you a good autumn and, although we never met, please give my regards to Graham.\n\nBest regards,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": []
+}

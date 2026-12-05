@@ -1,0 +1,20 @@
+{
+  "id": "a-18-001",
+  "leadId": "lead-18",
+  "type": "email",
+  "date": "2026-04-14T16:47:00+01:00",
+  "title": "Website demo request from Owen Pritchard (Brackenridge Foodservice)",
+  "ownerId": "tm-daniel",
+  "summary": "Owen Pritchard, Operations Manager at Brackenridge Foodservice in Leeds, requests a demo through the website form: 6,800 lines, about 40% chilled, roughly GBP 1.3M of chilled stock binned last year, half of it in school holiday weeks, and buyers ordering from Excel and NAV reorder points.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-18-inbound",
+  "direction": "inbound",
+  "from": { "name": "Owen Pritchard", "email": "owen.pritchard@brackenridgefs.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [],
+  "subject": "Website enquiry: Brackenridge Foodservice Ltd (Leeds)",
+  "body": "Submitted through the demo-request form on tideline.example and routed to Daniel Okafor (UK).\n\nName: Owen Pritchard\nTitle: Operations Manager\nCompany: Brackenridge Foodservice Ltd\nEmail: owen.pritchard@brackenridgefs.example\nPhone: +44 7700 900 318\nCountry: United Kingdom\nCompany size: 201-500 employees\nNumber of active SKUs: 6,800\nLocations / warehouses: 2\nCurrent tools: Microsoft Dynamics NAV 2018, Excel\nHow did you hear about us: Search (fresh food waste forecasting)\nPreferred contact: Phone or Teams\n\nMessage:\nHello, we're a foodservice wholesaler in Leeds. Pubs, restaurants, cafes and about 180 school kitchens. 6,800 lines, roughly 40% chilled. We binned about £1.3M of chilled stock last year and when I had it pulled by week, half of it was in school holiday weeks. Which tells you all you need to know about how we forecast. Our buyers order off their own Excel sheets and NAV reorder points that nobody has touched since 2022. I'd like to see what you do with chilled and short shelf life, and whether it would work with NAV. I'm the Ops Manager so I'd be running this end to end. Cheers, Owen",
+  "attachments": []
+}

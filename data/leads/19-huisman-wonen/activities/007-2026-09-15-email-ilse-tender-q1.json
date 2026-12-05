@@ -1,0 +1,20 @@
+{
+  "id": "a-19-007",
+  "leadId": "lead-19",
+  "type": "email",
+  "date": "2026-09-15T10:42:00+02:00",
+  "title": "Ilse de Graaf: tender planned for Q1 2027, Tideline will be invited",
+  "ownerId": "tm-daniel",
+  "summary": "Ilse de Graaf confirms that the planning-software purchase will be tendered under the supplier policy: market consultation in December, publication planned for Q1 2027, and Tideline will be invited. No direct award is possible, so the June proposal cannot be accepted. Daniel closes the opportunity as lost.",
+  "stageAtTime": "closed_lost",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-19-proposal"],
+  "threadId": "thr-19-utrecht",
+  "direction": "inbound",
+  "from": { "name": "Ilse de Graaf", "email": "ilse.degraaf@huismanwonen.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [{ "name": "Joost van Dalen", "email": "joost.vandalen@huismanwonen.example" }],
+  "subject": "RE: Utrecht follow-up: forecasting for 62 stores",
+  "body": "Dear Daniel,\n\nI'm replying on the thread Joost forwarded to me in July, so the history stays together.\n\nAs promised, a short confirmation of the timeline now that our tender calendar for the coming months is set:\n\n1. The purchase of planning and forecasting software will be awarded through a formal tender under our supplier policy.\n2. We will hold a market consultation in December 2026. All registered suppliers can respond in the same way.\n3. Publication of the tender is planned for Q1 2027, with the award expected in Q2.\n4. Tideline is registered in our supplier portal and will be invited. Thank you for completing the questionnaire so quickly.\n\nThis also means we cannot accept the proposal of 16 June or award a contract directly. I appreciate that this is not the outcome you were working towards in the spring, and I thank you for the professional way you and Johan handled our conversation in July.\n\nUntil the market consultation, please direct any questions about the process to me rather than to the requirements team.\n\nKind regards,\n\nIlse de Graaf\nProcurement Manager\nHuisman Wonen B.V.\nNijverheidsweg-Noord 120, Amersfoort\n+31 6 0000 4183",
+  "attachments": []
+}

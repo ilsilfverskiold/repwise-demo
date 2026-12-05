@@ -59,7 +59,13 @@
       "detect": "Qualified",
       "desc": "One person carried the deal and kept us away from the economic buyer. When the decision was made, nobody who decided had met us.",
       "fixNow": "Ask the champion for a meeting with the economic buyer before the next milestone, and move the milestone if the buyer cannot attend.",
-      "fixNext": "Require two engaged contacts, one of them the economic buyer, before the demo."
+      "fixNext": "Require two engaged contacts, one of them the economic buyer, before the demo.",
+      "evidence": {
+        "leadId": "lead-18",
+        "activityId": "a-18-004",
+        "quote": "leave Graham to me, he trusts my calls",
+        "label": "Owen Pritchard, Operations Manager, in the qualification call · Brackenridge Foodservice · 7 May"
+      }
     },
     {
       "id": "m4",
@@ -73,10 +79,16 @@
         "lead-10",
         "lead-07"
       ],
-      "detect": "Proposal",
+      "detect": "Qualified",
       "desc": "The champion offered to handle the paperwork, procurement or board approval alone. The deal stalled in a process we never saw.",
       "fixNow": "Map every remaining approval step with dates on open deals at proposal or later, and ask to meet whoever signs or approves.",
-      "fixNext": "Before the proposal, write down the paper process with the champion and meet procurement or the approver once."
+      "fixNext": "At qualified, write down the paper process with the champion and meet procurement or the approver once.",
+      "evidence": {
+        "leadId": "lead-19",
+        "activityId": "a-19-003",
+        "quote": "I'll sort the paperwork, don't worry about procurement",
+        "label": "Joost van Dalen, Head of Supply Chain, in the qualification meeting · Huisman Wonen · 28 Apr"
+      }
     },
     {
       "id": "m5",
@@ -207,16 +219,28 @@
     "lead-18": {
       "cause": "m2",
       "warnStage": 3,
-      "reason": "Lost at demo. The champion kept the decision-maker to himself, and the decision was made without us.",
-      "signal": "'Leave Graham to me': the champion declined an introduction to the economic buyer.",
-      "lesson": "Make a meeting with the economic buyer a condition for the demo."
+      "reason": "Every meeting was with Owen Pritchard alone. He left for a competitor on 3 July; his successor never answered, and nobody else at Brackenridge had seen the demo or the backtest.",
+      "signal": "Asked at qualified to bring owner-MD Graham Whitlock in before the demo, Owen kept him to himself.",
+      "lesson": "Make a meeting with the economic buyer a condition for the demo. A champion without budget authority is a single point of failure.",
+      "evidence": {
+        "leadId": "lead-18",
+        "activityId": "a-18-004",
+        "quote": "leave Graham to me, he trusts my calls",
+        "label": "Owen Pritchard, Operations Manager, in the qualification call · Brackenridge Foodservice · 7 May"
+      }
     },
     "lead-19": {
       "cause": "m4",
-      "warnStage": 5,
-      "reason": "Lost at negotiation. The paperwork stalled in a procurement process we never saw.",
-      "signal": "'I'll sort the paperwork, don't worry about procurement': the champion took the approval step on alone.",
-      "lesson": "Write down the paper process before the proposal and meet procurement once."
+      "warnStage": 3,
+      "reason": "In what was meant to be the commercial negotiation, procurement explained that anything above €100k must go to tender. The contract moved to a Q1 2027 tender.",
+      "signal": "Asked how Huisman buys software of this size, Joost cut across Marieke as she began to mention the purchasing policy, which had been public on their website since March.",
+      "lesson": "Ask how the company buys before the demo, and meet procurement once, whatever the champion says.",
+      "evidence": {
+        "leadId": "lead-19",
+        "activityId": "a-19-003",
+        "quote": "I'll sort the paperwork, don't worry about procurement",
+        "label": "Joost van Dalen, Head of Supply Chain, in the qualification meeting · Huisman Wonen · 28 Apr"
+      }
     },
     "lead-20": {
       "cause": "m5",
@@ -362,7 +386,7 @@
       "mistakes": [
         "m7"
       ],
-      "pattern": "Concession pattern seen for the first time. A legal review this close to signature is where Huisman Wonen was lost.",
+      "pattern": "Concession pattern seen for the first time. A process step this late is how Huisman Wonen was lost at negotiation.",
       "issues": [
         {
           "text": "Terms accepted 3 Dec; external lawyer reviewing the DPA, call on 10 Dec",
