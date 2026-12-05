@@ -6,9 +6,10 @@ import { getLeads, getSeller } from "./data";
 import type { CoachData, CoachDeal, CoachRep, CoachReport } from "./coach-types";
 import type { Lead, StageId } from "./types";
 
-/** Call inside a "use cache" function. Production: the data only changes on deploy. Dev: re-read data/ within seconds of an edit. */
+/** Call inside a "use cache" function. Production: the data only changes on deploy. Dev: refresh data/ edits
+ *  in the background after 5 s; expire stays at 5 min so the pages still prerender instead of becoming dynamic. */
 export function cacheData() {
-  if (process.env.NODE_ENV === "development") cacheLife("seconds");
+  if (process.env.NODE_ENV === "development") cacheLife({ stale: 300, revalidate: 5, expire: 300 });
   else cacheLife("max");
 }
 
