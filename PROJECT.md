@@ -3,6 +3,8 @@
 **Live demo:** https://repwise-demo-lac.vercel.app/ (landing page) and https://repwise-demo-lac.vercel.app/coach (Deal Coach)
 **Code:** https://github.com/ilsilfverskiold/repwise-demo
 
+**Team members:** Arian Dadgar, Jeanett Daga, Abdul Rehman Abbasi, Ida Silfverskiöld
+
 ## Current demo status
 
 A working demo on a synthetic sales dataset. No real customer data is used. There are no customers, pilots or revenue yet.
@@ -12,7 +14,7 @@ A working demo on a synthetic sales dataset. No real customer data is used. Ther
 | Landing page and Deal Coach | Works, on sample data |
 | Deal metrics, conversion, follow-up flags, rep comparisons | Works: computed from the sample records |
 | Coaching findings, lost-deal postmortems, won-deal analyses | Simulated: written in advance in the format the AI will produce; a script checks every quote is word for word in its source |
-| Individual deal pages | In progress |
+| Individual deal pages | Works, on sample data: timeline, buying group and rubric are computed; findings are the simulated ones above |
 | Manager review counts; pilot request form | Simulated: sample numbers; the form sends nothing |
 | CRM, email and call-recorder connections; AI writing the report | Planned, not built |
 
@@ -56,7 +58,7 @@ The AI helps decide where to look first and suggests grounded next steps that pe
 6. **Why deals were won:** what worked, the move to repeat and the open deals it applies to.
 7. **Is the coaching working:** behaviour and stage conversion, last 8 weeks against the 8 before, computed from the activities.
 8. **Reps and next round:** one focus per rep, a rep filter, and rules you can switch on to see how many past losses each would have flagged.
-9. **Deal pages (in progress):** findings with evidence, stage timeline, every call and email with its transcript, buying group, company and qualification.
+9. **Deal pages:** open any deal from the coach to see its findings, stage timeline, buying group, company and qualification. Click a quote to open the call or email it came from, with the line highlighted in the transcript.
 
 ## 6. Activity tracking with privacy in mind
 
@@ -110,16 +112,3 @@ We have no outcome data. The demo's "Is the coaching working?" figures come from
 ## 11. One-line pitch
 
 Repwise reads your team's sales calls, emails and CRM, and tells the manager which open deals are repeating the mistakes that lost the last ones, with the quote to prove it.
-
-## Assumptions to validate
-
-- [ ] Deals are lost to patterns visible in calls and emails weeks earlier.
-- [ ] Managers will spend about 15 minutes a week reviewing findings.
-- [ ] Enough target teams record calls and can grant read-only email access.
-- [ ] AI findings are accurate enough that managers accept most of them.
-- [ ] Reps accept deal-level coaching from conversation data when it is open to them.
-- [ ] Employers can establish a legal basis, and employee representatives agree.
-- [ ] Heads of sales pay per rep at the prices shown (€49 to €89 a month) and pay for a pilot.
-- [ ] New teams can be set up without custom work.
-- [ ] Behaviour changes within eight weeks; win-rate effects show later.
-- [ ] Repwise stays distinct as CRM and conversation-intelligence vendors add AI.
