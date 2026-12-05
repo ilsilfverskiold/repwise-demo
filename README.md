@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Repwise
 
-## Getting Started
+An AI sales coach for B2B sales managers. Repwise reads the CRM together with customer emails and call and meeting transcripts, finds open deals that are repeating the mistakes that lost earlier deals, and shows each finding with the quote it is based on.
 
-First, run the development server:
+**Live demo:** https://repwise-demo-lac.vercel.app/
+
+| Page | Link |
+| --- | --- |
+| Landing page | https://repwise-demo-lac.vercel.app/ |
+| Deal Coach (weekly report for the team) | https://repwise-demo-lac.vercel.app/coach |
+| Deal review (one deal, with findings, transcripts and buying group) | https://repwise-demo-lac.vercel.app/deals/01-fjallgard-livs |
+
+The project brief for the hackathon jury is in [PROJECT.md](PROJECT.md).
+
+## What is real in the demo
+
+Everything runs on a synthetic dataset: Tideline, a fictional company selling demand-planning software, with 4 account executives, 23 deals and 201 emails, calls and meetings. No real customer data is used.
+
+- **Computed from the records:** deal metrics, stage conversion, follow-up flags, rep comparisons, the coaching-loop figures, stage timelines and each deal's rubric.
+- **Written in advance:** the coaching findings, lost-deal postmortems and won-deal analyses, in the format the AI will produce. A validation script checks every quote word for word against its source.
+- **Not built yet:** CRM, email and call-recorder connections, and the AI pipeline that writes the weekly report. The pilot form sends nothing.
+
+## Run it locally
+
+Requires Node.js 24 or newer.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev            # http://localhost:3000
+npm run data:validate  # check the dataset and the coach report quotes
+npm run build          # production build; every page is prerendered
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where things are
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+data/
+  seller.json            the selling company, team and product
+  leads/<deal>/          one folder per deal: lead.json, activities/, documents/
+  coach/2026-w49.json    the weekly coach report (findings, postmortems, wins, rules)
+  coach/deals/           hand-written deal reviews (one so far: Fjällgård)
+  README.md              the data model; STORYLINES.md has each deal's story
+scripts/validate-data.mjs  schema, reference and verbatim-quote checks
+src/lib/                 loaders that turn the data into page data (coach, landing, deal reviews)
+src/app/                 routes: / (landing), /coach, /deals/[slug]
+src/components/          landing, coach and deal page components
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Pages read only from `data/` through the loaders in `src/lib`, so real data can replace the sample files without changing the pages.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with Next.js 16 (App Router, Cache Components), React 19 and the Nocturne design system.
