@@ -42,3 +42,6 @@ next-env.d.ts
 
 # generated bundle of /data (npm run data:bundle)
 /data/dataset.json
+
+# Written by next dev for coding agents; kept local
+AGENTS.md
