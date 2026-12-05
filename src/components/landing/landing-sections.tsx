@@ -101,8 +101,8 @@ export function DataPrivacy() {
       <div className={`${s.wrap} ${s.stack}`}>
         <Intro
           eyebrow="Data and privacy"
-          title="CRM data first. Built to find follow-up gaps, not to monitor people."
-          text="Repwise starts with scoped, read-only access to the CRM fields it needs. The purpose is narrow and written into the contract: find customer follow-up gaps so the right person can act."
+          title="Customer conversations in. Built to find follow-up gaps, not to monitor people."
+          text="Repwise reads the CRM, customer email and call and meeting transcripts it is given access to. The purpose is narrow and written into the contract: find follow-up gaps and repeated deal mistakes so the right person can act."
           max={720}
         />
         <div className={`${s.grid} ${s.cols340}`}>
@@ -143,7 +143,7 @@ export function Sources() {
           <Intro
             eyebrow="Where the data comes from"
             title="Every flag names its source system"
-            text="Repwise starts with your CRM. Other sources can be added one at a time, each with its own permission, and only the fields needed to spot a follow-up gap are read."
+            text="Repwise reads the CRM and the customer conversations around each deal from day one. Other sources can be added one at a time, each with its own permission."
             max={700}
           />
           <div className={s.phases}>
@@ -157,7 +157,7 @@ export function Sources() {
         </div>
         <div className={`${s.grid} ${s.cols270}`}>
           {SOURCE_CARDS.map((sc) => (
-            <div key={sc.what} className={`${s.source} ${sc.phase === "core" ? s.sourceCore : ""} ${sc.phase === "optin" ? s.sourceOptin : ""}`}>
+            <div key={sc.what} className={`${s.source} ${sc.phase === "core" ? s.sourceCore : ""}`}>
               <div className={s.sourceHead}>
                 <span className={s.sourceIcon}>
                   <i className={sc.icon} />
@@ -184,8 +184,8 @@ export function Sources() {
         </div>
         <span className={s.note}>
           <i className="ph ph-info" />
-          We never scrape LinkedIn. Recordings and transcripts are only added where there is a clear need, notice to employees
-          and customer approval.
+          We never scrape LinkedIn. Calls and meetings are recorded only with notice to everyone on them, and each mailbox is
+          connected by its owner.
         </span>
       </div>
     </section>

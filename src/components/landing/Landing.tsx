@@ -62,9 +62,9 @@ export default function Landing({ data }: { data: LandingData }) {
               <span className={s.h1Accent}>Get them moving again.</span>
             </h1>
             <p className={s.heroText}>
-              Repwise reads your CRM and surfaces open opportunities with no next step, overdue tasks, unrouted leads and
-              customer accounts that have gone quiet. Every item shows the record, the field and the rule behind it, with a
-              suggested action your team reviews before anything changes.
+              Repwise reads your CRM, customer emails and call and meeting transcripts, and surfaces deals that have gone
+              quiet or are repeating a mistake that cost an earlier one. Every item shows the record or the quote behind it,
+              with a suggested action your team reviews before anything changes.
             </p>
             <div className={s.ctas}>
               <a href="#start" className={s.btnPrimary}>
@@ -77,7 +77,7 @@ export default function Landing({ data }: { data: LandingData }) {
             </div>
             <span className={s.assure}>
               <i className="ph ph-shield-check" />
-              Read-only CRM access. No rep rankings. Nothing changes in your CRM without approval.
+              Read-only access. No rep rankings. Nothing changes in your CRM without approval.
             </span>
           </div>
           <HeroDemo data={data} />

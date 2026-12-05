@@ -782,10 +782,6 @@
   background: var(--color-accent-100);
   color: var(--color-accent-800);
 }
-.phase_optin {
-  background: var(--color-neutral-200);
-  color: var(--color-neutral-800);
-}
 .source {
   display: flex;
   flex-direction: column;
@@ -813,10 +809,6 @@
   background: var(--color-accent-100);
   color: var(--color-accent-700);
   font-size: 17px;
-}
-.sourceOptin .sourceIcon {
-  background: var(--color-neutral-100);
-  color: var(--color-neutral-700);
 }
 .sourceWhat {
   font-size: 15px;
