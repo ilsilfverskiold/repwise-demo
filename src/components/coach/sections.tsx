@@ -233,7 +233,7 @@ export function Impact({ view }: { view: CoachView }) {
                   </div>
                 </div>
                 <span className={`${s.right} ${s.num}`} style={{ color: "var(--color-neutral-800)" }}>
-                  {b.before === 0 && b.after === 0 ? "new rule" : `${b.before}% → ${b.after}%`}
+                  {b.before}% → {b.after}%
                 </span>
               </div>
             ))}

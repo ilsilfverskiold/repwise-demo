@@ -650,7 +650,7 @@
       "note": "New rule from the Fjällgård review."
     }
   ],
-  "loop": {
+  "reviews": {
     "total": 31,
     "split": [
       {
@@ -665,45 +665,6 @@
         "label": "Dismissed",
         "n": 2
       }
-    ],
-    "behaviors": [
-      {
-        "label": "Second contact engaged before demo",
-        "before": 33,
-        "after": 71,
-        "sample": "n=6 / 7"
-      },
-      {
-        "label": "Economic buyer met by qualified",
-        "before": 40,
-        "after": 75,
-        "sample": "n=5 / 8"
-      },
-      {
-        "label": "Proposal walked through live",
-        "before": 50,
-        "after": 80,
-        "sample": "n=4 / 5"
-      },
-      {
-        "label": "Concession traded for something",
-        "before": 0,
-        "after": 0,
-        "sample": "0 / 1"
-      }
-    ],
-    "conversion": [
-      {
-        "label": "Qualified → demo",
-        "before": "50%",
-        "after": "71%"
-      },
-      {
-        "label": "Demo → proposal",
-        "before": "60%",
-        "after": "67%"
-      }
-    ],
-    "sample": "Early signal: 6–8 deals in each period. Win-rate impact needs a larger sample."
+    ]
   }
 }

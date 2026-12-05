@@ -224,7 +224,7 @@ export function buildCoachView(data: CoachData, state: CoachState) {
     { value: String(Math.round(caughtDeals.reduce((t, d) => t + warnGap(d), 0))), label: "deal stages of wasted work avoided" },
   ];
 
-  return { scopeLabel, headline, lede, stats, causeBar, actNow, mistakes: mistakesOut, postmortems, loop: report.loop, reps, profile, rules, ruleOut };
+  return { scopeLabel, headline, lede, stats, causeBar, actNow, mistakes: mistakesOut, postmortems, loop: data.loop, reps, profile, rules, ruleOut };
 }
 
 export type CoachView = ReturnType<typeof buildCoachView>;

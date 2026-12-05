@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { cacheLife } from "next/cache";
+import { coachingLoop } from "./coach-loop";
 import { getLeads, getSeller } from "./data";
 import type { CoachData, CoachDeal, CoachRep, CoachReport } from "./coach-types";
 import type { Lead, StageId } from "./types";
@@ -93,5 +94,6 @@ export async function getCoachData(): Promise<CoachData> {
   "use cache";
   cacheData();
   const report = getCoachReport();
-  return { deals: getCoachDeals(), reps: getCoachReps(), report };
+  const loop = coachingLoop(getLeads(), report.reportDate, report.reviews);
+  return { deals: getCoachDeals(), reps: getCoachReps(), report, loop };
 }

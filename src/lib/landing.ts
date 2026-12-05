@@ -186,7 +186,7 @@ export async function getLandingData(): Promise<LandingData> {
 
   const OUTCOME_SUB = ["sent to the owner's work queue", "rubric updated for the next run", "not raised again for this deal"];
   const OUTCOME_TONE: RowTone[] = ["good", "accent", "muted"];
-  const outcomes = report.loop.split.map((s, i) => ({ a: s.label, b: OUTCOME_SUB[i] ?? "", c: String(s.n), tone: OUTCOME_TONE[i] ?? "muted" }));
+  const outcomes = report.reviews.split.map((s, i) => ({ a: s.label, b: OUTCOME_SUB[i] ?? "", c: String(s.n), tone: OUTCOME_TONE[i] ?? "muted" }));
 
   return {
     team: `${getSeller().company.name} sales team`,

@@ -89,10 +89,15 @@ export interface CoachRule {
   note?: string; // shown instead of the catch count when the rule has caught no losses yet
 }
 
-export interface CoachLoop {
+/** How managers handled the coach's suggestions: product usage, so it comes from the report, not the deals. */
+export interface CoachReviews {
   total: number;
   split: { label: string; n: number }[];
-  behaviors: { label: string; before: number; after: number; sample: string }[];
+}
+
+/** "Is the coaching working?": reviews from the report; behaviour and conversion computed from the activities. */
+export interface CoachLoop extends CoachReviews {
+  behaviors: { label: string; before: number; after: number; sample: string }[]; // before/after in %
   conversion: { label: string; before: string; after: string }[];
   sample: string;
 }
@@ -107,11 +112,12 @@ export interface CoachReport {
   actNow: CoachAction[];
   reps: Record<string, { pattern: string; focus: string }>;
   rules: CoachRule[];
-  loop: CoachLoop;
+  reviews: CoachReviews;
 }
 
 export interface CoachData {
   deals: CoachDeal[];
   reps: CoachRep[];
   report: CoachReport;
+  loop: CoachLoop;
 }
