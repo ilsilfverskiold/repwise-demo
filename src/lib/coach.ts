@@ -6,6 +6,12 @@ import { getLeads, getSeller } from "./data";
 import type { CoachData, CoachDeal, CoachRep, CoachReport } from "./coach-types";
 import type { Lead, StageId } from "./types";
 
+/** Call inside a "use cache" function. Production: the data only changes on deploy. Dev: re-read data/ within seconds of an edit. */
+export function cacheData() {
+  if (process.env.NODE_ENV === "development") cacheLife("seconds");
+  else cacheLife("max");
+}
+
 const REPORT_FILE = path.join(process.cwd(), "data", "coach", "2026-w49.json");
 const WORKING_STAGES: StageId[] = ["new", "discovery", "qualified", "demo", "proposal", "negotiation"];
 
@@ -82,10 +88,9 @@ export function getCoachReps(): CoachRep[] {
     .map((t) => ({ id: t.id, name: t.name, initials: t.name.split(" ").map((p) => p[0]).join("") }));
 }
 
-/** The data only changes on deploy, so it is cached for as long as Next allows. */
 export async function getCoachData(): Promise<CoachData> {
   "use cache";
-  cacheLife("max");
+  cacheData();
   const report = getCoachReport();
   return { deals: getCoachDeals(), reps: getCoachReps(), report };
 }

@@ -1,6 +1,5 @@
 // The landing page's live panels (hero, product cards), computed from the synthetic pipeline.
-import { cacheLife } from "next/cache";
-import { getCoachDeals, getCoachReport, getCoachReps } from "./coach";
+import { cacheData, getCoachDeals, getCoachReport, getCoachReps } from "./coach";
 import { getLeads, getSeller } from "./data";
 import { PIPELINE_STAGES, type CoachDeal, type IssueLevel } from "./coach-types";
 
@@ -78,7 +77,7 @@ function flagsFor(d: CoachDeal, reportDate: string): Flag[] {
 
 export async function getLandingData(): Promise<LandingData> {
   "use cache";
-  cacheLife("max");
+  cacheData();
   const report = getCoachReport();
   const { reportDate } = report;
   const deals = getCoachDeals();
