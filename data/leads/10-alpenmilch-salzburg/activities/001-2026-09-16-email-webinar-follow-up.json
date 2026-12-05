@@ -1,0 +1,22 @@
+{
+  "id": "a-10-001",
+  "leadId": "lead-10",
+  "type": "email",
+  "date": "2026-09-16T10:25:00+02:00",
+  "title": "Hannah follows up on Lena's webinar question about Fresh for a dairy producer",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah follows up the day after the webinar, summarises Priya's three-part answer to Lena's question (shelf-life logic yes, production scheduling and milk intake no, promotions follow the next nightly run), attaches the Fresh product sheet and proposes a 45-minute call.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-webinar-volatile", "mat-fresh-module"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-10-webinar",
+  "direction": "outbound",
+  "from": { "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" },
+  "to": [{ "name": "Lena Brandt", "email": "lena.brandt@alpenmilch-salzburg.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Your question in yesterday's webinar: Fresh for a dairy producer",
+  "body": "Dear Dr. Brandt,\n\nThank you for joining yesterday's webinar on forecasting in volatile categories, and for the question about Fresh. It was the most upvoted question of the session, and I think also the most precise one. I am the Account Executive for Germany, Austria and Switzerland at Tideline, and Priya Raman, who answered you live, is in copy.\n\nTo make sure nothing was lost in the Zoom chat, here is Priya's answer again in short:\n\n1. Fresh plans daily finished-goods requirements per SKU with shelf life at dispatch and each customer's minimum remaining shelf life. A yoghurt with 21 days of shelf life for a chain that requires 14 days at delivery effectively has a seven-day window for that customer, and the requirements reflect that. These requirements are handed to your own production scheduling: Tideline does not sequence your lines or optimise the plant schedule.\n2. Tideline does not plan milk intake. In our Scenario module, expected milk intake can be loaded as a supply constraint, so your S&OP team sees where demand and supply diverge and where surplus milk would need to go into longer-life products. The decision stays with you.\n3. When a retailer moves a promotion and the calendar changes (file or API), the next forecast run, nightly by default, moves the uplift and the post-promotion dip with it.\n\nYou wrote in the chat that this is the split you would want, but that you would like to see it on dairy data. I fully agree, and I would rather show you than claim it. As a first step I would suggest a conversation of about 45 minutes, so that I understand your S&OP process, your shelf-life rules and where the write-offs come from. Then we can decide together whether a demo or a backtest on your data makes sense.\n\nWould one of these times suit you?\n- Monday 21 September, 14:00\n- Tuesday 22 September, 15:00\n- Wednesday 23 September, 10:00\n\nAttached is our product sheet for Fresh. The webinar recording and slides were sent to all registrants this morning.\n\nKind regards / Freundliche Grüße\nHannah Fischer\n\nHannah Fischer\nAccount Executive DACH, Tideline\nTideline Technologies AB, Berlin office\n+49 151 0000 4471\nhannah.fischer@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Fresh_Product_Sheet.pdf", "materialId": "mat-fresh-module" }
+  ]
+}

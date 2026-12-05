@@ -1,0 +1,194 @@
+{
+  "id": "a-03-003",
+  "leadId": "lead-03",
+  "type": "call",
+  "date": "2026-09-16T14:00:00+02:00",
+  "title": "Scope and data request call with Jonas Weber",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah and Jonas agree the scope (spare parts and components, about 14,000 SKUs across eight stock locations; production planning out of scope) and why Scenario is included. Hannah explains the SAP data needed for a first look, including purchase-order history for lead-time variability and a pseudonymised customer criticality class. Jonas will send Bergmann's NDA and confirms the plant-visit agenda for 30 September.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-integrations"
+  ],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 26,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Jonas Weber",
+      "title": "Director of Operations",
+      "side": "prospect",
+      "personId": "p-03"
+    }
+  ],
+  "outcome": "Scope agreed for the first look: about 2,000 spare parts from the central warehouse, 36 months of history. Bergmann NDA to be signed first. Plant-visit agenda confirmed for 30 September 09:00-14:30. Günter Maier will join the morning; Hannah will translate for him.",
+  "transcript": [
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:00:07",
+      "text": "Weber."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:15",
+      "text": "Guten Tag, Herr Weber, Hannah Fischer from Tideline. We have two o'clock in the calendar, is it still convenient?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:00:37",
+      "text": "Guten Tag, Frau Fischer. Yes, it is convenient. I have your recap from the fourth in front of me, and the draft agenda for the visit. I have three remarks on the agenda and two questions on the data. Perhaps first your topics?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:01:29",
+      "text": "Thank you. My topics are the same, actually: the scope, the data, and the visit. So, scope first. After our discovery I would propose we focus on spare parts and components, about fourteen thousand articles, across the eight stock locations, so the central warehouse, the service centre in Zell and the six consignment stocks. Production planning for the catalogue tools stays in SAP PP, as you said. One problem at a time."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:03:10",
+      "text": "Agreed. And the eight thousand catalogue tools? These we also hold in stock, finished goods."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:03:32",
+      "text": "My suggestion would be to include the finished-goods stock of the catalogue in the forecast, because the license covers it anyway, but to start the project with spare parts. Then catalogue in a second wave. It's the same twenty-two thousand articles in the license either way."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:04:28",
+      "text": "Good. And you mentioned in the recap a module for scenarios. Why do we need it? I am skeptical of modules that we buy because they exist."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:02",
+      "text": "That's a fair question, and if you don't need it, I won't sell it to you. Two reasons I put it in. First, Dr. Krämer. You said she asks why inventory grows while service level falls. Scenario shows the plan in money, inventory value and working capital per month, so she can see what a change in service level costs before you make it. Second, and this is maybe more interesting, the S/4 cutover in 2028. During a migration you usually freeze the system for some days and you build stock before. With Scenario you can plan that stock build-up properly instead of guessing."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:07:19",
+      "text": "Hmm. The second point is interesting. Herr Demir will not like that I think about the cutover already. But it is interesting. Good. I accept the module as a hypothesis. Not as a decision."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:08:00",
+      "text": "As a hypothesis is perfect. Okay, the data. For a first look before the visit, I'd suggest a sample, around two thousand spare parts from the central warehouse, a mix of fast and very slow. And for those, ideally thirty-six months of history, because with parts that sell four times a year, twenty-four months is a bit thin."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:09:18",
+      "text": "Which data exactly? Herr Demir will ask me table by table."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:09:37",
+      "text": "Then I'll answer table by table, that's my old job. [laughter] Goods issues from MSEG, movement types 601 for customer deliveries and 261 for consumption at the service centre. Material master, MARA and MARC with the MRP views, so we see the reorder points and lot sizes as they are today. Stock per storage location from MARD. Open purchase orders, EKKO and EKPO, and the purchase-order history with goods-receipt dates. And the vendor numbers."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:11:32",
+      "text": "Why the purchase-order history? This is the question Herr Demir will ask first."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:11:51",
+      "text": "Because of the coolant tubes. To calculate safety stock properly we need the real lead time per supplier, not the planned ten weeks. From the order date and the goods-receipt date we can see that the supplier is sometimes eight weeks and sometimes sixteen. That variability is half of the safety stock."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:13:02",
+      "text": "Understood. Second question. In the deliveries there are customer numbers. Customer names. Herr Demir and our data protection officer will ask whether this is personal data."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:43",
+      "text": "Customer companies are mostly not personal data, but I'd rather we don't even have the discussion. We can work with a pseudonymised customer number. What we do need is Günter's criticality. Which parts are critical for which customer. If you can give us a mapping, customer pseudonym to a class, say A for 'a line stops', B and C, then we can set different service levels without knowing who the customer is."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:15:16",
+      "text": "Herr Maier has this classification. In his file. In his head, partly."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:15:38",
+      "text": "Then maybe that's a good conversation for the visit. With coffee."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:15:53",
+      "text": "[laughter] With coffee. Good. Before any data leaves Bergmann, we need a confidentiality agreement. We have our own template, a Geheimhaltungsvereinbarung. I will send it today. It is in German and English."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:16:41",
+      "text": "Perfect, I'll have it signed this week. The upload goes into an encrypted area hosted in the EU, primary in Sweden. I can send Herr Demir our integration guide as well, so he sees what the real connector would look like later. For the sample, a file export is completely fine."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:17:45",
+      "text": "Please send it to me, I will forward it. Now my three remarks on the agenda. First, nine o'clock is nine o'clock. I mention it only because some visitors understand nine o'clock as a suggestion."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:18:33",
+      "text": "[laughter] We'll be there at quarter to nine and wait in the car."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:18:48",
+      "text": "Second. Dr. Krämer can only join from eleven. Please move the finance topic so that it is after the tour, not before. Third, Herr Demir will join for the IT part, but he has asked that it is concrete. He does not want a presentation about the company."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:19:51",
+      "text": "Noted, all three. So I'd propose: nine o'clock, Bergmann today, you. Half past nine, Priya's first look at the sample. Half past ten, IT and integration with Herr Demir, concrete, no company slides. Half past eleven, the tour of the warehouse and the service centre. Lunch. Then from half past one, finance with Dr. Krämer, and next steps. End around half past two."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:21:28",
+      "text": "This works. Herr Maier will come for the first look in the morning, he is curious, although he will not say so. One thing. Herr Maier's English is, let us say, limited. He will speak German."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:22:16",
+      "text": "That's no problem, I'll translate for Priya. Priya is from Stockholm, she speaks English and Swedish, but no German, I'm afraid."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:22:46",
+      "text": "Then you will be busy. Is there anything else you need from me?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:23:01",
+      "text": "Maybe one thing. If you have the service-level report you mentioned, the eighty-nine percent, as a file, it would help Priya to calculate it exactly the same way you do. Otherwise we compare apples and pears."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:23:49",
+      "text": "Apples and pears. Yes. I will send the report and the definition. We measure order lines delivered complete from stock within twenty-four hours."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:24:23",
+      "text": "Within twenty-four hours. Good, I'll note the definition exactly. Okay, then from my side: I'll sign the NDA as soon as it comes, send you the integration guide and the final agenda, and Priya will send the file specification for the sample."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:25:19",
+      "text": "Thank you, Frau Fischer. Until the thirtieth."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:25:30",
+      "text": "Until the thirtieth. Vielen Dank, Herr Weber, auf Wiederhören."
+    }
+  ],
+  "repNotes": "Scope: spare parts + components (~14k SKUs), 8 locations, catalogue FG later. Scenario accepted 'as a hypothesis' (cutover stock build-up argument landed). Data: sample ~2,000 parts, 36 months, MSEG/MARA/MARC/MARD/EKKO/EKPO + GR dates; customer pseudonymised + criticality class (Günter's head!). Bergmann NDA first. Sabine only from 11:00. Yusuf wants 'concrete'. Günter speaks German only -> I translate. SL definition: lines complete from stock within 24h."
+}

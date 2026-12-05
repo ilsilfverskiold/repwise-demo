@@ -1,0 +1,257 @@
+{
+  "id": "a-12-004",
+  "leadId": "lead-12",
+  "type": "call",
+  "date": "2026-11-27T10:00:00+01:00",
+  "title": "Intro call with Sanna Virtanen on Black Friday",
+  "ownerId": "tm-marcus",
+  "summary": "A 20-minute intro call with Sanna, taken from the back office of a Helsinki store on Black Friday. She described size-run leftovers (about 15% of clothing units cleared at 50%+ off), Christmas toy sell-outs and around 600 store transfers a month, and explained that COO Petri Mäkinen decides and will ask about price first. Marcus mentioned Starter 'from thirty thousand' and said integration with their Finnish ERP would not be a problem. They agreed on a proper discovery with Sanna and Petri in January, proposed for 8 January.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 20,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Sanna Virtanen",
+      "title": "Inventory & Category Lead",
+      "side": "prospect",
+      "personId": "p-12"
+    }
+  ],
+  "outcome": "Friendly intro; pain confirmed at a high level. No discovery possible before Christmas. Discovery with Sanna and Petri proposed for Friday 8 January, invite to go via Sanna. Marcus to send a one-page overview Sanna can forward to Petri.",
+  "transcript": [
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:00:06",
+      "text": "Sanna."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:09",
+      "text": "Moi Sanna! It's Marcus from Tideline. Did I say that right? Moi?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:00:18",
+      "text": "[laughter] Perfect. Very good. Hi Marcus. Sorry, I'm in the back office of our Kamppi store, it's Black Friday, so it's a bit, um, chaotic. If someone shouts, it's not at you."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:40",
+      "text": "Oh no, of course, Black Friday! I should have thought about that, I'm so sorry. We can totally move it."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:00:53",
+      "text": "No, no, it's fine. Twenty minutes is fine. Otherwise it's January."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:04",
+      "text": "Okay, okay, I'll be quick. Is it okay if I record? I'm a terrible note-taker, honestly, it's just for me. And, uh, is there snow in Helsinki? We got the first proper snow in Stockholm yesterday and the whole city forgot how to drive."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:01:30",
+      "text": "Recording is fine. And yes, twenty centimetres on Tuesday. Here nobody forgets. [laughter] It's good for us actually, we sold out of winter overalls in size ninety-two in two stores on Wednesday. Which is, well, it's kind of why we're talking."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:07",
+      "text": "Ha, perfect. So tell me the ninety-two story."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:02:16",
+      "text": "So the overalls come in eighty to a hundred and forty. Ninety-two and ninety-eight are the big sizes, the, how do you say, the toddlers. Espoo and Vantaa sold out on Wednesday, and Oulu still had, I think, eight of each, because it snowed there already in October and they bought for that, and then it didn't sell. So I spent Wednesday evening arranging transfers by email. We do around six hundred transfers a month. By email and by phone. And then in March I will have the fifty-sixes and the hundred-and-forties left in every store, like every year."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:50",
+      "text": "Six hundred a month! By email! Okay, wow. And it's fourteen stores, right?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:04:01",
+      "text": "Fourteen and the webshop. The webshop ships only from the warehouse in Vantaa. And it's around nine thousand active SKUs. Clothing is most of it, with the sizes, and then toys and baby things."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:32",
+      "text": "And toys, you wrote that Christmas is, like, half of it?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:04:42",
+      "text": "Almost half of the toy sales are November and December. Last year the building sets sold out on the tenth of December and we couldn't get more from the supplier, and at the same time we had, I think, three hundred thousand euros of plush and board games that went to the January sale. This year I tried to fix it in Excel. We'll see in three weeks if I did. [laughter] Sorry, one moment. [inaudible] No, the gift wrap is in the second box. Sorry."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:08",
+      "text": "No worries! Honestly, that's exactly the kind of thing the forecast is built for. Seasonality, Christmas, promotions, and then which store should have what. It's, yeah, it's really our sweet spot."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:06:34",
+      "text": "I read the Wild Fern case. It's women's fashion, but the size thing is the same. Except kids grow, so the size curve moves every year. If more children were born in, um, twenty-twenty-three, then in two years you need more ninety-eights. And the baby sizes are actually the most stable, because babies are born all year round. Does your system understand that? That the size curve moves?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:31",
+      "text": "That's such a good question. So the model learns the size split from your sales, and it updates every season, so it should, yes. I'll double-check the exact details with Priya, she's our data scientist, she'll love that question honestly. And what systems do you have today? Like, where does the data live?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:08:17",
+      "text": "Okay, I'd like to hear her answer. Shopify for the webshop and the tills in all the stores. Then the ERP is Kaski, it's Finnish, you won't know it. Purchasing and finance and the stock are there. And the planning is Excel. Each buyer has their own Excel."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:50",
+      "text": "Oh, we can connect to pretty much anything, honestly, that won't be a problem. Shopify we have a standard connector for."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:09:06",
+      "text": "Okay, good. Our IT is one person, Janne, plus a consultant for Kaski, so that's good to hear. Petri will ask about that."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:09:27",
+      "text": "And congrats on the new role, by the way! I saw it on LinkedIn. Inventory and category lead."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:09:38",
+      "text": "Thank you! It's, yeah, I'm learning a lot. Mostly how much I don't know. [laughter] I was the clothing buyer until September. Now I'm supposed to make clothing, toys and the stores talk to each other. With Excel."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:13",
+      "text": "If we fast-forward a year, what would make you say, okay, this worked?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:10:24",
+      "text": "Less leftovers. In our sustainability report this year we put fifteen percent of clothing units into the end-of-season sale at fifty percent or more. I want that to be ten. And I want the stores to stop emailing me. [laughter] And for toys, I want to not sell out of the thing every kid wants on the tenth of December."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:12",
+      "text": "Love that. Fifteen to ten. Okay. And you said in your email you're not the budget holder, so who else would be part of this, if it became a project?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:11:32",
+      "text": "Petri. Petri Mäkinen, our COO. He owns purchasing, logistics and the stores, so anything like this goes to him. And if it's big, Minna, our founder, will see it too. Petri is very, um, he's an engineer. He will ask what it costs before he asks what it does. [laughter] Sorry. It's true."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:18",
+      "text": "No, that's totally fair! So, ballpark, we have a Starter package from thirty thousand euros a year, so it's not, like, crazy money. And then it depends a bit on the setup."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:12:44",
+      "text": "Thirty thousand. Okay. I don't know what Petri has. The budget for next year is mostly done, I think, we did it in October. But Petri finds money for things he believes in. He found money for the new store in Kuopio."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:19",
+      "text": "So how do we get Petri to believe? [laughter] What does he care about?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:13:30",
+      "text": "Margin. Working capital. And not another IT project. He did the Shopify till rollout to all the stores last year and it was... long. So anything that sounds like a big project, he will say 'later'. Also he prints things and reads them with a pen. Really. So if you send something, one page."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:16",
+      "text": "Ha! I love that. One page, printable, I can do that. And honestly, the Starter setup is like four to six weeks, so it's not one of those big projects."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:14:36",
+      "text": "That sounds good. But, Marcus, honestly, right now I can't do anything until after Christmas. December is all hands, I'm in the stores every weekend, and the first week of January is the stock count. So January, the second week maybe?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:11",
+      "text": "Totally, totally. What if we did a proper discovery in January with you and Petri? Like an hour on Teams, and I bring some ideas about the sizes and the store transfers, and maybe Priya for your size-curve question?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:15:37",
+      "text": "Yes. I can ask Petri. He's usually in the office on Fridays. The eighth? Is that a Friday?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:51",
+      "text": "Let me check... yes, Friday the eighth of January. Morning?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:16:04",
+      "text": "Morning is best, nine or ten Finnish time. But I need to ask Petri first, so please don't send him an invite yet. Send it to me and I'll forward it. He doesn't like invites from people he doesn't know."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:16:30",
+      "text": "Deal, it goes to you. Can I ask, are you looking at anything else at the moment? Other tools, or?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:16:43",
+      "text": "No, not really. I've read some things. I haven't had time to look at anything properly. Do you have other kids' retailers using it? Petri will ask."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:17:03",
+      "text": "Not kids exactly, not yet. Wild Fern is fashion, and we have grocery and builders' merchants and, uh, lots of retail. You'd be the first kids' retailer! Which is kind of exciting?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:17:25",
+      "text": "[laughter] For Petri, 'first' is not exciting. 'First' is a risk. But okay. I'll tell him about Wild Fern."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:17:42",
+      "text": "Fair enough, fair enough. Oh, by the way, I was in Tampere in October and I had karjalanpiirakka for the first time. Life-changing."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:18:00",
+      "text": "Tampere! Then you must have had mustamakkara. The black sausage. With lingonberry."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:11",
+      "text": "No! Nobody told me! Okay, next time. That's a reason to come back."
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:18:22",
+      "text": "It's at the market hall. You have to. [inaudible] Sorry, Marcus, they need me at the till, someone is returning a, okay. I have to go."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:44",
+      "text": "Go, go, go! I'll send you the one-pager next week and the invite for the eighth. Good luck with Black Friday! And, uh, hyvää joulua? Is it too early?"
+    },
+    {
+      "speaker": "Sanna Virtanen",
+      "timestamp": "00:19:04",
+      "text": "It's never too early in retail. Hyvää joulua, Marcus! Bye!"
+    }
+  ],
+  "repNotes": "Sanna = lovely, sharp, totally swamped (Black Friday, working in a store!). Real pain: size runs (15% clearance, wants 10), toys at Xmas (sold out 10 Dec last yr, ~300k EUR to Jan sale), ~600 transfers/month by email.\nNOT budget holder. Petri (COO) owns it: engineer, price first, hates IT projects, reads printouts with a pen. Invite goes via Sanna.\nSaid 'Starter from 30k'... tbh 9k SKUs + 14 stores = Growth, didn't want to scare her yet. Fix before Petri sees a number.\nAlso said we connect to 'pretty much anything'. Kaski ERP = check w/ Priya, prob SFTP.\nForgot budget q. Competition: nothing yet. No kids ref ('first is a risk').\nDiscovery Fri 8 Jan w/ Petri, tbc. Gut 30%, CRM says 5 :)"
+}

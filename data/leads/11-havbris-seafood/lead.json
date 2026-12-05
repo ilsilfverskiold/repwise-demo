@@ -1,0 +1,433 @@
+{
+  "id": "lead-11",
+  "slug": "11-havbris-seafood",
+  "person": {
+    "id": "p-11",
+    "firstName": "Ole Martin",
+    "lastName": "Strand",
+    "fullName": "Ole Martin Strand",
+    "pronouns": "he/him",
+    "title": "Logistics Director",
+    "department": "Logistics (transport, air freight, cold storage)",
+    "seniority": "Director",
+    "email": "olemartin.strand@havbris.example",
+    "phone": "+47 400 00 111",
+    "location": "Ålesund, Norway",
+    "timezone": "Europe/Oslo",
+    "languages": [
+      "Norwegian (native)",
+      "English (good, practical)",
+      "Swedish (understands)"
+    ],
+    "ageRange": "55-60",
+    "buyingRole": "champion",
+    "budgetAuthority": "None for a purchase of this size. Recommends; the CEO, Silje Havbris, approves anything outside the operating budget.",
+    "reportsTo": "Silje Havbris, CEO",
+    "communicationStyle": "Plain-spoken storyteller who explains problems through anecdotes from his navy years. Values relationships and trust over documents. Prefers the phone or meeting in person; his emails are one or two lines. Uncomfortable with video calls and regularly loses his Teams audio.",
+    "preferredChannel": "phone",
+    "motivations": [
+      "Stop paying for air-freight capacity that flies empty (about 11% of booked kilos in 2025, roughly NOK 22M)",
+      "Get earlier, better signals of what importers will order so harvest requests and freight bookings are less of a gamble",
+      "Reduce the cost of carrying frozen stock (average about NOK 380M in cold storage)",
+      "Leave the logistics function in better shape before he retires in a few years",
+      "Not be the only person who knows how the weekly freight plan really works"
+    ],
+    "concerns": [
+      "That the system is built for supermarkets, not for fish that is caught or harvested on nature's schedule",
+      "Ingrid Lunde's view that customers order on price and cannot be forecast",
+      "His own limited comfort with new software; he needs Kjetil to be the hands-on owner",
+      "Silje's skepticism of anything sold as AI"
+    ],
+    "rapportNotes": [
+      "Spent eleven years as an officer in the Norwegian navy after the naval academy in Bergen. Tells the story of the storm in 1996 (three days hove-to off Stad in a patrol vessel) to explain planning under uncertainty. Told it twice during the Ålesund visit.",
+      "Lives on Ellingsøy, across the fjord from Ålesund. Has an old wooden boat he is restoring 'for the third time'.",
+      "Married to Randi, a primary-school teacher. Two grown children, one grandchild born in summer 2026; shows photos without being asked.",
+      "Calls Teams 'the machine that talks back'. Loses his audio in most online meetings; Kjetil usually fixes it.",
+      "Knows Henrik Dahl through Fjällgård Livs, a Havbris customer. They sat next to each other at Fjällgård's supplier dinner on 2026-09-25, where Henrik told him about Tideline.",
+      "Called Henrik the evening after the Ålesund visit to report that Sofia 'wore the boots well'.",
+      "Gave Sofia a hairnet, boots and a tour of the harbour; insists visitors eat the fish cakes in the canteen."
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/ole-martin-strand",
+      "headline": "Logistics Director at Havbris Seafood",
+      "about": "I started my working life at sea as a naval officer and I have never quite left it. For the last eleven years I have been responsible for getting fresh and frozen fish from Ålesund to customers in Europe and Asia while it is still worth eating. Trucks, planes, cold stores, and a lot of telephone calls. I believe in good people, clear plans and a plan B. I am not very active here, so call me instead.",
+      "location": "Ålesund, Møre og Romsdal, Norway",
+      "connections": 412,
+      "followers": 455,
+      "experience": [
+        {
+          "title": "Logistics Director",
+          "company": "Havbris Seafood AS",
+          "location": "Ålesund, Norway",
+          "start": "2015-03",
+          "end": null,
+          "description": "Responsible for outbound logistics, air-freight bookings, trucking to the EU and cold storage for fresh and frozen salmon and cod. Team of 14."
+        },
+        {
+          "title": "Head of Logistics",
+          "company": "Nordfôr AS",
+          "location": "Ålesund, Norway",
+          "start": "2008-01",
+          "end": "2015-02",
+          "description": "Distribution of fish feed by sea and road to fish farms along the coast from Nordfjord to Trøndelag."
+        },
+        {
+          "title": "Operations Manager",
+          "company": "Vestkyst Shipping AS",
+          "location": "Molde, Norway",
+          "start": "2001-06",
+          "end": "2007-12",
+          "description": "Coastal freight operations and crew planning for six cargo vessels."
+        },
+        {
+          "title": "Planning Officer",
+          "company": "Vestkyst Shipping AS",
+          "location": "Molde, Norway",
+          "start": "2000-02",
+          "end": "2001-05",
+          "description": "Route and cargo planning after leaving the navy."
+        }
+      ],
+      "education": [
+        {
+          "school": "Royal Norwegian Naval Academy",
+          "degree": "Officer training (Bachelor level)",
+          "field": "Nautical Science",
+          "startYear": 1986,
+          "endYear": 1989
+        },
+        {
+          "school": "Molde University College",
+          "degree": "MSc",
+          "field": "Logistics",
+          "startYear": 2004,
+          "endYear": 2006
+        }
+      ],
+      "skills": [
+        "Logistics",
+        "Air Freight",
+        "Cold Chain",
+        "Seafood Export",
+        "Transport Planning",
+        "Leadership",
+        "Contingency Planning",
+        "Supplier Relations",
+        "Customs and Export Documentation"
+      ],
+      "certifications": [],
+      "languages": [
+        "Norwegian",
+        "English"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-20",
+          "type": "repost",
+          "text": "Proud of the team. 214 tonnes out the door in one week, every box on its plane.",
+          "reactions": 88,
+          "comments": 9
+        },
+        {
+          "date": "2026-07-14",
+          "type": "post",
+          "text": "Grandfather since Saturday. Her name is Sunniva. I have already told her about the storm in '96.",
+          "reactions": 312,
+          "comments": 64
+        },
+        {
+          "date": "2026-09-29",
+          "type": "comment",
+          "text": "Paying for space on a plane that leaves half empty is the most expensive way to fly fish. We are working on it.",
+          "reactions": 23,
+          "comments": 4
+        },
+        {
+          "date": "2026-11-11",
+          "type": "comment",
+          "text": "Good visit from Stockholm yesterday. She even wore the boots properly.",
+          "reactions": 17,
+          "comments": 2
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Referral email from Henrik Dahl 2026-10-02",
+      "Phone call 2026-10-05",
+      "Discovery meeting (Teams) 2026-10-20",
+      "Plant visit in Ålesund 2026-11-10 (transcript and voice memo)",
+      "Phone call 2026-12-04"
+    ]
+  },
+  "company": {
+    "id": "c-11",
+    "name": "Havbris Seafood AS",
+    "legalName": "Havbris Seafood AS",
+    "domain": "havbris.example",
+    "website": "https://www.havbris.example",
+    "industry": "Seafood processing and export",
+    "subIndustry": "Salmon and cod processing, fresh and frozen, for export to Europe and Asia",
+    "description": "Family-owned seafood processor and exporter in Ålesund. Buys farmed salmon from fish farms along the Møre coast and wild cod from the coastal fleet, processes it (whole fish, fillets, loins, portions) and ships it fresh by truck to the EU and by air to Asia, or freezes it for later sale. Customers are importers, processors and wholesalers in about 25 countries.",
+    "founded": 1979,
+    "hq": {
+      "address": "Havbrisvegen 12",
+      "city": "Ålesund",
+      "country": "Norway"
+    },
+    "locations": [
+      "Ålesund: HQ, processing plant, freezing line and cold store",
+      "Leased cold-store capacity near Oslo Gardermoen for air-freight consolidation"
+    ],
+    "employees": 300,
+    "employeeGrowthYoY": 4,
+    "revenue": {
+      "amount": 4200000000,
+      "currency": "NOK",
+      "year": 2025
+    },
+    "ownership": "Family-owned (the Havbris family, about 66%); minority investor Storfjord Invest AS holds about 34% and one board seat.",
+    "fiscalYearEnd": "December 31",
+    "customers": "About 180 active customers: importers and wholesalers in South Korea, Japan, China, Singapore and the US (air freight), and processors and wholesalers in Poland, France, Spain, Denmark, Germany and Sweden (truck). Fjällgård Livs in Gothenburg is one of the Swedish customers.",
+    "salesChannels": [
+      "Direct export sales team (6 people)",
+      "Long-term supply agreements with importers",
+      "Spot sales by phone"
+    ],
+    "skuCount": 600,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "Microsoft Dynamics NAV 2016, heavily customised by a local partner",
+      "wms": "Cold-store module inside NAV",
+      "bi": "Excel reports from NAV",
+      "planning": "Excel freight plan and harvest-request sheets, phone and experience",
+      "other": [
+        "Airline and forwarder booking portals",
+        "Weekly spot price and market reports"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 410000000,
+        "currency": "NOK"
+      },
+      "turnsPerYear": 9,
+      "serviceLevel": "Not measured systematically; export sales estimate 92-94% of importer orders shipped in full on the requested day",
+      "wasteOrObsolescence": "Fresh downgrading (fresh product frozen or sold at a discount when not sold in time) of about 3% of fresh volume; frozen stock carrying cost about NOK 38M a year"
+    },
+    "painPoints": [
+      "Importers confirm fresh orders only 2-3 days ahead, but harvest requests to fish farms and air-freight bookings are made 5-7 days ahead",
+      "About 11% of booked air-freight kilos flew empty in 2025 (roughly NOK 22M paid for unused space); under-booking means paying spot rates or missing flights",
+      "Average frozen stock about NOK 380M in cold storage; carrying cost about NOK 38M a year",
+      "Customer demand reacts strongly to the weekly salmon price, which can move 30% within a season",
+      "Supply is uncertain too: harvest timing from farms and cod catches in the skrei season (January to April) are outside Havbris's control",
+      "Planning lives in Ole Martin's Excel freight plan and in the heads of a few people"
+    ],
+    "strategicInitiatives": [
+      "Grow direct air-freight sales to South Korea and Japan",
+      "Reduce working capital tied up in frozen stock",
+      "Replace or upgrade the NAV 2016 installation within three to four years",
+      "Document and professionalise planning ahead of retirements in the logistics team"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-02-24",
+        "headline": "Havbris Seafood opens new freezing line in Ålesund",
+        "summary": "The NOK 85 million investment doubles freezing capacity for cod loins and salmon portions.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-06-09",
+        "headline": "Havbris signs three-year supply agreement with South Korean importer",
+        "summary": "The agreement covers weekly air-freight deliveries of fresh salmon to Seoul and makes Korea Havbris's largest single market.",
+        "source": "Trade press"
+      },
+      {
+        "date": "2026-09-15",
+        "headline": "Volatile salmon prices squeeze margins for processors on the Møre coast",
+        "summary": "Regional processors, including Havbris, report that weekly price swings make it harder to plan production and freight.",
+        "source": "Regional business press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/havbris-seafood",
+      "followers": 2140,
+      "employeesOnLinkedIn": 96,
+      "tagline": "From the Møre coast to the world's tables"
+    },
+    "dataSources": [
+      "Company website",
+      "Company annual report 2025",
+      "Trade press",
+      "Phone call with Ole Martin Strand 2026-10-05",
+      "Discovery meeting 2026-10-20",
+      "Plant visit 2026-11-10",
+      "Export order extract (12 months) received 2026-11-16"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-11-1",
+      "fullName": "Silje Havbris",
+      "pronouns": "she/her",
+      "title": "CEO",
+      "email": "silje.havbris@havbris.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Second generation of the owner family and the real decision-maker. Sharp, fast, allergic to AI hype. Joined the Ålesund visit for 45 minutes and asked the best questions of the day. Mentioned that a consultancy in Bergen has offered to build them a model. Now wants a small paid pilot before committing."
+    },
+    {
+      "id": "s-11-2",
+      "fullName": "Kjetil Brekke",
+      "pronouns": "he/him",
+      "title": "Production Planner",
+      "email": "kjetil.brekke@havbris.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "About 35, the most data-literate person in the team; built the NAV extracts himself. Impressed by the tailored demo on 26 November. Would be the day-to-day owner and is the person who fixes Ole Martin's Teams audio."
+    },
+    {
+      "id": "s-11-3",
+      "fullName": "Ingrid Lunde",
+      "pronouns": "she/her",
+      "title": "Export Sales Director",
+      "email": "ingrid.lunde@havbris.example",
+      "buyingRole": "influencer",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Owns customer relationships and the sales team. Believes importers order on the weekly price and on relationships, so their orders cannot be forecast. Skeptical in the demo; respected by Silje."
+    }
+  ],
+  "deal": {
+    "id": "deal-11",
+    "name": "Havbris Seafood: Growth + Fresh + Scenario",
+    "ownerId": "tm-sofia",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "demo",
+    "probability": 30,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-10-02",
+    "expectedCloseDate": "2027-02-28",
+    "source": "referral",
+    "sourceDetail": "Henrik Dahl (COO, Fjällgård Livs, a Tideline prospect and a Havbris customer) told Ole Martin about Tideline at Fjällgård's supplier dinner on 2026-09-25 and introduced him by email on 2026-10-02.",
+    "referredBy": "Henrik Dahl, COO, Fjällgård Livs AB",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "fresh",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 102000,
+      "implementation": 40000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 142000
+    },
+    "budget": {
+      "status": "unknown",
+      "statedAmount": "If it works we'll find the money",
+      "maxAnnualEur": null,
+      "statedBy": "Ole Martin Strand",
+      "fiscalTiming": "Calendar year. Nothing in the 2027 budget; Silje can approve spending outside the budget, larger commitments are discussed with the board where Storfjord Invest has a seat.",
+      "notes": "Growth EUR 72,000 + Fresh EUR 12,000 + Scenario EUR 18,000 = EUR 102,000 a year. Implementation EUR 40,000 is above the normal Growth range because of the customised NAV 2016 (file-based connector plus custom mapping). Silje now wants a paid, live pilot first and has indicated about NOK 200,000 (about EUR 17,000) for roughly two months over Lunar New Year 2027. A paid pilot (EUR 15,000-25,000 for 8 weeks, credited against year one) needs Johan Berg's approval."
+    },
+    "meddic": {
+      "metrics": [
+        "Unused air-freight capacity: about 11% of booked kilos in 2025, roughly NOK 22M",
+        "Frozen stock about NOK 380M on average, carrying cost about NOK 38M a year",
+        "Fresh downgrading about 3% of fresh volume",
+        "First look at 12 months of export orders (demo 2026-11-26): weekly accuracy per customer and product group about 70% versus about 55% for a same-week-last-year baseline; frozen better than fresh"
+      ],
+      "economicBuyer": "Silje Havbris (CEO)",
+      "decisionCriteria": [
+        "Proven on Havbris's own data before any long commitment",
+        "Handles price-driven importer demand and the fresh/frozen split",
+        "Helps with freight bookings and frozen stock, not only forecasts",
+        "Works with the customised NAV 2016 without a big IT project",
+        "No 'AI hype': explainable and honest about limits",
+        "A live test, not only a backtest (Ingrid Lunde: 'a backtest is a very clever way of being right afterwards')"
+      ],
+      "decisionProcess": "Ole Martin champions and Kjetil evaluates; Ingrid's buy-in is needed because her team owns the customers; Silje decides. She now wants a small paid pilot (about 8 weeks) before a full subscription. Board informed for larger commitments.",
+      "paperProcess": "Unknown. Small company; Silje signs. A pilot agreement would come first, then the subscription agreement and DPA.",
+      "identifiedPain": [
+        "Empty air-freight capacity and spot-rate premiums",
+        "Frozen stock carrying cost",
+        "Late, price-driven importer orders against early harvest and freight decisions",
+        "Planning knowledge concentrated in a few people"
+      ],
+      "champion": "Ole Martin Strand (Logistics Director). Enthusiastic and well liked, but not the decision-maker and not hands-on with software; Kjetil Brekke is the practical champion.",
+      "competition": [
+        "Status quo (Excel freight plan, phone, experience)",
+        "A Bergen consultancy that offered to build a custom forecasting model"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (Excel and experience)",
+        "status": "status_quo",
+        "notes": "Ole Martin's freight plan and Ingrid's team's knowledge of customers. Works, at a cost."
+      },
+      {
+        "name": "Bergen analytics consultancy (custom model)",
+        "status": "active",
+        "notes": "Mentioned by Silje at the plant visit: a consultancy offered to build a bespoke forecasting model for seafood. No details on price or scope yet."
+      }
+    ],
+    "risks": [
+      "Fit: Havbris's biggest uncertainty is on the supply side (harvest timing, catches), while Tideline forecasts demand. Priya confirmed in the demo that Tideline can forecast importer orders and support freight and frozen-stock decisions, but not catches or harvests; this must stay explicit in any proposal",
+      "Champion is not the decision-maker: Ole Martin is enthusiastic, Silje decides and is wary of AI claims",
+      "Paid pilot is outside standard policy and needs VP Sales approval; scope must be small and measurable or it becomes free consulting",
+      "Ingrid Lunde (export sales) is skeptical that customer orders can be forecast and owns the customer data",
+      "Customised NAV 2016: integration effort and data quality; implementation estimate EUR 40,000 is above the Growth range",
+      "A consultancy offering a bespoke model could look cheaper or more 'tailored' to Silje",
+      "Budget is informal ('we'll find the money')"
+    ],
+    "nextStep": {
+      "date": "2026-12-11",
+      "description": "Send a two-page paid pilot proposal to Silje (cc Ole Martin): about 8 weeks from early January 2027 over Lunar New Year, fresh salmon to Asia and the Tuesday air-freight booking only, about EUR 17,000 credited against year one, with agreed success criteria. Needs VP Sales approval from Johan Berg first.",
+      "ownerId": "tm-sofia"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-10-02",
+      "exitedAt": "2026-10-05",
+      "triggerActivityId": "a-11-001",
+      "changedBy": "tm-sofia",
+      "note": "Referral from Henrik Dahl (Fjällgård Livs)."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-10-05",
+      "exitedAt": "2026-11-10",
+      "triggerActivityId": "a-11-002",
+      "changedBy": "tm-sofia",
+      "note": "Ole Martin called directly; 30-minute first conversation on air freight, frozen stock and importer orders."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-11-10",
+      "exitedAt": "2026-11-26",
+      "triggerActivityId": "a-11-005",
+      "changedBy": "tm-sofia",
+      "note": "Plant visit in Ålesund; Silje Havbris (CEO) engaged and identified as decision-maker; Kjetil as hands-on champion; tailored demo on export data agreed."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-11-26",
+      "exitedAt": null,
+      "triggerActivityId": "a-11-007",
+      "changedBy": "tm-sofia",
+      "note": "Tailored demo on Havbris export order data with Priya. Kjetil impressed, Ingrid skeptical."
+    }
+  ]
+}

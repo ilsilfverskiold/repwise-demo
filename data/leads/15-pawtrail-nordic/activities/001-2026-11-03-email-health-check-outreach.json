@@ -1,0 +1,22 @@
+{
+  "id": "a-15-001",
+  "leadId": "lead-15",
+  "type": "email",
+  "date": "2026-11-03T09:14:00+01:00",
+  "title": "Marcus follows up on Ahmed's Forecast Health Check signup",
+  "ownerId": "tm-marcus",
+  "summary": "The morning after Ahmed signed up for the free Forecast Health Check, Marcus introduces himself and Priya, explains what data is needed (24 months of daily sales per SKU, stock levels, supplier lead times) and attaches the Health Check overview.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-health-check"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-15-healthcheck",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Ahmed Yusuf", "email": "ahmed.yusuf@pawtrail.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Your Forecast Health Check: next steps",
+  "body": "Hej Ahmed!\n\nThanks so much for signing up for the Forecast Health Check yesterday. I'm Marcus, the account executive for southern Sweden and the Nordics here at Tideline, and I've copied in Priya Raman, our senior solutions engineer, who will actually run the analysis (she's the clever one).\n\nQuick version of how it works: you send us 24 months of sales history, we backtest our forecasts against how you forecast today, and about two weeks later we walk you through a report on accuracy, excess stock and stockout risk. No cost and no strings attached.\n\nWhat we'd need:\n- Daily sales per SKU for the last 24 months (more is great too)\n- Stock levels per SKU, ideally daily, so we can spot days when you were sold out\n- Supplier lead times, or purchase orders with order and delivery dates\n- Your current forecast or reorder logic, if you'd like us to compare against it\n\nThe overview attached has a bit more detail. Priya is happy to answer any data-format questions directly.\n\nAlso, a pet-food warehouse in Malmö sounds like a seriously fun place to forecast. Looking forward to it!\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23",
+  "attachments": [
+    { "fileName": "Tideline_Forecast_Health_Check.pdf", "materialId": "mat-health-check" }
+  ]
+}

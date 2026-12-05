@@ -1,0 +1,441 @@
+{
+  "id": "a-11-003",
+  "leadId": "lead-11",
+  "type": "online_meeting",
+  "date": "2026-10-20T10:00:00+02:00",
+  "title": "Discovery with Ole Martin Strand and Kjetil Brekke",
+  "ownerId": "tm-sofia",
+  "summary": "After three minutes of audio problems, Kjetil walks through Havbris's weekly planning cycle (harvest requests Monday, air-freight bookings Tuesday, importer orders Wednesday and Thursday) and the data in NAV and Excel. About 11,100 tonnes of air capacity were booked in 2025, about 1,200 flew empty; spot premiums added roughly NOK 9M. Sofia restates the demand-side scope. Agreed: a visit to Ålesund on 10 November, with Silje invited.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 50,
+  "durationMinutes": 52,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Ole Martin Strand",
+      "title": "Logistics Director",
+      "side": "prospect",
+      "personId": "p-11"
+    },
+    {
+      "name": "Kjetil Brekke",
+      "title": "Production Planner",
+      "side": "prospect",
+      "personId": "s-11-2"
+    }
+  ],
+  "agenda": [
+    "The weekly planning cycle: harvest, freight, orders, production",
+    "Data: what is in NAV and what is in Excel",
+    "The numbers behind empty air freight and frozen stock",
+    "What good would look like",
+    "Next steps: visit to Ålesund"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:00:04",
+      "text": "Hi, good morning, Kjetil here. Ole Martin is joining from his office, he should be, uh, there he is."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:32",
+      "text": "Good morning Kjetil, nice to meet you. Hi Ole Martin, we can see you, but I think you're on mute."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:01:01",
+      "text": "[inaudible] ...hello? Hello?"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:01:07",
+      "text": "Ole Martin, the microphone. Bottom of the screen. No, the other, the one that looks like a microphone."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:01:33",
+      "text": "Now? Can you hear me now? [echo] ...me now?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:47",
+      "text": "We can hear you, but twice. I think you might be in the call on the laptop and the phone at the same time."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:02:22",
+      "text": "The phone also? [laughter] You see, the machine talks back. I told you, Sofia."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:02:43",
+      "text": "I'll come over to your office. Two minutes. Sorry, Sofia."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:58",
+      "text": "No problem at all. I'll wait."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:03:08",
+      "text": "Okay. We're together now, on my laptop, in Ole Martin's office. His phone is in the drawer. [laughter] Can you hear us?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:37",
+      "text": "Perfectly. And I can see the harbour behind you, which is a much better view than mine. Thank you both. Is it okay if I record this for my notes? It's transcribed automatically and stays with us."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:04:25",
+      "text": "Ja, fine. Record. Then you have the story also if I tell it again. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:46",
+      "text": "I'd be disappointed if you didn't. So, I sent a short agenda. I'd like to understand how a normal week works, from harvest to the plane, then what data exists and where, then the numbers, then what good would look like. Kjetil, Ole Martin said you're the one who gets the numbers out."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:05:54",
+      "text": "Yes, that's me. I'm the production planner, but in practice I do a lot of the data, because I'm the one who can write a query in NAV without breaking it. [laughter] Should I take the week?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:42",
+      "text": "Please."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:06:45",
+      "text": "Okay. So Monday, before twelve, we send harvest requests to the fish farms for the next week. We buy from six farming companies. They give us a harvest plan four to six weeks ahead, by size class, and on Monday we say, next week we want so many tonnes of three to four kilo, so many of four to five, and so on. They can usually adjust ten, twenty percent. More than that, not really, because the fish are where they are."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:29",
+      "text": "So the supply for next week is roughly fixed by Monday."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:08:45",
+      "text": "For salmon, roughly, yes. Then Tuesday, Ole Martin books the air freight for the following week. Per destination. Seoul, Tokyo, Shanghai, Singapore, sometimes the US. With the forwarders, mostly on freighters out of Oslo, some belly cargo. And here's the problem: if we cancel later than seventy-two hours before the flight, we pay the full price. So the booking on Tuesday is basically a commitment."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:10:08",
+      "text": "A promise to an aeroplane. [laughter]"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:10:17",
+      "text": "Then Monday and Tuesday, Ingrid's team, export sales, agree prices with the customers for the week, based on the market price. And Wednesday and Thursday the importers confirm their orders, for shipping Friday to Monday. So we know the orders two, three days before the fish flies, but we booked the plane a week before. And the production plan, what goes to the fillet line, what goes whole, I make that every day, based on the orders and what the farms deliver. Whatever fresh we can't sell or fly in time, we freeze."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:16",
+      "text": "And frozen is sold differently?"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:12:24",
+      "text": "Frozen is longer contracts, mostly. Processors in Poland, some in Asia. Ingrid's team again. We build frozen stock in the skrei season, January to April, when the cod comes, and sometimes salmon when the price is low and nobody wants fresh. Then we sell it during the year. The cold store is in NAV, there's a module the partner built."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:41",
+      "text": "Okay. That's very clear, thank you. So there are really three decisions where a forecast could help. The harvest request on Monday, the freight booking on Tuesday, and what to keep frozen versus sell. And the importer orders are the demand that drives all three."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:14:39",
+      "text": "Yes. That's a good summary. Plus the price. The price moves everything."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:55",
+      "text": "Tell me about the price."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:15:03",
+      "text": "The salmon price is set every week, the market price. It can move thirty percent inside a season. When it drops, the importers order more, sometimes a lot more. When it goes up, they order less, or they switch to Chilean fish. So a customer who takes twenty tonnes one week can take eight the next, and it's not because his customers ate less salmon, it's the price."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:16:30",
+      "text": "Ingrid will tell you, you cannot forecast a customer who buys on price. That's her, uh, her religion."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:16:54",
+      "text": "She's not completely wrong. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:02",
+      "text": "She's probably partly right, and I'd love to meet her. In other businesses, price is just another driver. If price drops ten percent and orders go up fifteen percent two weeks later, a model can learn that, as long as the price is in the data. What it can't do is know that one importer's buyer had a fight with his boss. That's what your sales team knows."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:18:29",
+      "text": "The price is in NAV, on every order line. So that would be in the data."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:51",
+      "text": "Good. Let's talk about data more generally. What's in NAV and how far back?"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:19:10",
+      "text": "Sales orders, per customer, per product, per day. Kilos, boxes, price, destination. Back to 2019 at least, maybe further, but before 2019 we changed the product numbers, so I'd say 2019. About six hundred active product numbers, a hundred and eighty customers. The cold-store stock is in NAV, per product and per production date. The harvest plans and requests are in my Excel. The freight bookings are in Ole Martin's Excel."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:20:41",
+      "text": "My Excel is very good. It has colours. [laughter]"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:20:54",
+      "text": "It has many colours. Only Ole Martin knows what they mean."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:21:09",
+      "text": "Red is bad. Green is good. Yellow is, uh, Ole Martin must think. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:21:28",
+      "text": "That's honestly a better colour system than some I've seen. Kjetil, could you get an extract out of NAV yourself, or would it need the partner?"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:22:02",
+      "text": "The orders I can do myself, to CSV. Anything automatic every night, that would be the partner. And they're, uh, they're not fast. NAV 2016 is very customised. There's talk of moving to something newer, but not for three, four years."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:56",
+      "text": "That's useful. We have a file-based connector for older NAV and AX setups, so a nightly CSV export from NAV is a very normal way to start. It doesn't need the partner to build an API. But with heavy customisation, there's some mapping work, and I'd rather be honest that that costs time and money on our side as well."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:24:13",
+      "text": "That's fair."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:24:17",
+      "text": "Now the numbers. Ole Martin mentioned eleven percent of booked air kilos flying empty, about twenty-two million kroner last year. Do you have the detail behind that?"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:24:52",
+      "text": "Yes, I made it for Silje in the spring. In 2025 we booked about eleven thousand one hundred tonnes of air capacity, and about twelve hundred tonnes flew empty. At the average rate that's around twenty-two million. Then the other side: when we booked too little, we paid spot or premium rates for about, uh, nine hundred tonnes, and that was maybe nine million extra. And some fish didn't fly and was frozen. That's harder to put a number on, because frozen isn't lost, it's just worth less."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:26:44",
+      "text": "So roughly thirty million kroner a year in the gap between what you booked and what you needed, in both directions. Before the downgrading."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:27:16",
+      "text": "Roughly, yes. And the fresh that we downgrade, I'd say about three percent of the fresh volume."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:27:39",
+      "text": "And the freezer. Three hundred and eighty million on average. Silje says every time, Ole Martin, the freezer is a bank account with no interest."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:28:12",
+      "text": "She's right, and with a carrying cost of maybe ten percent, it's a bank account that charges you interest. [laughter]"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:28:39",
+      "text": "And the peaks make it worse. Christmas for Europe, and Lunar New Year for Asia, that's early February next year. Three weeks before Lunar New Year, Korea and China can double. Every year we know it's coming, and every year we're surprised by how much. Last year we flew charter for two weeks because there was no space left on the freighters, and that was very expensive."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:30:05",
+      "text": "Seasonal peaks with a known date are actually where a model tends to do well, because it has seen them every year since 2019 in your data, with the price at the time. The surprise is usually the size, not the timing, like your storm, Ole Martin."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:31:05",
+      "text": "Ja. Not surprised by the storm. Only by the size. [laughter] You remembered."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:31:23",
+      "text": "And the freezer decision. Every afternoon I decide, this fresh fish, do we try to sell it tomorrow or freeze it today. If I wait one day too long, the quality drops and it's worth less frozen too. If I freeze too early, I lose the fresh price. That's a decision I make on, uh, on a feeling, every day, for maybe twenty, thirty tonnes."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:32:46",
+      "text": "That's a shelf-life decision, which is exactly what our Fresh module is about, although it was built for wholesalers rather than processors. It looks at how many days of life the product has left and how likely it is to sell in time, and suggests what to do with it. Whether it fits your freeze-or-fly decision is something I'd want Priya to look at on your data, not something I'd promise today. Let me ask you both, if we sat here in a year and this had worked, what would be different?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:34:44",
+      "text": "Half the empty kilos. That's my number. Half. If I can fly six hundred tonnes less of air, I am a happy man. And I want Kjetil to be able to do the Tuesday booking without me. With a plan, not with my nose."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:35:41",
+      "text": "For me, one plan. Today we have five Excel files and NAV, and they don't agree. Harvest, freight, orders, production, freezer. If the forecast for next week was in one place, and I could see the range, not just one number, that would be enough. I don't need it to be right. I need to know how wrong it can be."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:36:59",
+      "text": "That's exactly the right question. We show forecasts as ranges. Say Seoul next week, most likely forty tonnes, but there's a one in five chance it's more than forty-eight. Then Ole Martin decides how much risk he wants to take on the booking. Some customers book at the most likely number, some at a higher level for their most important lanes. It's a business decision, not a model decision."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:38:27",
+      "text": "Like the weather forecast. Twenty percent chance of storm. Then you decide if you go out."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:38:49",
+      "text": "Exactly like that. And our Scenario module lets you ask what happens if the price drops fifteen percent next month, what that does to orders, to freight, to the freezer. That's probably relevant for Silje's bank account."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:39:37",
+      "text": "And the supply side? The harvest, the cod?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:39:49",
+      "text": "I said this to Ole Martin on the phone and I'll say it again so nobody's disappointed later. We don't forecast catches or harvests. What we can do is take the farms' harvest plan as an input, as a constraint, and show you where the demand forecast and the supply plan don't match. Where you'll be short of four-to-five kilo fish in three weeks, for example. But if the skrei is late because of the weather, we won't know before you do."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:41:33",
+      "text": "That's fine. The salmon is eighty percent of our value anyway. The cod is a few months a year."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:41:59",
+      "text": "Nobody knows when the skrei comes. Not even the skrei. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:42:14",
+      "text": "I'll put that on a t-shirt. I should also be honest that we don't have a seafood processor as a customer today. Our closest customers are food wholesalers, like Fjällgård, and producers with short shelf life. So part of what we'd need to find out together is how well it works on your data. I'd rather show you on your own orders than promise you anything."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:43:39",
+      "text": "That makes sense. Silje will ask for that anyway."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:43:51",
+      "text": "Tell me about Silje. And about Ingrid. Who needs to be convinced, and of what?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:44:12",
+      "text": "Silje decides. She's the daughter of the founder, she's been CEO for, uh, eight years. Very sharp. She reads everything, she remembers everything. She doesn't like people who sell her the moon. A consultancy from Bergen came last month with a lot of AI, and she said, thank you, and they left. Ingrid is export sales. She's good. She knows every customer. She thinks every customer is special."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:45:39",
+      "text": "They are special. But they are also a pattern."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:45:52",
+      "text": "Ja. That's what I say also. But Ingrid has the customers, and if Ingrid says it's nonsense, Silje listens. So Ingrid must see it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:46:23",
+      "text": "Then Ingrid should see it on her own customers. Okay, next steps. Ole Martin, you said on the phone I can't understand fish from Stockholm."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:46:56",
+      "text": "You cannot. You must come. See the plant, see the harbour, the freezer, eat a fish cake. Then you understand."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:47:23",
+      "text": "I'd love to. Could we do Tuesday the tenth of November? I'd fly in the morning and leave in the afternoon. And it would be great if Silje could join for part of it, even half an hour."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:48:12",
+      "text": "The tenth. Kjetil? [pause] Ja, the tenth. Tuesday is booking day, but I'll do the booking early. I'll ask Silje. She will come if she's curious. I'll make her curious. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:48:53",
+      "text": "And Kjetil, separately, if you could start thinking about a twelve-month extract of the export orders, with price, destination and customer. Not now, after the visit, once there's an NDA. Then our solutions engineer, Priya, can build a demo on your own data."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:49:49",
+      "text": "Yes, I can do that. I'll check with Ingrid about customer names, maybe we anonymise them."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:50:10",
+      "text": "Anonymised is completely fine. I'll send a recap tomorrow with the date and what we'd need. Thank you both. That was really useful, and the audio held for fifty minutes."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:50:50",
+      "text": "Because Kjetil is here. Alone, I would still be on mute. [laughter] Ha det, Sofia. See you in Ålesund. Bring a warm jacket."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:51:20",
+      "text": "Bye, thanks."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send recap and confirm the Ålesund visit on 10 November",
+      "due": "2026-10-21"
+    },
+    {
+      "owner": "Ole Martin Strand",
+      "description": "Invite Silje Havbris to join part of the visit",
+      "due": "2026-11-03"
+    },
+    {
+      "owner": "Kjetil Brekke",
+      "description": "Prepare a 12-month export order extract (customer, product, kilos, price, destination; anonymised if needed) once an NDA is signed",
+      "due": "2026-11-16"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send NDA for the data extract",
+      "due": "2026-10-21"
+    }
+  ],
+  "repNotes": "Audio chaos for 3 min (laptop + phone). Kjetil walked over. Kjetil = the real hands-on owner.\nWeekly cycle: harvest req Mon, air booking Tue (72h cancel = full charge), prices Mon-Tue, orders Wed-Thu.\n2025: ~11,100 t air booked, ~1,200 t empty (~NOK 22M) + ~900 t at spot (~NOK 9M). Fresh downgrade ~3%.\nPrice is THE driver. On every NAV order line. Good.\nIngrid owns customers, 'you can't forecast price buyers' (her religion, says OM). Silje listens to Ingrid. Must get Ingrid in a room.\nNo seafood reference. Said so. Fit still the question."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "a-15-007",
+  "leadId": "lead-15",
+  "type": "email",
+  "date": "2026-12-04T15:48:00+01:00",
+  "title": "Marcus sends the draft TCO and API docs and proposes a meeting with Sara",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus sends Ahmed the draft build-versus-buy TCO (v0.3) and the integration guide, summarises the three options honestly (forecast-only build is cheaper on paper but narrower in scope), corrects his sandbox promise (a dedicated sandbox is Enterprise-only; alternative test access being confirmed), and proposes a Google Meet with Sara, Jakob and Ahmed on Wednesday 16 December.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": ["mat-integrations"],
+  "relatedDocumentIds": ["doc-15-tco"],
+  "threadId": "thr-15-tco",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Ahmed Yusuf", "email": "ahmed.yusuf@pawtrail.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Pawtrail: draft build vs buy TCO + API docs (for your eyes first)",
+  "body": "Hej Ahmed,\n\nAs promised, here's the draft TCO, to you only. Priya did the build estimates, I did the formatting and the coffee.\n\nThe short version (three years, Felicia's SEK 88,000 per FTE-month, 11.0 SEK/EUR, list price, no discount):\n1. Buy Tideline Growth: EUR 284,000, including implementation and about 6 FTE-months of your team's time. Live about 8-12 weeks after kickoff.\n2. Build, Jakob's scope (forecasts only): EUR 198,000. Honestly cheaper on paper, and the document says so. It does not include the ordering logic, Brandt's lead-time spread, pallet rounding, the planner approval screen or write-back to Business Central.\n3. Build, like-for-like: EUR 348,000, live about 9 months after start, around 41 FTE-months of the data team's time.\n\nCost of delay is shown separately as you asked: roughly EUR 15,900 a month (Svedala plus a cautious cut in expiry), so about EUR 95,000-111,000 for the extra time option 3 takes. Every assumption is listed, so please change anything that looks wrong before it goes to Felicia. Page one leads with cash, focus and what happens if you do nothing; the model detail is at the back for Jakob.\n\nOne correction from me, and I'd rather you hear it before Jakob does: I told Jakob in Malmö that we could set up a sandbox. A dedicated sandbox environment is part of our Enterprise tier, not Growth, so I shouldn't have said it like that. Sorry. What Priya and I are confirming internally is time-limited API access to a test tenant loaded with your Health Check data, so Leo can try the endpoints and the BigQuery share during the evaluation. I'll have a definite answer by Wednesday.\n\nI've also attached the integration guide (REST API, webhooks, BigQuery data share, connectors). Priya is answering your five questions in writing (drivers per forecast, rate limits, pushing a campaign table, webhooks, share frequency), and I'll send the guide to Jakob directly today as well, as he asked.\n\nFor Sara: would Wednesday 16 December at 10:00 on Google Meet work, 45 minutes, with you, Jakob and Sara? I'll leave it to you to propose it to her.\n\nHave a great weekend, and say hi to Kanelbulle from my left foot.\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23",
+  "attachments": [
+    { "fileName": "Pawtrail_Build_vs_Buy_TCO_draft_v0.3.pdf", "documentId": "doc-15-tco" },
+    { "fileName": "Tideline_Integration_Guide.pdf", "materialId": "mat-integrations" }
+  ]
+}

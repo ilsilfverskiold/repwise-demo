@@ -1,0 +1,47 @@
+{
+  "id": "mat-case-ekberg",
+  "title": "Case Study: Ekberg Industri, spare-parts service level 88% to 96%",
+  "type": "case_study",
+  "format": "pdf",
+  "fileName": "Tideline_Case_Ekberg_Industri.pdf",
+  "version": "2.0",
+  "lastUpdated": "2026-02-10",
+  "ownerTeam": "Marketing (Customer Marketing)",
+  "audience": "Industrial distributors, spare-parts and aftermarket organisations, manufacturers with service parts, and wholesalers with long-tail ranges; supply-chain directors, operations directors and SAP/IT leads.",
+  "description": "How Ekberg Industri, a Swedish distributor of industrial components and spare parts, raised its spare-parts service level from 88% to 96% and cut inventory value by 19% (SEK 34M), live in 10 weeks on SAP ECC 6.0 with Tideline Forecast and Replenish.",
+  "whenToUse": "Prospects with intermittent or long-tail demand, spare parts, SAP ECC or S/4HANA migration plans, or an IT team inclined to 'wait for the new ERP'. Strong for distributors with long supplier lead times. Patrik Sandell is referenceable; arrange calls through Customer Success.",
+  "sections": [
+    {
+      "heading": "At a glance",
+      "body": "Customer: Ekberg Industri AB, Jönköping, Sweden\nIndustry: industrial components and spare parts\nSize: 380 employees, revenue SEK 1.4bn, 24,000 active SKUs, a central warehouse in Jönköping and service hubs in Gothenburg and Luleå\nSystems: SAP ECC 6.0, with a move to S/4HANA planned for 2027\nTideline: Growth tier with Forecast and Replenish; customer since September 2023, live in 10 weeks\nResults in the first 12 months: spare-parts service level from 88% to 96%, inventory value down 19% (SEK 34M)"
+    },
+    {
+      "heading": "Situation",
+      "body": "Ekberg Industri supplies bearings, seals, hydraulic and drive components and OEM spare parts to pulp and paper mills, mines, energy companies and machine builders across Sweden and Norway. When a customer's line stops, the part needed is rarely a fast mover: around 70% of Ekberg's 24,000 active SKUs sell less than once a week, and many only a few times a year. Customers judge Ekberg on one thing: is the part on the shelf when they call?\n\nPlanning ran on SAP's standard MRP with reorder points that were reviewed once a year, supplemented by spreadsheets for the 2,000 most important items. Supplier lead times ranged from two weeks for European manufacturers to fourteen weeks for parts sourced in Asia."
+    },
+    {
+      "heading": "Challenge",
+      "body": "In 2023 the spare-parts service level, measured as order lines delivered complete from stock, was 88% against a target of 95%. At the same time inventory had grown to SEK 179M, much of it in slow-moving items that had been reordered on autopilot. Expensive express freight filled the gaps.\n\nThe reorder points could not cope with intermittent demand. An item that sold three units in March and nothing for five months either triggered a large reorder after every sale or was never reordered at all. Lead times were treated as fixed averages, although some suppliers regularly delivered weeks late. Every item had the same service-level target, whether it kept a paper machine running or sat in a catalogue nobody opened.\n\nEkberg's IT department had a reasonable concern: with an S/4HANA migration planned, was it wise to connect a new planning tool to ECC? 'The advice we got was to wait for S/4HANA,' says Patrik Sandell, Supply Chain Director. 'But that meant three more years of firefighting, and our customers were not going to wait.'"
+    },
+    {
+      "heading": "Solution",
+      "body": "Ekberg chose Tideline's Growth tier with Forecast and Replenish.\n\nFor intermittent items, Tideline's intermittent-demand models forecast two things separately: how likely an item is to be needed in a period and how much is needed when it is. The result is a probability distribution rather than a single number, which is what safety stock for slow movers has to be based on.\n\nService-level targets are now differentiated by criticality and value: 98% for critical spares tied to customer service agreements, 95% for standard parts and 90% for slow, non-critical catalogue items. Replenish sets safety stock per item against those targets and models each supplier's lead-time variability from actual delivery history, so an unreliable fourteen-week supplier carries a different buffer from a dependable two-week one.\n\nMulti-echelon planning links the central warehouse in Jönköping with the service hubs in Gothenburg and Luleå: fast-moving and critical parts are held close to customers, the long tail centrally, and transfers are proposed before a hub runs short. Planners work from an approval queue that shows exceptions first, about 150 a day instead of the full reorder list."
+    },
+    {
+      "heading": "Implementation",
+      "body": "Ekberg went live in 10 weeks on SAP ECC 6.0, from kickoff in late September to go-live in early December 2023.\n\nTideline's ECC connector extracts master data, sales, stock, open orders and goods receipts through standard RFC-enabled function modules, with no modifications to the SAP core. Approved proposals are written back as purchase requisitions, which buyers convert to purchase orders in SAP as before. Ekberg's SAP team spent about six days on the integration in total, mainly on authorisations and testing.\n\nThe baseline backtest compared Tideline with the existing reorder points on 24 months of history and gave the team a clear target before any settings were changed. A three-week parallel run on bearings and seals followed, then a phased go-live across all categories. Because history, models and settings are stored in Tideline rather than in ECC, the S/4HANA migration will only change the extraction layer; the connector for S/4HANA is already in production with other customers."
+    },
+    {
+      "heading": "Results",
+      "body": "Measured over the first 12 months after go-live:\n\n- Spare-parts service level up from 88% to 96%, above the 95% target for the first time.\n- Inventory value down 19%, from SEK 179M to SEK 145M: SEK 34M of working capital released.\n- Live in 10 weeks on SAP ECC 6.0, with about six days of internal SAP effort.\n- Planners review around 150 exceptions a day instead of scanning full reorder lists.\n\nThe inventory reduction came mostly from slow movers that had been overstocked for years, while stock of critical spares actually increased. 'That was the point people had trouble believing,' says Patrik Sandell. 'We hold more of what matters and much less of what doesn't, and the total went down by a fifth.'"
+    },
+    {
+      "heading": "In his words",
+      "body": "“Waiting for S/4HANA would have meant three more years of firefighting. We went live on ECC in ten weeks, and when we migrate, Tideline moves with us. Our customers notice the service level, our CFO notices the SEK 34 million, and my planners finally spend their time on the parts that matter instead of on reorder lists.”\n\nPatrik Sandell, Supply Chain Director, Ekberg Industri AB"
+    },
+    {
+      "heading": "What's next",
+      "body": "Ekberg is preparing to share forecasts with its twenty largest suppliers through the Tideline Supplier Portal, starting with the Asian suppliers whose long lead times still drive the largest safety stocks. The S/4HANA migration is scheduled for 2027, with Tideline's connector switch planned as part of the cutover."
+    }
+  ]
+}

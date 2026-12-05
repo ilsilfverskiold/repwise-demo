@@ -1,0 +1,49 @@
+{
+  "id": "doc-13-proposal",
+  "leadId": "lead-13",
+  "type": "proposal",
+  "title": "Proposal: Tideline Growth for Nyström Bygghandel",
+  "version": "1.0",
+  "date": "2026-09-10",
+  "authorId": "tm-sofia",
+  "status": "accepted",
+  "summary": "Tideline Growth (Forecast, Replenish with branch transfers, Connect) for all six branches and 16,000 SKUs at EUR 72,000 a year, implementation EUR 22,000 fixed. Two term options: one year at list or three years at 5% off. Business case: about SEK 25M of working capital released and about SEK 5.7M a year in recurring benefits. Accepted as the basis for the order form signed on 2026-10-30, with the three-year discount negotiated to 8%.",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "body": "Nyström Bygghandel's six branches each order on their own. The result, as Fredrik Åberg's dashboards show, is that the same item can be out of stock in Köping and overstocked in Enköping on the same Friday, that about 1,400 transfers a month are arranged by phone and a shared Excel, and that about SEK 28M of stock has not sold in twelve months while builders' basics run short. Tideline Growth gives every branch a daily forecast per item, purchase proposals based on supplier lead times and pack sizes, and transfer proposals between branches before anything is bought from a supplier. Branch managers keep the final say. The demo in Västerås on 3 September used 24 months of real data from Västerås and Eskilstuna. We propose to start as soon as the agreement is signed and be live in all six branches before the spring 2027 building season."
+    },
+    {
+      "heading": "Objectives",
+      "body": "Agreed with Erik Nyström, Camilla Nyström and Fredrik Åberg:\n\n1. One stock picture across six branches, with transfer proposals before purchase proposals.\n2. Service level on the top-500 trade items from about 94% to at least 97%, with priority on builders' basics.\n3. Inventory value down at least 15% (about SEK 25M) within 12 months of go-live, starting with the SEK 28M of slow-moving stock.\n4. Inter-branch transfers planned rather than phoned in; transfer cost down by a third.\n5. Branch managers spend less time ordering routine items and more time with trade customers."
+    },
+    {
+      "heading": "Proposed solution",
+      "body": "Forecast: daily forecasts per item and branch, covering seasonality (spring and autumn building seasons), holidays, weather where it matters (insulation, outdoor timber, garden) and trends per trade customer segment. Intermittent-demand models handle the long tail of slow items, which is a large share of the 16,000 SKUs.\n\nReplenish: purchase proposals per branch and supplier using lead times, order days, minimum order quantities, pack and pallet sizes and a target service level per item class. Transfer proposals between branches are generated first, so stock moves to where it will sell before new stock is bought. The Västerås timber yard can be modelled as a supplying location for the other branches.\n\nConnect: a nightly file export from BYGGA (items, stock, sales, purchase orders, transfers) to Tideline over SFTP, and approved proposals returned as import files. Data can be shared to Fredrik's Power BI so the existing dashboards keep working."
+    },
+    {
+      "heading": "Scope and modules",
+      "body": "- Tideline Growth tier: Forecast, Replenish (full, including branch transfers), Connect, named Customer Success Manager, business-hours support with 4-hour response, quarterly business reviews.\n- All six branches and all active SKUs (about 16,000), within the Growth limits of 25,000 SKUs and 10 locations.\n- File-based integration with BYGGA (export and import), set up with Fredrik Åberg and Mälarsoft AB.\n- Power BI data share.\n- Unlimited users; training for Fredrik, the six branch managers and two buyers per branch.\n\nNot included: Fresh and Scenario add-ons (not needed today); Supplier Portal (possible later for the main timber and board suppliers); integration with the delivery-planning tool."
+    },
+    {
+      "heading": "Business case",
+      "body": "Based on Nyström's 2025 figures and Tideline's typical results (inventory down 15-30% at the same or better service level). Exchange rate EUR 1 = SEK 11.00.\n\n- Inventory down 15% of SEK 165M: about SEK 25M of working capital released once; carrying cost saving at 10% about SEK 2.5M a year.\n- Transfer cost down a third: about SEK 1.2M a year.\n- Stockouts on basics: service on the top-500 items from 94% to 97%, recovering an estimated SEK 2.0M a year in gross margin.\n- Total recurring benefit: about SEK 5.7M a year, against a subscription of about SEK 792,000 a year at list.\n- Payback on subscription and implementation: about four months after go-live.\n\nNot counted: branch managers' time, fewer emergency deliveries to building sites, and the value of not tying up cash during the slowdown."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "Option A, one-year term:\n- Tideline Growth subscription: EUR 72,000 per year.\n- Implementation: EUR 22,000, fixed fee, invoiced 50% (EUR 11,000) at kickoff and 50% (EUR 11,000) at go-live.\n- Year-one total: EUR 94,000.\n\nOption B, three-year term:\n- Tideline Growth subscription: EUR 72,000 per year less a 5% multi-year discount = EUR 68,400 per year.\n- Implementation: EUR 22,000 as above.\n- Total over three years: EUR 227,200.\n\nBoth options: subscription billed annually in advance, net 30 days; annual price adjustment linked to CPI and capped at 5%; prices exclude VAT; no per-user fees."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "Twelve weeks from kickoff, following Tideline's implementation playbook:\n\n- Weeks 1-2: kickoff in Västerås, BYGGA export agreed with Fredrik and Mälarsoft, first nightly file.\n- Weeks 3-5: data validation workshop with branch representatives: units of measure (especially timber), duplicated items, lead times and order days, transfer lanes and costs.\n- Weeks 6-8: forecasts and proposals running in Västerås and Eskilstuna alongside current ordering; branch managers compare daily.\n- Weeks 9-11: Enköping, Köping, Sala and Strängnäs added; training for branch managers and buyers.\n- Week 12: go-live in all branches, followed by two weeks of hypercare.\n\nWith signature by the end of September, go-live would fall in January 2027, well ahead of the spring building season."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "- Fredrik Åberg acts as project lead with about 40% of his time in weeks 1-5.\n- Mälarsoft AB can deliver a nightly export and accept import files from BYGGA; any fee from Mälarsoft is Nyström's.\n- Each branch names one person for data validation and testing.\n- The implementation fee is fixed; additional scope is quoted separately and only with Nyström's written approval."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "1. Proposal review with Erik, Camilla and Fredrik (proposed for 24 September).\n2. Order form and subscription agreement with DPA for signature.\n3. Kickoff in Västerås within two weeks of signature.\n\nThis proposal is valid until 31 October 2026.\n\nSofia Lindgren, Senior Account Executive, Tideline Technologies AB\nsofia.lindgren@tideline.example, +46 70 174 06 11"
+    }
+  ]
+}

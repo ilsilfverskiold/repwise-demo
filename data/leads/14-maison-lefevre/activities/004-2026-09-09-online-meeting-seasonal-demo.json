@@ -1,0 +1,499 @@
+{
+  "id": "a-14-004",
+  "leadId": "lead-14",
+  "type": "online_meeting",
+  "date": "2026-09-09T10:00:00+02:00",
+  "title": "Tailored seasonal-planning demo with Priya; Vincent joins for the money",
+  "ownerId": "tm-daniel",
+  "summary": "Priya demonstrates seasonal planning in the demo tenant with a confectionery category: Easter aligned to the holiday date, the 'Why this number?' breakdown, P10-P90 ranges, look-alike forecasts for new launches, rolling-origin backtests, sellable life and FEFO in Fresh, the exceptions-first approval queue and a supplier lead-time histogram that makes Ines lean in. Vincent joins for a Scenario run of Easter wave three at 80% versus 100% in euros and asks how Tideline invoices. Ghent visit with Laurent confirmed; Priya will backtest the 2026 Cœur Framboise launch on Maison Lefèvre's data.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck",
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 64,
+  "participants": [
+    {
+      "name": "Gabriela Rossi",
+      "title": "Operations Director",
+      "side": "prospect",
+      "personId": "p-14"
+    },
+    {
+      "name": "Ines Peeters",
+      "title": "Supply Planner",
+      "side": "prospect",
+      "personId": "s-14-4"
+    },
+    {
+      "name": "Vincent Dubois",
+      "title": "Finance Director",
+      "side": "prospect",
+      "personId": "s-14-3",
+      "joinedLateMinutes": 41
+    },
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    }
+  ],
+  "agenda": [
+    "Easter and other moving holidays",
+    "Explainable forecasts and ranges",
+    "New launches from look-alike items",
+    "Shelf life and first-expiry-first-out (Fresh)",
+    "Allocation, approval queue and supplier lead times",
+    "Easter wave three as a scenario, in euros (with Vincent)",
+    "Next steps: Ghent on 25 September"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:00:04",
+      "text": "Good morning everybody. Daniel, Priya, welcome. Ines is here with me in Wavre today, we are in the meeting room, so we are one screen."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:47",
+      "text": "Morning, Gabriela, morning, Ines. This is Priya Raman, who does the clever part. I'll do the introductions and then try to be quiet."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:27",
+      "text": "Hello, good morning. Ines, thank you for the export, it arrived on Friday and it's beautiful. Very well labelled. I'll use it for Ghent; today I'll show you the mechanics in our demo environment, so you can ask anything without worrying about your own numbers on a screen."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:02:38",
+      "text": "Okay. Thank you. I was a bit afraid you'd find something stupid in it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:07",
+      "text": "I found one thing, which is that the Wallonia cluster has two weeks of zeros in February twenty twenty-five. I'm guessing that's the tills, not the Walloons giving up chocolate."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:03:56",
+      "text": "[laughter] Yes. The tills. Namur."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:04:15",
+      "text": "Okay. We have the agenda, Vincent joins at twenty to eleven for the money part. Priya, please."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:48",
+      "text": "Sharing now. Can you see a screen that says Nordic Grocers Demo tenant? It's our standard demo company, a Swedish grocery wholesaler. I've added a confectionery category, because the Swedes celebrate Easter with big paper eggs full of sweets, so it has a proper Easter peak. Not as elegant as yours."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:06:02",
+      "text": "Paper eggs. Okay. We can see it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:23",
+      "text": "So I'll start with one SKU, a filled chocolate egg, two hundred grams. Here's its history. Easter twenty twenty-five was on the twentieth of April, twenty twenty-six on the fifth of April. If you line them up by calendar week, the peaks don't match, that's what Ines fixes by hand in tab nineteen. Here I switch the view to 'days to Easter' and now they sit on top of each other. The model works in this second view. Easter twenty twenty-seven is the twenty-eighth of March, so the forecast simply puts the peak where Easter is."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:08:33",
+      "text": "And the products that don't move with Easter? The pralines?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:57",
+      "text": "Good question. The model learns, per product, how strongly it's tied to the holiday. Let me click into a plain box of pralines in the same category. Here's 'Why this number?' for next Easter week. Baseline is most of it, a bit of seasonality, and the holiday effect is small, plus four percent. For the egg, same view: baseline is tiny, and the Easter effect is almost the whole bar. So it knows that the egg moves and the box mostly doesn't, without anyone writing a rule."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:10:56",
+      "text": "And the department stores that buy early? They move less."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:11:20",
+      "text": "We forecast per channel, so the department-store channel has its own curve, earlier and flatter. And for your two sale-or-return accounts we'd want to forecast their sell-out, not their orders, if one of them keeps sending it. Daniel told me about them."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:12:24",
+      "text": "One of them sends it. The other one, we see it in April."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:52",
+      "text": "Then for the other one we model the returns as a pattern. Not perfect, better than discovering it in April. Okay. Now the range. This shaded band is the P10 to P90. It means: in nine years out of ten, demand lands above the bottom line, and in nine out of ten it lands below the top line. For a seasonal item with a shelf life that matters, because you can choose where to plan. For the pralines you'd plan high, they sell all year. For a bunny that's finished after Easter, you probably don't want to plan on the P90."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:15:08",
+      "text": "This is the discussion we have every year in wave three, but without the drawing."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:38",
+      "text": "And with the drawing it becomes a decision about risk rather than about who shouts loudest. Sorry. I don't know who shouts in your meetings."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:16:21",
+      "text": "[laughter] You will meet him on the twenty-fifth."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:43",
+      "text": "Looking forward to it. Next, new products, which I know is the big one. Here's an egg that's new for Easter twenty twenty-seven in the demo company. No history at all. The model picks look-alikes from earlier launches, similar price, size, range, channel mix, and how far before Easter it launched. These three. You see the weight on each. And this is the forecast, with a wider band, because a new product is more uncertain and it's honest about that."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:18:33",
+      "text": "Can I choose the look-alikes myself? Sometimes I know a product is like another one, but not because of the price. Because of the, eh, the look. The colour."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:21",
+      "text": "Yes. You can add or remove look-alikes, and the system keeps your choice and tells you later whether it helped. Colour isn't something we know unless you tell us, so if 'pink and gold' is a thing that sells in London, we'd add it as an attribute."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:20:31",
+      "text": "Gold sells in London. It's a fact."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:51",
+      "text": "It's also a fact in Manchester, for what it's worth."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:16",
+      "text": "Noted for the attribute list. Now, how do you know any of this is any good? We test it the boring way. A rolling-origin backtest: we pretend it is a Monday a year ago, we forecast with only the data we would have had then, we compare with what actually happened, and then we move forward one week and do it again. Fifty-two times. For seasonal items we also test at fixed distances from the holiday: what would we have said twelve weeks before Easter, six weeks, three weeks. Accuracy is one minus the weighted error, weighted by volume so the big SKUs count more, and we report bias separately, because a forecast that's always ten percent high is a different problem from one that's randomly wrong."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:24:03",
+      "text": "For wave three, Ines, the three weeks before is the one that matters."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:24:31",
+      "text": "Five weeks before. Wave three is five weeks before Easter. Three weeks is too late for Bart."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:04",
+      "text": "Then five weeks it is. That's exactly the sort of thing I'll set up for Ghent with your data. Shall I move to shelf life?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:25:47",
+      "text": "Yes, please."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:02",
+      "text": "This is Fresh. In the demo company it's set up for dairy, but the logic is the same. Every batch has a best-before. We plan on sellable life, which in your case would be best-before minus eight weeks for the boutiques, and you can set a different rule per channel. Department stores might accept a shorter remaining life, the outlet even shorter. Here's the stock by batch at the hub. Red means the batch will pass its sellable date before the forecast says it'll be sold. And here's what it suggests: send the older batch to the cluster that sells fastest, the newer one to the longer route."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:28:26",
+      "text": "To London. The newer one to London. Because of the customs."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:52",
+      "text": "Exactly that. You'd put the transit to Dartford in as a distribution, two days usually and occasionally a week, and it plans for the bad week. And this list is near-expiry suggestions: things that will miss their sellable date wherever you send them. For you that's the outlet or the staff shop, early, while the product still has value, instead of in the autumn."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:30:22",
+      "text": "And the waste report, can I see it per season? For the board, I need Easter separate from Christmas."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:30:58",
+      "text": "Per season, per range, per channel, in units and in euros. This view. You define what a season is, so Easter could be week minus ten to week plus two around Easter Sunday."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:31:50",
+      "text": "Good. That's the slide I make by hand every May."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:15",
+      "text": "Now how planners actually work. This is the approval queue. Everything the system proposes, production requests, allocations to the clusters, comes here. It's sorted exceptions first: the top ones are where the proposal is unusual, a big jump, a risk of running out, a batch about to expire. Down here are the routine ones you can approve in bulk. In the demo company that's about forty exceptions out of four hundred lines."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:33:55",
+      "text": "Forty is like my wave three meeting."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:16",
+      "text": "Then the meeting would start with the forty, already sorted. And one more screen, which Daniel says I must show you. Suppliers. This is a packaging supplier in the demo company. They quote ten weeks. This histogram is what they actually delivered on over the last two years. Median twelve weeks, and the P90 is fourteen and a half. And this little cluster at the right, that's orders placed in July."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:35:55",
+      "text": "[pause] That's my foil supplier. That's exactly my foil supplier. Can you, can you make it bigger?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:28",
+      "text": "Bigger. There."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:36:43",
+      "text": "Gabriela, look. The July ones. I told you."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:37:05",
+      "text": "Yes, yes. Italy closes in August. I know. Don't look at me like that, I'm only Italian, I'm not responsible for all of Italy."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:37:46",
+      "text": "And the safety stock for the foil, it uses this? Not the ten weeks?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:16",
+      "text": "It uses this, the whole distribution. So instead of plan plus fifteen percent for everything, the foil from a reliable supplier gets less buffer and the foil from this one gets more, and you can see why. And if you ever want to have a conversation with the supplier, the chart is the conversation."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:39:34",
+      "text": "I want to print it. I want to put it on the wall."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:40:02",
+      "text": "That's the most common reaction to that screen, for the record. Somebody always wants to print it."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:40:35",
+      "text": "Okay. Vincent should be here now. Vincent? I see you in the lobby. Somebody let him in."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:41:05",
+      "text": "Bonjour. Sorry. I was in the bank call, it ran over. I hear nothing, is it me?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:41:36",
+      "text": "We hear you. Vincent, Daniel and Priya from Tideline. Priya is showing us. We kept the money part for you."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:42:11",
+      "text": "Good, because it's the only part I understand. Bonjour à tous."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:42:36",
+      "text": "Good morning, Vincent. Gabriela told us you speak euros, not units, so Priya has translated."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:05",
+      "text": "This is Scenario, the S&OP workspace. I've set up a simple version of the problem Ines and Gabriela described: the last production wave before Easter. Scenario A is the plan at a hundred percent. Scenario B is the same wave at eighty percent. For each I'm showing, in euros: the stock you'd carry into Easter week, the cash tied up at the peak, the expected leftovers after Easter at the sellable date, and the expected lost sales if demand comes in high."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:44:52",
+      "text": "And the cost of the product, where does it come from? Because our cost per kilo changed three times this year."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:45:28",
+      "text": "From the standard cost in your ERP, by default. And you can override it in the scenario, so if you want to see Easter at next quarter's cocoa price, you put next quarter's cost in and everything recalculates."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:46:24",
+      "text": "Hm. Show me the difference. A and B."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:46:45",
+      "text": "In the demo company: B carries about a fifth less stock into Easter week, the expected leftovers drop by about forty percent, and the expected lost sales go up, but much less than the leftovers go down, because the extra twenty percent was mostly sitting above the P90 anyway. And this line is the net effect on margin. Positive for B, in this example."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:48:11",
+      "text": "In this example. With paper eggs."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:48:30",
+      "text": "With paper eggs, yes. With your data it'll be your numbers, and they might be less flattering to B. That's the point of it."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:49:09",
+      "text": "Okay. I like that you say that. Can I see the cash by month? Not only at Easter. Our worst month for cash is March, because we have all the cocoa for Easter and we don't have the money from Easter yet."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:10",
+      "text": "Here, by month. Inventory value and the cash effect against the plan. You can export this to Excel or to Power BI if that's where your board pack lives."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:50:55",
+      "text": "Power BI, yes. Okay. And you, eh, how do you invoice? I suppose annually in advance. Everybody wants the money in advance."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:51:33",
+      "text": "Annually in advance is our standard, yes, and the implementation half at kickoff and half at go-live. We'll put it all in the proposal."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:52:12",
+      "text": "We will discuss that. In March I don't pay anything in advance to anybody. [laughter] It's not personal."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:52:45",
+      "text": "Understood. It sounds like March isn't personal for anyone at Maison Lefèvre."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:53:10",
+      "text": "March is the worst month for everybody. Okay. We are almost at time. Ines, questions?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:53:38",
+      "text": "One. If I change a number, a forecast, because I know something. For example the department store in Amsterdam is doing a promotion. Does the system learn it, or does it forget next year?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:54:30",
+      "text": "Two parts. Promotions you'd enter as promotions, so the model learns the uplift and uses it next time. Overrides are kept and measured: we call it forecast value added. It shows per team whether overrides made things better or worse, and per person can be switched off."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:55:36",
+      "text": "Daniel told me. I asked if we can keep it on for one person."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:56:04",
+      "text": "[laughter] He told me that too. That's a governance decision. Above my pay grade."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:56:32",
+      "text": "Okay. Vincent, anything else?"
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:56:48",
+      "text": "No. Send me the price and the payment terms and I will tell you what I think. Gabriela knows what I think already."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:57:27",
+      "text": "I know. Okay. Next steps. Ghent, the twenty-fifth, ten o'clock, first the atelier, then the meeting with Laurent. Sophie will be there. Priya, you come?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:58:07",
+      "text": "I'm coming. I'll have the Cœur Framboise backtest on your data. As if it were the first of December last year."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:58:44",
+      "text": "Good. I warn you now. Laurent will ask you if the machine understands the magic of Valentine's. He asks everybody. He asked the Kinetiq people and they talked for ten minutes about artificial intelligence and he went to get a coffee."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:59:43",
+      "text": "Then I won't talk about artificial intelligence. I'll talk about his raspberry heart."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:00:10",
+      "text": "Better. And bring an empty stomach, both of you. Daniel, the proposal after Ghent?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:00:38",
+      "text": "Proposal by the ninth of October, so you can review it with Vincent and Sophie in the second half of October and keep the November start."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:01:20",
+      "text": "Good. Actions: Priya, the backtest on our data for Ghent. Daniel, the proposal by the ninth of October, with the payment terms for Vincent. Ines, the sell-out file from the department store to Priya. Me, the visit on the twenty-fifth, I organise. Correct?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:02:21",
+      "text": "Correct. Thank you all, and thank you for the export, Ines."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "01:02:46",
+      "text": "Thank you. The foil chart was, eh, very satisfying."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "01:03:08",
+      "text": "Au revoir. Gabriela, I need you five minutes after."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:03:30",
+      "text": "Yes. Okay, bye everybody. Ciao."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Backtest the 2026 Cœur Framboise Valentine's launch on Maison Lefèvre data (forecast as of 1 December 2025 from look-alikes) and test Easter forecasts at five weeks before Easter, for the Ghent meeting",
+      "due": "2026-09-24"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Proposal by 9 October including payment terms for Vincent",
+      "due": "2026-10-09"
+    },
+    {
+      "owner": "Ines Peeters",
+      "description": "Send the weekly sell-out file from the sale-or-return department store to Priya",
+      "due": "2026-09-16"
+    },
+    {
+      "owner": "Gabriela Rossi",
+      "description": "Organise the Ghent visit on 25 September (atelier tour 09:30, meeting with Laurent and Sophie 10:30)",
+      "due": "2026-09-18"
+    }
+  ],
+  "repNotes": "Demo landed. Ines leaned in at the lead-time histogram ('that's my foil supplier'), wants to print it. Easter alignment + Why this number? killed tab 19.\nVincent: cash in March is everything. 'In March I don't pay anything in advance to anybody.' Expect a payment-terms ask. Don't give it away early; it's a trade.\nGabriela's warning: Laurent will ask about 'the magic of Valentine's'. Kinetiq talked AI for 10 min and lost him. Priya to answer with the raspberry heart, not with AI.\nStage → demo. Proposal 9 Oct."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "a-04-006",
+  "leadId": "lead-04",
+  "type": "email",
+  "date": "2026-11-11T09:15:00+00:00",
+  "title": "Daniel sends the discovery recap and the Wild Fern case study",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel recaps the discovery meeting in six points (margin, buy-once model, size curves and ratio packs, 3PL storage, Forecastly, decision process), attaches the Wild Fern Apparel case study with a caveat that results do not transfer automatically, and confirms next steps: Nisha call on 25 November, Tom after Black Friday, a possible Health Check in January.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": ["mat-case-wildfern"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-04-recap",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Charlotte Hughes", "email": "charlotte.hughes@thistleandthread.example" }],
+  "cc": [{ "name": "Nisha Patel", "email": "nisha.patel@thistleandthread.example" }],
+  "subject": "Thistle & Thread: notes from Tuesday + Wild Fern case study",
+  "body": "Hi Charlotte, hi Nisha,\n\nThank you both for Tuesday, especially in the week you gave it to me.\n\nWhat I heard:\n1. Gross margin from 61% to 55% in a year, about four of the six points from markdowns. Full-price sell-through at eight weeks around 58%, down from the mid-60s.\n2. You buy once and live with it. With 10-14 week lead times, the size split at the initial buy is the whole game.\n3. Size curves are built per category, net of returns, with about ten hero styles per drop done by hand. Ratio packs from Turkey and China and Portugal's 300-unit minimum per colour push extra units into the end sizes.\n4. 3PL storage up about a third, mostly aged stock waiting for the sale (\"rent on our mistakes\", with credit to Tom).\n5. Forecastly works for the ~200 core lines but has nothing to go on for new styles, which is where the money goes.\n6. Decision: Tom signs anything above GBP 25k a year and will want a payback model, not a deck. Isla wants a view on anything that touches how you buy. Nisha's team would run it day to day.\n\nWhat I'm not assuming: that you'd get Wild Fern's numbers. Their case study is attached because they measure the same thing you do (full-price sell-through), not because the result transfers. For them: markdown spend down 24%, full-price sell-through up 11 points. For you, we'd want to see it on your own data first.\n\nNext steps:\n- Nisha and me: Wednesday 25 November, 14:00, 30 minutes on how a drop is planned. Nisha, I'll call your mobile unless you'd rather do Zoom.\n- After Black Friday: 30 minutes with Tom. Charlotte to set up.\n- January: if Nisha thinks it's worth her Sunday, a Health Check on 24 months of sales. The test is already agreed: show me the eighteens.\n\nGood luck with the seventeen (now sixteen) days.\n\nBest,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Tideline_Case_Wild_Fern_Apparel.pdf", "materialId": "mat-case-wildfern" }
+  ]
+}

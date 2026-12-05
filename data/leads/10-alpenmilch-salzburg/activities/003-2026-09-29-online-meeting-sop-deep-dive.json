@@ -1,0 +1,533 @@
+{
+  "id": "a-10-003",
+  "leadId": "lead-10",
+  "type": "online_meeting",
+  "date": "2026-09-29T09:00:00+02:00",
+  "title": "S&OP and promotions deep-dive with Lena Brandt and Andreas Pichler",
+  "ownerId": "tm-hannah",
+  "summary": "Lena walks Hannah and Priya through the monthly S&OP cycle and the daily requirements to the plants. Sales director Andreas Pichler explains how about 400 promotions a year reach planning through his spreadsheet and defends it ('the chains tell me, not a model'); he disputes Lena's 48% promotion error as partly the chains' fault. Priya explains that the promotion calendar stays Sales' input, that uplift, cannibalisation and the post-promotion dip are learned from past promotions, and that his estimates and the model would both be scored in a backtest. Andreas agrees to share a 2025 extract of the spreadsheet on condition that it stays his. Lena confirms she will sponsor the project and write the board paper; plant visit on 13 October confirmed with Stefan Gruber and, for the end, Georg Huber.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 60,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Lena Brandt",
+      "title": "Head of S&OP",
+      "side": "prospect",
+      "personId": "p-10"
+    },
+    {
+      "name": "Andreas Pichler",
+      "title": "Sales Director",
+      "side": "prospect",
+      "personId": "s-10-4",
+      "joinedLateMinutes": 4,
+      "leftEarly": true
+    }
+  ],
+  "agenda": [
+    "Short introductions (Andreas, Priya)",
+    "The monthly S&OP cycle at Alpenmilch, step by step (Lena)",
+    "Promotions: how they are agreed with the chains and how they reach planning (Andreas)",
+    "Daily requirements to the plants and the shelf-life rules (Lena)",
+    "How Tideline would handle promotions, and what it would not do (Priya)",
+    "Data for a first look and a possible backtest",
+    "Plant visit on 13 October and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:05",
+      "text": "Guten Morgen, Lena. Good morning, Priya."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:00:14",
+      "text": "Morning! Andreas is coming, he's finishing a call with a chain. He'll be here in a few minutes. Hi Priya, finally a face to the webinar voice. Should we start with S&OP while we wait? Andreas has heard it a hundred times."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:58",
+      "text": "Yes, please. I sent an agenda with seven points, but honestly, Lena, if you take us through the cycle, that's points two and four already."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:01:26",
+      "text": "Okay. I'll share my screen, it's the workbook. Can you see a lot of tabs? Good. So. Week one, demand review. My planners take the statistical baseline out of the legacy tool, which is, hmm, a moving average with seasonality, honestly. They export it here, tab two. Then the promotions come in from Andreas, tab three, and we add the uplift on top. Then key accounts adjust, tab four, and then someone, usually me at ten in the evening, reconciles it, tab five."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:48",
+      "text": "At what level is the demand plan in the workbook? SKU and customer, or aggregated?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:03:06",
+      "text": "In the workbook, product family and chain, monthly. Because Excel dies otherwise. The legacy tool has SKU and delivery point, weekly, but nobody looks at it, they look at the workbook. So the plan people discuss and the plan the plants get are not the same plan. That's my, how do you say, original sin."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:04:02",
+      "text": "Grüß Gott, sorry, sorry. The chain called. They always call."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:04:19",
+      "text": "Andreas, perfect timing, I just got to tab three. Your tab."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:04:37",
+      "text": "Grüß Gott, Herr Pichler. Hannah Fischer, I'm the account executive at Tideline for the German-speaking countries, and this is Priya Raman, our solutions engineer. Thank you for taking the time."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:05:18",
+      "text": "Andreas, please, we're not in Vienna. And I'll be honest, Lena dragged me here. I've seen many tools in twenty years. They all wanted my spreadsheet."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:54",
+      "text": "Then I'd like to hear about the spreadsheet from you before anybody wants anything. How does a promotion happen, from the chain to the plant?"
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:06:28",
+      "text": "Okay. In autumn we have the annual talks with each chain, the Jahresgespräche. There we agree the conditions and roughly how many promotion slots each brand gets. Flyer weeks, display, the price. Then during the year the key account manager at the chain tells us, this yoghurt, week fourteen, minus twenty-five percent, flyer page three. My key account people send it to me, I put it in the spreadsheet, product, chain, week, discount, flyer yes or no, and my estimate of the volume. About four hundred promotions a year, all chains together."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:24",
+      "text": "And the volume estimate, how do you make it?"
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:08:39",
+      "text": "Experience. I look at the last time we did that product with that chain, I know the chain, I know if it's a good flyer page or a bad one, I know if the competitor has a promotion the same week. Then I write a number. The chains tell me what they'll do, not a model. A model doesn't know that the buyer at one chain is angry with us this month because of a delivery problem and puts us on page eight."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:24",
+      "text": "That's a very good example, and you're right, no model knows that. Can I ask, when you write your number, do you write it for the chain in total or per distribution centre?"
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:11:08",
+      "text": "For the chain. The split to the DCs, that's Lena's people."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:11:26",
+      "text": "With last year's DC shares. Which is wrong when a chain opens a new DC, like last spring."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:11:52",
+      "text": "That's not my spreadsheet's fault."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:12:03",
+      "text": "No, it's mine. [laughter] I said it's my original sin."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:12:20",
+      "text": "And when the chain changes a promotion, moves the date or the discount, how does planning learn about it?"
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:12:48",
+      "text": "I change the spreadsheet and send it to Lena."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:13:03",
+      "text": "When you have time. That's not criticism, Andreas, you have fourteen chains calling you. But last Easter we had a yoghurt promotion moved one week earlier at ten days' notice, and the plant found out four days before. We had the cups but not the milk in the right place."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:14:08",
+      "text": "We delivered."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:14:15",
+      "text": "We delivered, with a Saturday shift and milk from St. Johann on a truck. And the week after we threw away nine thousand cups because the dip was bigger than we thought."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:14:58",
+      "text": "Na gut. The dip. Okay."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:15:09",
+      "text": "Andreas, may I ask, in your experience, is the spreadsheet usually right about the volume?"
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:15:32",
+      "text": "Usually. Lena says forty-eight percent error. I don't believe that number. Half of that is the chains. They promise page one and give us page six. They order for the promotion and then they cancel half because their DC is full. That's not my forecast being wrong, that's the chain."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:37",
+      "text": "I think that's a fair point, and it's actually important for how we would measure. If a forecast is wrong because the promotion changed after the forecast was made, that's a different problem from a forecast that's wrong for a promotion that happened exactly as planned. In a backtest we can split those. We'd look at promotions where the calendar was right and promotions where it changed, and score them separately."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:18:07",
+      "text": "Then you'll see that my number is good when the chain does what it says."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:29",
+      "text": "Maybe! I'd genuinely like to know. Honestly, in other companies the sales estimate is often very good on the big promotions and less good on the small ones, because nobody has time for the small ones. But I don't know your data yet."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:19:26",
+      "text": "For the record, my forty-eight percent is weighted MAPE at SKU, delivery point and week, all promotion weeks in 2025, against the plan the plant actually got. So it includes the chains' chaos, Andreas is right. In normal weeks it's twenty-nine."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:20:20",
+      "text": "Twenty-nine in normal weeks? That's also not good."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:20:34",
+      "text": "That's the legacy tool, not you. And yes, I agree, it's not good."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:20:55",
+      "text": "Priya, could you explain how Tideline would treat a promotion? And please also what it would not do. Andreas, please shoot at it, that's why I wanted you here."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:34",
+      "text": "Happy to. First, the calendar. In Tideline the promotion calendar is an input, and Sales owns it. The fields are almost exactly your columns, Andreas: product, customer, start date, end date, discount, the type of support, flyer, display, and so on. It can come as a file every night or through an API, and many customers simply keep their spreadsheet and we read it. The difference is only that it becomes data, with start and end dates, the same day it changes."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:23:17",
+      "text": "So I keep the spreadsheet."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:28",
+      "text": "You can keep the spreadsheet. It has to be a bit stricter, a date has to be a date. 'Around Easter' doesn't work. Second, the uplift. The model learns from all your past promotions what happens when a product with this kind of history gets this discount, this support, in this season, with this customer. Three effects: the uplift during the promotion, the cannibalisation, so the other yoghurts in your own range that sell less that week, and the dip after the promotion, when people have a full fridge. The dip is usually the one that spreadsheets miss, because it's not in anybody's job description."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:25:39",
+      "text": "The dip is real. Okay. But you can't know about page eight."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:58",
+      "text": "No. That's the third point. Your knowledge goes in as an override, with a reason. If you know the buyer is angry and the product is on page eight, you lower the number and write why. And then, and this is the part I like, we measure both. The model's number and the number after your override. After a few months you see where your overrides help and where they don't. In most companies the overrides on big promotions help a lot. If yours do, everyone will see it in the numbers."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:27:53",
+      "text": "And if they don't help?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:04",
+      "text": "Then you save yourself a lot of work on those promotions. Either way you learn something."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:28:28",
+      "text": "Hm. And who gets the blame when the model is wrong? Because I know how it works. The plant runs out, Georg asks who planned it, and everyone points at the computer, and then at me."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:16",
+      "text": "Every number has a 'Why this number?' button. It shows the baseline, the promotion effect, the dip, any override and who made it, and what changed since the last run. So the question 'who planned it' has an answer in two clicks. I'd rather have a tool where you can see why it was wrong than a tool where everyone points."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:30:34",
+      "text": "That's the thing I want. Not who is guilty. Why."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:30:51",
+      "text": "Okay. I understand. I'm not convinced, but I understand."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:31:07",
+      "text": "That's honestly all I hoped for today, Andreas. Priya, should we say what it would not do?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:31:32",
+      "text": "Yes. It doesn't negotiate with the chains, obviously. It doesn't decide which promotions you should do, at least not in this scope, that's a different discussion about promotion profitability. It doesn't schedule production, the requirements go to SAP and the plants. And it doesn't plan the milk. In Scenario you'd see the milk next to the demand, but the decision stays in Lena's S&OP."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:32:53",
+      "text": "Good. Then it doesn't touch the chains. The chains are mine."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:33:11",
+      "text": "Lena, can we go to the daily requirements? The part where the shelf-life rules apply. I think that's where Priya's questions will be."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:33:44",
+      "text": "Sure. Every morning at six the legacy tool calculates requirements per SKU for the next ten days for Salzburg and St. Johann. Then my planners check them against stock. And here's the part I care about. Stock in our warehouse has a production date. For each customer we know the minimum remaining shelf life at delivery. So a pallet of yoghurt produced on Monday can go to the chain with nineteen days until Wednesday the week after, to the one with twenty-one days only until Monday, and after that to food service or the farm shop, or it's write-off. Today the planners do that in their heads."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:35:57",
+      "text": "And the legacy tool doesn't know the windows at all?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:36:14",
+      "text": "It knows one shelf life per product. Not per customer. So it thinks the yoghurt is fine for twenty-eight days, and the chain rejects it at eighteen. That's a good part of the one point five million rejections."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:37:04",
+      "text": "That's exactly what Fresh is built for. It plans requirements by age: it knows the shelf life at dispatch, each customer's minimum remaining shelf life, and the stock by production date. So the requirement for the twenty-one-day customer is calculated against the stock that's still young enough for that customer, not against all stock. And it suggests where older stock can still go before it's lost."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:38:28",
+      "text": "Per delivery point? Because two DCs of the same chain can have different rules. One of them is stricter because they deliver to Tyrol and it's a longer way."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:39:08",
+      "text": "Per delivery point, yes. The rule sits on the customer-and-location combination, and it can have exceptions per product group. I'd want to see your rules file to check there's nothing weird, like rules that change by season."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:39:57",
+      "text": "There's one chain that's stricter in summer. Of course there is."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:40:15",
+      "text": "Of course there is. [laughter] That's fine, it's a date range on the rule. I just want to know before I promise."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:40:46",
+      "text": "Can I ask a practical question about data? Priya will send a proper list, but to get a first impression. What could we get for a first look?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:24",
+      "text": "For a first look I'd only need a sample, maybe fifty yoghurt and milk SKUs, two years of daily shipments per delivery point from S/4, the shelf-life rules, and the promotions for the same products. With that I can show you at the plant visit what the history actually looks like: how big the uplifts are, how deep the dips are, and how often the calendar changed."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:42:50",
+      "text": "Shipments I can export myself this week. Rules I'll get from customer service. Andreas, promotions?"
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:43:12",
+      "text": "The 2025 tab. For those products. Not the whole file."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:29",
+      "text": "That's perfect for a first look. And just so you know how we'd treat it: it's only used for this analysis, under an NDA, and you can see everything I do with it."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:44:14",
+      "text": "And it stays my spreadsheet. If you build this, Sales still owns the promotions. Not IT, not planning."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:44:40",
+      "text": "Noted. I'll write that down as one of your conditions, Andreas, not as a detail. Sales owns the promotion calendar. Genau."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:45:10",
+      "text": "Good. I have to go in five minutes, another chain. Is there anything else you need from me?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:46:10",
+      "text": "One thing. On the thirteenth of October we'll come to Salzburg for a workshop with Lena and Stefan Gruber. Would you join for the promotions part? An hour would be enough."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:47:44",
+      "text": "The thirteenth. Morning, yes. Afternoon I'm in Vienna. Lena, put me in the morning. And Frau Fischer, Hannah, sorry. If Georg asks me what I think, I'll tell him what I think. Just so you know."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:49:33",
+      "text": "That's all I'd ask for. Thank you, Andreas."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:50:05",
+      "text": "Okay. He's gone. Honestly, that went better than I thought. He didn't say no, and he laughed twice. With Kinetiq he walked out after ten minutes."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:50:27",
+      "text": "He walked out? Ach so. Then I'm relieved. I was worried the 'Why this number?' part sounded like we want to check his work."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:48",
+      "text": "We do want to check his work. And ours. I think he respects that more than flattery, to be honest. The moment he said 'the dip is real' I relaxed."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:51:13",
+      "text": "The dip is his weak spot. He knows it. Every year after the Easter promotion he has a bad week with the plant manager."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:51:33",
+      "text": "Lena, can I use the rest of the time for the process questions? I need to understand how we get to the board in January, so that we don't plan something that doesn't work for you. So the board meets on the twenty-second of January. Working backwards, the board paper needs to be ready when?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:52:16",
+      "text": "The documents go out two weeks before, so around the eighth of January. And nobody works between Christmas and Epiphany in Austria, so realistically the paper must be finished before Christmas, with a final check in the first week of January."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:52:49",
+      "text": "Before Christmas. Okay. Then if I go backwards: the proposal would need to be with you by the end of November. Before that, results from a backtest on your data, mid-November. Before that, a demo with your promotions, end of October. And the plant visit on the thirteenth. It's tight, but it works if the data comes early in November."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:53:36",
+      "text": "It works. I'll make the data come. What's the backtest, exactly? Free?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:48",
+      "text": "Free, a Proof of Value, three to four weeks once we have the data. The method is simple to explain. We pretend it's a Monday a year ago. The model only sees what you would have known that Monday, no peeking. It forecasts the next weeks, we check against what really happened, then we move one week forward and repeat, fifty-two times. And your current method gets exactly the same treatment, which is why your snapshots of the legacy tool are gold. We agree the method and the measures with you in writing before I run anything, so nobody can say afterwards that I chose the measure that makes us look good."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:55:13",
+      "text": "I'd want waste in it, not only accuracy. The board doesn't care about MAPE. They care about yoghurt in the bin."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:55:32",
+      "text": "Yes. For fresh I'd always simulate the stock and the write-offs, not just the forecast error. If the forecast had been this, and you had produced to it with your shelf-life rules, how much would have expired? Compared with what actually expired. That's a number in euros."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:56:09",
+      "text": "In euros. Perfect. That goes in the board paper."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:56:19",
+      "text": "And who decides before the board? I want to make sure I understand the roles. You would sponsor it, Georg would bring it to the board?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:56:41",
+      "text": "I write the paper. Georg presents it, because the board wants to hear it from the Geschäftsführer. Michaela, our CFO, signs off the numbers, it's her budget. Stefan has to say yes on IT. And Andreas, well, Andreas has no formal vote, but if he tells Georg it's nonsense, Georg won't present it. They've worked together twenty years."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:57:26",
+      "text": "So Andreas has a veto that isn't written anywhere. And Georg, will he be there on the thirteenth?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:57:42",
+      "text": "At the end. Half an hour, maybe. He'll ask one or two questions, and they'll be the important ones. Prepare for 'who else uses this'."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:58:04",
+      "text": "I'll prepare. Na ja, I'll prepare the honest answer. Lena, last question, and you can say no. Would you be comfortable if I wrote up what we've heard as a short plan with dates, so that we both work against the same calendar?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:58:38",
+      "text": "Yes, please. I love a plan with dates. Send it and I'll correct it."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:58:51",
+      "text": "Then thank you, Lena, and Priya will send the data list today."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:59:03",
+      "text": "Today, yes. Thanks, Lena. See you in Salzburg."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:59:12",
+      "text": "Bring warm shoes, the dispatch hall is four degrees. Baba!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the data list for a first look: about 50 yoghurt and milk SKUs, two years of daily shipments per delivery point, shelf-life rules, 2025 promotions",
+      "due": "2026-09-29"
+    },
+    {
+      "owner": "Lena Brandt",
+      "description": "Export shipments from S/4HANA and the customer shelf-life rules for the sample",
+      "due": "2026-10-06"
+    },
+    {
+      "owner": "Andreas Pichler",
+      "description": "Share the 2025 tab of the promotions spreadsheet for the sample products",
+      "due": "2026-10-06"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send a dated plan back from the 22 January board meeting (plant visit, demo, Proof of Value, proposal, board paper)",
+      "due": "2026-10-01"
+    },
+    {
+      "owner": "Lena Brandt",
+      "description": "Confirm the 13 October agenda with Andreas (morning), Stefan Gruber and Georg Huber (last 30 minutes)",
+      "due": "2026-10-02"
+    }
+  ],
+  "repNotes": "Qualified. Lena = champion and will write the board paper; Georg presents; Michaela signs numbers; Stefan IT; Andreas = unwritten veto (20 yrs with Georg). Andreas: 'the chains tell me, not a model'. Says half the 48% is the chains' fault (partly fair; Priya will split promos that changed vs not). Conditions: Sales owns the promo calendar. He laughed twice, didn't walk out (did with Kinetiq). 'If Georg asks me, I'll tell him what I think.' Timeline backwards from 22 Jan: paper before Christmas. Seasonal shelf-life rule at one chain (summer)."
+}

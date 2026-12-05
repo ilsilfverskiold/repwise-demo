@@ -1,0 +1,41 @@
+{
+  "id": "doc-05-mutual-action-plan",
+  "leadId": "lead-05",
+  "type": "mutual_action_plan",
+  "title": "Mutual Action Plan: Rautakulma and Tideline (draft for discussion)",
+  "version": "0.1 (draft)",
+  "date": "2026-11-03",
+  "authorId": "tm-marcus",
+  "status": "draft",
+  "summary": "Marcus's first draft of a shared plan from the Tampere visit to a decision by 31 March 2027: integration session with Antti in November, data extract by 27 November, tailored demo on 11 December, Proof of Value in January, business case to Mikko and the CEO in February, signature end of March, and a phase-1 start on the 2027 winter pre-buy. The integration route and Antti's availability are open.",
+  "sections": [
+    {
+      "heading": "Purpose of this plan",
+      "body": "Rautakulma's working-capital programme Kassavirta 2027 aims to release EUR 10-15M from an inventory of about EUR 95M by the end of 2027. This plan sets out the steps both teams agree to take so that Rautakulma can decide, on its own data, whether Tideline is the right platform to get there, and so that nobody is surprised by a date. It is a working draft written by Tideline after the visit to Tampere on 29 October. Riikka owns it on Rautakulma's side; please change anything that is wrong."
+    },
+    {
+      "heading": "What success looks like",
+      "body": "1. A conservative inventory-release estimate of at least EUR 10M from a backtest on Rautakulma's own history, split by source (safety stock, seasonal pre-buy, rebalancing between stores) and by category, so that it is clear the money is not 'all screws'.\n2. Better forecast accuracy (reported as 1 - MAPE, weighted by volume) than the current AX reorder points plus overrides, measured on the same weeks and the same weather.\n3. Buyers and store managers can see why each proposal is what it is and can override it; overrides are tracked, not punished.\n4. No impact on the AX 2012 to Dynamics 365 migration and no hours required from the IT team before go-live, unless Antti agrees otherwise.\n5. Tideline in use for the 2027 winter pre-buy (April-May 2027), which is Riikka's deadline."
+    },
+    {
+      "heading": "People and roles",
+      "body": "Rautakulma: Mikko Lahtinen, CFO (business case and budget, signs up to EUR 200,000); Juha Rautio, CEO (co-signs above EUR 200,000, wants store managers on board); Riikka Salo, Head of Supply Chain & Purchasing (owner of this plan, evaluates fit with the buyers); Antti Korhonen, CIO (integration route and timing); Jari Nieminen, BI Analyst (data extract); Pekka Mäkelä, Store Manager Hervanta (store-manager view).\nTideline: Marcus Ek, Account Executive (owner on Tideline's side); Priya Raman, Senior Solutions Engineer (data, demo, Proof of Value); Johan Berg, VP Sales (commercial terms, if needed)."
+    },
+    {
+      "heading": "Timeline and milestones",
+      "body": "Done: 24 Sep discovery call (Mikko); 7 Oct discovery with Riikka and Mikko; 29 Oct Tampere HQ and Hervanta store visit.\n\n1. 3 Nov: recap and this draft sent. Owner: Marcus.\n2. Week 47 (16-20 Nov), to be booked: technical session on integration options, AX 2012 file-based connector now versus the Dynamics 365 connector after go-live. Antti, Riikka, Priya, Marcus. Owner: Riikka to book.\n3. 27 Nov: two-year extract (sales per SKU-store-day, daily stock since March 2022, purchase orders and receipts, item master, current min/max) and the flyer list delivered through Tideline's secure upload. Owners: Jari, Riikka.\n4. 11 Dec (to be confirmed): tailored demo on Rautakulma's own data, garden and winter categories, five stores plus the Lempäälä DC. Riikka and Mikko. Owners: Priya, Marcus.\n5. 11 Jan - 5 Feb 2027: Proof of Value, full backtest across 38 stores with a stock simulation. Owner: Priya.\n6. 10 Feb 2027: Proof of Value results and cash-release estimate. Mikko, Riikka. Owner: Priya.\n7. Week 8 (15-19 Feb 2027): business case to Juha Rautio. Owner: Mikko, supported by Marcus.\n8. 26 Feb 2027: proposal and commercial terms. Owner: Marcus.\n9. By 19 Mar 2027: contract and DPA review (Rautakulma's external lawyers). Owner: Mikko.\n10. 31 Mar 2027: decision and signature. Owners: Mikko, Juha.\n11. Mid-April 2027: kickoff. Phase 1, pre-season buy planning for winter 2027 on extracted data (no live AX integration), aimed at the April-May winter pre-buy. Phase 2, daily store and DC replenishment, on the integration route agreed with Antti (AX file feed from early summer, or the D365 connector after the September go-live).\n\nMilestones 5-11 depend on milestone 2. If Antti prefers to wait for the D365 go-live, phase 2 moves to Q4 2027 and we should talk again about phase 1 and the commercial start date."
+    },
+    {
+      "heading": "Commercial outline (indicative, not an offer)",
+      "body": "Tier: Enterprise (unlimited SKUs and locations; 28,000 SKUs, 38 stores and the DC are above Growth limits). Includes Forecast, Replenish, Connect and Scenario (S&OP and pre-season buy planning), sandbox environment, dedicated CSM and Solutions Architect.\nSubscription: about EUR 150,000 per year, no per-user fees, so all buyers and store managers can use it.\nImplementation: estimated EUR 70,000 one-off (Enterprise range EUR 45,000-90,000, depending on the integration route), 50% at kickoff and 50% at go-live.\nTerm and any multi-year conditions to be discussed with the proposal after the Proof of Value. Year one at this estimate is about EUR 220,000, so the contract would be co-signed by the CEO."
+    },
+    {
+      "heading": "Open questions and risks",
+      "body": "1. Integration route and IT capacity: AX 2012 is in a change freeze until the D365 go-live (planned September 2027) and Antti's team has no free hours. This is the biggest open point.\n2. Data: daily stock history only from March 2022; click-and-collect sales are booked in the collecting store rather than the webshop; min/max values have no change history.\n3. Store managers: how much freedom they keep to override (for example within a range) needs to be agreed with Riikka and, ideally, with Juha.\n4. Juha Rautio has not met Tideline yet.\n5. Paper process: Rautakulma's purchasing terms and the DPA review route are not yet known.\n6. Alternatives on the table: Kinetiq SCM through the D365 implementation partner, after go-live; Averly Planning; staying with AX reorder points and Excel."
+    },
+    {
+      "heading": "Next steps",
+      "body": "Riikka: review this draft, correct the dates and book the session with Antti. Marcus: update the plan after that session and share version 0.2. Priya: confirm the demo scope once the extract has landed and been checked."
+    }
+  ]
+}

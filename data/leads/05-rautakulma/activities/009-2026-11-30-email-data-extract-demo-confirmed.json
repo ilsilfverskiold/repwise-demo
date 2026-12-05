@@ -1,0 +1,20 @@
+{
+  "id": "a-05-009",
+  "leadId": "lead-05",
+  "type": "email",
+  "date": "2026-11-30T16:48:00+02:00",
+  "title": "Riikka sends the two-year sales extract and confirms the demo on 11 December",
+  "ownerId": "tm-marcus",
+  "summary": "Riikka confirms that Jari has uploaded two years of sales, stock, purchase orders and the item master, plus the flyer list, and that the tailored demo is set for 11 December with Mikko. Antti read Priya's integration one-pager but may only join for 15 minutes because of the second test cutover.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-05-tampere",
+  "direction": "inbound",
+  "from": { "name": "Riikka Salo", "email": "riikka.salo@rautakulma.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Re: Kiitos from Stockholm! Recap of Tampere + draft action plan",
+  "body": "Hei Marcus and Priya,\n\nGood news: Jari uploaded the extract this afternoon to your secure link. It is two years of sales per item, store and day (Dec 2024 - Nov 2026), daily stock for the same period, purchase orders and receipts, the item master with suppliers and seasonal flags, and today's min/max. The flyer list for 2025-2026 is in the same folder (my Excel, sorry for the colours). Jari says the files are big. Priya, he wrote a readme about the webshop store 99 and the click and collect problem.\n\nDemo on Friday 11 December is confirmed, 10:00-11:00 Finnish time. Mikko is coming for the whole hour, I asked him to block it. Antti read Priya's one-pager. He said \"ok, clear\". For Antti this is very positive. He will try to join for the first 15 minutes but it is the week of the second test cutover, so no promises.\n\nAbout the weekly extract in spring: I talked to Mikko and one of the controllers in his team knows SQL. Mikko said ok. So it would be finance, not IT.\n\nPlease focus the demo on garden and winter pre-buy, like we said. Use Hervanta, Lielahti, Pirkkala, Hämeenlinna and Seinäjoki (new store, little history, interesting test). Mikko wants to see money, not graphs.\n\nI will send back the action plan with my changes this week. Sorry, it has been a crazy November.\n\nTerveisin,\nRiikka\n\nRiikka Salo\nHead of Supply Chain & Purchasing\nRautakulma Oy\n+358 40 000 0583",
+  "attachments": []
+}

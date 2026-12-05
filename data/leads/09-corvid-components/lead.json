@@ -1,0 +1,450 @@
+{
+  "id": "lead-09",
+  "slug": "09-corvid-components",
+  "person": {
+    "id": "p-09",
+    "firstName": "Rahul",
+    "lastName": "Mehta",
+    "fullName": "Rahul Mehta",
+    "pronouns": "he/him",
+    "title": "Head of IT",
+    "department": "IT",
+    "seniority": "Head",
+    "email": "rahul.mehta@corvidcomponents.example",
+    "phone": "+44 7700 900 586",
+    "location": "Wokingham, United Kingdom",
+    "timezone": "Europe/London",
+    "languages": [
+      "English (native)",
+      "Hindi (conversational)"
+    ],
+    "ageRange": "43-47",
+    "buyingRole": "technical_evaluator",
+    "budgetAuthority": "Joint. Holds the FY27 tooling budget line together with Andrew Fenwick (Finance Director), to whom he reports; the two sign together. Runs the vendor evaluation and owns the scoring matrix. Contracts with a total commitment above GBP 500k also need sign-off from the Halberd Group CFO.",
+    "reportsTo": "Andrew Fenwick, Finance Director",
+    "communicationStyle": "Dry, precise, reads everything and annotates it in red pen. Writes structured emails with numbered points. Distrusts adjectives, especially 'AI-powered', 'robust' and 'best-in-class'. Asks the same question twice in different words to see if the answer changes. Humour so dry it takes a second to land.",
+    "preferredChannel": "email",
+    "motivations": [
+      "Keep the application estate small, secure and well documented: SSO and SCIM for everything, no shadow IT",
+      "Make use of Corvid's committed cloud spend before it expires rather than adding another separate contract",
+      "Pass the annual Halberd Group IT audit without new findings",
+      "Not be the person who picked a vendor that disappears or gets bought",
+      "Reduce load on the Dynamics 365 Finance & Operations environment, which his team already guards closely"
+    ],
+    "concerns": [
+      "Vendor size and viability: Tideline has 140 people versus a large suite vendor",
+      "Data leaving the UK, sub-processors and support access from outside the EU",
+      "Integration load on D365 F&O (OData throttling) and anything writing firmed orders into the ERP",
+      "'AI' claims that cannot be explained to an auditor or a planner",
+      "No customer-managed encryption keys today",
+      "Another standalone SaaS contract when Kinetiq could be bought through the cloud marketplace against the existing commitment"
+    ],
+    "rapportNotes": [
+      "Plays bass in a covers band called Root Cause that plays pubs around Reading; gig photos on LinkedIn",
+      "Daughter is doing her GCSEs this year; son is 12 and 'self-learning, allegedly' (his joke about AI vendors, which Daniel laughed at, which helped)",
+      "Runs a home lab of Raspberry Pis in the garage 'for monitoring the cat flap'",
+      "Drinks tea, never coffee; after seeing the Corvid coffee machine, Daniel understands why",
+      "Printed all 120 security-questionnaire answers and annotated them in red pen before the 20 November meeting",
+      "Watches county cricket at The Oval when he can"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/rahul-mehta",
+      "headline": "Head of IT at Corvid Components | Boring, secure, well-documented systems",
+      "about": "I run IT for an electronic components distributor. My job is to make systems boring: secure, documented, monitored and dull enough that nobody needs to call me at 3am. I've spent twenty years on ERP, integration and security, which has made me allergic to the words 'seamless', 'robust' and 'AI-powered' unless they come with an architecture diagram. I read every security questionnaire answer, including the ones you hoped I'd skip. Outside work: bass guitar, county cricket and a home lab that is far too complicated for what it does.",
+      "location": "Wokingham, England, United Kingdom",
+      "connections": 1420,
+      "followers": 2210,
+      "experience": [
+        {
+          "title": "Head of IT",
+          "company": "Corvid Components Ltd",
+          "location": "Reading, United Kingdom",
+          "start": "2019-04",
+          "end": null,
+          "description": "Responsible for infrastructure, security, ERP and integration for 520 staff. Led the move from an on-premises ERP to Dynamics 365 Finance & Operations (live 2022), the Snowflake data platform and identity consolidation on Entra ID. Owner of the application portfolio and vendor security assessments."
+        },
+        {
+          "title": "Group IT Security Lead",
+          "company": "Halberd Group",
+          "location": "Reading, United Kingdom",
+          "start": "2015-06",
+          "end": "2019-03",
+          "description": "Built the group's information security programme across three operating companies, including ISO 27001 alignment, supplier security assessments and the first group-wide penetration-testing schedule."
+        },
+        {
+          "title": "ERP Technical Lead",
+          "company": "Thamesbridge Logistics plc",
+          "location": "Slough, United Kingdom",
+          "start": "2009-02",
+          "end": "2015-05",
+          "description": "Technical lead for ERP and warehouse-system integration at a contract logistics provider. Owned EDI with 40 customers and the integration middleware."
+        },
+        {
+          "title": "Systems Analyst / Developer",
+          "company": "Penrose Data Systems",
+          "location": "Basingstoke, United Kingdom",
+          "start": "2002-09",
+          "end": "2009-01",
+          "description": "Developer and later analyst on order-management and stock systems for wholesale customers. Wrote a lot of SQL that is, regrettably, still in production somewhere."
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Warwick",
+          "degree": "BSc",
+          "field": "Computer Science",
+          "startYear": 1999,
+          "endYear": 2002
+        }
+      ],
+      "skills": [
+        "IT Strategy",
+        "Information Security",
+        "Identity and Access Management",
+        "Microsoft Dynamics 365",
+        "Microsoft Azure",
+        "Enterprise Architecture",
+        "Integration Architecture",
+        "Vendor Management",
+        "ISO 27001",
+        "Data Governance",
+        "SQL",
+        "IT Budgeting",
+        "Risk Management"
+      ],
+      "certifications": [
+        "CISSP",
+        "ITIL 4 Foundation"
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-19",
+          "type": "post",
+          "text": "Vendor questionnaire tip: if your answer to 'Do you support SCIM?' is 'We support SSO', the answer is no. Saves us both a meeting.",
+          "reactions": 412,
+          "comments": 67
+        },
+        {
+          "date": "2026-07-03",
+          "type": "post",
+          "text": "Root Cause played the Bell on Friday. Two encores, one of them requested. Nobody asked us to play 'Wonderwall', which is a personal best.",
+          "reactions": 138,
+          "comments": 22
+        },
+        {
+          "date": "2026-08-25",
+          "type": "comment",
+          "text": "'AI-powered' is not an architecture. Show me the data flow, the model governance and who gets paged when it's wrong.",
+          "reactions": 96,
+          "comments": 11
+        },
+        {
+          "date": "2026-10-12",
+          "type": "article",
+          "text": "Twelve questions I ask every SaaS vendor (and the answers that end the meeting). From 'where exactly is my data' to 'what happens to it on the day we leave'. Number seven is about SCIM. It's always about SCIM.",
+          "reactions": 631,
+          "comments": 104
+        },
+        {
+          "date": "2026-11-16",
+          "type": "post",
+          "text": "Printed 120 security questionnaire answers this weekend and went through them with a red pen. Credit where due: the best set this year said 'not today, on the roadmap, no date promised' where that was the truth. That's worth more than ten 'robust's.",
+          "reactions": 287,
+          "comments": 39
+        },
+        {
+          "date": "2026-12-01",
+          "type": "repost",
+          "text": "Halberd Group's charity cycle ride raised £18k for the Thames Valley hospice. Corvid IT came last, with dignity.",
+          "reactions": 74,
+          "comments": 8
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Email from Rahul 2026-10-08 (RFI and security questionnaire)",
+      "Technical deep-dive 2026-10-22",
+      "Call with Gemma Clarke 2026-11-06",
+      "Reading office meeting 2026-11-20",
+      "Voice memo 2026-11-20"
+    ]
+  },
+  "company": {
+    "id": "c-09",
+    "name": "Corvid Components",
+    "legalName": "Corvid Components Limited",
+    "domain": "corvidcomponents.example",
+    "website": "https://www.corvidcomponents.example",
+    "industry": "Wholesale distribution",
+    "subIndustry": "Electronic components (passives, connectors, semiconductors, electromechanical)",
+    "description": "Corvid Components is a UK distributor of electronic components with about 60,000 active SKUs and a very long tail. It serves around 9,000 trade accounts, from OEMs and contract electronics manufacturers to maintenance buyers and design engineers, with same-day dispatch from Reading and a second distribution centre in Daventry. Part of the privately held Halberd Group, an industrial distribution holding with three operating companies.",
+    "founded": 1994,
+    "hq": {
+      "address": "Kennet Point, 12 Arkwright Road",
+      "city": "Reading",
+      "country": "United Kingdom"
+    },
+    "locations": [
+      "Reading (HQ and main distribution centre)",
+      "Daventry (second distribution centre, bulk and overflow)",
+      "Dublin (sales office)"
+    ],
+    "employees": 520,
+    "employeeGrowthYoY": 3,
+    "revenue": {
+      "amount": 210000000,
+      "currency": "GBP",
+      "year": 2026
+    },
+    "ownership": "Subsidiary of Halberd Group (privately held industrial distribution group)",
+    "fiscalYearEnd": "31 March",
+    "customers": "About 9,000 active trade accounts: OEMs, contract electronics manufacturers, maintenance and repair buyers, design engineers",
+    "salesChannels": [
+      "Web shop with engineer self-service (about 55% of orders)",
+      "Inside sales team",
+      "Key-account managers for OEM and contract-manufacturer customers",
+      "EDI and punch-out catalogues for large customers"
+    ],
+    "skuCount": 60000,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "Microsoft Dynamics 365 Finance & Operations (live since 2022)",
+      "wms": "D365 F&O warehouse management",
+      "ecommerce": "Custom .NET web shop with a product-information system",
+      "bi": "Power BI on Snowflake",
+      "planning": "D365 F&O master planning with min/max coverage groups set in 2022, plus planners' Excel exports",
+      "other": [
+        "Snowflake cloud data warehouse (UK region)",
+        "Microsoft Entra ID for identity, SSO required for all SaaS",
+        "Committed cloud-spend agreement with its hyperscaler, signed 2025, running to June 2028 and under-consumed",
+        "Manufacturer PCN/EOL notices handled by email"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 46000000,
+        "currency": "GBP"
+      },
+      "turnsPerYear": 3.4,
+      "serviceLevel": "Same-day dispatch availability 93.8% on stocked lines against a 97% target",
+      "wasteOrObsolescence": "GBP 3.4M of end-of-life and excess parts written down in FY2025/26; a further GBP 6M flagged as excess (more than 24 months of cover)"
+    },
+    "painPoints": [
+      "60,000 SKUs and 14 planners: about 4,300 SKUs per planner, so most of the long tail is never actively reviewed",
+      "Shortage years (2021-2023): manufacturers allocated stock, planners over-ordered and built buffers that are now excess",
+      "End-of-life and product-change notices from manufacturers arrive by email; last-time buys are decided by gut feel",
+      "D365 master-planning coverage groups were tuned at go-live in 2022 and never revisited",
+      "Same-day availability 93.8% against 97%; OEM customers increasingly dual-source",
+      "GBP 3.4M written down last year and GBP 6M more flagged as excess",
+      "Halberd Group working-capital target: GBP 8M released across the group by March 2028, GBP 5M of it at Corvid"
+    ],
+    "strategicInitiatives": [
+      "Halberd Group working-capital programme (GBP 5M at Corvid by March 2028)",
+      "Application consolidation and use of the committed cloud spend before June 2028",
+      "Planner productivity: no new planner headcount in FY27",
+      "Customer portal and same-day availability improvements for OEM accounts"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-04-28",
+        "headline": "Halberd Group reports flat revenue and launches working-capital programme",
+        "summary": "The group's annual results show flat revenue and lower margins across its three distribution businesses. Management commits to releasing GBP 8M of working capital by March 2028.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-07-14",
+        "headline": "Corvid Components adds 4,000 power-management lines",
+        "summary": "Corvid extends its range with power-management ICs and modules from two new manufacturers, stocked in Reading for same-day dispatch.",
+        "source": "Trade press"
+      },
+      {
+        "date": "2026-10-05",
+        "headline": "Component distributors face end-of-life write-downs as shortages unwind",
+        "summary": "UK distributors report rising write-downs of parts bought during the 2021-2023 allocation period. Corvid is mentioned among firms reviewing planning processes.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/corvid-components",
+      "followers": 7340,
+      "employeesOnLinkedIn": 389,
+      "tagline": "60,000 components. Same-day dispatch. Engineers welcome."
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Website form 2026-09-14 and email from Gemma Clarke 2026-09-15",
+      "Discovery meeting 2026-09-24",
+      "Halberd Group annual results press release 2026-04",
+      "Reading office meeting 2026-11-20",
+      "Trade press"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-09-1",
+      "fullName": "Gemma Clarke",
+      "pronouns": "she/her",
+      "title": "Supply Chain Director",
+      "email": "gemma.clarke@corvidcomponents.example",
+      "buyingRole": "champion",
+      "attitude": "champion",
+      "influence": "medium",
+      "notes": "Filled in the website form after reading the Ekberg case. Runs 14 planners. Clearly prefers Tideline's planner experience and the explainable forecasts. Candid with Daniel: Rahul favours Kinetiq because of the cloud marketplace commitment. Lost the argument to make planner usability its own criterion in the scoring matrix. In this IT-led evaluation she has the least formal power of the three."
+    },
+    {
+      "id": "s-09-2",
+      "fullName": "Andrew Fenwick",
+      "pronouns": "he/him",
+      "title": "Finance Director",
+      "email": "andrew.fenwick@corvidcomponents.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Holds the budget jointly with Rahul, who reports to him. Owns Corvid's GBP 5M share of the Halberd working-capital target and the committed cloud spend (about GBP 1.1M left to consume by June 2028). Checked his phone for most of the 20 November meeting until the working-capital slide ('Say that again'). The swing vote."
+    },
+    {
+      "id": "s-09-3",
+      "fullName": "Louise Grant",
+      "pronouns": "she/her",
+      "title": "Procurement Manager",
+      "email": "louise.grant@corvidcomponents.example",
+      "buyingRole": "procurement",
+      "attitude": "neutral",
+      "influence": "low",
+      "notes": "Runs the supplier portal for the RFI, administers the scoring and will run the contract on Halberd Group standard terms. Process-driven, polite, not met in person yet."
+    }
+  ],
+  "deal": {
+    "id": "deal-09",
+    "name": "Corvid Components: Enterprise",
+    "ownerId": "tm-daniel",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "qualified",
+    "probability": 30,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-09-14",
+    "expectedCloseDate": "2027-03-31",
+    "source": "inbound_website",
+    "sourceDetail": "Gemma Clarke filled in the website demo-request form on the evening of 2026-09-14 after reading the Ekberg Industri case study and emailed Daniel more context the next morning. Rahul Mehta took over the evaluation in October with a formal RFI.",
+    "tier": "enterprise",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 180000,
+      "implementation": 80000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 260000
+    },
+    "budget": {
+      "status": "in_process",
+      "statedAmount": "GBP 250k all-in for year one",
+      "maxAnnualEur": 210000,
+      "statedBy": "Gemma Clarke (call 2026-11-06); confirmed by Andrew Fenwick in Reading on 2026-11-20",
+      "fiscalTiming": "FY27 budget (Corvid's fiscal year starts 1 April 2027); the budget round closes in February",
+      "notes": "EUR 260k for year one is about GBP 224k at roughly 0.86, inside the envelope. Kinetiq can be bought through the cloud marketplace and counted against Corvid's committed cloud spend (about GBP 1.1M left to consume by June 2028), which makes it look partly pre-paid to Andrew. A three-year commitment would exceed GBP 500k total and need Halberd Group CFO sign-off."
+    },
+    "meddic": {
+      "metrics": [
+        "Working capital: GBP 46M inventory, GBP 6M flagged as excess; Corvid's share of the Halberd target is GBP 5M by March 2028",
+        "Same-day availability 93.8% towards the 97% target",
+        "Write-downs of end-of-life parts (GBP 3.4M in FY2025/26)",
+        "Planner capacity: 14 planners for 60,000 SKUs, no new headcount in FY27"
+      ],
+      "economicBuyer": "Andrew Fenwick (Finance Director) and Rahul Mehta (Head of IT) jointly; Halberd Group CFO above GBP 500k total commitment. In practice Andrew decides and Rahul writes the justification.",
+      "decisionCriteria": [
+        "Formal scoring matrix (Rahul): functional fit 30%, technical and security 25%, commercials 20%, vendor viability 15%, implementation and support 10%",
+        "SSO via Entra ID and SCIM provisioning (mandatory)",
+        "Data residency and sub-processor transparency under UK GDPR",
+        "Integration with D365 F&O without loading the production environment; outbound to Snowflake",
+        "Explainable forecasts that planners and auditors can follow",
+        "Total cost including how it can be paid (committed cloud spend)"
+      ],
+      "decisionProcess": "RFI (October; Averly eliminated) → shortlist (confirmed 2 December: Tideline and Kinetiq) → scripted demo with scoring in Reading on 13 January 2027 (panel: Rahul, Gemma, Andrew, two planners, Louise) → recommendation to Andrew and Rahul by end of February → contract before 31 March for an FY27 start.",
+      "paperProcess": "Louise Grant runs procurement on Halberd Group standard terms; security sign-off by Rahul (questionnaire, SOC 2 report under NDA, pen-test summary); DPA review by the group DPO; Rahul and Andrew sign; Halberd Group CFO if total commitment exceeds GBP 500k.",
+      "identifiedPain": [
+        "Excess and end-of-life stock from the shortage years; write-downs",
+        "Too many SKUs per planner; the long tail is unmanaged",
+        "D365 master-planning settings that nobody trusts",
+        "Same-day availability below target with OEMs dual-sourcing",
+        "Group pressure on working capital"
+      ],
+      "champion": "Gemma Clarke (Supply Chain Director): genuine champion with less formal power than IT and Finance.",
+      "competition": [
+        "Kinetiq SCM: Rahul's preference; transactable on the cloud marketplace and counts against the committed spend",
+        "Averly Planning: eliminated after the RFI",
+        "Status quo: D365 master planning plus Excel"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Kinetiq SCM",
+        "status": "active",
+        "notes": "Shortlisted with Tideline. Rahul leans towards it: one large vendor, a certified D365 connector and, decisively, it can be bought through the cloud marketplace against Corvid's committed spend. Stronger on paper in the technical scoring; heavier for planners and longer to implement."
+      },
+      {
+        "name": "Averly Planning",
+        "status": "eliminated",
+        "notes": "Dropped after the RFI. Per Gemma, Rahul's verdict was that their API section was 'two paragraphs and a hope'."
+      },
+      {
+        "name": "Status quo (D365 master planning and Excel)",
+        "status": "status_quo",
+        "notes": "Coverage groups untouched since 2022; planners export to Excel. Not seen as viable by Gemma or Andrew given the working-capital target."
+      }
+    ],
+    "risks": [
+      "IT-led evaluation: the user champion (Gemma) has the least formal power; Rahul owns the scoring matrix and leans to Kinetiq.",
+      "Structural disadvantage: Kinetiq counts against Corvid's committed cloud spend (about GBP 1.1M left to consume by June 2028); Tideline is not on the marketplace.",
+      "Tideline is second on Rahul's technical scoring; customer-managed encryption keys are a scored gap.",
+      "Andrew Fenwick is the swing vote and only engages on working capital; the business case has to be his number, not ours.",
+      "Vendor-viability weighting (15%) favours the larger supplier.",
+      "Long timeline (scripted demo 13 January, decision February-March) leaves room for the marketplace argument to harden.",
+      "A multi-year term would exceed GBP 500k total and need Halberd Group CFO approval."
+    ],
+    "nextStep": {
+      "date": "2027-01-13",
+      "description": "Scripted demo and vendor day in Reading with scoring (Rahul, Gemma, Andrew, two planners, Louise). Daniel with Priya; prepare on Corvid's anonymised data sample and the working-capital case for Andrew.",
+      "ownerId": "tm-daniel"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-09-14",
+      "exitedAt": "2026-09-24",
+      "triggerActivityId": null,
+      "changedBy": "tm-daniel",
+      "note": "Website demo request from Gemma Clarke (Supply Chain Director)."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-09-24",
+      "exitedAt": "2026-11-06",
+      "triggerActivityId": "a-09-003",
+      "changedBy": "tm-daniel",
+      "note": "Discovery with Gemma: 60,000 SKUs, 14 planners, excess from the shortage years, GBP 5M working-capital target. IT will run any evaluation."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-11-06",
+      "exitedAt": null,
+      "triggerActivityId": "a-09-007",
+      "changedBy": "tm-daniel",
+      "note": "Candid call with Gemma: budget GBP 250k all-in year one (FY27), scoring matrix and timeline confirmed; Rahul favours Kinetiq because of the cloud marketplace commitment."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "a-08-003",
+  "leadId": "lead-08",
+  "type": "email",
+  "date": "2026-10-20T07:52:00+02:00",
+  "title": "Karin asks for something to read",
+  "ownerId": "tm-marcus",
+  "summary": "Eleven days later Karin apologises for the slow reply and asks for something to read with real examples of seasonal buying, 'not a sales brochure'.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-08-nrd",
+  "direction": "inbound",
+  "from": { "name": "Karin Holmqvist", "email": "karin.holmqvist@fjallvind.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [],
+  "subject": "Re: Great chatting over the reindeer stew",
+  "body": "Hej Marcus,\n\nThank you for your email, and sorry for the slow reply. The winter delivery has arrived in all 22 stores and it has been a busy couple of weeks.\n\nBefore a call, could you send me something to read about how you work with seasonal buying? Not a sales brochure, please. Something with real examples.\n\nThe wax is a lost cause.\n\nVänliga hälsningar,\nKarin\n\nKarin Holmqvist\nHead of Purchasing\nFjällvind Outdoor AB\n+46 70 174 06 76",
+  "attachments": []
+}

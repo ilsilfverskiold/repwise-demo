@@ -1,0 +1,577 @@
+{
+  "id": "a-13-005",
+  "leadId": "lead-13",
+  "type": "in_person_meeting",
+  "date": "2026-09-03T09:30:00+02:00",
+  "title": "Timber yard walk and demo on Nyström data, Västerås",
+  "ownerId": "tm-sofia",
+  "summary": "Erik walks Sofia and Priya through the timber yard in the rain, then Priya demos Tideline on 24 months of Västerås and Eskilstuna data: forecasts for builders' basics, campaigns, long-tail stocking rules, the branch manager's morning list and transfer proposals. In the backtest for the two branches inventory falls about 22% at a higher service level; Sofia recommends planning on 15%. Camilla, arriving from the bank, asks about the money, total cost, branch-manager adoption and forecast misses. Erik wants to be live by mid-February, asks for a proposal on the spot and wants to sign in September if Camilla agrees; Camilla notes the real deadline is end of October.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck",
+    "mat-case-ekberg"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Nyström Bygghandel HQ and timber yard",
+    "address": "Sågverksgatan 7",
+    "city": "Västerås",
+    "country": "Sweden"
+  },
+  "durationMinutes": 120,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Erik Nyström",
+      "title": "CEO and co-owner",
+      "side": "prospect",
+      "personId": "p-13"
+    },
+    {
+      "name": "Fredrik Åberg",
+      "title": "Logistics Manager",
+      "side": "prospect",
+      "personId": "s-13-2"
+    },
+    {
+      "name": "Camilla Nyström",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-13-1",
+      "joinedLateMinutes": 45
+    }
+  ],
+  "agenda": [
+    "Walk through the timber yard",
+    "Demo on Västerås and Eskilstuna data: basics, long tail, transfers",
+    "Backtest results for the two branches",
+    "Business case questions",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Sofia's phone with everyone's consent. The yard walk was recorded in heavy rain and is partly inaudible."
+  },
+  "transcript": [
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:00:04",
+      "text": "[rain noise] ...no, no umbrella, it's only water. Come. I'll show you the yard first, then coffee. Fredrik has everything ready inside, Camilla comes at quarter past ten, she has the bank at nine."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:34",
+      "text": "Good morning, Erik! I've started recording, if that's okay, but I suspect it'll mostly be rain."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:02:17",
+      "text": "Record the rain. It's part of the business. [laughter] So. This is the yard. Everything here is construction timber, boards, outdoor wood. That row, forty-five by ninety-five, C24. That's what every builder in Mälardalen wants at seven in the morning. If we don't have that, we don't have a business."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:29",
+      "text": "How much of it goes out on a normal day?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:04:57",
+      "text": "From this yard? To customers and to the other branches, on a normal day, maybe twenty, twenty-five packs. In April, double. The truck to Sala and Köping leaves at quarter past six, the one to Enköping and Strängnäs at half past. Eskilstuna has its own small yard."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:01",
+      "text": "And who decides what goes on the truck?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:07:23",
+      "text": "The branch manager calls the yard the day before. Or at six in the morning, if he forgot. [laughter] Then the yard guys load what they think is right. Sometimes they load what they have, not what was asked for."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:09",
+      "text": "So the yard is effectively a central warehouse for timber, with orders coming in by phone."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:09:52",
+      "text": "By phone, by text message, by shouting. [inaudible] ...and here, look. This is what Fredrik calls dead stock. Pressure-treated decking, a special profile. Somebody in Strängnäs ordered four packs two summers ago for a customer who changed his mind. Now it lives here. It has a name. We call it Bengt. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:09",
+      "text": "You named your dead stock?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:12:24",
+      "text": "Only the big ones. Bengt, and over there, the doors, that's the Door Museum. Eleven interior doors, wrong size, wrong colour, ordered for a housing project in Sala that went bankrupt in 2023. [rain noise] [inaudible]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:59",
+      "text": "How seasonal is the outdoor timber? I could see it in the data, but I'd like to hear it from you."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:14:55",
+      "text": "Very. The first warm Saturday in April, all the decking goes. All of it. People see the sun and they want a terrace. If it rains that Saturday, it goes the next Saturday. In 2024 we ran out of twenty-eight by one-twenty in two days and the supplier had six weeks' lead time. My father would have known it was coming. He'd smell it. [laughter] I can't smell it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:57",
+      "text": "And the yard supplies the other branches with timber? They don't order directly from the sawmill?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:18:40",
+      "text": "Mostly from here. Eskilstuna buys some on its own, because Lotta has a good deal with a sawmill in Södermanland. Strängnäs also, sometimes, when they're angry with us. [laughter] [inaudible] ...Fredrik has the full list. Twenty-eight million kronor of Bengts. [rain noise] Okay, you're wet. Inside. Coffee."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:22:30",
+      "text": "Welcome in. Towels are there, Erik always does this. Coffee, and kanelbullar from the bakery across the road."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:00",
+      "text": "Thank you, Fredrik. Your data was beautiful, by the way. It arrived at seven-fifteen the morning after the meeting. I've never had data that fast."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:23:41",
+      "text": "I had the queries ready. [laughter] Did it make sense?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:58",
+      "text": "Mostly. Timber is in metres in Västerås and in pieces in Eskilstuna for some items, which confused my models for about a day. But it's fixed. I'll show you."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:24:46",
+      "text": "Yes, that's a known thing. Each branch set up the items its own way. Sorry."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:25:11",
+      "text": "That's normal, honestly. Every multi-branch business has a version of it. Shall we start while we wait for Camilla, or would you rather wait?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:25:51",
+      "text": "Start. Camilla will catch up, she reads faster than we talk."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:10",
+      "text": "Okay. Everything you'll see is your own data, Västerås and Eskilstuna, twenty-four months. No pretend shop, as Erik asked. Let's start with the basic that keeps Erik awake. Plasterboard, thirteen millimetre, twelve hundred by twenty-five hundred. Västerås. This is the forecast per day for the next three weeks, and here what actually sold in the past. You can see the week pattern, Monday and Tuesday are the big days for professionals, Saturday is private customers, and the autumn season building up now."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:28:21",
+      "text": "That's right. Monday everyone starts a new job."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:35",
+      "text": "And this panel shows why the forecast is what it is. Next Monday is up fourteen percent on a normal Monday. Plus nine from the season, plus four from the trend in the last six weeks, plus one from, uh, a public holiday effect in another week. You can disagree with any of it."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:30:02",
+      "text": "Can I see the same for Eskilstuna? They run out more often."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:30:23",
+      "text": "Here. And here's why they run out. Their min level in BYGGA is forty boards. On a normal Monday they sell about thirty-five, but in season, on a Monday, it can be sixty. The min-max doesn't know about the season. So in September and October they run out every second Monday. In the backtest, Tideline would have proposed ordering on the Thursday before, so the boards arrive Friday."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:32:12",
+      "text": "Every second Monday. [pause] Fredrik, is that true?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:32:26",
+      "text": "It's in my dashboard. I didn't know why. Now I know why."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:32:47",
+      "text": "What about campaigns? Every April we have Byggstart, a flyer to about forty thousand households and discounts on maybe two hundred items. The branches always order too much for it, or too little, never the right amount."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:47",
+      "text": "Campaigns go in as planned events: which items, which branches, which dates, what discount. The model learns from Byggstart 2025 and 2026, both are in your data, how much each item lifted and how much of that was customers just buying earlier. So it doesn't double-count. For an item it has never seen in a campaign, it borrows from similar items. And the branch manager can still say, 'I think this one does better than last year', and adjust."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:35:53",
+      "text": "Last year we had twelve pallets of grout left after Byggstart. Twelve. Camilla asked me if I was going to tile the yard. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:33",
+      "text": "Now the long tail, which Fredrik asked about. This is a lift-off hinge, a hundred and twenty millimetre. Västerås sells about two a month, Eskilstuna about one every two months. Both stock six. For an item like this, we don't forecast the day. We forecast the chance that someone asks for it within the lead time. For Eskilstuna it's low, and the item comes in two days from the wholesaler or one day from Västerås. So the recommendation is: Eskilstuna holds zero or one, Västerås holds four, and Eskilstuna gets it by transfer if a customer asks."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:39:08",
+      "text": "Anders would say, 'what if a customer comes in and wants a hinge'."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:39:30",
+      "text": "Then the customer waits one day, about once every two months. Or Anders overrides it and keeps two, and we record that, and in six months we see whether those two hinges ever sold. Either is fine. The point is it's a decision, not an accident."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:40:45",
+      "text": "What does the branch manager actually see in the morning? They won't log into a new system and read graphs. They have customers at the counter from half past six."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:34",
+      "text": "One list. This is what Lotta in Eskilstuna would have seen on the morning of the first of September, from her own data. Twenty-three purchase proposals and four incoming transfers. Each line says the item, the quantity, the supplier and one sentence about why. She can approve all of it, change a quantity, or remove a line. If she changes something, she picks a reason from a short list, like 'customer order', 'campaign' or 'I know something'. That's it. We usually see branch managers spend five to ten minutes on it."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:43:59",
+      "text": "'I know something'. [laughter] Anders will choose that one every day."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:44:18",
+      "text": "That's fine. And after three months you'll see how often Anders really did know something. Sometimes he will. The branch manager who knows the local builder is starting a forty-flat project next month knows something the data doesn't."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:45:20",
+      "text": "Sorry. Hello. Camilla. Don't stop, I'll catch up. Erik, you're dripping on the floor."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:45:58",
+      "text": "I showed them the yard."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:46:13",
+      "text": "In this weather. Of course you did. [laughter] Hello, I'm Camilla. Sofia? And Priya. Nice to meet you."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:47:02",
+      "text": "Nice to meet you, Camilla. Priya has shown plasterboard in both branches, and why Eskilstuna runs out on Mondays in the autumn, and how the slow items like hinges would be stocked. Next is transfers, and then the backtest numbers, which I suspect is the part you're here for."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:49:12",
+      "text": "It is. But go on."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:49:26",
+      "text": "Transfers. Every night, before the system proposes buying anything, it looks at whether another branch has stock that won't sell in time. Here's an example from your data, from last October. Eskilstuna had thirty-two bags of tile adhesive that hadn't moved in nine weeks. Västerås was selling about twenty a week, and the Västerås branch ordered sixty bags from the supplier that week. Tideline would have proposed moving the thirty-two first and ordering twenty-eight."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:52:42",
+      "text": "And the transport cost? A transfer isn't free."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:04",
+      "text": "Good point. You set a cost per transfer lane, and a minimum value, so it doesn't propose moving three bags of screws across the region. Fredrik's calculation of what a transfer costs, I used that, about two hundred kronor for a small one on an existing truck. And it combines transfers onto the trucks that are already going, the six-fifteen and the six-thirty from the yard."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:55:59",
+      "text": "And the back-and-forth? The items that go one way and then come back?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:56:35",
+      "text": "In the backtest, those mostly disappear, because the first branch wouldn't have over-ordered in the first place. Total transfers between these two branches fall by about thirty-eight percent. But the ones that remain are bigger and planned."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:58:13",
+      "text": "Thirty-eight percent. That's the stupid ones."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:58:31",
+      "text": "That's mostly the stupid ones. [laughter] Okay. The backtest. How it works: we freeze the clock at a date in the past, the model only sees the data up to that day, forecasts forward, and we compare with what actually sold. Then move the clock a week and repeat. No peeking. I ran twelve months, September to August. Accuracy, which we measure as one minus MAPE, the average percentage error turned around so higher is better: on the top five hundred items, at item, branch and week, the current min-max ordering comes out at about sixty-four percent, Tideline at about eighty-one."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:02:57",
+      "text": "What does that mean in money?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:03:14",
+      "text": "Yes, that's the next slide. When we replay the twelve months with Tideline's proposals, the same suppliers, lead times and pack sizes, inventory in the two branches is about twenty-two percent lower on average, and service on the top five hundred items goes from about ninety-four percent to about ninety-seven and a half."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:05:35",
+      "text": "Twenty-two percent of what?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "01:05:47",
+      "text": "Västerås and Eskilstuna together have about sixty-eight million in stock. So, fifteen million, roughly."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:06:25",
+      "text": "Fifteen million in two branches. And across all six?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:06:50",
+      "text": "I'd rather not multiply that up. Västerås has the yard and Eskilstuna is your second largest, and the other four may behave differently. For the business case I'd suggest planning on fifteen percent across the company, which is the low end of what our customers typically see. On a hundred and sixty-five million that's about twenty-five million released. If it turns out to be twenty-two, good."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:09:45",
+      "text": "I prefer that. I don't like business cases that need everything to go right."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:10:23",
+      "text": "Neither do I. Nor do auditors."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:10:41",
+      "text": "Second question. What does it cost, all in? Not just your licence. Our time, Fredrik's time, Mälarsoft. Mälarsoft charges for everything, they charge us for answering the phone."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:11:55",
+      "text": "Our part is seventy-two thousand euros a year for the Growth tier, and a fixed implementation fee, I'd estimate twenty-two thousand euros for you, because BYGGA is a file integration and you have six branches. Fredrik's time, about forty percent for the first five weeks, then less. Mälarsoft, honestly, I don't know yet. Fredrik, do you know what they'd charge for a nightly export and an import file?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "01:14:55",
+      "text": "The export, I think I can do myself, it's the same as my Power BI export. The import, for the approved orders going back into BYGGA, that's Mälarsoft. I'll ask them this week."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:16:24",
+      "text": "Ask them in writing. With a price. [laughter]"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "01:16:46",
+      "text": "In writing, with a price."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:17:01",
+      "text": "Third. If the branch managers don't use it, none of this happens. What do you do about that?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:17:49",
+      "text": "That's the most important question, I think. Two things that work. Start in two branches with branch managers who want it, run in parallel with the current ordering for a few weeks, and let them compare every day. And make the overrides visible but not a scoreboard, so a branch manager sees for himself when his change was better and when it wasn't."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:20:36",
+      "text": "Västerås and Eskilstuna first. Lotta in Eskilstuna will love it. She complains about Mondays every week."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:21:20",
+      "text": "And Anders?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:21:26",
+      "text": "Anders goes last. When the others are happy, Anders will be jealous. [laughter] That's how Anders works."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:22:13",
+      "text": "Fourth question, then I'll stop. What if your system is wrong? A big forecast miss, the builders come for plasterboard and it isn't there. Who notices, and who fixes it?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:23:33",
+      "text": "You set the service level target per item class. For builders' basics like the Monday plasterboard, maybe ninety-eight percent, so the system keeps more safety stock there on purpose. For the long tail, much lower. And every morning there's an exceptions list: items where sales are running far above or below the forecast, so a branch manager or Fredrik sees it before the shelf is empty. The system doesn't hide its mistakes. It shows its forecast error per item, per branch, every week."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:27:12",
+      "text": "And for a reference point on long tails: Ekberg Industri, a spare-parts distributor, a lot of slow items in a lot of locations. They went from eighty-eight to ninety-six percent service on spare parts with less stock. I'll put the case study in the pack with the proposal. Different industry, same hinge problem."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:29:33",
+      "text": "Spare parts and hinges. Okay. I'd like to read it."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "01:30:00",
+      "text": "Can I ask about Power BI? Sofia said my dashboards stay."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:30:31",
+      "text": "They stay. We share the data to Power BI every night: forecasts, proposals, what was approved and changed, stock projections. I looked at your transfer dashboard, it's really good, Fredrik. You could add a page that shows the transfers the system proposed versus the ones that actually happened, in about an hour."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "01:32:49",
+      "text": "In about an hour. [laughter] That's a, okay. That's my weekend."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:33:19",
+      "text": "Please don't spend your weekend on it before you've signed anything. [laughter] Camilla, is there anything else you'd need to see before the numbers are right for you?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:34:34",
+      "text": "The proposal. In writing. With the business case at fifteen percent, not twenty-two. Our costs as well as yours. And the payback. And the price. I'll say it now so you're not surprised: I'll ask for a better price."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:36:18",
+      "text": "I appreciate you telling me. And I'll tell you now that the price is better if you commit for longer. We can talk about it when you have the proposal."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:37:38",
+      "text": "Okay. Let me say what I think, then Camilla can say I'm wrong. [laughter] I've seen enough. The Monday plasterboard, that's my life. The hinges, that's the twenty-eight million. The transfers, that's the trucks. Send me a proposal. If Camilla says the numbers are right, we sign this month."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:39:48",
+      "text": "I'll say when the numbers are right, Erik. Not this month just because you're excited."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:40:29",
+      "text": "This month if the numbers are right. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:40:52",
+      "text": "Can I ask about timing, though, because that matters for the plan more than the month you sign? When does it need to be running?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:41:59",
+      "text": "Before spring. By the middle of February at the latest. After that the season starts, everyone works Saturdays, and nobody has time for a new system. If it's not in by then, we wait until autumn, and I don't want to wait until autumn."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:43:56",
+      "text": "Then here's the honest arithmetic. The rollout is twelve weeks from kickoff, and kickoff is usually two weeks after signature. Signed by the end of September, you're live in January with time to spare. Signed by the end of October, you're live by mid-February, but there's no slack. Later than that and I'd recommend Västerås and Eskilstuna first and the other four after the season."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:46:48",
+      "text": "So the end of October is the real deadline. Not September."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:47:18",
+      "text": "The end of October is the real deadline. September is Erik's deadline. [laughter]"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:47:54",
+      "text": "September is still my deadline. [laughter] Send the proposal."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:48:19",
+      "text": "I'll make sure the numbers are right. Proposal by Thursday next week, the tenth, with the business case at fifteen percent, your costs and ours, and both a one-year and a three-year option. And I'd suggest a review on Teams two weeks after that, so Camilla has time to go through it properly. Would the twenty-fourth work?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:50:50",
+      "text": "The twenty-fourth. Afternoon. Yes."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:51:02",
+      "text": "Fine. I'll be there. Fredrik too."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:51:19",
+      "text": "One more thing from me. Erik, you said your father had a computer project in 2004 that nobody used. I'd like to know what went wrong, so we don't repeat it."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:52:42",
+      "text": "[pause] Nobody asked the branch managers. A consultant from Stockholm built it, my father signed it, and on the first day the branch managers said it was wrong and went back to paper. And it was wrong, a bit. But mostly nobody asked them."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:54:39",
+      "text": "Dad still talks about it. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:54:56",
+      "text": "Then that goes in the plan as rule number one. Ask the branch managers. Lotta first, Anders last, but everyone asked. Thank you all. And thank you for the yard tour, Erik, even if I'll be damp until Stockholm."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "01:56:40",
+      "text": "It's only water. Take a kanelbulle for the train."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-09-03T12:31:00+02:00",
+    "recordedBy": "tm-sofia",
+    "durationSeconds": 262,
+    "transcript": "Okay, notes on Nyström, Västerås. I'm on the platform waiting for the twelve thirty-eight to Stockholm and I'm still damp, so, context. One. Erik met us at the gate at half past nine in pouring rain and walked us through the whole timber yard for twenty minutes, no umbrella, didn't notice it was raining at all. He showed me forty-five by ninety-five the way other people show you their kids. And they name their dead stock. There's a pile of decking called Bengt. I love this company. Two. Erik decides things on the spot. He said I've seen enough, send me a proposal, we sign this month if Camilla says the numbers are right. That's the whole decision process, out loud, in the room. Don't overcomplicate it. Three. Camilla is the one to convince on numbers. Came in at quarter past ten straight from the bank, sat down, four questions, all good. What does twenty-two percent mean in money, what's the total cost including their time and Mälarsoft, what if the branch managers don't use it, and what if our forecast is wrong. And then she told me straight that she'll ask for a better price. Fine, at least she said it. She's not against it, she's the brake, and she likes a business case that doesn't need everything to go right. So the proposal goes out at fifteen percent, not twenty-two. Four. Fredrik is a rock star. Built his own Power BI dashboards in the evenings, had the data to Priya at seven-fifteen the morning after discovery, and he already knew Eskilstuna runs out of plasterboard every second Monday, he just didn't know why. Champion, future project lead. Note to self, protect him, he will try to do everything himself on weekends. Five. Priya was excellent. Demo on their own data made the demo the decision meeting. The hinge example landed with Camilla, the Monday plasterboard landed with Erik, and Fredrik visibly relaxed when he saw Lotta's morning list was one screen. Ekberg case goes in the proposal pack for Camilla. Six. Risk is the branch managers. The 2004 project died because nobody asked them, Erik's dad still talks about it. Anders in Köping writes orders on paper first. Plan: Västerås and Eskilstuna first, Lotta in Eskilstuna will love it, Anders last. Seven, my mistake. I didn't ask about Mälarsoft's fees before the meeting and Camilla caught it. Should have known. Fredrik will get a written price. Eight. Kanelbullar from the bakery across the road, and the coffee was actually good, which after Gothenburg feels like luxury. Verdict: this is the fastest deal I'll have this year if I don't mess up the proposal. Gut says seventy, CRM says demo stage, I'll leave it at forty until Camilla has the numbers. Proposal by the tenth, review on the twenty-fourth. And Camilla worked out herself that the real deadline is end of October if they want to be live by mid-February. Which it is. Train's here. Done."
+  },
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send proposal with business case at 15% inventory reduction, all costs and payback",
+      "due": "2026-09-10"
+    },
+    {
+      "owner": "Fredrik Åberg",
+      "description": "Get a written price from Mälarsoft AB for the BYGGA import file",
+      "due": "2026-09-10"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send the two-branch backtest summary and fix notes on units of measure",
+      "due": "2026-09-07"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Book proposal review on Teams for 24 September, afternoon, with Erik, Camilla and Fredrik",
+      "due": "2026-09-04"
+    }
+  ]
+}

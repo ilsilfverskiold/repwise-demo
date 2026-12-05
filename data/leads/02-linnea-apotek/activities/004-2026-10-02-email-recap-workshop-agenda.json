@@ -1,0 +1,22 @@
+{
+  "id": "a-02-004",
+  "leadId": "lead-02",
+  "type": "email",
+  "date": "2026-10-02T16:12:00+02:00",
+  "title": "Sofia sends the recap, webinar recording and a draft workshop agenda",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia recaps the discovery (pains, numbers, budget range kept out of writing), shares the webinar recording and slides, and proposes a two-hour agenda for the Oslo workshop on 21 October with Kristin Aas and Jørgen Moe.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": ["mat-webinar-volatile"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-02-discovery",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [{ "name": "Amira Haddad", "email": "amira.haddad@linneaapotek.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Linnea x Tideline: recap, webinar recording and draft agenda for 21 October",
+  "body": "Hei Amira,\n\nThanks again for Wednesday. Here is what I took away, so you can correct me before we build anything on it.\n\nWhat I heard\n1. Scope is OTC, front-of-store wellness and cosmetics: about 9,000 SKUs across 74 pharmacies. Prescription stays with the wholesaler and is out of scope.\n2. Pharmacies get SAP reorder proposals from min/max values set during the 2023 migration and not maintained since. About 40% of pharmacies change more than half of the proposal lines.\n3. Availability on the top 200 cold-and-flu items drops to about 88% in peak weeks (target 97%), worst in medium-sized pharmacies in the first two weeks of the season. Same pattern in allergy season.\n4. Expiry write-offs of about NOK 14 million a year, mostly vitamins, supplements and skincare. Pack sizes at slow pharmacies are a big part of it.\n5. Skarven's target is 15% less inventory by end of 2027. On roughly NOK 260 million of OTC stock that means NOK 30-40 million, without availability getting worse.\n6. Your team of six spends roughly 60% of its time chasing orders and expiry lists.\n7. What would make you say no: we can't show it on your data, our numbers don't match yours, or it turns into a year-long project for Kristin's team. Understood.\n\n(The other numbers we discussed stay in my notebook, as promised.)\n\nWebinar recording and slides\nAttached is the recording from 15 September. The accuracy chart you wanted to look at again is around minute 22. Fair warning: Priya has already told me she wants to talk to you about that axis.\n\nDraft agenda, Wednesday 21 October, 09:30-11:30, Linnea HQ\n09:30 What we want out of today (you)\n09:40 How a Linnea pharmacy orders today: walk us through one real week (you, Jørgen)\n10:00 Forecasting at pharmacy-item level for seasonal and slow items, and how we measure accuracy honestly (Priya)\n10:30 From forecast to order proposal: pack sizes, expiry, overrides and what the pharmacy manager sees (Priya, Sofia)\n10:55 SAP S/4HANA integration, what data we need and where it lives (Kristin, Priya)\n11:15 Scope, rough sizing and price, and next steps (Sofia)\n\nNo company presentation. We'll bring a laptop, not a deck.\n\nTwo small requests\n- Could Jørgen bring the Excel file he uses for sun care or Christmas gift sets? Seeing the real thing beats any demo data.\n- If Kristin has a one-page view of the SAP landscape (POS feed, S/4, Azure), that would save us 15 minutes of questions.\n\nPriya and I will be on the early flight, so 09:30 is fine.\n\nHave a good weekend, and good luck with the long run.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11\nsofia.lindgren@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Webinar_Volatile_Categories_2026-09-15.mp4", "materialId": "mat-webinar-volatile" }
+  ]
+}

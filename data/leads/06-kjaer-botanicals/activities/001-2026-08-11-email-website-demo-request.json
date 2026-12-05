@@ -1,0 +1,20 @@
+{
+  "id": "a-06-001",
+  "leadId": "lead-06",
+  "type": "email",
+  "date": "2026-08-11T10:14:00+02:00",
+  "title": "Website demo request from Freja Kjær (Kjær Botanicals)",
+  "ownerId": "tm-marcus",
+  "summary": "System notification of a demo request through the website form. Freja describes expired batches, a sold-out hero serum and a Google Sheet for planning, and says the company is small and careful with money. The automatic fit check flags the SKU count as below the ICP threshold.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-06-web-form",
+  "direction": "inbound",
+  "from": { "name": "Tideline Website", "email": "no-reply@tideline.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [],
+  "subject": "New demo request: Kjær Botanicals ApS (Denmark)",
+  "body": "A new demo request was submitted on tideline.example.\n\nName: Freja Kjær\nTitle: Founder & CEO\nCompany: Kjær Botanicals ApS\nEmail: freja@kjaerbotanicals.example\nPhone: +45 2000 0147\nCountry: Denmark\nCompany size: 11-50 employees\nAnnual revenue: EUR 5-10M\nNumber of active SKUs: 380\nLocations / warehouses: 1\nCurrent tools: Shopify, Google Sheets\nHow did you hear about us: LinkedIn\nPreferred contact: Video call\n\nMessage:\nHi! We're a natural skincare brand in Copenhagen (380 products, our own web shop plus about 120 shops that stock us). Two problems keep me up at night: we throw away product that expires in our stockroom (1,900 jars of balm last year!!) and then we sell out of the things people actually want (our serum went viral in May and we were out for 5 weeks). Planning is a Google Sheet my brother updates on Sunday nights. I'd love to see if Tideline could help, but honestly we're a small company and careful with money, so I'd also like to understand roughly what it costs. Best, Freja\n\nRouting: Marcus Ek (Denmark, SMB)\nFit check (automatic): SKU count below ICP threshold (1,000). Revenue band: low. Review before booking a demo.\n\nThis message was generated automatically. Do not reply to this address.",
+  "attachments": []
+}

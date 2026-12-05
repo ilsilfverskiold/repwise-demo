@@ -1,0 +1,37 @@
+{
+  "id": "a-06-008",
+  "leadId": "lead-06",
+  "type": "in_person_meeting",
+  "date": "2026-09-15T14:00:00+02:00",
+  "title": "Coffee at the Kjær Botanicals office and packing room in Nørrebro",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus visits the office and packing room while in Copenhagen for another meeting. Freja repeats that DKK 100,000 a year is her limit; Mads works out the price on a napkin. Marcus hints at 'startup pricing' of around EUR 18,000 a year without having checked with the VP Sales. Freja says she could take something around that to her board.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "location": { "name": "Kjær Botanicals office and packing room", "address": "Rantzausgade 41, baghuset", "city": "Copenhagen", "country": "Denmark" },
+  "durationMinutes": 70,
+  "participants": [
+    { "name": "Marcus Ek", "title": "Account Executive", "side": "seller", "personId": "tm-marcus" },
+    { "name": "Freja Kjær", "title": "Founder & CEO", "side": "prospect", "personId": "p-06" },
+    { "name": "Mads Kjær", "title": "COO", "side": "prospect", "personId": "s-06-1", "joinedLateMinutes": 15, "leftEarly": true }
+  ],
+  "agenda": [
+    "Tour of the office, lab and packing room",
+    "Coffee: the pricing and what could work",
+    "Next steps"
+  ],
+  "recording": { "recorded": false, "transcribedBy": "Not recorded", "note": "Informal coffee at the prospect's office; not recorded." },
+  "transcript": [],
+  "voiceMemo": {
+    "recordedAt": "2026-09-15T15:32:00+02:00",
+    "recordedBy": "tm-marcus",
+    "durationSeconds": 226,
+    "transcript": "Okay, voice memo, Kjær Botanicals, Copenhagen, fifteenth of September. I'm sitting outside a bakery on Jægersborggade with, um, a cinnamon snail, because obviously, and the sun is out, Copenhagen in September is honestly unfair. So. Freja is lovely. Like genuinely one of the nicest people I've met in this job. The office is in a back courtyard, it's tiny, and it smells of lavender, like the whole stairwell, and they pack all the orders themselves in the back room, three students with tape guns and kraft paper and Pebber the dachshund going round sniffing everyone's shoes. She showed me the little lab, it's basically a fridge and some beakers, and photos of the storage in Valby, the famous balm. She got a bit teary again about the balm, it's really real for her, the waste thing. Mads came in after like fifteen minutes, didn't say much, did the sums on a napkin, like literally on a napkin, thirty thousand euro times seven and a half plus the eight k, and then he slid it over to Freja and raised his eyebrows. That was the face. Then he went back to the truck or whatever. So. Let's be honest. She's not going to pay thirty k. She said it again, a hundred thousand kroner max, that's like thirteen, thirteen and a half thousand euro. And, um, okay, I need to say this out loud. I kind of hinted that we have a startup discount. I said something like, we have startup pricing for young companies like yours, I can probably get you to around eighteen. Which, um, we don't technically have a startup programme. And I haven't asked Johan. At all. She just looked so sad and I really think it's a good fit, the balm stuff is exactly what we do. So I need to talk to Johan tomorrow, he's going to give me the look, but, like, it's a cool brand, they're going into Germany, sustainability, it would be a great case study. Freja said if it's around eighteen she can maybe take it to the board, she has angel investors since March, some woman called Birgitte on the board, I didn't really ask much about that, probably should have. Gut feeling? Honestly, I think we can get there. Sixty-forty. If Johan plays ball. Oh, and the coffee was amazing, she made it in a little moka pot, and the cardamom buns from across the street, I ate two. Okay. Flight's at seven. To do: Johan, then write the proposal, send it by end of the month. Okay. Bye."
+  },
+  "actionItems": [
+    { "owner": "Marcus Ek", "description": "Check with Johan Berg (VP Sales) whether a reduced 'startup' price is possible before putting anything in writing", "due": "2026-09-16" },
+    { "owner": "Marcus Ek", "description": "Send a proposal to Freja and Mads", "due": "2026-09-30" },
+    { "owner": "Freja Kjær", "description": "Raise the budget with the board", "due": "2026-10-16" }
+  ]
+}

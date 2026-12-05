@@ -1,0 +1,458 @@
+{
+  "id": "a-02-003",
+  "leadId": "lead-02",
+  "type": "online_meeting",
+  "date": "2026-09-30T10:00:00+02:00",
+  "title": "Discovery with Amira Haddad",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia runs a 40-minute discovery with Amira after Elin's handover. Amira describes 74 pharmacies ordering in different ways on SAP reorder points, seasonal stockouts, NOK 14 million in expiry write-offs and the owner's 15% inventory target. She states a budget range of NOK 1.5-2 million a year (not allocated), names CFO Torbjørn Lie as budget owner, and agrees to an on-site workshop in Oslo with IT and category management.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 40,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Elin Sjöberg",
+      "title": "Sales Development Representative",
+      "side": "seller",
+      "personId": "tm-elin",
+      "leftEarly": true
+    },
+    {
+      "name": "Amira Haddad",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-02"
+    }
+  ],
+  "agenda": [
+    "Handover from Elin (2 min)",
+    "How do you forecast an item that sells two units a month in one pharmacy? (Amira's question)",
+    "How Linnea plans and orders OTC and front-of-store today",
+    "Where it hurts: seasonal stockouts, expiry write-offs, working capital",
+    "Who is involved and how a decision would be made",
+    "Next step"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:00:13",
+      "text": "Hi Amira! Hi Sofia. Can you hear me okay?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:00:24",
+      "text": "Yes. Hi both. Sorry, one second, my camera is, there. Okay."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:40",
+      "text": "Hi Amira, nice to meet you. Good morning from a very rainy Stockholm."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:00:53",
+      "text": "It's dry here, for once. I got a run in this morning before it starts again."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:06",
+      "text": "Elin told me you're a runner. Training for something?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:01:17",
+      "text": "I did the Oslo half two weeks ago. One forty-one. I wanted under one forty, so now it's personal. Bergen in the spring."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:38",
+      "text": "Forty-one is a very respectable number to be annoyed about."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:01:48",
+      "text": "[laughter] That's what my husband says. Okay. We have forty minutes?"
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:01:59",
+      "text": "Yes, and I'll be super quick. Amira, I've given Sofia everything from our call, the seventy-four pharmacies, the S/4 setup, cold and flu, the fourteen million in write-offs, and your two conditions. Agenda in advance, which you got, and no forty slides."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:38",
+      "text": "Which I can confirm. I have zero slides open. I have a notepad."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:02:49",
+      "text": "Good. Thank you, Elin."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:02:57",
+      "text": "My pleasure. I'll drop off and leave you two to it. Have a great meeting!"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:15",
+      "text": "Thanks Elin. So, Amira, I put your question first on the agenda because Elin said you'd want it first. How do we forecast something that sells two units a month in one pharmacy. Shall I take that now, the short version, and then I mostly want to listen?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:03:52",
+      "text": "Please."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:58",
+      "text": "Short version, and I'll be honest that the long version is Priya's, our solutions engineer, she does the maths and she'll want to talk to you. For slow items we don't pretend we can forecast which day the two units sell. Nobody can. We use intermittent-demand models that estimate two things separately, how often it sells and how much when it does. And then the important part isn't the forecast, it's the stock. We size the stock to a service level you choose, per item and per pharmacy, so for a slow item the question becomes, do I want one on the shelf or two, and what does that cost me in expiry. That's where most of the money is."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:05:54",
+      "text": "Okay. That's the right answer, I think. I'll want the long version. And I'll want to know how you measure it, because MAPE on a product that sells zero most weeks is nonsense."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:20",
+      "text": "Agreed, and Priya will say the same thing, probably with more enthusiasm than either of us. I'll make sure that's the first thing she covers when you meet her. Okay. Now I'd like to understand how it works today. Elin said the pharmacies order themselves. Walk me through a normal week in one pharmacy?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:07:05",
+      "text": "Sure. Let's take a mid-sized one, say Sandvika. The manager is a pharmacist, she has four or five people, and every morning SAP gives her a proposal for the OTC range based on min and max per item. Deliveries come from the wholesaler, daily for most things, and for our own brand and some cosmetics it's weekly from the hub in Lørenskog or directly from the supplier. So she gets the proposal, and then she does whatever she wants with it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:16",
+      "text": "And what does she usually want?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:08:22",
+      "text": "Depends who she is. We did an analysis in the spring. About forty percent of pharmacies change more than half of the proposal lines. Some delete everything and order from a shelf walk on Monday. Some accept everything blindly, which is almost worse, because the min-max values were set during the S/4 migration in 2023 and nobody has maintained them. So it's, you know, garbage in, accepted out."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:25",
+      "text": "Garbage in, accepted out. I'm stealing that. Who sets the min and max now? Is it your team?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:09:41",
+      "text": "In theory, my team. In practice, nobody. We're six people. Two buyers, three analysts, one who does mostly campaigns. And I'd say sixty percent of their time goes to chasing. Chasing pharmacies that ordered too much, chasing expiry lists, chasing suppliers when a pharmacy in Bergen runs out of something the one in Oslo has thirty of."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:39",
+      "text": "Sixty percent. Is that a measured number or a gut number?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:10:49",
+      "text": "Gut number. I asked them to log a week in March. It came out at fifty-five to sixty-five. So, gut-ish."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:08",
+      "text": "That's more than most people have. Okay. And the season problem. Elin wrote down eighty-eight percent availability in peak weeks on the top two hundred cold and flu items. Against what target?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:11:37",
+      "text": "Ninety-seven. And it's not evenly spread. The big Oslo pharmacies are fine, they get daily deliveries and the managers are on top of it. It's the medium ones, especially outside Oslo, and especially in the first two weeks of the season. The season starts, people come in for lozenges and nasal spray, the min-max is still at summer levels, and by the time somebody notices, the wholesaler is also short because every pharmacy in Norway is ordering the same thing on the same day."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:51",
+      "text": "So the real problem is the first two weeks. Seeing the season coming per pharmacy, not per chain."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:13:07",
+      "text": "Exactly. The chain-level forecast is fine. Everybody knows there's a cold season. Nobody knows that it starts in Tromsø two weeks before Bergen, sorry, we're not in Tromsø, but you know what I mean. And the same with allergy in spring. This year the birch came early and we were empty in Bærum for four days."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:57",
+      "text": "I saw your LinkedIn post about that. Right for May, wrong for the second week of May in Bærum."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:14:10",
+      "text": "[laughter] You did your homework. Yes."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:18",
+      "text": "And the other end, the write-offs. Fourteen million kroner. What's in that?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:14:34",
+      "text": "Mostly vitamins and supplements, and skincare. Shelf life on vitamins is eighteen, twenty-four months, which sounds long, but if a small pharmacy gets a pack of six of something that sells one every three months, you do the maths. And skincare is the same, plus it's seasonal, plus Jørgen, he's our category manager for cosmetics, buys Christmas gift sets in June that we then write down in January. That's separate from the fourteen, actually, that's markdown."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:50",
+      "text": "Pack sizes. Yes. At a slow store, the pack size basically is the forecast."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:16:04",
+      "text": "That's, yes. That's exactly it. Can I quote you to my team?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:14",
+      "text": "Please do, I stole it from Priya. Okay, so let me check I understand the money. You've got inventory, how much in total, and how much is the OTC part you'd plan?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:16:40",
+      "text": "Total inventory in the pharmacies is about five hundred and twenty million kroner. That includes prescription, which we can't do much about. The OTC and front of store part is about half. Two hundred and sixty, give or take."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:17",
+      "text": "And Elin mentioned the owner wants fifteen percent less inventory."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:17:28",
+      "text": "By end of next year. Skarven has a working-capital programme across all their companies, and we have a new chair since September who came from grocery, so he knows exactly what a store-ordering problem looks like. Fifteen percent across the board. The prescription side will deliver a bit through the wholesaler terms, but most of it has to come from the part I control. So, roughly, thirty, forty million kroner out of OTC stock, without the stockouts getting worse. Ideally while they get better."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:47",
+      "text": "Okay. That's, I'll be honest, that's a realistic target if the stock is in the wrong places, and from what you're describing, a lot of it is. In the customers we have in retail, the inventory reduction usually doesn't come from cutting everywhere, it comes from the slow items in the slow stores. Which is exactly the pack-of-six problem."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:19:40",
+      "text": "That's my hypothesis too. But I need to prove it. I can't go to Torbjørn with a hypothesis."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:19:56",
+      "text": "Torbjørn is the CFO?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:20:01",
+      "text": "Yes. I report to him. Since the acquisition, supply chain and purchasing sit under finance. Which has advantages. He understands inventory as money. And disadvantages. He understands inventory only as money."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:20:38",
+      "text": "[laughter] Right. What's he like to work with? What would he need to see?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:20:51",
+      "text": "He's careful. Very careful. He's not against things, but he doesn't like being sold to. He'll want to see that we compared options. He already asked me in August, half a joke, why we don't just use what's in SAP, since we paid for it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:21:39",
+      "text": "SAP's own planning module."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:21:44",
+      "text": "Yes. I don't know enough about it to answer him properly, honestly. Kristin, our SAP architect, would probably like it, one vendor and all that. I'm not convinced it does store-level replenishment the way we need, but I haven't looked properly, so I won't say that to him."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:29",
+      "text": "That's fair, and I won't say anything about it either, I'm not the right person to tell you what another product does or doesn't do. What I can do is tell you exactly what we do and you can ask them the same questions. And Elin mentioned Kinetiq?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:23:06",
+      "text": "We had them in, in April. Through an implementation partner. It's a serious product. It's also a nine-month project, a team of consultants, and a price that I think was designed for a company five times our size. I don't think it's for us. Torbjørn hasn't seen it, I didn't take it further."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:23:56",
+      "text": "Okay. Can I ask about budget? I know it's early and I know nothing's allocated, Elin told me. But if you were to take something like this into the Q1 review, what kind of number would you have in your head?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:24:33",
+      "text": "Hmm. Nothing is allocated, let me be clear. If this goes anywhere, I'd put it into the Q1 review, and I'd think somewhere between one and a half and two million kroner a year. Please don't put that number in an email to Torbjørn."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:25:13",
+      "text": "I won't. And thank you, that helps. I'll be equally straight with you. With seventy-four pharmacies you'd most likely be on our Enterprise tier, because our Growth tier includes ten locations and then you pay for extra capacity, and with seventy-four that adds up quickly. Enterprise starts at a hundred and forty thousand euros a year, which is roughly one point six million kroner. So your range is realistic, but it's not, you know, comfortable. I'll come back with a real number once I understand the scope."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:26:32",
+      "text": "Okay. Thank you for saying it now. I hate finding out the price in meeting five."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:26:45",
+      "text": "So do I, from the other side. Now, the systems. S/4 since 2023. Anything else I should know about? POS, data warehouse, the webshop?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:27:11",
+      "text": "POS is a pharmacy system that feeds SAP every night. The webshop is Adobe Commerce, Magento, it's small, click and collect, maybe four percent of OTC. And we have an Azure data platform with two people, they do Power BI for us. Kristin owns SAP. If you need data, Kristin is the gate."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:28:04",
+      "text": "And what's Kristin's view likely to be on a tool like ours? Integration, cloud, data?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:28:20",
+      "text": "Kristin will ask where the data is. Physically. She'll ask that before she asks what it does. We're a pharmacy, people assume everything is health data, even when it's sun cream. And she's had a bad experience with a vendor that said no personal data and then the export contained loyalty IDs."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:08",
+      "text": "Good to know. Short answer for now: we host in the EU only, Sweden primary, the Netherlands for disaster recovery, and for what you'd use us for we need sales and stock per item per pharmacy per day, no customers, no prescriptions. But I'd rather Kristin asks Priya and me directly than hear it through me through you."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:30:00",
+      "text": "Yes. I agree."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:30:06",
+      "text": "Let me ask about the pharmacies, the people. If tomorrow they got a proposal from a system that was much better than the SAP min-max. Would they use it?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:30:35",
+      "text": "Some would. The good ones would check it for two weeks and then trust it. The stubborn ones would need to see why. That's actually something I liked in the webinar, the explanation of the forecast, the drivers. Pharmacists are scientists, sort of. If you show them why, they'll engage. If you just give them a number, they'll ignore it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:30",
+      "text": "That's a big part of why we built it that way. Every forecast has a why. Priya can show you that on your own data, it's much more convincing than on ours."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:31:56",
+      "text": "Good. What would you need for that?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:32:04",
+      "text": "Let me suggest the next step and you tell me if it's wrong. I'd like to come to Oslo with Priya and do a working session, maybe two hours, on store replenishment specifically. With you, with Kristin so she can grill us on the data and SAP, and with Jørgen, because cosmetics seasonality is a good test. No company presentation. We look at how a pharmacy orders, we show how we'd forecast and propose orders, and we talk honestly about scope and price. If after that it's not worth your time, you tell me."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:33:31",
+      "text": "Hmm. Two hours is a lot for Kristin. Could be ninety minutes. No, okay, two hours, if it's real work. When?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:33:58",
+      "text": "Priya is in Stockholm most of October. Third week? Wednesday the twenty-first?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:34:14",
+      "text": "Let me check. [pause] Twenty-first, morning, I can. I'll ask Kristin and Jørgen. Half past nine?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:34:40",
+      "text": "Half past nine is perfect, we'll take the early flight. And would it make sense to have Torbjørn for the last half hour?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:34:59",
+      "text": "No. Not yet. I don't bring Torbjørn into something until I know what I think of it. He'll come in when there's something to decide."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:35:22",
+      "text": "Okay. I'll respect that, but I'll ask you again later, fair warning."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:35:36",
+      "text": "[laughter] Fair warning accepted."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:35:43",
+      "text": "Two last questions. One, what would success look like a year from now, if you'd done this. In your words."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:36:07",
+      "text": "In my words. The cold season starts and nobody calls me. Write-offs are half of what they are. Inventory is down enough that Skarven stops asking. And my team spends its time on the range, on the own brand, on suppliers, not on chasing pharmacies. And the pharmacies order one way. Not seventy-four."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:37:08",
+      "text": "That's a very clear answer. Two, what would make you say no to us?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:37:24",
+      "text": "If you can't show it on our data. If the numbers on your slides don't match the numbers in my data. And if it becomes a project that eats Kristin's team for a year. Those three."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:37:55",
+      "text": "Noted, all three. I'll send you a short recap today or Friday, the webinar recording and slides since you wanted the accuracy chart again, and a draft agenda for the twenty-first so you can forward it to Kristin and Jørgen."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:38:35",
+      "text": "Yes, the accuracy chart. I want to look at the axis again. Okay. I think we're done. I'm giving us five minutes back, which is my favourite thing to do."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:39:01",
+      "text": "Mine too. Thanks, Amira, really useful. See you in Oslo."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:39:12",
+      "text": "Ha det. Thanks."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send recap, the webinar recording and slides, and a draft agenda for the Oslo workshop",
+      "due": "2026-10-02"
+    },
+    {
+      "owner": "Amira Haddad",
+      "description": "Confirm 21 October 09:30 with Kristin Aas and Jørgen Moe and book a room",
+      "due": "2026-10-07"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Brief Priya on Amira's questions (intermittent demand, how accuracy is measured) and book her for Oslo",
+      "due": "2026-10-02"
+    }
+  ],
+  "repNotes": "Amira = sharp, fast, checks everything. Liked that we said the price range early. Real pain + PE owner (Skarven) pushing -15% inventory. Budget NOK 1.5-2M/yr, NOT allocated, Q1 review. CFO Torbjørn owns it, she won't bring him in yet. He already asked 'why not SAP'. Kinetiq seen in April, too big. Kristin = data-location gatekeeper. Need the CFO before Christmas."
+}

@@ -1,0 +1,63 @@
+{
+  "id": "mat-integrations",
+  "title": "Integration Guide: ERP & E-commerce Connectors and API",
+  "type": "guide",
+  "format": "pdf",
+  "fileName": "Tideline_Integration_Guide.pdf",
+  "version": "2.6",
+  "lastUpdated": "2026-08-11",
+  "ownerTeam": "Product & Engineering (Integrations)",
+  "audience": "IT managers, enterprise architects, ERP and integration specialists, data engineers and technical evaluators.",
+  "description": "How Tideline Connect integrates with a customer's systems: the data Tideline needs, the prebuilt ERP and e-commerce connectors and how each extracts data, sync patterns (nightly, intraday, event-driven, write-back), file-based integration over SFTP, the REST API with authentication, conventions and example endpoints, webhooks, data-warehouse sharing and Power BI, monitoring, and typical integration effort.",
+  "whenToUse": "Send when IT joins the evaluation, with or after the Security & Compliance Overview, and when a technical champion asks for API documentation. Use it to scope the integration part of the implementation fee. Full API reference: https://developers.tideline.example.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "body": "Connect is the integration layer of the Tideline Platform and is included in every tier. It offers four ways to exchange data, which can be combined:\n\n- Prebuilt connectors for common ERP and e-commerce platforms, configured rather than coded.\n- File-based integration over SFTP, for older, customised or less common systems.\n- A REST API with webhooks, for custom integrations and for pushing data or pulling results programmatically.\n- Data sharing to Snowflake, Databricks and BigQuery, and a Power BI connector, for analytics.\n\nData flows in two directions. Master data, transactions, stock and orders flow into Tideline; forecasts, approved purchase and transfer orders and KPIs flow back to the ERP and the customer's analytics environment."
+    },
+    {
+      "heading": "What data Tideline needs",
+      "body": "Required:\n- Items: item number, description, category hierarchy, unit of measure, pack sizes, status (active, phase-out, new).\n- Locations: warehouses, distribution centres, stores or branches, with their supply relationships.\n- Sales or shipment transactions: at least 24 months of history at item, location and day level, with quantity and net price.\n- Stock on hand per item and location, as a daily snapshot.\n- Open purchase orders and transfer orders with expected delivery dates.\n- Suppliers: lead times, order days, minimum order quantities, pallet and container rules. Goods receipts are used to measure actual lead times.\n\nRecommended:\n- Promotions and planned price changes, with dates and locations.\n- Stockout or availability flags, so lost sales can be estimated.\n- Returns, for e-commerce.\n\nFor Fresh: shelf life per item, stock by batch and expiry date, and customers' minimum remaining shelf life where it applies.\n\nNot needed: customer or consumer personal data. Connectors exclude it by default. Tideline adds public holiday calendars and weather data itself."
+    },
+    {
+      "heading": "Prebuilt connectors",
+      "body": "ERP:\n- SAP S/4HANA: standard OData services and CDS views; on-premise and cloud editions.\n- SAP ECC 6.0: a lightweight extractor using standard RFC-enabled function modules, no modification of the SAP core. When a customer moves from ECC to S/4HANA, only the connector changes; history, models and settings remain.\n- SAP Business One: Service Layer API.\n- Microsoft Dynamics 365 Finance & Operations: data entities through OData, or the export to a data lake where the customer already uses one.\n- Microsoft Dynamics 365 Business Central: standard APIs, installed as an extension with an integration user.\n- Microsoft Dynamics AX 2012 and NAV: file-based connector. Scheduled exports in a defined format are delivered over SFTP; templates for the standard export jobs are provided.\n- Oracle NetSuite: REST web services and saved searches, with a dedicated integration role.\n- Exact Online: REST API. Exact Globe: scheduled exports over SFTP or a read-only database view.\n- Visma: API connector for the supported Visma ERP products; other Visma products through files.\n\nE-commerce:\n- Shopify and Shopify Plus: Admin API through a private app with read access to orders, products and inventory.\n- Adobe Commerce (Magento): REST API.\n- WooCommerce: REST API.\n\nStarter includes the standard connectors (SFTP, REST API, Shopify and Shopify Plus, WooCommerce, Business Central, SAP Business One, NetSuite, Exact Online and Visma). Growth and Enterprise include all connectors."
+    },
+    {
+      "heading": "Sync patterns",
+      "body": "- Nightly batch (default): a delta extract of transactions, stock and orders after the ERP's end-of-day processing, with a full reconciliation of master data once a week. Forecasts and proposals are ready before planners start work, typically by 06:00 local time.\n- Intraday: for fresh categories, e-commerce and same-day ordering, stock and sales can be synced every 15 to 60 minutes and proposals recalculated for selected categories.\n- Event-driven: the API and webhooks push changes as they happen, for example a promotion added or moved, or a supplier confirming a new delivery date in the Supplier Portal.\n- Write-back: approved proposals are sent back to the ERP as purchase orders, purchase requisitions or transfer orders, as the customer chooses. Write-back runs every 15 minutes during working hours or on demand, and each document carries the Tideline proposal ID for traceability."
+    },
+    {
+      "heading": "File-based integration over SFTP",
+      "body": "Each customer receives a dedicated SFTP endpoint in the EU, authenticated with SSH keys and restricted to the customer's IP addresses on request. Files are UTF-8 CSV with a header row, or Parquet, following the Tideline data specification; one file per entity per delivery, named entity_YYYYMMDD_HHMM (for example sales_20260811_0200.csv). Files are validated on arrival. Failed rows are reported in a validation file and in the Connect monitor, and the previous day's data stays in use until a correct file arrives."
+    },
+    {
+      "heading": "REST API",
+      "body": "- Base URL: https://api.tideline.example/v1\n- Authentication: OAuth 2.0 client credentials. Access tokens are valid for 60 minutes. API clients are created by the customer's administrators and scoped to specific endpoints; credentials can be rotated or revoked at any time.\n- Format: JSON over HTTPS (TLS 1.2 or higher); dates in ISO 8601; quantities in the item's base unit.\n- Pagination: cursor-based, up to 1,000 records per page.\n- Bulk loads: batch endpoints accept up to 50,000 records per request and are processed asynchronously, with a status endpoint to poll.\n- Idempotency: write requests accept an Idempotency-Key header, so retries never create duplicates.\n- Rate limits: 600 requests per minute per tenant; responses include rate-limit headers.\n- Versioning: breaking changes only in a new major version; previous versions are supported for at least 12 months after a new one is released.\n- Errors: standard HTTP status codes with a machine-readable error code and message."
+    },
+    {
+      "heading": "Example endpoints",
+      "body": "- POST /v1/sales/batches: upload sales transactions in bulk\n- GET /v1/batches/{batchId}: status and validation results of a bulk upload\n- PUT /v1/items/{itemId}: create or update an item\n- POST /v1/promotions: add or change a promotion\n- GET /v1/stock-positions?location=DC-GBG: current stock per item\n- GET /v1/forecasts?item=104771&location=DC-GBG&from=2026-06-08&to=2026-06-21&granularity=day: forecast with P10, P50 and P90\n- GET /v1/forecasts/{forecastId}/drivers: driver breakdown (baseline, seasonality, promotion, holiday, weather, price)\n- GET /v1/replenishment/proposals?status=pending&exceptionsOnly=true: proposals waiting for approval\n- POST /v1/replenishment/proposals/{proposalId}/approve: approve a proposal, optionally with a changed quantity\n- GET /v1/kpis/accuracy?level=category&period=last-13-weeks: accuracy (1 − WMAPE) and bias"
+    },
+    {
+      "heading": "Example: reading a forecast and its drivers",
+      "body": "Request:\nGET /v1/forecasts?item=104771&location=DC-GBG&from=2026-06-15&to=2026-06-21&granularity=week\nAuthorization: Bearer <access token>\n\nResponse (abridged):\n{\n  \"item\": \"104771\",\n  \"location\": \"DC-GBG\",\n  \"granularity\": \"week\",\n  \"generatedAt\": \"2026-06-08T04:12:09Z\",\n  \"forecasts\": [\n    {\n      \"forecastId\": \"fc_8Q2kT7\",\n      \"periodStart\": \"2026-06-15\",\n      \"p10\": 1480,\n      \"p50\": 1760,\n      \"p90\": 2050,\n      \"drivers\": { \"baseline\": 1200, \"seasonality\": 70, \"promotion\": 520, \"holiday\": -90, \"weather\": 60, \"price\": 0 }\n    }\n  ]\n}\n\nThe P50 value is the forecast planners see; P10 and P90 describe the uncertainty used for safety stock. The drivers add up to the P50 value."
+    },
+    {
+      "heading": "Webhooks",
+      "body": "Customers can subscribe HTTPS endpoints to events. Each delivery is signed with an HMAC signature so the receiver can verify it came from Tideline, and failed deliveries are retried with exponential back-off for up to 24 hours.\n\n- forecast.published: new forecasts are available after a nightly or intraday run\n- proposal.created and proposal.approved: replenishment proposals created or approved\n- writeback.failed: an approved order could not be written to the ERP\n- import.completed and import.failed: a data load finished or failed validation\n- supplier.confirmation: a supplier confirmed or changed a PO in the Supplier Portal"
+    },
+    {
+      "heading": "Data-warehouse sharing and Power BI",
+      "body": "Forecasts, proposals, accuracy KPIs and the cleaned input data can be shared to the customer's own Snowflake, Databricks or BigQuery environment using the platforms' native data-sharing features. No copies are sent by email or file, and the share is refreshed after every forecast run. A Power BI connector and template report give planners and managers accuracy, inventory and service-level dashboards without extra development. Customers with their own data teams often use the share to combine Tideline forecasts with finance or logistics data."
+    },
+    {
+      "heading": "Monitoring and support",
+      "body": "The Connect monitor in the platform shows every sync, its row counts, validation warnings and errors. Tideline's integration team monitors all customer feeds, and failed or late loads raise an alert to both Tideline and the customer's named integration contact. Data quality checks flag sudden changes, such as a location with no sales or a stock value far outside its usual range, before they reach the forecasts."
+    },
+    {
+      "heading": "Typical integration effort",
+      "body": "- Prebuilt ERP connector plus one e-commerce platform: 2-5 days of customer IT time over the first three weeks of the project, mainly access, authorisations and testing.\n- File-based connector for an older or customised ERP: 5-10 days, mainly building and scheduling the exports.\n- Custom API integration: depends on scope; Tideline's Integration Engineer provides a specification and test environment.\n\nIn most projects the first full data load is complete by the end of week 3 of the implementation."
+    }
+  ]
+}

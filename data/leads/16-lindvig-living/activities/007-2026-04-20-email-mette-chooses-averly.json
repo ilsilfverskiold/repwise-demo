@@ -1,0 +1,20 @@
+{
+  "id": "a-16-007",
+  "leadId": "lead-16",
+  "type": "email",
+  "date": "2026-04-20T08:58:00+02:00",
+  "title": "Mette: they chose Averly Planning",
+  "ownerId": "tm-marcus",
+  "summary": "Mette writes that Anders signed with Averly Planning on Friday and they start in May. The reason is the budget: they planned EUR 10,000-15,000 a year and Tideline was double. She thanks Marcus and Priya and leaves the door open for later.",
+  "stageAtTime": "closed_lost",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-16-mette",
+  "direction": "inbound",
+  "from": { "name": "Mette Kragh", "email": "mette.kragh@lindvigliving.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [],
+  "subject": "Re: Lindvig Living x Tideline",
+  "body": "Hej Marcus,\n\nAs promised, I wanted you to hear it from me: we have decided to go with Averly Planning. Anders signed on Friday and we start in May.\n\nIt is really not because of you or Priya. Your demo was the best one we saw, and Kasper and I still talk about the Bølge order in July. It is simply the budget. We planned 10-15k euros a year, Averly fits inside that, and Tideline was double. Thank you for offering to talk to Anders and to your boss, but I think we were just too far from our number.\n\nMaybe when we are bigger, or when Anders has seen what better planning does for the Bølge, we can talk again. I'll keep your number.\n\nMange hilsner,\nMette\n\nMette Kragh\nE-commerce & Operations Manager\nLindvig Living ApS\n+45 2000 0163\nwww.lindvigliving.example",
+  "attachments": []
+}

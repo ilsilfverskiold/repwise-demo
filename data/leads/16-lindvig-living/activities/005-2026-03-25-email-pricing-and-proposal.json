@@ -1,0 +1,22 @@
+{
+  "id": "a-16-005",
+  "leadId": "lead-16",
+  "type": "email",
+  "date": "2026-03-25T09:12:00+01:00",
+  "title": "Marcus sends pricing and a proposal: Starter at EUR 30,000 a year plus EUR 8,000",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus sends the price list and a proposal in the email: Starter at EUR 30,000 a year on a 1-year term plus a fixed EUR 8,000 implementation, valid until 30 April. He acknowledges it is more than the number Mette mentioned in the first call and offers a call with Anders.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": ["mat-pricing"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-16-mette",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Mette Kragh", "email": "mette.kragh@lindvigliving.example" }],
+  "cc": [],
+  "subject": "Re: Lindvig Living x Tideline",
+  "body": "Hej Mette,\n\nThanks again for yesterday! Priya and I were both smiling after \"I want this. Like, tomorrow.\"\n\nAs promised, here's our proposal for Lindvig Living. The full price list is attached; the short version:\n\nTideline Starter: EUR 30,000 per year, 1-year term\n- Forecast: daily forecasts per product, with the drivers visible (so Kasper can always see why)\n- Replenish: reorder proposals per supplier with your lead times (Poznań, Vietnam and the wholesalers) and minimum quantities, exported per supplier\n- Standard Shopify connector, nightly sync, Denmark, Sweden and Norway\n- Up to 5,000 products and 2 locations (the showroom and Hasselager)\n- No per-user fees: you, Kasper, Anders and customer service can all log in\n- Email support and onboarding webinars\n\nImplementation: EUR 8,000 fixed, live in 4-6 weeks. If we kick off in mid-April, you'd have proposals running well before the summer orders go to Poland and the autumn containers leave Vietnam.\n\nBilling: subscription annually in advance, net 30; implementation 50% at kickoff and 50% at go-live. The proposal is valid until 30 April 2026.\n\nI know this is more than the number you mentioned on our first call. But when I look at the Bølge alone (Anders's own estimate was DKK 1.5-2 million lost last autumn), I really think the numbers work. Priya is sending her summary with the Bølge and the Tove chairs tomorrow, which might be the best page to show Anders.\n\nAnd the offer stands: I'm happy to do 30 minutes with Anders, whenever suits him.\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Pricing_2026.pdf", "materialId": "mat-pricing" }
+  ]
+}

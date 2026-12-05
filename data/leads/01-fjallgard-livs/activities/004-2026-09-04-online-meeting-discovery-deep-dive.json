@@ -1,0 +1,496 @@
+{
+  "id": "a-01-004",
+  "leadId": "lead-01",
+  "type": "online_meeting",
+  "date": "2026-09-04T09:00:00+02:00",
+  "title": "Discovery deep-dive with Henrik Dahl and Lina Karlsson",
+  "ownerId": "tm-sofia",
+  "summary": "Lina walks through the buyers' daily ordering routine and supplier cut-offs; she raises concerns about buyers losing control and being measured. Henrik states that about SEK 1.0-1.2M a year is in his 2027 budget proposal and outlines the decision process. Agreed: an 18-month data extract for a backtest and a warehouse visit with demo on 23 September.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 46,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Henrik Dahl",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-01"
+    },
+    {
+      "name": "Lina Karlsson",
+      "title": "Head of Purchasing",
+      "side": "prospect",
+      "personId": "s-01-3"
+    }
+  ],
+  "agenda": [
+    "How fresh ordering works today, step by step",
+    "Where it hurts: waste, stockouts, time, people",
+    "What success looks like, and what worries you",
+    "Budget, decision process and timing",
+    "Next steps: data for a backtest and a visit"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:03",
+      "text": "Morning. I'm here. Lina is coming, she's, uh, she had a supplier on the phone."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:22",
+      "text": "Morning Henrik. No stress. How's Friday treating you so far?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:35",
+      "text": "Friday is the day the restaurants remember they have a weekend. So, busy. The order desk has been ringing since six."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:01:00",
+      "text": "Hi, sorry, sorry. Can you, can you hear me? I'm in the, the small meeting room, the headset is..."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:23",
+      "text": "We can hear you fine, Lina. Hi, I'm Sofia. Nice to meet you."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:01:40",
+      "text": "Hi. Nice to meet you too. Sorry, it was our cream supplier, there's a, a problem with a truck in Falkenberg, so. Fridays."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:07",
+      "text": "Henrik just said the same thing. Okay, I sent a short agenda, five points. I'd like to spend most of the time on how you actually order today, Lina, because Henrik gave me the big picture, but the, the details are where it gets interesting. Then where it hurts, what success looks like, budget and process, and next steps. Is that okay? And I'm recording for my notes, if that's fine with you both."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:03:33",
+      "text": "Fine."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:03:36",
+      "text": "Yes, fine."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:40",
+      "text": "So Lina, walk me through a normal Tuesday for one of your buyers. Let's say dairy."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:04:00",
+      "text": "Okay. Dairy is Gunnel. She comes in at, uh, half past six. First she looks at what came in yesterday, what was short from the supplier, and what's left in the cold room, she gets a list from the WMS with stock per batch. Then she opens her Excel. She has one sheet per supplier, with the sales from the last weeks, last year same week, and then she has her own columns, I don't even understand all of them. [laughter] Then she adjusts. If there's a holiday, if a school has a theme week, if it's going to be thirty degrees. And she has to be done with the big dairy order by ten, because that's the cut-off for next-day delivery."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:20",
+      "text": "And the order itself goes into Business Central by hand?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:06:33",
+      "text": "By hand. Well, she copies. Copy, paste, check. Then fruit and veg at eleven, that's Bosse, the importer cut-off is eleven. Bread is two o'clock for the day after. Meat and fish have their own rhythm, twice a week for some suppliers."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:23",
+      "text": "And does each buyer order for both warehouses, or does Borås have its own?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:07:40",
+      "text": "Both. The buyer has the category for both. But Borås has, it's a different customer mix, more schools now with the new contract, fewer restaurants. So it's, uh, the same person thinking in two different ways at the same time. Before ten in the morning."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:08:33",
+      "text": "With the new school contract in Sjuhärad, Borås went from, what, ninety kitchens to two hundred and thirty?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:08:55",
+      "text": "About that. And the schools publish menus four weeks ahead, which is good, but then they change them. And then there's the school holidays. Autumn break, sports break, the schools go to almost nothing for a week, and every year somebody forgets something."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:46",
+      "text": "Are the menus something you get as data, or as a PDF?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:10:01",
+      "text": "PDF. Or, from some of them, a photo of a printout. [laughter] I'm not joking."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:20",
+      "text": "I believe you. We have a customer who gets promotions as a photo of a whiteboard. Okay, so how long does it take, the morning ordering, across the team?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:10:54",
+      "text": "For the fresh buyers, the whole morning. Three, four hours. Mondays and Fridays more. The ambient buyers less, they order once or twice a week, but they have more SKUs."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:30",
+      "text": "And then the afternoon?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:11:36",
+      "text": "Then the afternoon is fixing the morning. [laughter] Shortages, substitutions, the order desk calling because a restaurant wants forty kilos of something. Supplier meetings if there's time. Usually there isn't. And then campaigns, the grocers have their weekly offers, and the restaurants change menus, and nobody tells us until the order comes in. A chef puts a burrata salad on the menu on Thursday and on Friday we have no burrata. That's, uh, that's the job."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:05",
+      "text": "Do you get the grocers' campaign plans in advance at all?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:13:19",
+      "text": "From the bigger independents, two, three weeks ahead, in an email. The smaller ones, no. We see it in the orders. Gunnel says she can smell a campaign coming. [laughter] She's often right, that's the annoying thing."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:02",
+      "text": "So when you say what it would mean to get time back, that's what goes first, the supplier work?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:14:26",
+      "text": "Supplier work, yes. And training. I had a new buyer, Jonna, it took her, uh, nine months before I could leave her alone with chilled. Nine months. Because everything is in Gunnel's head and in Excel files that only their owners understand."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:15",
+      "text": "Which is the 2027 problem Henrik mentioned."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:15:25",
+      "text": "Yes. Gunnel goes in May. Bosse after the summer. I can't, I can't clone them."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:15:43",
+      "text": "We've tried. HR said no. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:52",
+      "text": "Okay, let's talk waste for a minute. Henrik said six point eight percent of fresh purchases. When you look at it, Lina, what's behind it? Over-ordering, supplier issues, customers cancelling?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:16:27",
+      "text": "Mostly, honestly, it's being careful. Nobody gets shouted at for having too much yoghurt. They get shouted at for having too little. So they order a bit extra. Then it's the short shelf life items, ready meals, some of them have five days when they arrive. And dairy, yoghurt especially, the flavoured ones, we sell them off to a discount buyer at the end, at thirty percent of the price, or they go to the, to the container."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:58",
+      "text": "That asymmetry is the most honest description of the problem I've heard in a while. Nobody gets blamed for too much yoghurt. That's exactly why waste creeps up. The system doesn't need to be braver than the buyer, it needs to know the actual risk per item, so the buyer can stop guessing the safety margin."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:19:03",
+      "text": "And it has to be measured properly. From next year our new sustainability manager has to report food waste per category for CSRD. Today I couldn't tell you with a straight face how much of the six point eight is yoghurt and how much is, uh, Borås writing 'other'. I want that number to be both smaller and true."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:20:12",
+      "text": "Mm."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:20:15",
+      "text": "Can I ask what worries you about something like Tideline? Henrik mentioned you'd have questions, and I'd rather hear them now than in March."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:20:44",
+      "text": "[pause] Okay. Honestly. My buyers are good. Some of them have been doing this longer than I've been alive almost. And I've seen systems where, uh, you get a number and you're supposed to press OK. And if you don't press OK, someone asks why. And after a while you just press OK, and then you're not a buyer anymore, you're a, I don't know. A button pusher."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:03",
+      "text": "That's a real risk, and I've seen it happen too. So let me answer it properly and not with a sales line."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:22:30",
+      "text": "Please."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:32",
+      "text": "Three things. One, every proposal can be changed, and the buyer can see why the number is what it is, which drivers pushed it up or down. If Gunnel knows the hotel in Lysekil has a wedding fair, she adds it. Two, the queue shows exceptions first. The lines where nothing unusual is happening, which is most of them, she can approve in bulk. The time goes to the lines where her judgment matters. Three, we track whether overrides improve the forecast or not. That's the part people get nervous about, so let me be clear: it's there so the buyer learns which of her instincts are gold and which ones are habits. It's not a scoreboard."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:24:47",
+      "text": "But it's measured per person?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:24:55",
+      "text": "It can be. Most of our customers look at it per category, and you decide who sees what. At Norrlands, Maria's team, they only show it to the buyer themselves for the first six months."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:25:36",
+      "text": "Okay. [pause] And if it's, if it works, what happens to the team? Henrik, you can answer that."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:25:58",
+      "text": "I've told you. Two people retire, we have to cover that. Nobody is going anywhere because of a system."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:26:21",
+      "text": "You've told me. I'm telling Sofia what the buyers will ask me. Because they will ask me, not you."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:26:45",
+      "text": "That's fair, and it's a good reason to involve two or three of them early. Not as a test audience for a presentation, as people who help configure it. In my experience the buyers who fight it hardest in week two are often the best users in month six, if they were listened to."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:27:48",
+      "text": "Gunnel will fight it. [laughter] Gunnel fights the coffee machine."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:28:01",
+      "text": "The coffee machine deserves it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:28:08",
+      "text": "Then Gunnel might be the perfect person to test it on dairy, since she knows exactly where it'll be wrong. Okay. Let me move us on to what success looks like. Henrik gave me three things last week. Waste under five percent, buyers done by nine, and dairy not falling over when Gunnel leaves. Lina, would you add anything?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:29:17",
+      "text": "Fridays without panic. And, uh, one place where things are written down. If someone is sick, someone else can order."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:41",
+      "text": "Good. That one's underrated. Have you looked at any other tools, Lina? Sometimes purchasing has been to a fair and seen something."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:30:08",
+      "text": "I saw Averly at a fair in the spring. The Swedish one. It looked like Excel, which, honestly, my buyers would like. But I didn't, we didn't take it further."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:30:43",
+      "text": "They're a good fit for simpler setups. For you the question I'd ask any vendor is shelf life. Can it order differently for a yoghurt with eleven days left versus twenty-one. That's the bit that moves your six point eight."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:31:31",
+      "text": "Noted. Budget?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:34",
+      "text": "You read my agenda. [laughter] Yes. Is there budget for something like this, and how does the decision get made?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:31:59",
+      "text": "I have put about one point zero to one point two million kronor a year into my 2027 budget proposal. It's called 'forecasting and ordering support', not your name. Annika has seen it. The board approves the budget in November. If you're in that range, the money is not the problem."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:32:59",
+      "text": "Thank you, that's very clear. Let me be equally clear on our side. For your size, two warehouses, eleven thousand SKUs, it would be our Growth tier plus the Fresh module. List price is eighty-four thousand euros a year, so a bit over nine hundred thousand kronor at today's rate. Plus a one-off implementation, typically between twenty and thirty-five thousand euros depending on the integrations, for you probably somewhere around the upper-middle because of the WMS file. No per-user fees."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:34:31",
+      "text": "That fits. Year one with the implementation goes over a million, so Annika signs."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:34:49",
+      "text": "And Peter? You said last week he's careful."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:35:00",
+      "text": "Peter will review the terms and want the payback. He won't block it if the numbers hold. He'll just, uh, take his time. He reads contracts. Every page. Which is his job, to be fair. So if there's anything in your standard terms that's unusual, I'd rather know now than in December."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:36:00",
+      "text": "[inaudible] ...a lot of time."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:36:08",
+      "text": "Lina."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:36:10",
+      "text": "Sorry. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:36:14",
+      "text": "Nothing exotic in our terms. Annual billing in advance, a CPI adjustment capped at five percent, a standard data processing agreement, EU hosting. I'll send the contract early so Peter has time to read every page, and I'll make sure he has the numbers. Which brings me to the backtest. Henrik, did you have a chance to talk to Ali?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:37:24",
+      "text": "Briefly. He says the extract is no problem from March 2025, that's when the item master is clean. Eighteen months. He wants a list of exactly what, in what format, he doesn't want to guess."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:38:06",
+      "text": "Good, I'll send a precise list on Monday. Sales per SKU, warehouse and day, purchase orders, receipts, waste with reason codes, shelf life per item, supplier lead times and order days, and any promotions you can find. CSV over SFTP is easiest. We'll sign an NDA and a data processing agreement before anything moves."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:39:09",
+      "text": "Waste reason codes from Borås will be, uh, creative."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:39:21",
+      "text": "Henrik warned me. Send them anyway. 'Other' is also information. And then I'd like to propose a visit. I come to Gothenburg with Priya, our solutions engineer, we look at the warehouse, the cold rooms, how the buyers sit, and Priya shows the system on a demo setup that looks like a food wholesaler. Then the backtest results a week or two later, on your own data."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:40:39",
+      "text": "When?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:40:41",
+      "text": "Priya can do Wednesday the twenty-third of September. Ten o'clock?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:40:54",
+      "text": "Twenty-third. Yes. Lina?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:40:59",
+      "text": "Yes. Not before ten, the dairy order. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:41:10",
+      "text": "Ten it is, after the dairy order. Who else should be there? I'd love Ali for the integration questions, and Peter, if he can."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:41:39",
+      "text": "Ali, yes. Peter I'll invite. Whether he comes on time is another question."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:41:55",
+      "text": "And Lina, could one or two buyers sit in for the demo part? Maybe even Gunnel?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:42:15",
+      "text": "Maybe. I'll ask. Let me first, uh, let me first see it myself."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:42:31",
+      "text": "That's completely fair. Okay, let me summarise. I send a recap on Monday with the data list and the case study from Norrlands. Henrik, you pass the list to Ali, the goal is the extract around the eighteenth so Priya has it when we visit. Visit on the twenty-third at ten in Hisings Backa, with Priya. Henrik invites Ali and Peter, Lina thinks about buyers. Anything I've missed?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:43:50",
+      "text": "The timeline. Live before summer."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:43:57",
+      "text": "Right. Working backwards: live in April, start in January, so a decision by mid-December. I'll keep that in every recap so nobody forgets."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:44:25",
+      "text": "Good. Then we're done early. I like that."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:44:36",
+      "text": "Thank you, Sofia. And, uh, thanks for answering the question. Properly, I mean."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:44:52",
+      "text": "Thank you for asking it. Have a good Friday, and good luck with the cream truck."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:45:12",
+      "text": "Ha. Thanks. Hej hej."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send recap, the exact data list for the backtest and the Norrlands Dagligvaror case study",
+      "due": "2026-09-07"
+    },
+    {
+      "owner": "Henrik Dahl",
+      "description": "Pass the data list to Ali Rezaei; 18-month extract (March 2025 to August 2026) delivered by SFTP",
+      "due": "2026-09-18"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send NDA and DPA for the data transfer",
+      "due": "2026-09-08"
+    },
+    {
+      "owner": "Henrik Dahl",
+      "description": "Invite Ali Rezaei and Peter Svensson to the warehouse visit on 23 September",
+      "due": "2026-09-11"
+    },
+    {
+      "owner": "Lina Karlsson",
+      "description": "Consider which buyers could join the demo part of the visit",
+      "due": "2026-09-18"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Confirm Priya Raman for the warehouse visit and demo on 23 September at 10:00",
+      "due": "2026-09-07"
+    }
+  ],
+  "repNotes": "Budget stated: 'about 1.0-1.2M kr a year' in Henrik's 2027 budget. Board approves Nov. Qualified.\nLina guarded. Real fear = buyers become 'button pushers' and get measured. Asked Henrik in front of me what happens to the team. Adoption risk #1.\nHer line: 'nobody gets shouted at for too much yoghurt'. Use it (with permission).\nLina has seen Averly at a fair. Liked that it looks like Excel. Watch.\nPeter 'takes his time' (Lina's eye-roll). Still haven't met him."
+}

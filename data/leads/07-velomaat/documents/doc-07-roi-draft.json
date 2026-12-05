@@ -1,0 +1,53 @@
+{
+  "id": "doc-07-roi-draft",
+  "leadId": "lead-07",
+  "type": "roi_analysis",
+  "title": "Velomaat inventory reset: Tideline ROI and cash-release estimate (draft)",
+  "version": "0.9 (draft)",
+  "date": "2026-11-20",
+  "authorId": "tm-daniel",
+  "status": "draft",
+  "summary": "Draft ROI for Growth + Supplier Portal (EUR 81,000/yr, EUR 30,000 implementation). Base case: 18% reduction of the EUR 32M healthy inventory within 12 months of go-live (EUR 5.76M), of which EUR 2.3M in the first six months; payback around month 4. Low case 10% (EUR 1.28M in six months, payback month 7). The EUR 9M obsolete e-bike stock is excluded.",
+  "sections": [
+    {
+      "heading": "Purpose and status",
+      "body": "Marloes de Vries asked one question in Nieuwegein on 19 November: what is the cash release in six months? This draft answers it with the data Velomaat shared on 9 November (Exact Globe extract: 36 months of sales order lines, purchase orders with order and receipt dates, item master and stock on 31 October 2026) and what we learned from Pieter Janssen, Bram Visser and Kees Hendriks. It is a draft for Velomaat to challenge. Every assumption is listed in section 4 so it can be replaced with Velomaat's own figure before the Lindenhoeve Capital board on 17 December 2026."
+    },
+    {
+      "heading": "Method",
+      "body": "1. Start from the inventory Tideline can influence: total stock minus the obsolete e-bike components that are being cleared separately. 2. Apply an inventory reduction percentage for the healthy stock, based on Tideline's typical results (15-30% lower inventory value at the same or better service level) and on what we saw in the 19 November demo on Velomaat data (forecast accuracy on 4,100 A and B items: 56% for the Exact reorder-point logic versus 70% for Tideline, measured as 1 − WMAPE in a rolling-origin backtest over the last 12 months). 3. Phase the reduction over time. With supplier lead times of 90-120 days quoted and 104 days median observed, stock that arrives in the first three to four months after go-live was mostly ordered before go-live, so the release is back-loaded. 4. Value the benefits: one-off cash release, annual carrying-cost saving, gross margin from fewer lost order lines, and buyer capacity. 5. Compare with Tideline's cost and calculate payback on P&L benefits only (the cash release itself is a balance-sheet effect and is shown separately)."
+    },
+    {
+      "heading": "Baseline (Velomaat data, 31 October 2026)",
+      "body": "Inventory at cost: EUR 41.0M. Of which obsolete or slow-moving e-bike components (no sales in 12 months or superseded model year): EUR 9.0M, excluded from this analysis. Healthy inventory: EUR 32.0M across about 23,800 active SKUs (31,000 items in Exact; 23,800 sold at least once in the last 12 months). Cost of goods sold 2025: about EUR 64M, so 1.6 turns on total stock and 2.0 turns on healthy stock. Line fill rate to shops: 91.5% year to date against a 96% target. Suppliers: about 320, of which the top 30 account for roughly 70% of purchase value. Lead times: quoted 90-120 days for Taiwan and China; observed on the top 30 suppliers 2024-2026, median 104 days, 90th percentile 131 days, with a clear peak for orders placed in December and January. Purchasing team: seven buyers including Bram Visser."
+    },
+    {
+      "heading": "Key assumptions (to be confirmed by Velomaat)",
+      "body": "A1. Timeline: contract signed in January 2027, kickoff 18 January, go-live 12 April 2027 (12 weeks, Growth tier with the Exact Globe connector). The six-month window is therefore mid-April to mid-October 2027, which includes the spring and summer selling season; stock is compared with the same month of the previous year. A2. Reduction of healthy inventory within 12 months of go-live: 18% in the base case (low 10%, high 25%). A3. Phasing: 40% of the 12-month reduction is realised in the first six months. Months 1-3: open purchase orders not yet shipped (typically EUR 6-7M) reviewed against the forecast, deferred where suppliers allow; overstocked items no longer re-bought; container 'filler' replaced by items that are actually short. Months 4-6: the first containers ordered from Tideline proposals arrive, with safety stock set per item against each supplier's real lead-time variability. A4. Carrying cost: 20% of inventory value per year (9% cost of capital, 6% storage and handling, 5% obsolescence and shrinkage). Velomaat or Lindenhoeve may use a different rate. A5. Lost margin from unfilled order lines: about EUR 0.9M gross margin a year, Pieter's estimate from 'not available' events in the B2B webshop and calls logged by the field reps. Base case recovers 25% of this (low 0%, high 40%). A6. Buyer time: 30% less time on routine ordering for seven buyers, about 2 FTE of capacity, valued at EUR 130,000 a year but not counted in payback. A7. Active SKUs stay below the 25,000 Growth limit; above it, extra capacity is EUR 6,000 a year per 5,000 SKUs."
+    },
+    {
+      "heading": "Results: cash release",
+      "body": "Base case (18%): EUR 5.76M released within 12 months of go-live, of which EUR 2.30M in the first six months (by mid-October 2027). Low case (10%): EUR 3.20M in 12 months, EUR 1.28M in six months. High case (25%): EUR 8.00M in 12 months, EUR 3.20M in six months. For context: the base case brings healthy-stock turns from 2.0 to about 2.4. None of these figures include the EUR 9.0M obsolete e-bike stock; how that is cleared is Velomaat's decision and its proceeds should not be attributed to Tideline."
+    },
+    {
+      "heading": "Results: P&L benefits, cost and payback",
+      "body": "Year one after go-live, base case: carrying-cost saving EUR 576,000 (average reduction of EUR 2.88M over the year at 20%), recovered gross margin EUR 225,000, total EUR 801,000. Low case: EUR 320,000 carrying cost, no margin recovery, total EUR 320,000. High case: EUR 800,000 plus EUR 360,000, total EUR 1,160,000. Run-rate carrying-cost saving from year two: EUR 1.15M (base), EUR 0.64M (low), EUR 1.60M (high). Tideline cost: year one EUR 111,000 (Growth EUR 72,000 + Supplier Portal EUR 9,000 subscription, EUR 30,000 implementation, billed 50% at kickoff and 50% at go-live); years two and three EUR 81,000 a year plus CPI, capped at 5%. Net year-one benefit: EUR 690,000 (base), EUR 209,000 (low), EUR 1,049,000 (high). Payback on P&L benefits: around month 4 after go-live in the base case, month 7 in the low case, month 3 in the high case."
+    },
+    {
+      "heading": "Sensitivity",
+      "body": "The result is most sensitive to the reduction percentage and the phasing. If go-live slips by one month, the six-month figure falls by roughly EUR 0.3M in the base case because one fewer purchase cycle is planned with Tideline before mid-October. If the carrying-cost rate is 15% instead of 20%, base-case year-one P&L benefit falls to EUR 657,000 and payback stays at around month 4 (month 8 in the low case). Even with no margin recovery, a 10% reduction and a 15% carrying-cost rate, year-one benefit (EUR 240,000) is more than twice the year-one cost."
+    },
+    {
+      "heading": "What this analysis does not include",
+      "body": "The EUR 9.0M obsolete e-bike components (clean-up already under way through an outlet partner and the Q4 2026 write-down). Benefits of the Supplier Portal: shorter and more predictable confirmations from suppliers who adopt it would reduce safety stock further, but we have not quantified this. Freight savings from fuller, better-composed containers. Prevention of future obsolescence at model-year changes: Tideline phases out superseded items in the forecast, but the value depends on future model-year decisions by the e-bike brands. Revenue growth in Germany via the Mönchengladbach cross-dock."
+    },
+    {
+      "heading": "Open questions for Velomaat",
+      "body": "1. Which carrying-cost rate does Lindenhoeve use in board papers? 2. Is the EUR 0.9M lost-margin estimate one the board has seen before, or should it be left out? 3. Is a January contract and 12 April go-live realistic for Kees's team alongside the Q1 webshop release? 4. Should the board version lead with the low case? 5. Bram: do the observed lead times (median 104 days, P90 131) match your own supplier tabs?"
+    },
+    {
+      "heading": "Next steps",
+      "body": "Velomaat to comment on the assumptions by 4 December. Tideline to issue version 1.0 with Velomaat's figures, a one-page summary in the format Marloes needs for the board paper and the cash-release phasing month by month. Review on Teams with Marloes and Pieter before 17 December. This draft is indicative and not an offer; commercial terms will follow in a proposal."
+    }
+  ]
+}

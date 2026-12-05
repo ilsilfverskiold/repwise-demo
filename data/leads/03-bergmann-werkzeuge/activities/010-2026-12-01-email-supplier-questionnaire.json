@@ -1,0 +1,26 @@
+{
+  "id": "a-03-010",
+  "leadId": "lead-03",
+  "type": "email",
+  "date": "2026-12-01T08:12:00+01:00",
+  "title": "Jonas sends the procurement supplier questionnaire (answers due 11 December)",
+  "ownerId": "tm-hannah",
+  "summary": "Jonas sends Bergmann's supplier questionnaire (64 questions in seven sections) and its data processing agreement template, with answers requested by 11 December. Matthias Bergmann's questions on stability, an exit after year one and escrow are to be answered in the questionnaire; Yusuf Demir has added four SAP questions and wants written answers before deciding on a technical session; the updated works-council description is due by 4 December.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-03-proposal"],
+  "threadId": "thr-03-proposal",
+  "direction": "inbound",
+  "from": { "name": "Jonas Weber", "email": "jonas.weber@bergmann-werkzeuge.example" },
+  "to": [{ "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" }],
+  "cc": [
+    { "name": "Claudia Brenner", "email": "claudia.brenner@bergmann-werkzeuge.example" },
+    { "name": "Dr. Sabine Krämer", "email": "sabine.kraemer@bergmann-werkzeuge.example" }
+  ],
+  "subject": "Re: Bergmann x Tideline: proposal, mutual action plan and works-council description",
+  "body": "Dear Hannah,\n\nThank you for the meeting on 26 November. As agreed, please find attached the supplier questionnaire of our procurement department (Lieferantenselbstauskunft für IT-Dienstleister) and our template for the data processing agreement. I ask for your answers by Friday, 11 December 2026, 12:00.\n\n1. Structure. The questionnaire has 64 questions in seven sections: A. Company and financial data (including the annual financial statements for 2024 and 2025); B. Insurance; C. Information security (ISO 27001 certificate; the SOC 2 report under NDA); D. Data protection (AVV according to Art. 28 GDPR, technical and organisational measures, sub-processors); E. Business continuity and exit; F. Sustainability and the declaration under the Supply Chain Due Diligence Act; G. References.\n\n2. Section E. Herr Bergmann has asked that the answers to his three questions are included in this section, so that our lawyer reads everything in one place:\n   a) Tideline's stability and what happens in the case of a change of control;\n   b) the exit at the end of the first year, linked to the agreed success criteria, with the proposed contract wording;\n   c) data escrow: the nightly export to Bergmann's own storage, and whether an escrow of the software is possible, and under which conditions.\n\n3. Section C. Herr Demir has added four questions (C.11 to C.14) on the SAP technical user, the authorisation objects, the expected load on the production system and the procedure at the S/4HANA cutover. He has told me that he would prefer to read written answers to these before he decides on the technical session with Herr Kessler and Frau Raman. I would have preferred the session. I report it as it is.\n\n4. Section D. Our data protection officer prefers our own AVV template (attached). If Tideline must use its own data processing agreement, please mark the deviations from our template, so that the review is quicker.\n\n5. Works council. The session of the works council is on 9 December. As discussed, please send me the updated description, including the answer of your product team on the technical deactivation of the evaluation per planner, by 4 December, so that I can give it to Herr Köhler in time.\n\n6. Contacts. For questions on the form itself, please contact Frau Claudia Brenner in procurement (in copy). For questions on the content, please contact me.\n\nI am aware that ten days in December is short. If an answer cannot be complete by 11 December, please tell me which answer and when it will follow. An answer that is marked as incomplete is better than a complete answer that is wrong.\n\nMit freundlichen Grüßen / Kind regards\nJonas\n\nJonas Weber\nDirector of Operations\nBergmann Präzisionswerkzeuge GmbH\nFabrikstraße 14, 73728 Esslingen am Neckar\n+49 151 0000 3826\njonas.weber@bergmann-werkzeuge.example",
+  "attachments": [
+    { "fileName": "Bergmann_Lieferantenselbstauskunft_IT-Dienstleister_2026.xlsx" },
+    { "fileName": "Bergmann_AVV_Vorlage_2026.docx" }
+  ]
+}

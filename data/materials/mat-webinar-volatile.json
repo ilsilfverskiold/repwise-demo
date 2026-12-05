@@ -1,0 +1,188 @@
+{
+  "id": "mat-webinar-volatile",
+  "title": "Webinar: Forecasting in Volatile Categories (15 Sep 2026)",
+  "type": "webinar",
+  "format": "video",
+  "fileName": "Tideline_Webinar_Volatile_Categories_2026-09-15.mp4",
+  "version": "1.0",
+  "lastUpdated": "2026-09-16",
+  "ownerTeam": "Marketing (Demand Generation)",
+  "audience": "Planners, buyers, S&OP and supply-chain leads in grocery, food production, pharmacy and health and beauty, fashion and other categories driven by promotions, weather, seasons and shelf life.",
+  "description": "Recording and slides of the 60-minute webinar held on 15 September 2026. Priya Raman, Senior Solutions Engineer, explains why volatile demand is more predictable than it looks, how to plan against a range rather than a single number, how to handle promotions and weather, and how to measure accuracy properly. Guest speaker Maria Öhman, COO of Norrlands Dagligvaror, describes how her buyers came to trust the forecasts. Includes the Q&A, with a detailed question on the Fresh module from Lena Brandt of Alpenmilch Salzburg.",
+  "whenToUse": "Send the recording to registrants and to prospects in grocery, dairy and food production, pharmacy, health and beauty, and fashion. Send the slides as a follow-up after discovery calls where volatility, promotions or shelf life came up. SDR follow-up for attendees within two working days, referring to the questions they asked.",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Forecasting in Volatile Categories",
+      "content": [
+        "Webinar, Tuesday 15 September 2026, 10:00-11:00 CEST",
+        "Priya Raman, Senior Solutions Engineer, Tideline",
+        "Guest: Maria Öhman, COO, Norrlands Dagligvaror",
+        "Moderator: Elin Sjöberg, Tideline"
+      ],
+      "visual": "Title slide with a jagged weekly demand line that resolves into a smooth teal forecast band; speaker photos along the bottom.",
+      "speakerNotes": "Elin opens: welcome, housekeeping (questions in the Q&A panel at any time, recording and slides sent to everyone tomorrow), introduces Priya and Maria. Priya starts with a show of hands through a poll: 'Which category gives you the most sleepless nights?' Options: promotions, weather-driven, seasonal, fresh and short shelf life, new products."
+    },
+    {
+      "number": 2,
+      "title": "What makes a category volatile?",
+      "content": [
+        "Promotions: retailer and own campaigns that multiply demand for a week and depress it afterwards",
+        "Weather: a warm weekend moves ice cream, barbecue, drinks, garden and outdoor gear",
+        "Seasons that shift: Easter, cold-and-flu and allergy seasons start on different dates each year",
+        "Short life cycles: fashion drops, new products with no history",
+        "Shelf life: perishables turn every forecast error into either waste or an empty shelf"
+      ],
+      "visual": "Five small multiples of weekly demand, one per source of volatility, each with its typical pattern highlighted: promotion spikes with post-promotion dips, temperature-linked peaks, a moving seasonal hump, a launch curve and a fresh item with waste bars below the line.",
+      "speakerNotes": "Poll result shown live: promotions and fresh came out on top. Priya's point: volatility has causes, and most of them are known in advance, which is what makes it forecastable."
+    },
+    {
+      "number": 3,
+      "title": "Volatile is not the same as unpredictable",
+      "content": [
+        "Demand = baseline + known drivers + noise",
+        "Promotions, holidays, price changes and weather are known or forecastable before they happen",
+        "Once the drivers are modelled, what is left is much smaller than the raw swings",
+        "Only the remaining noise needs safety stock"
+      ],
+      "visual": "Decomposition chart for ice cream in the Nordic Grocers demo data: the raw weekly series on top, then baseline, promotion effect, holiday effect and temperature effect, with a small residual band at the bottom.",
+      "speakerNotes": "The ice cream example from the demo tenant: raw demand swings by a factor of four across the summer; after the drivers are taken out, the remaining week-to-week noise is a fraction of that. The message: do not buy safety stock for things you could have forecast."
+    },
+    {
+      "number": 4,
+      "title": "Three common mistakes",
+      "content": [
+        "Chasing the last spike: ordering for next week what sold last week",
+        "Averaging away the drivers: moving averages that smear promotions and holidays across normal weeks",
+        "Planning against a single number: ignoring how uncertain the forecast is"
+      ],
+      "visual": "Three mini-charts, each showing the mistake in red against a correct forecast in teal: a reactive forecast lagging the spike, a moving average flattening promotion peaks, and a point forecast with no uncertainty band.",
+      "speakerNotes": "Most teams make all three at once, because spreadsheets make them easy. The moving average is especially damaging after a promotion: it inflates the base for weeks afterwards, which is exactly when demand dips."
+    },
+    {
+      "number": 5,
+      "title": "Plan against a range, not a number",
+      "content": [
+        "A probabilistic forecast gives a range: P10, P50, P90",
+        "Safety stock comes from the width of the range, not from a rule of thumb",
+        "Choose where in the range to order based on the cost of being wrong",
+        "Long shelf life and high margin: order towards P90. Short shelf life and low margin: order nearer P50"
+      ],
+      "visual": "Forecast fan chart for a chilled item over two weeks with P10, P50 and P90 lines; a side panel comparing the cost of one unit of waste with the cost of one lost sale and the order quantity that balances them.",
+      "speakerNotes": "This is the classic newsvendor logic, in plain words: if a unit left over costs you more than a unit not sold, order lower in the range, and the other way round. For fresh, the answer differs per item and per day of the week."
+    },
+    {
+      "number": 6,
+      "title": "Promotions: uplift, cannibalisation and the dip",
+      "content": [
+        "Uplift depends on mechanic, display, price and season, not just on 'promotion yes or no'",
+        "Cannibalisation: the promoted item takes sales from its neighbours",
+        "Pull-forward: customers stock up, so the weeks after a promotion dip",
+        "The promotion calendar is a forecast input; late changes need to reach planning the same day"
+      ],
+      "visual": "Promotion anatomy chart: baseline, uplift during the promotion week, a dip on the sister item, and a post-promotion trough, with the net incremental volume shaded.",
+      "speakerNotes": "The 500 g and 1 kg yoghurt example from the demo tenant: 520 units of uplift on the 1 kg pack, 140 units taken from the 500 g. Net incremental volume is what matters for the supplier order and for judging whether the promotion paid off."
+    },
+    {
+      "number": 7,
+      "title": "Weather: useful where it matters",
+      "content": [
+        "Item-level sensitivity: ice cream reacts strongly, crispbread hardly at all",
+        "Weather forecasts are useful about 7-10 days ahead, which covers most fresh ordering",
+        "Beyond that, use seasonal norms and treat a hot summer as a scenario",
+        "Do not force weather onto categories where it adds noise"
+      ],
+      "visual": "Bar chart of estimated temperature sensitivity by category, from ice cream and soft drinks at the top to dry goods near zero, next to a line showing how weather-forecast skill declines with horizon.",
+      "speakerNotes": "Weather also matters outside food: garden, outdoor clothing, heating and some pharmacy categories. The model learns the sensitivity per item and location from history; nobody has to configure it."
+    },
+    {
+      "number": 8,
+      "title": "Measure accuracy the right way",
+      "content": [
+        "Measure at the level you order: SKU-location-week, or SKU-location-day for fresh",
+        "Use 1 − WMAPE (weighted by volume), not a simple average of percentage errors",
+        "Report bias separately: consistently high is a different problem from noisy",
+        "Measure promotional weeks separately from normal weeks",
+        "Track whether planner overrides add value"
+      ],
+      "visual": "Accuracy dashboard mock-up: 1 − WMAPE and bias by category, split into promotional and normal weeks, and a forecast-value-added bar for planner overrides.",
+      "speakerNotes": "Explain WMAPE: the sum of absolute errors divided by the sum of actual sales. It weights each item by how much it sells, which tracks money better than averaging percentage errors across slow and fast items. Promotional weeks are often where planners add the most value with overrides and where the model learns the most from them."
+    },
+    {
+      "number": 9,
+      "title": "Customer story: Norrlands Dagligvaror",
+      "content": [
+        "Grocery and food wholesaler in northern Sweden: 14,500 SKUs, 4,100 fresh and chilled, two DCs",
+        "Volatility from Midsummer, the winter sports weeks and Easter in the mountain resorts, and summer cottages",
+        "Fresh waste down 31% in the first 12 months",
+        "Forecast accuracy (1 − MAPE, volume-weighted) from 63% to 81%",
+        "Buyers spend about 2 hours less per day on ordering"
+      ],
+      "visual": "Photo of the Sundsvall distribution centre with four result figures overlaid; Maria Öhman's photo and title in the corner.",
+      "speakerNotes": "Maria's segment, about ten minutes, interviewed by Priya. Her themes: the buyers' scepticism after an earlier tool nobody could explain; why the driver explanations changed that; the three-week parallel run on dairy; what Midsummer looks like in the data now. Her line that got the most reactions in the chat: 'The buyers argued with the proposals less than with each other.'"
+    },
+    {
+      "number": 10,
+      "title": "When volatility meets shelf life",
+      "content": [
+        "Usable stock is stock that can still be sold, not everything on the shelf",
+        "Order on daily cycles where shelf life is short",
+        "Allocate first-expired-first-out, and respect customers' minimum remaining shelf life",
+        "Flag near-expiry stock early enough for a markdown to work",
+        "Record waste by cause, so reporting and improvement use the same data"
+      ],
+      "visual": "Timeline of one chilled item from receipt to expiry, showing the sales window, the point where markdown is suggested and the point where it becomes waste; a waste-by-cause donut chart alongside.",
+      "speakerNotes": "This is what Tideline Fresh does; keep the product mention short and practical. Note that customers' minimum remaining shelf life on delivery effectively shortens the sales window for producers and wholesalers."
+    },
+    {
+      "number": 11,
+      "title": "Five things to do this quarter",
+      "content": [
+        "Separate promotional and normal weeks in your accuracy reporting",
+        "Measure bias as well as accuracy",
+        "Get the promotion calendar into planning as data, not as an email",
+        "Define the cost of waste and of a lost sale for your top fresh items",
+        "Review your biggest forecast misses weekly and record why they happened"
+      ],
+      "visual": "Checklist with five boxes and short explanations.",
+      "speakerNotes": "All five can be done without new software. Priya closes the talk and hands back to Elin for the Q&A."
+    },
+    {
+      "number": 12,
+      "title": "Questions and next steps",
+      "content": [
+        "Q&A with Priya Raman and Maria Öhman",
+        "Free Forecast Health Check: 24 months of sales history, results within two weeks",
+        "Recording and slides will be sent to all registrants on 16 September"
+      ],
+      "visual": "Q&A slide with the Health Check offer, a QR code to the sign-up page and Tideline contact details.",
+      "speakerNotes": "Elin reads out questions in the order they were upvoted. Questions not answered live are answered by email within a week."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "About the webinar",
+      "body": "Date and time: Tuesday 15 September 2026, 10:00-11:00 CEST, on Zoom webinar.\nSpeakers: Priya Raman, Senior Solutions Engineer, Tideline; guest Maria Öhman, COO, Norrlands Dagligvaror.\nModerator: Elin Sjöberg, Tideline.\nAttendance: 384 registrations, 171 live attendees from 11 countries, average viewing time 41 minutes. 46 questions were submitted; 9 were answered live and the rest are answered by email.\nThe recording and slides were sent to all registrants on 16 September and are available on demand on the Tideline website."
+    },
+    {
+      "heading": "Summary of the talk",
+      "body": "Priya Raman argued that most volatility has known causes: promotions, holidays, price changes, weather and seasons that move from year to year. A forecast that models these drivers explicitly leaves far less unexplained noise than the raw swings suggest, and only that remaining noise needs safety stock. She described three common mistakes (chasing the last spike, averaging away the drivers with moving averages, and planning against a single number) and showed how probabilistic forecasts let planners choose an order quantity based on the cost of being wrong: lower in the range for short-shelf-life, low-margin items and higher for long-life, high-margin ones.\n\nOn promotions, she separated uplift, cannibalisation of neighbouring items and the post-promotion dip, using the yoghurt example from Tideline's demo environment, and argued that the promotion calendar has to reach planning as data, the same day it changes. On weather, she showed that sensitivity differs greatly by item and that weather forecasts help most in the 7-10 day ordering horizon. On measurement, she recommended 1 − WMAPE at the level orders are placed, bias reported separately, promotional weeks measured separately, and tracking whether planner overrides add value.\n\nIn the customer segment, Maria Öhman described how Norrlands Dagligvaror's buyers, wary after an earlier tool nobody could explain, came to trust forecasts once they could see the drivers behind each number and test them in a three-week parallel run on dairy. Norrlands cut fresh waste by 31% in the first 12 months, raised forecast accuracy from 63% to 81% and gave buyers about two hours a day back. The talk closed with five steps any team can take this quarter without new software."
+    },
+    {
+      "heading": "Key takeaways",
+      "body": "- Volatile does not mean unpredictable: model the drivers and buffer only the noise.\n- Plan against a range, and choose the order point from the cost of waste versus the cost of a lost sale.\n- Promotions need uplift, cannibalisation and the post-promotion dip modelled separately, and a promotion calendar that reaches planning as data.\n- Use weather where it matters and over the horizon where it is reliable.\n- Measure accuracy as 1 − WMAPE at ordering level, report bias separately, and track whether overrides help.\n- Trust comes from transparency: buyers adopt forecasts they can explain and challenge."
+    },
+    {
+      "heading": "Q&A: Fresh for a dairy producer (Lena Brandt, Alpenmilch Salzburg)",
+      "body": "Lena Brandt, Head of S&OP at Alpenmilch Salzburg, asked the most upvoted question of the session:\n\n“Your Fresh module is about ordering against remaining shelf life. We're a dairy cooperative, so we don't order fresh product, we make it. The shelf-life clock starts at our plant, our supermarket customers reject deliveries below a minimum remaining shelf life, and milk intake varies with the season whether we like it or not. Does Fresh plan production quantities against the customers' minimum remaining shelf life, or is it only built for buyers placing purchase orders? And when a retail chain moves a promotion by a week at ten days' notice, how quickly does the plan follow?”\n\nPriya Raman answered in three parts. First, Fresh plans daily finished-goods requirements per SKU with shelf life at dispatch and customer-specific minimum remaining shelf life taken into account. A yoghurt with 21 days of shelf life going to a chain that requires 14 days on delivery effectively has a seven-day window for that customer, and the requirements reflect that. Those requirements are handed to the producer's own production scheduling: Tideline does not sequence production lines or optimise the plant schedule, and it does not plan milk intake. Second, in Scenario expected milk intake can be loaded as a supply constraint, so the S&OP team sees where demand and supply diverge and where surplus milk would need to go into longer-life products such as cheese or butter; the decision stays with the S&OP team. Third, when the promotion calendar changes through a file or the API, the next forecast run (nightly by default, intraday if configured) moves the uplift and the post-promotion dip with it. 'What we can't do is make your retail customer tell you earlier,' Priya said.\n\nLena followed up in the chat: 'So the shelf-life logic is there and the scheduling isn't. That's actually the split I'd want, but I'd like to see it on dairy data.' Priya agreed that most of Tideline's Fresh customers today are wholesalers and retailers, and that for a producer she would rather prove it in a backtest on the producer's own data than claim it."
+    },
+    {
+      "heading": "Q&A: other questions",
+      "body": "How much history do you need? Ideally 24 months, so the model sees every season at least twice; 12 months is workable with more uncertainty. New products are forecast from look-alike items.\n\nAn attendee from a health and beauty retailer asked how to avoid being late when the cold-and-flu season starts at a different time each year. Priya: the seasonal profile is learned per category, recent weeks are weighted more heavily when demand starts to run ahead of the profile, temperature is a driver for some of these categories, and the exception queue flags items where actual sales run ahead of the forecast several days in a row, so planners see an early start before the shelves are empty.\n\nHow did you get buyers to trust it? Maria Öhman: start with one category and run in parallel; let buyers override anything but record why; review the biggest misses together each week, whether the model or the buyer was wrong. 'After two weeks they argued with the proposals less than with each other.'\n\nIs our data used to train models for other customers? No. Models are trained per customer, data is hosted in the EU only, with the primary region in Sweden and disaster recovery in the Netherlands, and it is never used to train models for anyone else.\n\nDoes weather help outside food? For some categories, such as garden, outdoor clothing, heating and some pharmacy ranges, yes. For most non-food categories the effect is small, and the model learns that rather than forcing it."
+    },
+    {
+      "heading": "Follow-up",
+      "body": "- All registrants received the recording and slides on 16 September 2026.\n- Attendees who asked questions are followed up by the SDR team within two working days, with the account executive for their territory copied where the question shows a live project.\n- Attendees from grocery, dairy and food production, pharmacy and health and beauty are offered a Forecast Health Check.\n- Questions not answered live are answered by email within a week of the webinar."
+    }
+  ]
+}

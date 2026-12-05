@@ -1,0 +1,237 @@
+{
+  "id": "a-03-007",
+  "leadId": "lead-03",
+  "type": "call",
+  "date": "2026-11-05T17:30:00+01:00",
+  "title": "Jonas calls after the Ekberg reference: works council and per-planner overrides",
+  "ownerId": "tm-hannah",
+  "summary": "Jonas reports that the reference call with Patrik Sandell went well. He then raises the works council: under German co-determination rules, a system that can evaluate individual planners' performance needs the works council's agreement, possibly a works agreement. He asks five precise questions about override logging. Hannah answers what she knows, commits to a written description for the works council with the proposal, and they agree to add the works council to the action plan.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "inbound",
+  "durationMinutes": 27,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Jonas Weber",
+      "title": "Director of Operations",
+      "side": "prospect",
+      "personId": "p-03"
+    }
+  ],
+  "outcome": "Reference positive. Works-council consultation identified as a formal step that could delay the decision. Hannah to deliver a written description of override logging and configuration options for the works council together with the proposal on 18 November; Jonas to brief the works council chair informally.",
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:07",
+      "text": "Hannah Fischer."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:00:14",
+      "text": "Hannah, it is Jonas. Do you have twenty minutes? It is about the reference call, and one other topic."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:36",
+      "text": "Hallo Jonas, yes, of course, I'm at my desk. How was it?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:00:53",
+      "text": "Good. I will say it in order. First, Herr Sandell is a serious man. He did not sell anything, which I appreciated. He said the integration with ECC took ten weeks and his IT spent six days, which matches what you said. He said the planners were skeptical for three weeks, and then they started to trust the exceptions list, because it showed them why. And he said the best planner is still better than the system on some parts, and the system is better on the parts nobody has time for. That I liked."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:15",
+      "text": "[laughter] That sounds like Patrik. Did he say anything that worried you?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:02:33",
+      "text": "Two things, and he said them himself, which is why I trust the rest. In the second month, the lead-time data for one supplier was wrong in SAP, and the system ordered too much for some weeks. Your team found it and fixed it in a few days. And their S/4 migration is next year, so he cannot tell me how the switch goes. Herr Demir will ask me this."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:03:51",
+      "text": "Both true, and I'm glad he said it. On the S/4 switch, Priya can give Herr Demir names of customers who have migrated with us running, outside spare parts. I've offered the technical session, he hasn't confirmed yet."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:04:38",
+      "text": "He will confirm when the S/4 plan allows it. This is his sentence. Now the other topic. It is more important, I think."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:06",
+      "text": "Okay."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:05:10",
+      "text": "Herr Sandell told me, proudly, that every month they review the override report per planner. Who improved the forecast, who made it worse. In Sweden they informed the union and it was fine. In Germany it is different. You know the Betriebsverfassungsgesetz?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:06:10",
+      "text": "Paragraph eighty-seven. Technical systems that are suitable to monitor the behaviour or performance of employees. The works council has co-determination. I know it from SAP projects, every HR module. And, honestly, Jonas, I should have raised this at the plant visit. Günter's question in the demo was exactly this, and I wrote it in my email, but I should have asked in September."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:07:28",
+      "text": "Suitable to monitor. Not intended. Suitable. This is the point. Even if we never look at the report, if the system can show it, the Betriebsrat has a say. I spoke yesterday informally with Herr Köhler, the chair. He was relaxed, but he said: if it is per person, we need a Betriebsvereinbarung. A works agreement."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:08:47",
+      "text": "And how long does that usually take at Bergmann?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:08:57",
+      "text": "It depends on the topic and on the mood. The works council meets every two weeks. The next sessions are the twenty-fifth of November, the ninth of December, then the thirteenth of January. For the time recording system three years ago it took four months. For a simple system with a clear description, it can be two sessions."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:10:09",
+      "text": "Four months would be after your management meeting."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:10:23",
+      "text": "Yes. This is why I call. I have five questions. Please answer what you know and tell me what you do not know. Do not guess."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:10:48",
+      "text": "Promised. Go ahead, I'm writing."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:10:58",
+      "text": "One. Are overrides stored with the name or user ID of the planner?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:11:16",
+      "text": "Yes. Every change is logged with the user, the time, the old and new value and the reason code. That's the audit trail. It's there for traceability, so you can see who changed what, for example if an order goes wrong. I don't think that can be switched off entirely, and I'd be careful promising it, because your auditors may actually want it."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:12:31",
+      "text": "Understood. Two. The evaluation, the forecast value added, can it be restricted? Only per team, not per person? Or switched off?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:06",
+      "text": "What I know: the report can be rolled up per reason code, per category, per team, and access to reports is controlled by roles. So you could decide that nobody has a role that sees it per person. What I don't know for sure: whether the per-person view can be technically disabled, so that not even an administrator can produce it, and whether you can set a minimum group size, say five planners. I'll get a definite answer from our product team."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:14:43",
+      "text": "This difference is important for Herr Köhler. 'Nobody has the role' is an organisational rule. 'It is not possible' is a technical rule. The Betriebsrat prefers technical rules."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:15:22",
+      "text": "Genau. I understand. I'll ask exactly that question."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:15:36",
+      "text": "Three. Who at Tideline can see the user data? Your support, your engineers?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:15:57",
+      "text": "Only named people with a role for your account, support and the customer success manager, and every access is logged. It's in the data processing agreement and the security overview. I'll include the exact wording."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:16:44",
+      "text": "Four. How long are the logs kept?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:16:54",
+      "text": "I don't know the default retention for the override log by heart. I'll find out, and whether it can be configured. I won't guess."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:17:23",
+      "text": "Good. Five. Do you have this written down already? A description that a works council can read. Not a sales document. A description of what is stored, who sees it and what can be configured."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:18:09",
+      "text": "We have customers in Germany, in retail, where this must have come up, so I hope we have something I can adapt. If not, I'll write it with Priya. Either way, I'll send you a description for the works council together with the proposal on the eighteenth. In German as well as English."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:19:13",
+      "text": "In German, please. Herr Köhler reads English, but he will not want to."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:19:31",
+      "text": "[laughter] In German. And, Jonas, can I ask, what would you suggest for the timing? I don't want the works council to become the reason the decision moves to March."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:20:06",
+      "text": "I have thought about this. My proposal: I give Herr Köhler the description before the session on the ninth of December. If the evaluation per person can be switched off technically, I think he will agree that a short Betriebsvereinbarung is enough, perhaps one page. Then Matthias can decide in January with the condition that the works council agrees. And until it agrees, the evaluation per person is not active. This is how we did it with the new MES."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:21:50",
+      "text": "That's a very good plan. And it doesn't block the project, the forecasting and ordering work without the per-person report. I'll put it in the mutual action plan as its own step, with you and Herr Köhler as owners and me for the description."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:22:39",
+      "text": "Yes. One more thing. Matthias. I told him about the reference. He listened, and then he said: 'Schweden ist nicht Schwaben.'"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:23:11",
+      "text": "[laughter] Sweden is not Swabia. Okay. That's, I can't argue with that."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:23:29",
+      "text": "He meant it half as a joke. Only half. He will ask about a German reference again, and about your company. And, as I said in Esslingen, think about the exit door before he asks. He will ask in the proposal meeting."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:24:19",
+      "text": "I'm working on it. I'd rather have a real answer than a nice slide, so I'm checking with our VP Sales and our legal team what we can offer. And the proposal comes on the eighteenth, with the action plan and the description for the works council."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:25:09",
+      "text": "Good. Then the proposal meeting with Matthias and Sabine on the twenty-sixth, at two o'clock. I will send the invitation."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:25:34",
+      "text": "Twenty-sixth, fourteen hundred. Perfect. Thank you for calling, Jonas, and thank you for being so direct about the works council. Really."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:26:02",
+      "text": "It is better to be direct in November than surprised in January. Schönen Abend, Hannah."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:26:20",
+      "text": "Schönen Abend, Jonas. Tschüss."
+    }
+  ],
+  "repNotes": "Ref call w/ Patrik positive (10 wks, 6 IT days, honest about the lead-time data issue). BIG: Betriebsrat. §87 BetrVG, override log per user = 'suitable to monitor' -> works agreement likely. WC sessions 25 Nov, 9 Dec, 13 Jan. Time recording system took 4 months!! Jonas's plan: description before 9 Dec, decision in Jan 'subject to WC', per-person FVA off until agreed. NEED from product: can per-user FVA be disabled technically (not just roles)? min group size? log retention? German description by 18 Nov. Matthias: 'Schweden ist nicht Schwaben.' Exit clause -> ask Johan + legal. I should have asked about the Betriebsrat in September. Ärgerlich."
+}

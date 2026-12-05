@@ -1,0 +1,26 @@
+{
+  "id": "a-09-009",
+  "leadId": "lead-09",
+  "type": "email",
+  "date": "2026-12-02T09:15:00+00:00",
+  "title": "Rahul confirms the shortlist (Tideline and Kinetiq) and a scored scripted demo on 13 January",
+  "ownerId": "tm-daniel",
+  "summary": "Rahul confirms Tideline and Kinetiq SCM as the shortlist and sets the final stage: a scored scripted demo in Reading on 13 January 2027 (script and anonymised data by 18 December, commercial proposal by 8 January). Commercials will be scored on three-year total cost including offsets from existing agreements. Customer-managed keys remain a scored gap; Andrew has asked Kinetiq for the same one-page cash comparison Daniel sent.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-09-rfi",
+  "direction": "inbound",
+  "from": { "name": "Rahul Mehta", "email": "rahul.mehta@corvidcomponents.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [
+    { "name": "Gemma Clarke", "email": "gemma.clarke@corvidcomponents.example" },
+    { "name": "Louise Grant", "email": "louise.grant@corvidcomponents.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Corvid Components: demand planning shortlist and final stage",
+  "body": "Daniel,\n\nFollowing the RFI and the security review, Corvid has shortlisted two vendors for the final stage: Tideline and Kinetiq SCM. The other responses will not be taken forward.\n\nFinal stage:\n\n1. Scripted demo and vendor session at Corvid, Reading, on Wednesday 13 January 2027, 09:30-12:30 for Tideline. Kinetiq has the afternoon; Louise drew the order.\n\n2. The script and an anonymised data sample (about 2,000 SKUs across four product families, 24 months of sales, receipts and open orders) will be issued through the supplier portal by Friday 18 December. Questions on the script by 6 January; answers will be shared with both vendors.\n\n3. Scoring panel: myself, Gemma Clarke, Andrew Fenwick, two planners (Priti Shah and Marcus Webb), and Louise Grant for the commercial section. Weights are unchanged from the RFI: functional fit 30%, technical and security 25%, commercials 20%, vendor viability 15%, implementation and support 10%. Commercials will be assessed on three-year total cost to Corvid, including any offsets available through existing agreements.\n\n4. Please submit your commercial proposal by Friday 8 January: a one-year term with an option to extend, plus a three-year view for comparison. Include the change-of-control wording we discussed.\n\nOn security: Priya's note on the SCIM department attribute closes question 83, thank you. Question 47 (customer-managed keys) remains scored as a gap. The live audit scenario we discussed is scenario 11 in the script. It will be live, not a slide.\n\nAndrew has your one-page comparison. He has asked the other vendor for the same format, which I mention so you aren't surprised if he quotes their numbers back at you.\n\nI also received the transcript of the 20th. The dates check out.\n\nRegards,\nRahul\n\nRahul Mehta\nHead of IT\nCorvid Components Ltd\n+44 7700 900 586",
+  "attachments": [
+    { "fileName": "Corvid_Demand_Planning_Final_Stage_Instructions.pdf" }
+  ]
+}

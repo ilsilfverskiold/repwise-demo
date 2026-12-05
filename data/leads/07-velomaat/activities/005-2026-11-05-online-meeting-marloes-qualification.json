@@ -1,0 +1,396 @@
+{
+  "id": "a-07-005",
+  "leadId": "lead-07",
+  "type": "online_meeting",
+  "date": "2026-11-05T16:00:00+01:00",
+  "title": "Qualification with Marloes de Vries (COO): budget, board date, one question",
+  "ownerId": "tm-daniel",
+  "summary": "Marloes explains the three workstreams of the inventory reset, confirms about EUR 100,000 set aside for tooling in 2027 and the Lindenhoeve board on 17 December, and states her one question: the cash release six months after go-live. She rules the EUR 9M obsolete stock out of scope, describes a slow Kinetiq implementation at her previous employer, and agrees to an on-site demo on Velomaat data on 19 November.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 30,
+  "durationMinutes": 30,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Marloes de Vries",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "s-07-1"
+    },
+    {
+      "name": "Pieter Janssen",
+      "title": "Supply Chain Manager",
+      "side": "prospect",
+      "personId": "p-07",
+      "joinedLateMinutes": 2
+    }
+  ],
+  "agenda": [
+    "The inventory reset programme and what Marloes needs from it",
+    "Budget and the Lindenhoeve board on 17 December",
+    "Decision process",
+    "Next step: session on Velomaat data"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:00:03",
+      "text": "Good afternoon. Marloes. Pieter is coming, he's in the warehouse, he's always in the warehouse. Shall we start? I have thirty minutes and I'll use twenty-eight."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:23",
+      "text": "Let's start. Thanks for making the time. How was Germany? Pieter said you were at the cross-dock."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:00:39",
+      "text": "Fine. It works. The 3PL has a coffee machine that is better than ours, which is a problem for morale. [laughs] Okay. Pieter told me about you. Bram didn't hate you, which I'm told is significant. What do you want to know?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:17",
+      "text": "Three things, and then you tell me if it's worth anyone's time to continue. What you need the inventory reset to deliver and by when. How a decision like this gets made with the board. And whether there's budget for tooling in it, or whether we'd be competing with something else for the money."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:02:01",
+      "text": "Good. Clear. Okay. The reset has three parts. One, the old e-bike stock, the nine million. That's a clean-up. Outlet partner, discount campaigns to shops, and a write-down in Q4. That's finance and me. It's not your business, and I'll be honest, I don't want a software vendor taking credit for my write-down in a board paper."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:57",
+      "text": "Understood. I'd rather not take credit for something we didn't do. It makes the rest of the numbers less believable."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:03:15",
+      "text": "Exactly. Two is buying discipline. That's where a tool comes in, and process. We buy on gut and on Bram, and Bram is very good, but Bram is one person and he's fifty-four. Three is supplier terms. Some European suppliers could hold stock for us, consignment, and we are renegotiating payment terms with a few in Taiwan. That's mine as well."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:04:18",
+      "text": "Hello, sorry, sorry. A truck. Did I miss something?"
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:04:28",
+      "text": "I told him Bram is fifty-four. Carry on. [laughs] So, Daniel. I have one question I care about and I'll ask it every time I see you. What is the cash release in six months?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:55",
+      "text": "Six months from when? From signing, or from go-live?"
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:05:04",
+      "text": "Good question. From go-live. I'm not stupid, I know nothing happens in the implementation. But the board will look at the date on the slide and count six months."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:05:31",
+      "text": "Then the honest answer today is: I don't know yet, and I'd be worried about anyone who gave you a number before seeing your data. What I can tell you is the shape. With ninety to a hundred and twenty day lead times, most of what arrives in the first three or four months after go-live was ordered before go-live. So the release is back-loaded. The first months you get it from not re-buying what's overstocked and from re-sequencing open orders that haven't shipped. The bigger part comes when the first containers that were planned with Tideline land."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:06:52",
+      "text": "So the six-month number is small and the twelve-month number is big."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:04",
+      "text": "Smaller than you'd like, and bigger later. Typically our customers end up fifteen to thirty percent lower on inventory value at the same or better service level, over the first year. On your healthy stock that's a real number. But I'll give you a specific figure when Priya, our solutions engineer, has run your data, not before."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:07:51",
+      "text": "Healthy stock meaning without the nine million."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:58",
+      "text": "Without the nine million. About thirty-two, if Pieter's figures are right."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:08:09",
+      "text": "Thirty-two point something. And the NDA is signed, Daniel. Kees has the extract ready, he sends it Monday. Bram added his columns. He says you owe him a beer if he's right."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:34",
+      "text": "Brilliant, thank you. I'll make sure Priya starts on it the moment it lands."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:08:45",
+      "text": "Okay. Budget. I'll tell you because I don't like games. There is about a hundred thousand euro set aside for the tooling part of the reset, for twenty-twenty-seven. The board approved the programme in principle in September. They want the detailed case on the seventeenth of December. That's the Lindenhoeve board. If the tool is in the paper, I need one page. Cost, cash, timing, risk. One page."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:09:53",
+      "text": "One page I can do. Let me be equally straight on price so you can sanity-check the hundred. For your size it's our Growth tier, seventy-two thousand a year. Pieter and Bram were keen on the supplier portal, that's nine thousand on top. Implementation for Exact Globe, I'd estimate around thirty thousand, one-off. So year one is roughly a hundred and eleven, and eighty-one after that."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:10:57",
+      "text": "A hundred and eleven. Okay. The hundred is not a law of nature if the case is good. But don't make me go back to the board for eleven thousand euro. That's the kind of thing that makes a board ask twenty other questions."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:30",
+      "text": "Noted. Let's see the case first, and then talk about how to make it fit."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:11:44",
+      "text": "Good. Next. Who are you? How many people, who owns you, are you going to be bought by somebody in two years and then the price doubles? I work for private equity, I know how this goes. [laughs]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:18",
+      "text": "[laughs] Fair. A hundred and forty people, Stockholm headquarters, offices in London and Berlin. Two hundred and twelve customers. Series B last year, thirty-two million euro, led by Kvarnberg Ventures. Nobody's buying us that I know of, and the contract has an annual price increase capped at CPI with a ceiling, so a new owner couldn't double it anyway."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:13:12",
+      "text": "Okay. I'll have someone check that. Now, I'll tell you my history so you know where I'm coming from. At my previous company, garden products, wholesale, we did Kinetiq. Nine months of implementation, and we went live with half of it. Good software. Too much software. The planners kept their Excel next to it for a year. I am not doing that again. If I buy something, the buyers use it by April, or it's not worth the paper."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:29",
+      "text": "That's a useful bar. Can I ask, would you look at Kinetiq again here? Or anyone else?"
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:14:45",
+      "text": "Formally, no. The board likes to see that you compared. I might ask them for a number, so I can write 'we compared'. But I'm not doing a tender. I don't have time for a tender, I have a cross-dock and a write-down."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:21",
+      "text": "Understood. And the decision itself, if the board approves the programme on the seventeenth, is it then yours?"
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:15:39",
+      "text": "It's mine. Contracts above fifty thousand need two signatures, mine and the CFO's, that's a formality. Our external lawyer looks at the contract. There's no procurement department, thank God. The board approves the programme and the money, not the vendor. But if the board doesn't approve the programme on the seventeenth, nothing happens until March. They meet every quarter."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:33",
+      "text": "So the seventeenth is the date."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:16:40",
+      "text": "The seventeenth is the date. And whose opinion matters before that: Pieter's and Bram's. Mostly Bram's, sorry Pieter."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:16:58",
+      "text": "No, it's true. [laughs] Bram is the one who has to use it."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:17:10",
+      "text": "And Kees. If Kees tells me it eats his whole first quarter, it's dead. He has the new webshop going live in February."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:17:30",
+      "text": "Kees is on my list. The Exact Globe connector is a small agent on a server in your network that sends extracts out over HTTPS, so no inbound ports and no development. My estimate is a few days of his team's time spread over the first four weeks, mostly answering questions about your data. I'll get Priya to confirm that with him directly."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:18:19",
+      "text": "Good. Then let me ask the other way round. What do you need from us to make the case? Not the sales process, the case."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:40",
+      "text": "Three things. The data, which we now have, thank you. A couple of hours of Bram and Pieter to sanity-check what Priya finds. And your carrying-cost rate, the number Lindenhoeve uses for stock, because if I invent one the board will spot it. Do you have one?"
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:19:22",
+      "text": "There is one somewhere in the model. Finance will know. Use twenty percent for now and I'll correct you. Everybody uses twenty percent. [laughs]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:44",
+      "text": "Twenty percent for the draft. What would make you say no? Apart from the board."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:19:54",
+      "text": "[pause] If the buyers don't use it. If Kees says it takes his whole Q1. And if the number is a consultant's number. You know what I mean. Twenty-five percent of everything, payback in three weeks. I've seen a hundred of those. The board has seen two hundred."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:40",
+      "text": "I was a consultant, so I've written a few of those. I'll try to write you a different kind."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:20:53",
+      "text": "[laughs] Pieter said. Okay. What's the next step from your side?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:21:05",
+      "text": "A session in Nieuwegein, about two hours, with Priya. She shows your data in the platform: forecasts on your items, the real lead times per supplier from your receipts, what the purchase proposals would look like for a few of the big suppliers. Bram, Kees and Pieter in the room. You, for whatever part you can. Then the day after, a draft ROI with every assumption written down, so you can tell me which ones the board won't believe."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:22:12",
+      "text": "When?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:22:17",
+      "text": "Priya needs about ten working days with the data. Thursday the nineteenth?"
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:22:28",
+      "text": "Pieter?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:22:33",
+      "text": "Nineteenth is good. Not a Monday or Tuesday, Bram will be happy. I'll book the big room. The one with the working projector."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:22:51",
+      "text": "I'll come for ten minutes. Maybe fifteen. I have the management team that morning. And Daniel, the draft on the Friday after, then I have four weeks to argue with it before the board."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:18",
+      "text": "Friday the twentieth. One more question, if I may. On the six-month number. Is there a figure in your head that makes the tool worth it in the board's eyes? So I know whether we're in the right universe."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:23:52",
+      "text": "[pause] I'm not going to give you a target, then your number magically matches it. [laughs] I'll say this. The whole reset, all three parts, has to show the board real cash by the end of Q3 next year. The tool is one part. If your part is in the millions and believable, it's in the paper. If it's in the hundreds of thousands, it's a nice-to-have and they'll tell me to wait."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:24:51",
+      "text": "That's very helpful. Thank you."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "text": "And one thing from my side. Bram. If this works, Bram's job changes. I want him to be the one who runs it, not the one who is replaced by it. People in the warehouse talk, and if the story becomes 'the computer replaces Bram', the buyers will fight it. Can your people support that? Train him first?",
+      "timestamp": "00:24:57"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "text": "That's exactly how it works best. The person with the spreadsheet becomes the person who owns the settings: service-level targets, tolerance rules for what goes into the exceptions queue, the phase-out dates. We'd train Bram first and he'd train his team. Ekberg did the same with their most sceptical planner, and he's now the one who presents to their board.",
+      "timestamp": "00:25:20"
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "text": "Good. Tell him that yourself on the nineteenth. From me it sounds like management.",
+      "timestamp": "00:25:51"
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:26:02",
+      "text": "Okay. Anything else? I said twenty-eight minutes, you can have two back."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:26:15",
+      "text": "Marloes, should Bram's two new buyers come on the nineteenth? They are the ones who would use it most."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:26:29",
+      "text": "Yes. Good idea. One of them at least, the other one has to order. Monday-Tuesday rule doesn't apply on Thursday, Pieter, they can come. [laughs] Daniel, thank you. Clear and short. I like that. See you on the nineteenth."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:27:03",
+      "text": "See you on the nineteenth. Thanks, Marloes. Thanks, Pieter."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:27:11",
+      "text": "Daniel, stay on one minute? Marloes, I'll... okay, she's gone. [laughs] So. How was that?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:27:32",
+      "text": "Honestly? Very good. She knows what she wants, and she told us the budget, the date and how she'll judge it. That's rare. What did you make of it?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:27:57",
+      "text": "She liked you. She gave minutes back, that's a very good sign. When she doesn't like somebody she runs over and asks about their pension fund. [laughs] But the six months thing, she will really ask it again. Every time. It's her thing."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:28:39",
+      "text": "I believe you. I'd rather she asked it now than on the seventeenth. Can I ask one thing, between us? Will you be in the board meeting?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:29:00",
+      "text": "Me? No, no. [laughs] Marloes presents, CFO, the CEO. I'm the glass box, remember. I'll make sure Bram is happy on the nineteenth. That's my job."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:29:27",
+      "text": "That's a big job. Okay. I'll send Kees a note about the connector and get Priya going on the data. Thanks, Pieter."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:29:45",
+      "text": "Doei! Oh, and Daniel, the station on the nineteenth. You come by train? I'll pick you up. On the bike. [laughs] No, I'll get you a taxi. But I'll be there."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Confirm on-site demo on Velomaat data in Nieuwegein, Thursday 19 November, with Priya; agenda to Pieter",
+      "due": "2026-11-06"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Load the Exact Globe extract (due Monday 9 Nov) and Bram's lead-time columns into a Velomaat PoV workspace; prepare supplier lead-time view and backtest on A/B items",
+      "due": "2026-11-18"
+    },
+    {
+      "owner": "Pieter Janssen",
+      "description": "Book the big meeting room; invite Bram, Kees and one of the new buyers",
+      "due": "2026-11-09"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send Kees a short note on the Exact Globe connector and expected IT effort",
+      "due": "2026-11-09"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Draft ROI with all assumptions listed, 20% carrying cost as placeholder",
+      "due": "2026-11-20"
+    }
+  ],
+  "repNotes": "Marloes: sharp, fair, PE-brain. Ran it to the minute, gave 2 back (Pieter: very good sign).\nBudget ~EUR 100k for tooling 2027; board 17 Dec; if no, nothing until March. Year one at list = 111k. 'Don't make me go back to the board for 11k.'\nHer one question: cash release 6 months AFTER GO-LIVE. Lead times make it back-loaded. Do not overpromise.\n9M obsolete is hers. Don't touch it in the ROI.\nKinetiq: her old company, 9 months, live with half. Might ask them for 'a number' for the board. Watch.\nPieter not in the board meeting. Coach, not champion."
+}

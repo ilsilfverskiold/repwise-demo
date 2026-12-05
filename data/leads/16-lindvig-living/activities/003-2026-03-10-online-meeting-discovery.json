@@ -1,0 +1,265 @@
+{
+  "id": "a-16-003",
+  "leadId": "lead-16",
+  "type": "online_meeting",
+  "date": "2026-03-10T10:00:00+01:00",
+  "title": "Discovery with Mette Kragh on Google Meet",
+  "ownerId": "tm-marcus",
+  "summary": "Mette describes 2,400 products, sofas from Poland (6-8 weeks) and wood and rattan from Vietnam by container (14-16 weeks), the Bølge sofa sold out for 11 weeks through Black Friday and about DKK 3.5M of stock older than a year. Founder Anders Lindvig signs above DKK 50,000. Mette says they were thinking of EUR 10,000-15,000 a year; Marcus suggests looking at the value first and books a demo with Priya for 24 March.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Google Meet",
+  "scheduledMinutes": 30,
+  "durationMinutes": 34,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Mette Kragh",
+      "title": "E-commerce & Operations Manager",
+      "side": "prospect",
+      "personId": "p-16"
+    }
+  ],
+  "agenda": [
+    "Introductions",
+    "Lindvig Living today: products, suppliers, lead times",
+    "Stockouts and slow stock",
+    "How planning works today",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Google Meet (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:14",
+      "text": "Hi Mette! Can you hear me? I think, yeah, there you are."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:00:36",
+      "text": "Hi! Yes, hi Marcus. Sorry, one second, I'm on my laptop in the showroom and the wifi here is, it's not great. Can you see me now?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:18",
+      "text": "I can see you. Is that, wait, is that a sofa behind you? That's a very nice sofa."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:01:47",
+      "text": "[laughter] That's the Bølge. Our bestseller. When we have it. Which is, um, that's kind of why I wrote to you."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:21",
+      "text": "[laughter] Okay, I love that, straight to the point. So, like I wrote, my own sofa took fourteen weeks last year, so I'm on your customers' side here a little bit."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:03:06",
+      "text": "Fourteen weeks. Was it from Vietnam? [laughter] Probably. Okay, so how does this work, you tell me about you or?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:39",
+      "text": "Thirty seconds and then it's you, promise. So, tide line, we're a Stockholm company, about a hundred and forty people, and we do demand forecasting and inventory planning. We look at what you sold, per product, per day, plus seasons and campaigns, and we tell you what to order and when, with your lead times built in. And you can always see why the number is what it is. That's it. So tell me about Lindvig!"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:05:20",
+      "text": "Okay. So Anders, Anders Lindvig, he started it in 2012 from his garage in Risskov, literally. He imported teak furniture from a friend in Vietnam and sold it online. And now we're fifty-eight people, the web shop in Denmark, Sweden and Norway, this showroom in Aarhus and the warehouse in Hasselager. About two thousand four hundred products if you count all the colours and sizes. Sofas, beds, dining, rugs, lamps, some textiles."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:03",
+      "text": "Wow, from a garage. And you're e-commerce and operations, so you do, like, everything?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:07:29",
+      "text": "[laughter] Basically. The web shop, customer service, the warehouse, and purchasing together with Kasper, he's our purchaser. It's the two of us. And Anders, of course. Anders has opinions about everything we buy."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:17",
+      "text": "And where do you buy from?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:08:31",
+      "text": "Two main places. The upholstered things, sofas, beds, armchairs, from two factories near Poznań in Poland. Six to eight weeks from order to our warehouse, by truck. And the wood and rattan, dining tables, chairs, sideboards, from three suppliers in Vietnam. That's fourteen to sixteen weeks door to door, by container. And then lamps and rugs from wholesalers in Denmark and Holland, that's quick, one or two weeks."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:02",
+      "text": "Fourteen to sixteen weeks. Okay. So you have to, like, guess four months ahead."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:10:28",
+      "text": "Exactly. And it's a forty-foot container, so it's not one product. It's okay, we need tables, and then we fill the rest with chairs and benches so the container is worth it. And then six months later we have four hundred chairs in a colour nobody wants. [laughter] Sorry, I'm laughing, but it's not funny."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:45",
+      "text": "No, I get it. So what does that look like in numbers? The stuff that doesn't sell?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:12:14",
+      "text": "Our accountant made a list in January. Stock older than twelve months, about three and a half million kroner. At cost. We sell it in outlet weekends at forty, fifty, sixty percent off. And the warehouse is full, so every autumn before Black Friday we rent extra space."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:23",
+      "text": "And the other side, running out?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:13:33",
+      "text": "That's the one that really hurts. The Bølge, the three-seater behind me, it's like twelve percent of our sofa sales. Last autumn it was sold out for eleven weeks. From September to almost December. Through Black Friday. And people don't wait, they go to the big chains. Anders thinks we lost one and a half, maybe two million kroner in revenue on that one sofa. And customer service got so many angry emails about delivery dates, I, um, I answered a lot of them myself."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:32",
+      "text": "Ouch. Eleven weeks through Black Friday. And how do you plan today, like, practically?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:15:56",
+      "text": "A big Excel. One tab per supplier. Every Monday Kasper exports the sales from Shopify and pastes it in, and we look at the last eight weeks and the same weeks last year, and then we, we sort of decide. For Vietnam we do it once a month, for the container. It works, kind of, but it's all in our heads. When Kasper was on paternity leave last spring it was, um, chaos. I ordered two hundred sofa covers in the wrong [inaudible]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:17:55",
+      "text": "[crosstalk] Yeah, honestly, we hear that a lot. The, the knowledge is in two heads. So what we'd do is take the Shopify history, every product, every day, learn the season per product, so the Bølge going up in the autumn for example, and then when you need to order from Poznań, seven weeks before, it tells you. And for Vietnam it tells you what the container should actually have in it. What would good look like for you, like, a year from now?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:19:51",
+      "text": "Good would be, the Bølge is never sold out for eleven weeks again. Less old stuff, so we don't need the extra warehouse. And that I can go on holiday. [laughter] And Kasper too."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:20:37",
+      "text": "That's a great list. I'm writing down holiday. [laughter] Can I ask, how many orders do you ship, like, a week?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:21:14",
+      "text": "Around six hundred orders a week normally, and in November maybe fifteen hundred. Most of it small things, lamps, cushions, but the money is in the sofas and the dining tables."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:21:57",
+      "text": "Okay, cool. And, um, who else would be involved in something like this? Like, who decides?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:22:26",
+      "text": "Anders. He signs everything above fifty thousand kroner. He's very hands-on with money, it's his company, he started in a garage, you know. I would do the work, the evaluation, and then I present it to him."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:23:17",
+      "text": "Cool, cool. Would he want to join, like, the next session?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:23:37",
+      "text": "Maybe later. He's very busy right now, we're redoing the showroom for spring. I'd like to see it first myself, and then I bring him in when I know it's good."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:24:28",
+      "text": "Totally makes sense. And, um, have you thought about budget at all? Have you and Anders talked about what this could be?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:24:59",
+      "text": "Yes, actually. Um, honestly, we were thinking something like ten to fifteen thousand euros a year. That's the number Anders and I talked about in January when we did the budget. Is that, is that realistic? I have no idea what these things cost."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:26:02",
+      "text": "Yeah, so, it really depends on the setup, how many products, which modules, the connectors and so on. Honestly, let's look at the value first and talk numbers after. I think when you see what it does with the Bølge and the containers, it's a different conversation. Is that okay?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:27:18",
+      "text": "Sure. Yes. Okay. As long as we, yeah. Okay."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:27:35",
+      "text": "So, what I'd love to do next is bring my colleague Priya. She's our solutions engineer, she's honestly amazing, and she can load your actual Shopify sales and show you the Bølge in the system. Like, your sofa, your autumn. Two weeks from today, Tuesday the twenty-fourth?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:28:39",
+      "text": "The twenty-fourth, um, after lunch is better. One o'clock? And what do you need from me?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:29:09",
+      "text": "One o'clock is perfect. Priya will send you a little guide for the export, twenty-four months of orders from Shopify, and then a list of suppliers and lead times. Your Excel tabs are honestly fine for that."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:30:01",
+      "text": "Kasper can do the export this week. Should I invite Anders?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:30:22",
+      "text": "Um, up to you! If he's busy with the showroom, let's wow you first and then we do a version for him."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:30:53",
+      "text": "[laughter] Okay. Wow me. Can I ask one more thing, the Shopify part, we don't have IT, we have a freelancer, Søren, who does the theme. Is that a problem?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:31:43",
+      "text": "Not at all, there's a standard Shopify connector, it's basically giving us access. Priya can show you on the twenty-fourth. Lots of our customers have no IT at all."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:32:25",
+      "text": "Good. Oh, sorry, someone is at the door with a, I think it's a rug return. I need to go. Thanks Marcus, this was nice!"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:33:02",
+      "text": "Thank you Mette! Have a great day, and say hi to the Bølge. [laughter] Invite's coming today."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Send a recap and the invite for the demo on 24 March, 13:00",
+      "due": "2026-03-11"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send Mette the guide for the Shopify order export",
+      "due": "2026-03-12"
+    },
+    {
+      "owner": "Mette Kragh",
+      "description": "Send 24 months of Shopify orders and the supplier lead-time list",
+      "due": "2026-03-17"
+    }
+  ],
+  "repNotes": "Mette = great, practical, funny. Runs everything w/ Kasper (purchaser). Took the call in the showroom, Bølge sofa behind her, ha.\n2,400 SKUs. Poland 6-8 wks, Vietnam 14-16 wks (40ft containers). Bølge out 11 wks last autumn (Anders: DKK 1.5-2M lost). DKK 3.5M stock >12 mo.\nBudget: 'ten to fifteen thousand euros a year'. Hmm, Starter is 30. Value first, numbers after.\nAnders (founder) signs >50k DKK. Not joining yet, Mette wants to see it first.\nDemo w Priya Tue 24 Mar 13:00 on their Shopify data."
+}

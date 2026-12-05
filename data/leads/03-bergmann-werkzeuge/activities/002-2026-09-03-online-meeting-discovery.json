@@ -1,0 +1,455 @@
+{
+  "id": "a-03-002",
+  "leadId": "lead-03",
+  "type": "online_meeting",
+  "date": "2026-09-03T10:00:00+02:00",
+  "title": "Discovery with Jonas Weber (Florian Kessler joins)",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah runs a 50-minute discovery with Jonas Weber, with Florian Kessler joining. Jonas, formal and skeptical of AI claims, describes 22,000 SKUs (about 14,000 intermittent spare parts), an 89% spare-parts service level against 95%, EUR 38M inventory with about EUR 11M not moved in a year, and a retiring planner's Excel macros. He states about EUR 100,000 a year earmarked for 'Bestandsoptimierung', names Matthias Bergmann as the decision-maker at the January management meeting, and mentions a Kinetiq presentation. A scope call and a plant visit with Priya are agreed.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 50,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Jonas Weber",
+      "title": "Director of Operations",
+      "side": "prospect",
+      "personId": "p-03"
+    },
+    {
+      "name": "Florian Kessler",
+      "title": "Managing Partner, Kessler Digital Consulting GmbH",
+      "side": "third_party",
+      "personId": "ext-florian-kessler",
+      "joinedLateMinutes": 2
+    }
+  ],
+  "agenda": [
+    "Introductions",
+    "Bergmann today: products, customers, the spare-parts business",
+    "How spare parts are planned today (SAP MRP, the Excel macros)",
+    "Pain points and numbers: service level, inventory, write-downs",
+    "Systems: SAP ECC 6.0 and the S/4HANA plan for 2028",
+    "Goals: what success looks like in two years",
+    "Decision process, budget and timing",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:04",
+      "text": "Guten Morgen, Herr Weber. Can you hear me well?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:00:25",
+      "text": "Good morning, Frau Fischer. Yes, very well. It is exactly ten o'clock, I see we are both punctual."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:01:00",
+      "text": "[laughter] I was a consultant for a long time, I'm usually five minutes early and then nervous. Florian said he would join, I think he's, ah, there he is."
+    },
+    {
+      "speaker": "Florian Kessler",
+      "timestamp": "00:01:52",
+      "text": "Morgen zusammen. Sorry, sorry, Teams wanted an update at exactly the wrong moment. Can you hear me?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:02:16",
+      "text": "Yes, Herr Kessler, we hear you."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:28",
+      "text": "Hallo Florian. Okay, so, first, thank you both for the time. I sent an agenda yesterday, I hope that's okay. It has eight points. I know it's a lot for sixty minutes."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:03:09",
+      "text": "Eight points in sixty minutes. Ambitious, Frau Fischer. But I prefer an agenda that is too long to no agenda. Before we start, if I may, one remark."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:03:46",
+      "text": "Of course."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:03:53",
+      "text": "This year I have seen many presentations with the word AI on every slide. I would ask that today we speak about method and about our numbers, and not about artificial intelligence. If the method is good, you may call it what you like."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:04:48",
+      "text": "Genau, that's, honestly that suits me very well. I don't have slides today at all. I have questions. And when we get to the method, I'll describe it as statistics, because that's what it is."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:05:33",
+      "text": "Good. Then please."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:41",
+      "text": "So, very briefly about me, because Florian already told you the important part. I was an SAP logistics consultant for about eight years, MM, WM, a bit of PP, and in 2022 I moved into sales. I joined Tideline in January to build the business in Germany, Austria and Switzerland. Tideline is from Stockholm, about two hundred customers, mostly in the Nordics, the UK and the Benelux, some in Germany. Okay. Could you start with Bergmann today? The products, and especially the spare-parts side?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:07:22",
+      "text": "Yes. I will structure it in three parts. First, the products. We manufacture solid-carbide and HSS drills and milling cutters. That is our catalogue, about eight thousand standard articles. Second, components. Our modular tool systems have exchangeable heads, holders, clamping screws, collets, coolant tubes. Third, spare parts for the presetting and regrinding equipment we sell to customers. Components and spare parts together are about fourteen thousand articles. Many of them sell three, four times per year. Some once in two years."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:09:00",
+      "text": "And who buys the spare parts? Is it the same customers?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:09:17",
+      "text": "The same customers, automotive suppliers, machine builders, mould makers, some aerospace. And the call always comes in the same way. A machine stands still, a production line stands still, and they need the part today. If we have it, they love us. If we do not have it, they remember it for ten years."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:10:23",
+      "text": "And today, how often do you have it?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:10:37",
+      "text": "We measure order lines delivered complete from stock. For spare parts, eighty-nine percent over the last twelve months. Our target is ninety-five. So roughly one line in nine, we disappoint."
+    },
+    {
+      "speaker": "Florian Kessler",
+      "timestamp": "00:11:16",
+      "text": "And then there is express freight. Jonas, sorry, Herr Weber, you mentioned the express costs in the steering meeting."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:11:43",
+      "text": "Yes. When we do not have a part, we buy it urgently or we produce it out of sequence, which disturbs the plant. I do not have the exact number for this. It is significant."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:12:28",
+      "text": "Okay. And at the same time, Florian wrote, the inventory grows?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:12:45",
+      "text": "Yes. This is the paradox. Total inventory is thirty-eight million euros. Of this, about eleven million has had no movement in twelve months. Our write-downs are around one point four million per year. So we have too much of what nobody needs and too little of what the customer needs today."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:48",
+      "text": "Too much of the wrong thing and too little of the right thing. Na ja, that's the classic spare-parts picture. Can I ask how the parts are planned in SAP today? Which MRP type?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:14:32",
+      "text": "You ask like a consultant."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:14:42",
+      "text": "[laughter] Sorry, I can't help it."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:14:54",
+      "text": "No, it is good. Manual reorder point, VB, for most spare parts. The reorder points are reviewed once per year, in November, in a project that takes two planners three weeks. And the same safety logic applies to a critical part for a customer's line and to a part that nobody has ordered since 2019."
+    },
+    {
+      "speaker": "Florian Kessler",
+      "timestamp": "00:16:01",
+      "text": "And then there is Günter."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:16:12",
+      "text": "Yes. Then there is Herr Maier. Günter Maier is our senior planner for spare parts. He has been with us for thirty-one years. For the roughly three thousand most important parts, he does not trust the reorder points, and he is right. He exports the stock and the movements from SAP every Monday, and he has an Excel file with macros, which he built over twenty years, and which tells him what to order. It works. It works very well, in fact."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:17:51",
+      "text": "But only Günter understands it."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:18:01",
+      "text": "Only Günter understands it. And Günter retires in June next year. We have tried twice to document the file. The documentation is longer than the file and less clear."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:18:39",
+      "text": "Hmm. That's, okay. That's a real risk. Can I ask, what does Günter do that SAP doesn't? If you had to describe it in one sentence?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:19:13",
+      "text": "In one sentence. He knows which parts are critical for which customer, and he plans those differently. More stock for the part that stops a line at a big customer, less for the catalogue part that nobody misses. And he knows which suppliers are late."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:20:10",
+      "text": "Okay, that's, honestly, that's exactly the logic we would want to put into the system. Different service levels per criticality, and real lead-time variability per supplier instead of a fixed number. I'm writing that down as the first requirement. Günter's brain."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:21:01",
+      "text": "[laughter] Günter would not like to hear that his brain is a requirement. But yes."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:21:23",
+      "text": "Two more questions on the planning side, then systems. Locations. Is it all one warehouse in Esslingen?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:21:47",
+      "text": "The central warehouse in Esslingen, yes. The regrinding and service centre in Esslingen-Zell has its own small stock of spare parts for the service technicians. And we have consignment stocks at six large customers. They count in our inventory, but they sit at the customer, and they are planned by hand by the sales colleagues. Which is, let us say, not ideal."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:23:03",
+      "text": "So roughly eight stock locations. Okay. And suppliers, lead times? How reliable are they?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:23:24",
+      "text": "For parts we produce ourselves, the lead time is the production plan, two to six weeks. For purchased components it is very different. A supplier of clamping screws near Pforzheim, two weeks, always reliable. A supplier of special coolant tubes in Asia, officially ten weeks, in reality between eight and sixteen. SAP plans with ten."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:24:32",
+      "text": "And Günter plans with sixteen."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:24:42",
+      "text": "[laughter] Günter plans with fourteen and a feeling."
+    },
+    {
+      "speaker": "Florian Kessler",
+      "timestamp": "00:24:56",
+      "text": "And then the carbide rods, the raw material for production."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:25:12",
+      "text": "Yes, but this is production planning, not spare parts. That we plan in SAP PP and it works acceptably. I would like to keep the scope to spare parts and components first. One problem at a time."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:25:59",
+      "text": "Genau, I would recommend exactly that. Start where the pain is, and leave production planning where it works."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:26:24",
+      "text": "Now, systems. ECC 6.0, and S/4 in 2028. Florian, where are you in that?"
+    },
+    {
+      "speaker": "Florian Kessler",
+      "timestamp": "00:26:45",
+      "text": "We are in the preparation phase. Data cleansing, the business-partner topic, custom code analysis. The plan is a brownfield conversion with go-live in the second quarter of 2028. Yusuf Demir, the head of IT, leads it on the Bergmann side. And Yusuf is, let's say, careful about anything new that touches ECC before the migration."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:27:53",
+      "text": "Herr Demir's position is that we should wait for S/4 and then look at what the planning module of the ERP vendor offers. This is a legitimate position. I do not share it, because of Herr Maier and because of the service level. But it is legitimate."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:28:51",
+      "text": "I understand. And as a former SAP person I respect it, actually. A migration is a lot of work and every extra interface is a risk. What I can say, and Priya, our solutions engineer, can show it in detail: we read from ECC through standard interfaces, no modifications in the SAP core, and when you migrate, the history and the models stay in Tideline, only the connector changes. We have a customer in Sweden, Ekberg Industri, spare parts as well, who had exactly the same discussion. They went live on ECC in ten weeks."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:30:45",
+      "text": "A Swedish customer."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:30:53",
+      "text": "A Swedish customer, yes."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:31:02",
+      "text": "Do you have customers in Germany, Frau Fischer? In manufacturing?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:31:18",
+      "text": "Honest answer: we have customers in Germany, but they are in retail and wholesale, not in manufacturing. Our best spare-parts reference is Ekberg. Same ERP, same problem, very similar size. I know it's not the same as a company from Baden-Württemberg, and I'd rather say that now than have you find out later."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:32:24",
+      "text": "Thank you for the honesty. Herr Bergmann will ask for a German reference. I will tell you that now as well."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:32:53",
+      "text": "Noted. I'm writing it down. Can I ask, have you looked at other solutions already?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:33:15",
+      "text": "In June, Kinetiq presented to us. Through an SAP integrator, not Herr Kessler. It was a very complete presentation. Very professional. With AI on every slide. They estimated around two hundred and forty thousand euros per year and an implementation of nine months."
+    },
+    {
+      "speaker": "Florian Kessler",
+      "timestamp": "00:34:09",
+      "text": "And nine months in parallel to the S/4 preparation, which is, well. I said what I think in the steering meeting."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:34:37",
+      "text": "It is a good product, I think. For a larger company. Herr Bergmann liked that it is a known name. Herr Bergmann likes known names."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:35:11",
+      "text": "That's, yes, I understand that. Can we talk about goals? If we sit together in two years and this has worked, what is different?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:35:43",
+      "text": "I have prepared this. Three points. One, spare-parts service level at ninety-five percent or better, measured the same way as today. Two, inventory reduced by six million euros, mostly from the slow movers. Three, the planning knowledge of Herr Maier is in a system, and two younger planners can work with it when he is gone. If all three are true, I am satisfied."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:37:01",
+      "text": "That's very clear, thank you. And I think all three are realistic. Ekberg went from eighty-eight to ninety-six percent and reduced inventory by nineteen percent, so six million out of thirty-eight is, na ja, it's ambitious but not crazy. I don't want to promise a number before we've looked at your data, though."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:38:07",
+      "text": "This is the correct answer."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:38:17",
+      "text": "Okay. Point seven, and I always feel a bit awkward asking it so early, but it saves time later. Decision process and budget. How would a decision like this be made at Bergmann?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:38:59",
+      "text": "It is not awkward. It is a necessary question. I will answer in order. The decision is made by Herr Matthias Bergmann, our managing director, in the management meeting. The next one where this is realistic is in January, the twentieth. Before that, Dr. Krämer, our CFO, must agree with the numbers, and Herr Demir must agree with the IT side. And procurement will send a questionnaire, they always do."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:40:24",
+      "text": "And Dr. Krämer, what is her view today, if I may ask?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:40:43",
+      "text": "Dr. Krämer is analytical. If the numbers hold, she will support it. She has asked me twice this year why our inventory grows while our service level falls. She is right to ask. I would like to give her an answer that is better than 'Herr Maier is retiring'."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:41:44",
+      "text": "And budget? Is there anything planned for this?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:41:58",
+      "text": "We have earmarked, within the operations budget for 2027, an amount for a project we call Bestandsoptimierung. Inventory optimisation. Around one hundred thousand euros per year. It is not approved in the sense of a signature. But it is there."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:42:48",
+      "text": "Okay, that's very helpful. And I'll be equally open. From what you describe, twenty-two thousand articles, a few locations, I would expect our Growth tier, which is seventy-two thousand euros a year, and maybe our scenario-planning module on top, which is eighteen thousand. Plus a one-time implementation. So in the range of your earmark, but I'd want to scope it properly first."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:44:04",
+      "text": "Seventy-two plus eighteen. Ninety. Plus implementation. I note it. Thank you for saying it now."
+    },
+    {
+      "speaker": "Florian Kessler",
+      "timestamp": "00:44:26",
+      "text": "And the SAP side of the implementation we would do, as I wrote. So it fits with the S/4 work and Yusuf doesn't have two teams in his system."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:45:04",
+      "text": "Genau, that would be my suggestion as well. Okay. I'm conscious of time. Next steps. I'd suggest three things. First, a call in two weeks, just us, to agree the scope and what data we'd need for a first look. Second, a visit to Esslingen, end of September, with Priya, our solutions engineer, so she can see the warehouse and talk to Herr Demir and ideally Dr. Krämer. And third, after that, a demo on your own spare-parts data, not on our demo data."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:46:45",
+      "text": "This is a reasonable plan. For the visit, I propose Wednesday, the thirtieth of September. Nine o'clock. I will ask Herr Demir and Dr. Krämer. And perhaps Herr Maier, for half an hour."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:47:27",
+      "text": "Thirtieth, nine o'clock, perfect. I'll check with Priya today. And Günter, yes, absolutely, if he is willing."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:47:52",
+      "text": "He is willing if there is coffee. Please send me the agenda for the visit in writing. And the questions for the data, so that Herr Demir can prepare."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:48:29",
+      "text": "Of course. I'm a former consultant, I have an agenda for my agendas."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:48:49",
+      "text": "[laughter] Good. Then we will understand each other. Thank you, Frau Fischer. Thank you, Herr Kessler."
+    },
+    {
+      "speaker": "Florian Kessler",
+      "timestamp": "00:49:12",
+      "text": "Danke, bis bald."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:49:20",
+      "text": "Vielen Dank, Herr Weber. Bis bald. Tschüss Florian."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send recap and propose a scope call for mid-September",
+      "due": "2026-09-04"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Confirm Priya for the plant visit on 30 September and send the written visit agenda",
+      "due": "2026-09-08"
+    },
+    {
+      "owner": "Jonas Weber",
+      "description": "Invite Yusuf Demir, Dr. Sabine Krämer and Günter Maier to the plant visit",
+      "due": "2026-09-11"
+    },
+    {
+      "owner": "Florian Kessler",
+      "description": "Share the S/4HANA migration timeline (high level) with Hannah",
+      "due": "2026-09-11"
+    }
+  ],
+  "repNotes": "Jonas very formal ('Frau Fischer'), on time to the second, anti-AI-hype -> talk method only. Pain real: SL 89% vs 95%, inv EUR 38M, 11M no movement, write-downs 1.4M. Günter (macros) retires June 2027. Budget ~100k/yr earmarked 'Bestandsoptimierung'. Decision Matthias Bergmann, mgmt meeting 20 Jan. Yusuf = 'wait for S/4'. Kinetiq ~240k + 9 months. Needs GERMAN reference, we have none in manufacturing. Did I say too much about pricing so early? Na ja, he thanked me."
+}

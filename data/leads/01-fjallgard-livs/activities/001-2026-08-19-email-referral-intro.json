@@ -1,0 +1,23 @@
+{
+  "id": "a-01-001",
+  "leadId": "lead-01",
+  "type": "email",
+  "date": "2026-08-19T16:12:00+02:00",
+  "title": "Maria Öhman introduces Henrik Dahl to Sofia",
+  "ownerId": "tm-sofia",
+  "summary": "Maria Öhman, COO of reference customer Norrlands Dagligvaror, introduces Henrik Dahl (COO, Fjällgård Livs) to Sofia after Henrik asked her how Norrlands cut its fresh waste.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-01-referral",
+  "direction": "inbound",
+  "from": { "name": "Maria Öhman", "email": "maria.ohman@norrlandsdagligvaror.example" },
+  "to": [
+    { "name": "Henrik Dahl", "email": "henrik.dahl@fjallgardlivs.example" },
+    { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }
+  ],
+  "cc": [],
+  "subject": "Introduction: Henrik Dahl (Fjällgård) <> Sofia Lindgren (Tideline)",
+  "body": "Hej Henrik and Sofia,\n\nAs promised after the committee meeting yesterday, here is the introduction.\n\nSofia: Henrik is COO at Fjällgård Livs in Gothenburg, a family-owned food wholesaler about the size of us but with more restaurants and school kitchens in the mix. He asked me over coffee how we got our fresh waste down, and I told him the honest version, including the parts that were hard.\n\nHenrik: Sofia was our account executive when we bought Tideline in 2024. She was the one who told us our master data was a mess before we had signed anything, which I appreciated more afterwards than at the time. We are at 31% less fresh waste after the first year, and the buyers have stopped calling it 'the robot'. Mostly.\n\nI will leave it to the two of you. Happy to take a reference call if it helps, Henrik, just not during the first week of September when we are doing stocktaking.\n\nVänliga hälsningar,\nMaria\n\nMaria Öhman\nCOO, Norrlands Dagligvaror AB\n+46 70 174 06 72",
+  "attachments": []
+}

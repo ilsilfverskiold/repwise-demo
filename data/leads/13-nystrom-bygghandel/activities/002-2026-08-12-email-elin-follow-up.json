@@ -1,0 +1,20 @@
+{
+  "id": "a-13-002",
+  "leadId": "lead-13",
+  "type": "email",
+  "date": "2026-08-12T11:32:00+02:00",
+  "title": "Elin's follow-up email after the cold call",
+  "ownerId": "tm-elin",
+  "summary": "Elin sends the short email Erik asked for: what Tideline does for multi-branch merchants, a price range (from EUR 30,000 to 72,000 a year), a reference result from Ekberg Industri, and a proposal to meet Sofia Lindgren with Fredrik next week.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-13-first-contact",
+  "direction": "outbound",
+  "from": { "name": "Elin Sjöberg", "email": "elin.sjoberg@tideline.example" },
+  "to": [{ "name": "Erik Nyström", "email": "erik.nystrom@nystrombygghandel.example" }],
+  "cc": [{ "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }],
+  "subject": "Six branches, one stock picture: Tideline for Nyström Bygghandel",
+  "body": "Hej Erik,\n\nThank you for picking up on the fourth try. As promised, short:\n\nWhat we do: Tideline forecasts what each branch will sell, per item and day, and turns it into purchase proposals and transfer proposals between branches, so stock moves to where it will sell before you buy more. Branch managers approve or change every proposal.\n\nRoughly what it costs: from EUR 30,000 a year for small setups. With six branches and around 16,000 items you would most likely be on our Growth tier, EUR 72,000 a year, plus a one-off implementation. No per-user fees.\n\nWho else: 212 customers in nine countries. Ekberg Industri, a Swedish industrial distributor with a long tail like yours, cut inventory by 19% (SEK 34M) and went live in 10 weeks.\n\nNext step: 45 minutes on Teams with my colleague Sofia Lindgren (cc), you and Fredrik. Next week, any day that suits you.\n\nOne-pager attached if you want more than this.\n\nHave a dry evening,\nElin\n\nElin Sjöberg\nSales Development Representative, Tideline\n+46 70 174 06 48",
+  "attachments": [{ "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" }]
+}

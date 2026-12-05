@@ -1,0 +1,20 @@
+{
+  "id": "a-17-006",
+  "leadId": "lead-17",
+  "type": "email",
+  "date": "2026-07-01T09:20:00+02:00",
+  "title": "Marcus checks in on the proposal after midsummer (no reply)",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus checks in after midsummer and proposes 30 minutes the following week to go through the proposal, noting that a mid-August kickoff needs a decision before the July holidays. No reply.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-17-proposal"],
+  "threadId": "thr-17-proposal",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Annelie Forsberg", "email": "annelie.forsberg@gronskog.example" }],
+  "cc": [{ "name": "Tobias Lund", "email": "tobias.lund@gronskog.example" }],
+  "subject": "Re: Tideline proposal for Grönskog Trädgård",
+  "body": "Hej Annelie,\n\nI hope midsummer was lovely and that the season ended well!\n\nJust checking in on the proposal. Do you have 30 minutes next week to go through it together? I'm free Tuesday or Wednesday morning, any time from 8.\n\nIf we want you live before Tobias books with the growers in October, we'd need to plan the kickoff for mid-August, so it would be great to talk before everyone disappears for July.\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": []
+}

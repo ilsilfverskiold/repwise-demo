@@ -1,0 +1,47 @@
+{
+  "id": "mat-one-pager",
+  "title": "Tideline at a Glance",
+  "type": "one_pager",
+  "format": "pdf",
+  "fileName": "Tideline_at_a_Glance.pdf",
+  "version": "3.1",
+  "lastUpdated": "2026-06-10",
+  "ownerTeam": "Marketing (Product Marketing)",
+  "audience": "Anyone meeting Tideline for the first time: executives, finance, operations and purchasing leaders who want the essentials on one page.",
+  "description": "A single page on what Tideline does, who it is for, the platform modules, typical results, reference customers, company facts and how to get started with a free Forecast Health Check.",
+  "whenToUse": "Attach to first follow-up emails after an event, webinar or cold call, and when a contact asks for 'something to read' or 'something with numbers'. Pair it with the closest case study. Not a substitute for discovery: the next step should still be a conversation.",
+  "sections": [
+    {
+      "heading": "What Tideline does",
+      "body": "Tideline helps mid-market retailers, wholesalers, distributors and manufacturers forecast demand and plan inventory. Machine-learning forecasts at SKU-location level feed automated purchase and transfer proposals that planners review, adjust and approve. Every forecast shows its drivers, so buyers stay in control and trust the numbers."
+    },
+    {
+      "heading": "Who it is for",
+      "body": "Companies with 1,000 to 100,000 SKUs that have outgrown spreadsheets and ERP reorder points but do not want a 12-month enterprise planning project. Typical customers are food and grocery wholesalers, specialist retail chains, industrial and spare-parts distributors, fashion and e-commerce brands, and consumer-goods producers."
+    },
+    {
+      "heading": "The platform",
+      "body": "- Forecast: demand forecasts per SKU, location and day, covering promotions, seasonality, holidays, weather and price, with explainable drivers.\n- Replenish: purchase-order and transfer proposals that respect lead times, MOQs and service-level targets, with an approval queue that puts exceptions first.\n- Connect: prebuilt connectors for SAP, Microsoft Dynamics, NetSuite, Exact, Visma, Shopify, Adobe Commerce and WooCommerce, plus SFTP, REST API and data-warehouse sharing.\n- Add-ons: Fresh (shelf-life aware planning), Scenario (S&OP and what-if) and Supplier Portal (forecast sharing and PO collaboration)."
+    },
+    {
+      "heading": "Results customers typically see",
+      "body": "- Forecast accuracy up 12-25 percentage points versus spreadsheet or ERP baselines\n- Inventory value down 15-30% at the same or better service level\n- Fresh and perishable waste down 20-35%\n- Service level up 3-8 percentage points\n- Around 40% less planner time on routine ordering"
+    },
+    {
+      "heading": "Proof",
+      "body": "Norrlands Dagligvaror cut fresh waste by 31% in the first 12 months. Ekberg Industri raised spare-parts service level from 88% to 96% and released SEK 34M of inventory, live in 10 weeks on SAP ECC. Wild Fern Apparel reduced markdown spend by 24%."
+    },
+    {
+      "heading": "Why customers choose Tideline",
+      "body": "Forecasts planners can explain. Live in 8-12 weeks for most mid-market customers, not 9-12 months. Built for planners and buyers, not data scientists. Transparent per-tier pricing with no per-user fees. EU-only data hosting, ISO/IEC 27001:2022 and SOC 2 Type II."
+    },
+    {
+      "heading": "Company facts",
+      "body": "Founded 2019, headquartered in Stockholm with offices in London and Berlin. 140 employees and 212 customers in nine countries. Series B of EUR 32M in February 2025; EUR 41M raised in total. Data hosted in the EU only (Sweden, with disaster recovery in the Netherlands); customer data is never used to train models for other customers."
+    },
+    {
+      "heading": "Get started",
+      "body": "Book a free Forecast Health Check: send us 24 months of sales history and within two weeks you get a report comparing our forecasts with your current method, with estimates of excess stock and stockout risk. Contact hello@tideline.example or visit https://tideline.example."
+    }
+  ]
+}

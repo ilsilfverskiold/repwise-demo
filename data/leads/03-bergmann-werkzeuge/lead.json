@@ -1,0 +1,489 @@
+{
+  "id": "lead-03",
+  "slug": "03-bergmann-werkzeuge",
+  "person": {
+    "id": "p-03",
+    "firstName": "Jonas",
+    "lastName": "Weber",
+    "fullName": "Jonas Weber",
+    "pronouns": "he/him",
+    "title": "Director of Operations",
+    "department": "Operations",
+    "seniority": "Director",
+    "email": "jonas.weber@bergmann-werkzeuge.example",
+    "phone": "+49 151 0000 3826",
+    "location": "Esslingen am Neckar, Germany",
+    "timezone": "Europe/Berlin",
+    "languages": [
+      "German (native)",
+      "English (fluent, formal)",
+      "French (school)"
+    ],
+    "ageRange": "45-50",
+    "buyingRole": "champion",
+    "budgetAuthority": "Owns the operations budget, including about EUR 100,000 a year earmarked for the 'Bestandsoptimierung' project. Any new IT contract above EUR 50,000 a year needs approval from Managing Director Matthias Bergmann at the management meeting (Geschäftsleitungssitzung).",
+    "reportsTo": "Matthias Bergmann, Managing Director",
+    "communicationStyle": "Formal and methodical. Used 'Frau Fischer' and 'Sie' until lunch at the plant visit on 30 September, then switched to first names. Writes long emails in numbered paragraphs, asks precise questions, and distrusts AI buzzwords; wants evidence and references from comparable manufacturers, ideally German-speaking. Punctual to the second.",
+    "preferredChannel": "email",
+    "motivations": [
+      "Raise the spare-parts service level from 89% to the 95% target",
+      "Release working capital from EUR 38M of inventory, much of it slow-moving (his own target: minus EUR 6M within two years)",
+      "Secure Günter Maier's planning knowledge before Günter retires in mid-2027",
+      "Avoid waiting until the S/4HANA migration in 2028 to fix planning",
+      "Bring Matthias Bergmann a decision that is well founded and that he cannot be faulted for"
+    ],
+    "concerns": [
+      "AI hype: tools that cannot explain their numbers",
+      "Committing a family company to a small foreign vendor",
+      "Works council (Betriebsrat) consultation if planner overrides can be traced to individuals",
+      "IT capacity: Yusuf Demir's team is already preparing the S/4HANA migration",
+      "No German-speaking manufacturing reference",
+      "Looking foolish in front of the Bergmann family if the project fails"
+    ],
+    "rapportNotes": [
+      "Road cyclist: rides in the Swabian Alb most Sundays, often 100-120 km; favourite climb is the ascent from Bad Urach",
+      "Studied mechanical engineering at KIT Karlsruhe; spent two years at a former employer's plant in Ohio, which explains his precise but formal English",
+      "Daughter studies mechanical engineering in Aachen; he is visibly proud of it",
+      "Arrived at the plant reception at exactly 09:00:00 on 30 September and checked his watch",
+      "Switched to first names over Maultaschen in the canteen on 30 September ('Hannah, if I may. I am Jonas.')",
+      "Takes his coffee black; dislikes meetings without a written agenda"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/jonas-weber",
+      "headline": "Director of Operations at Bergmann Präzisionswerkzeuge | Production, supply chain and service for precision cutting tools",
+      "about": "I am responsible for production, materials management, logistics and the spare-parts business at Bergmann Präzisionswerkzeuge, a family company that has made drills and milling cutters in Esslingen since 1926. I am an engineer by training and by temperament: I prefer measurements to opinions and a working process to a beautiful presentation. My current focus is to keep our service level high and our inventory honest, and to make sure that the knowledge of our experienced colleagues stays in the company when they retire. In my free time I ride my road bike in the Swabian Alb.",
+      "location": "Esslingen am Neckar, Baden-Württemberg, Germany",
+      "connections": 812,
+      "followers": 940,
+      "experience": [
+        {
+          "title": "Director of Operations",
+          "company": "Bergmann Präzisionswerkzeuge GmbH",
+          "location": "Esslingen am Neckar, Germany",
+          "start": "2018-04",
+          "end": null,
+          "description": "Responsible for production (two shifts, 380 employees), materials planning, logistics, the central warehouse and the spare-parts and regrinding service. Led the introduction of shopfloor management and the new grinding hall project (2026)."
+        },
+        {
+          "title": "Head of Production Planning",
+          "company": "Hartmann Antriebstechnik GmbH",
+          "location": "Stuttgart, Germany",
+          "start": "2011-06",
+          "end": "2018-03",
+          "description": "Production planning and control for gearboxes and drive components; SAP PP/MM key user; introduced a Kanban system for 1,200 standard parts."
+        },
+        {
+          "title": "Plant Logistics Manager",
+          "company": "Hartmann Drive Systems Inc.",
+          "location": "Dayton, Ohio, USA",
+          "start": "2009-05",
+          "end": "2011-05",
+          "description": "Set up inbound logistics and the warehouse for the group's first US assembly plant."
+        },
+        {
+          "title": "Production Engineer",
+          "company": "Schöller Maschinenbau AG",
+          "location": "Göppingen, Germany",
+          "start": "2004-10",
+          "end": "2009-04",
+          "description": "Process engineering and capacity planning for machine-tool assembly."
+        }
+      ],
+      "education": [
+        {
+          "school": "Karlsruhe Institute of Technology (KIT)",
+          "degree": "Dipl.-Ing.",
+          "field": "Mechanical Engineering",
+          "startYear": 1998,
+          "endYear": 2004
+        }
+      ],
+      "skills": [
+        "Production Planning",
+        "SAP PP/MM",
+        "Spare Parts Management",
+        "Supply Chain Management",
+        "Lean Manufacturing",
+        "Shopfloor Management",
+        "Inventory Management",
+        "Six Sigma",
+        "Continuous Improvement",
+        "Project Management",
+        "Cutting Tools"
+      ],
+      "certifications": [
+        "Lean Six Sigma Black Belt (2010)"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "French"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-20",
+          "type": "post",
+          "text": "Our new grinding hall is taking shape. EUR 12 million, 18 new machines, and the most important investment is not on the photo: two years of training for our people. A machine is only as good as the person who sets it up.",
+          "reactions": 312,
+          "comments": 27
+        },
+        {
+          "date": "2026-07-11",
+          "type": "post",
+          "text": "100 years of Bergmann. Yesterday 3,000 visitors at our open day in Esslingen. Four generations of a family, and some of our colleagues are in their third generation at Bergmann as well. Thank you to everyone who came.",
+          "reactions": 486,
+          "comments": 54
+        },
+        {
+          "date": "2026-08-16",
+          "type": "post",
+          "text": "Sunday ride: 118 km, 1,650 metres of climbing, from Esslingen over the Alb to Bad Urach and back. The ascent is like inventory: it does not get easier if you ignore it.",
+          "reactions": 143,
+          "comments": 19
+        },
+        {
+          "date": "2026-09-19",
+          "type": "comment",
+          "text": "At the fair this week, every second stand had 'AI' on it. I asked three of them how their forecast works for a part that sells four times a year. One gave an honest answer. That is the one I will call back.",
+          "reactions": 221,
+          "comments": 36
+        },
+        {
+          "date": "2026-10-22",
+          "type": "post",
+          "text": "In the Mittelstand we talk a lot about the shortage of skilled workers. We talk less about the knowledge that leaves with every retirement. Excel files with 20 years of experience inside are not documentation. We are working on it.",
+          "reactions": 267,
+          "comments": 41
+        },
+        {
+          "date": "2026-11-28",
+          "type": "repost",
+          "text": "Recommended reading for anyone who believes that their ERP migration will solve their planning problems. It will not. It will move them.",
+          "reactions": 88,
+          "comments": 12
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Introduction email from Florian Kessler 2026-08-28",
+      "Discovery meeting 2026-09-03",
+      "Scope call 2026-09-16",
+      "Plant visit Esslingen 2026-09-30",
+      "Voice memo 2026-09-30",
+      "Call after the Ekberg reference 2026-11-05",
+      "Proposal review 2026-11-26"
+    ]
+  },
+  "company": {
+    "id": "c-03",
+    "name": "Bergmann Präzisionswerkzeuge",
+    "legalName": "Bergmann Präzisionswerkzeuge GmbH",
+    "domain": "bergmann-werkzeuge.example",
+    "website": "https://www.bergmann-werkzeuge.example",
+    "industry": "Industrial manufacturing",
+    "subIndustry": "Precision cutting tools (drills, milling cutters) and spare-parts distribution",
+    "description": "Fourth-generation family-owned Mittelstand manufacturer of solid-carbide and HSS drills and milling cutters, founded in Esslingen am Neckar in 1926. Sells to automotive suppliers, machine builders, aerospace and mould makers, and runs a spare-parts, components and regrinding service for industrial customers. About 22,000 SKUs, many of them spare parts with intermittent demand.",
+    "founded": 1926,
+    "hq": {
+      "address": "Fabrikstraße 14",
+      "city": "Esslingen am Neckar",
+      "country": "Germany"
+    },
+    "locations": [
+      "Esslingen am Neckar (HQ, plant and central warehouse)",
+      "Regrinding and service centre, Esslingen-Zell",
+      "Sales office Lyon, France",
+      "Sales office Wrocław, Poland",
+      "Consignment stocks at six key customers in Baden-Württemberg and Bavaria"
+    ],
+    "employees": 650,
+    "employeeGrowthYoY": 1,
+    "revenue": {
+      "amount": 180000000,
+      "currency": "EUR",
+      "year": 2025
+    },
+    "ownership": "Family-owned (Bergmann family, fourth generation)",
+    "fiscalYearEnd": "31 December",
+    "customers": "About 4,500 industrial customers (automotive suppliers, machine builders, aerospace, mould and die makers) plus specialist tool distributors in Germany, France, Poland and Austria",
+    "salesChannels": [
+      "Direct field sales",
+      "Specialist tool distributors",
+      "B2B webshop for repeat orders",
+      "Service and regrinding contracts",
+      "Consignment stocks at key customers"
+    ],
+    "skuCount": 22000,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "SAP ECC 6.0 (S/4HANA migration planned for 2028)",
+      "wms": "SAP WM",
+      "bi": "SAP BW",
+      "planning": "SAP MRP with reorder points, plus an Excel macro system for spare parts maintained by senior planner Günter Maier",
+      "other": [
+        "Kessler Digital Consulting GmbH as SAP partner",
+        "B2B webshop on a German B2B commerce platform",
+        "MES on the shop floor"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 38000000,
+        "currency": "EUR"
+      },
+      "turnsPerYear": 2.1,
+      "serviceLevel": "Spare parts 89% of order lines delivered complete from stock, against a 95% target",
+      "wasteOrObsolescence": "About EUR 11M (29%) of inventory with no movement in 12 months; write-downs about EUR 1.4M a year"
+    },
+    "painPoints": [
+      "Spare-parts service level 89% against a 95% target; express freight and angry calls from customers when a line stops",
+      "EUR 38M inventory, of which about EUR 11M has not moved in 12 months; write-downs about EUR 1.4M a year",
+      "About 14,000 of the 22,000 SKUs are spare parts and components with intermittent demand; SAP reorder points cannot cope (a sale triggers a large reorder, or nothing is ever reordered)",
+      "Senior planner Günter Maier maintains a 20-year-old Excel macro system alone and retires in mid-2027",
+      "Reorder points are reviewed once a year; the same service-level target applies to critical and non-critical parts",
+      "IT and planning budgets are under pressure from the 2028 S/4HANA migration and a flat order intake in automotive"
+    ],
+    "strategicInitiatives": [
+      "'Bestandsoptimierung' (inventory optimisation) project in the 2027 operations budget",
+      "S/4HANA migration in 2028 with Kessler Digital",
+      "Knowledge transfer before retirements of experienced planners and toolmakers",
+      "New grinding hall in Esslingen (EUR 12M, commissioning 2027)",
+      "Expanding regrinding and service contracts as a stable revenue stream"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-04-14",
+        "headline": "Bergmann invests EUR 12 million in a new grinding hall in Esslingen",
+        "summary": "The family company is building a hall for 18 new CNC grinding machines, due to be commissioned in 2027, and plans to train 30 employees on the new equipment.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-07-13",
+        "headline": "Bergmann celebrates 100 years with an open day in Esslingen",
+        "summary": "About 3,000 visitors attended the centenary open day. Managing Director Matthias Bergmann, the fourth generation, said the company would remain independent and family-owned.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-10-08",
+        "headline": "Automotive slowdown weighs on German tool makers",
+        "summary": "Order intake at several Baden-Württemberg tool makers was flat in the third quarter; Bergmann said its service and regrinding business had offset part of the decline in new-tool orders.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/bergmann-praezisionswerkzeuge",
+      "followers": 6900,
+      "employeesOnLinkedIn": 214,
+      "tagline": "Precision since 1926. Drills, milling cutters and service from Esslingen."
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Regional business press",
+      "Introduction email from Florian Kessler 2026-08-28",
+      "Discovery meeting 2026-09-03",
+      "Plant visit Esslingen 2026-09-30"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-03-1",
+      "fullName": "Matthias Bergmann",
+      "pronouns": "he/him",
+      "title": "Managing Director (Geschäftsführer)",
+      "email": "matthias.bergmann@bergmann-werkzeuge.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Fourth generation of the family; final say at the January management meeting. Thinks in generations and fears depending on a small vendor: asked in the proposal review about Tideline's size (140 people, Series B), an exit clause and data escrow. Friendly but cautious; English is good but he switches to German when he wants to be precise. Said he would take the 3-year option only with an exit after year one, otherwise the 1-year option. 'Schweden ist nicht Schwaben': wants a German voice as a reference."
+    },
+    {
+      "id": "s-03-2",
+      "fullName": "Dr. Sabine Krämer",
+      "pronouns": "she/her",
+      "title": "CFO",
+      "email": "sabine.kraemer@bergmann-werkzeuge.example",
+      "buyingRole": "influencer",
+      "attitude": "supportive",
+      "influence": "high",
+      "notes": "Analytical, asked the best questions at the plant visit (how the EUR 38M would come down, how to measure it, payback). Supportive if the numbers hold. Confirmed the implementation fee can sit in the project budget rather than the annual operations line."
+    },
+    {
+      "id": "s-03-3",
+      "fullName": "Yusuf Demir",
+      "pronouns": "he/him",
+      "title": "Head of IT and SAP",
+      "email": "yusuf.demir@bergmann-werkzeuge.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Runs SAP ECC and is preparing the 2028 S/4HANA migration with Kessler Digital. Default answer is 'wait for S/4'; mentioned the migration again and again at the plant visit. Polite in emails, not visibly opposed, but the most likely hidden blocker: told Matthias Bergmann in the S/4 steering committee to wait for S/4 (revealed 26 Nov). Has not committed to a technical session; added four SAP questions to the supplier questionnaire and wants written answers first."
+    },
+    {
+      "id": "s-03-4",
+      "fullName": "Ralf Köhler",
+      "pronouns": "he/him",
+      "title": "Chair of the Works Council (Betriebsratsvorsitzender)",
+      "email": "ralf.koehler@bergmann-werkzeuge.example",
+      "buyingRole": "influencer",
+      "attitude": "unknown",
+      "influence": "medium",
+      "notes": "The works council has a say in any system that can monitor employee performance. Must be informed and possibly consulted (a works agreement may be needed) if planner overrides are logged per person. Not met; Jonas handles the contact. Received Tideline's description on 25 Nov; first reaction positive if the per-planner evaluation can be switched off technically. Discussed in the works-council session on 9 Dec."
+    },
+    {
+      "id": "s-03-5",
+      "fullName": "Günter Maier",
+      "pronouns": "he/him",
+      "title": "Senior Materials Planner (spare parts)",
+      "email": "guenter.maier@bergmann-werkzeuge.example",
+      "buyingRole": "user",
+      "attitude": "neutral",
+      "influence": "medium",
+      "notes": "63, retires in mid-2027. Built and maintains the Excel macro system for spare parts. Skeptical at the demo but engaged when Priya showed criticality-based service levels, which is how he already thinks. His knowledge should be captured in the configuration."
+    }
+  ],
+  "deal": {
+    "id": "deal-03",
+    "name": "Bergmann Präzisionswerkzeuge: Growth + Scenario, spare parts and inventory optimisation",
+    "ownerId": "tm-hannah",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "proposal",
+    "probability": 55,
+    "forecastCategory": "best_case",
+    "createdAt": "2026-08-28",
+    "expectedCloseDate": "2027-01-31",
+    "source": "partner",
+    "sourceDetail": "Florian Kessler, Managing Partner of Kessler Digital Consulting GmbH (Bergmann's SAP partner), introduced Hannah to Jonas Weber by email on 2026-08-28. Kessler Digital would deliver the SAP-side implementation work.",
+    "referredBy": "Florian Kessler, Kessler Digital Consulting GmbH",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 90000,
+      "implementation": 35000,
+      "termYears": 3,
+      "discountPercent": 8,
+      "tcv": 283400
+    },
+    "budget": {
+      "status": "earmarked",
+      "statedAmount": "around 100,000 euros per year",
+      "maxAnnualEur": 100000,
+      "statedBy": "Jonas Weber",
+      "fiscalTiming": "2027 operations budget (calendar year); decision at the management meeting on 2027-01-20",
+      "notes": "Earmarked within the operations budget for the 'Bestandsoptimierung' project, not yet signed off. Sabine Krämer confirmed the implementation fee can be booked to the project budget, so the annual subscription (EUR 82,800 after the 3-year discount) fits the earmark."
+    },
+    "meddic": {
+      "metrics": [
+        "Spare-parts service level 89% against a 95% target",
+        "Inventory EUR 38M, of which about EUR 11M without movement in 12 months; Jonas's target is minus EUR 6M within two years",
+        "Write-downs about EUR 1.4M a year",
+        "Günter Maier's Excel macro system covers about 3,000 critical spare parts and has no backup person"
+      ],
+      "economicBuyer": "Matthias Bergmann, Managing Director (family); final decision at the management meeting on 2027-01-20. Sabine Krämer (CFO) prepares the financial recommendation.",
+      "decisionCriteria": [
+        "Proven results on intermittent spare-parts demand (reference: Ekberg Industri)",
+        "Works on SAP ECC now and moves to S/4HANA in 2028 without rework",
+        "Vendor stability, an exit clause and data escrow or guaranteed data export",
+        "Works-council compatibility: no evaluation of individual planners' performance",
+        "Annual cost within the EUR 100,000 earmark",
+        "Explainable forecasts that planners accept"
+      ],
+      "decisionProcess": "Jonas (champion) recommends; Sabine reviews the numbers; Yusuf reviews IT and integration; procurement runs a supplier questionnaire (answers due 2026-12-11); the works council is informed; Matthias Bergmann decides at the management meeting on 2027-01-20.",
+      "paperProcess": "Supplier questionnaire (Lieferantenselbstauskunft) from procurement, due 2026-12-11; contract and data processing agreement (AVV) reviewed by Bergmann's external lawyer; Matthias wants the exit clause, change-of-control and escrow answers in section E of the questionnaire; Bergmann prefers its own AVV template; possibly a works agreement (Betriebsvereinbarung) on override logging. Signature by both managing directors (four-eyes rule).",
+      "identifiedPain": [
+        "Spare-parts service level below target",
+        "Slow-moving inventory and write-downs",
+        "Key-person risk: Günter Maier retires in 2027",
+        "SAP reorder points unsuited to intermittent demand"
+      ],
+      "champion": "Jonas Weber, Director of Operations. Committed, but needs 'ammunition' for Matthias Bergmann.",
+      "competition": [
+        "Kinetiq SCM (presented in June 2026 via an SAP integrator; about EUR 240,000 a year plus a nine-month project, per Jonas)",
+        "Wait for S/4HANA (2028) and use the ERP vendor's planning module (Yusuf's default)",
+        "Status quo: SAP reorder points and Günter's Excel macros"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Kinetiq SCM",
+        "status": "active",
+        "notes": "Presented in June 2026 through an SAP integrator. Jonas: very complete, about EUR 240,000 a year plus a nine-month implementation. Big-brand safety appeals to Matthias Bergmann."
+      },
+      {
+        "name": "ERP vendor's own planning module",
+        "status": "active",
+        "notes": "Yusuf's default: wait for the 2028 S/4HANA migration and use the ERP vendor's planning. Florian Kessler, though an SAP partner, recommends not waiting."
+      },
+      {
+        "name": "Status quo (SAP reorder points and Excel macros)",
+        "status": "status_quo",
+        "notes": "Works until Günter Maier retires in mid-2027."
+      }
+    ],
+    "risks": [
+      "Yusuf Demir (Head of IT/SAP) defaults to 'wait for S/4' and is quietly blocking: never in writing, but he told Matthias Bergmann in the S/4 steering committee to wait, and keeps postponing the technical session",
+      "Works council: per-planner override evaluation needs its agreement (possibly a short works agreement); the chair is positive only if it can be switched off technically, which Tideline's product team has not yet confirmed (due 4 Dec, session 9 Dec)",
+      "Matthias Bergmann worries about vendor stability (140 people, Series B, change of control); wants an exit after year one linked to results, data escrow and possibly a software escrow; the exit clause needs VP Sales approval and legal wording, a source-code escrow is not standard",
+      "Sabine Krämer wants to negotiate the 5% CPI cap together with the exit clause",
+      "No German-speaking manufacturing reference; Ekberg (Sweden) is the closest match",
+      "A single decision meeting (2027-01-20): if it slips, the deal slips by a month or more",
+      "Supplier questionnaire due 2026-12-11 during a busy December"
+    ],
+    "nextStep": {
+      "date": "2026-12-09",
+      "description": "Send answers to Bergmann's supplier questionnaire (due 2026-12-11), including the exit clause, data export and escrow, and a written description of override logging for the works council",
+      "ownerId": "tm-hannah"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-08-28",
+      "exitedAt": "2026-09-03",
+      "triggerActivityId": "a-03-001",
+      "changedBy": "tm-hannah",
+      "note": "Partner introduction from Florian Kessler (Kessler Digital)."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-09-03",
+      "exitedAt": "2026-09-30",
+      "triggerActivityId": "a-03-002",
+      "changedBy": "tm-hannah",
+      "note": "Discovery held with Jonas and Florian. Spare-parts pain quantified; EUR 100k/yr earmarked for Bestandsoptimierung; Matthias Bergmann decides in January."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-09-30",
+      "exitedAt": "2026-10-14",
+      "triggerActivityId": "a-03-004",
+      "changedBy": "tm-hannah",
+      "note": "Plant visit in Esslingen with Jonas, Yusuf and Sabine. Champion confirmed, CFO engaged, demo on spare parts booked for 14 Oct."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-10-14",
+      "exitedAt": "2026-11-18",
+      "triggerActivityId": "a-03-005",
+      "changedBy": "tm-hannah",
+      "note": "Tailored demo on Bergmann spare-parts data with Priya."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-11-18",
+      "exitedAt": null,
+      "triggerActivityId": "a-03-008",
+      "changedBy": "tm-hannah",
+      "note": "Proposal and mutual action plan sent: Growth + Scenario, 3 years, 8% discount, implementation with Kessler Digital."
+    }
+  ]
+}

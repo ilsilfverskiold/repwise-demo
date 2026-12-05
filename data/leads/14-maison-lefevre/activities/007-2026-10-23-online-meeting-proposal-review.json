@@ -1,0 +1,469 @@
+{
+  "id": "a-14-007",
+  "leadId": "lead-14",
+  "type": "online_meeting",
+  "date": "2026-10-23T10:00:00+02:00",
+  "title": "Proposal review: Gabriela wants three years, Vincent wants phased payments, Sophie wants time",
+  "ownerId": "tm-daniel",
+  "summary": "Gabriela prefers the three-year option. Vincent asks for phased payments because cocoa ties up cash in the first quarter and refuses the 3% uplift for quarterly billing ('a loan, and I can borrow cheaper'). Sophie challenges the 5% CPI cap, an SLA target without service credits and the liability cap, hints at 'other options' and will send redlines on 6 November, the proposal's validity date. Daniel warns that a late-November signature means an Easter-range-first plan, and takes payment terms to his VP.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-14-proposal-v1"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 48,
+  "participants": [
+    {
+      "name": "Gabriela Rossi",
+      "title": "Operations Director",
+      "side": "prospect",
+      "personId": "p-14"
+    },
+    {
+      "name": "Vincent Dubois",
+      "title": "Finance Director",
+      "side": "prospect",
+      "personId": "s-14-3",
+      "leftEarly": true
+    },
+    {
+      "name": "Sophie Claes",
+      "title": "Procurement Manager",
+      "side": "prospect",
+      "personId": "s-14-2"
+    },
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    }
+  ],
+  "agenda": [
+    "Options A and B (Gabriela)",
+    "Finance and payment terms (Vincent)",
+    "Contract and process (Sophie)",
+    "Next steps and timeline"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:00:03",
+      "text": "Good morning. Daniel, you hear us? Vincent is with me in Wavre, Sophie is at home today."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:29",
+      "text": "Good morning, all. I can hear you. Sophie, I can see your initials, which I'll take as a good sign."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:00:59",
+      "text": "The camera is off. I'm here. Goedemorgen."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:01:15",
+      "text": "Bonjour Daniel. I have a hard stop at quarter to, I'm sorry, the auditors again."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:40",
+      "text": "Understood. Before we start, how did the launch go? I saw 'Nuit d'Hiver' went into the boutiques on Wednesday."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:02:08",
+      "text": "Very well. The Sablon had a queue on Wednesday afternoon, which Laurent photographed for LinkedIn, of course. And Ines already says we'll run out of the gift tin in the Netherlands before the first of December, because Amsterdam ordered like they were shy and now they're not shy."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:03:04",
+      "text": "So the gift tin is the bunny on Good Friday, Christmas edition."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:03:26",
+      "text": "Exactly the same problem. Different animal. That's why we're here."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:03:45",
+      "text": "So we are efficient. Agenda: me first on the options, then Vincent, then Sophie, then the timing. Daniel, thank you for the proposal. It's clear and it's short. Laurent read the first page and the price, and he called me, so it worked."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:37",
+      "text": "That's exactly the reading pattern I designed it for."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:04:56",
+      "text": "[laughter] Okay. For me, it's option B. Three years. I don't want to do this again in one year, and the implementation only makes sense if we keep it. One question on scope. The seven clusters are fine for now. If later we want each boutique, it's six thousand per five locations, so forty boutiques is, eh, a lot."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:03",
+      "text": "Forty boutiques individually would put you thirty-three locations above the ten in Growth, so seven blocks of five, forty-two thousand a year on top, which is why I don't think you should. The clusters plus your allocation rules inside each cluster give you most of the value. If London grows to eight boutiques, London as one cluster still works. I'd revisit after one Easter and one Christmas."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:07:09",
+      "text": "And the implementation. Thirty-two thousand, fixed. Fixed means fixed? Because the last time a supplier said fixed, with the tills, we paid forty percent more."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:44",
+      "text": "Fixed means fixed for the scope in the proposal: the two connectors, the sell-out file, the seasonal set-up, training and hypercare through the first Easter. If the scope changes, say you want the boutiques individually or a new ERP appears, that's a change request and you'd see a price before anyone starts. If it simply takes us longer than we planned, that's our problem, not yours."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:08:58",
+      "text": "Good. Write that sentence in the contract."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:09:14",
+      "text": "It's in the order form already, but I'll make sure Sophie can find it."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:09:38",
+      "text": "Okay. I agree. Clusters. Vincent?"
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:09:52",
+      "text": "Yes. So. The price, I have no comment, Gabriela has her budget and Sophie will do the price. My comment is the cash. You know our business. In the first quarter we pay the cocoa for Easter, the packaging for Easter, the salaries for Easter. The money from Easter comes in April and May. And now cocoa is three times. So in January, February, March, my cash is in the warehouse, in bunnies. And you ask me to pay one year in advance in January."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:25",
+      "text": "Which, put like that, is the worst possible month to ask."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:11:46",
+      "text": "Exactly the worst. The implementation, fifty percent in November, that's okay, November is fine, Christmas money comes in December. But the subscription in January, no. I want phased payments. Quarterly at least. Monthly would be better."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:30",
+      "text": "Let me be straight about what I can and can't do. Our standard is annually in advance. Quarterly is possible, but it needs my VP's approval and it comes with a three percent uplift on the subscription. Monthly we don't do."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:13:20",
+      "text": "Three percent to pay you later. That's a loan, Daniel. And I can borrow cheaper. I have a bank. I was with them this morning. They're not nice, but they're cheaper than three percent for three months."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:06",
+      "text": "[laughter] I can't argue with your bank's pricing, and I won't try. What I can do is take it to Johan Berg, our VP Sales, with the context: it's the first quarter that hurts, not the principle. There may be more than one way to solve a cash problem in Q1. I just can't promise one today."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:15:11",
+      "text": "Okay. That's an honest answer. I prefer that to a yes that becomes a no in the contract."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:15:39",
+      "text": "Vincent, anything else?"
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:15:51",
+      "text": "The business case. You wrote twenty to twenty-five percent less write-offs. Four hundred sixty to five hundred seventy-five thousand. Based on what?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:23",
+      "text": "Based on two things. What our customers in fresh and seasonal food see in the first year, which is typically twenty to thirty-five percent less waste, and I took the lower part of that. And Priya's wave-three test on your Easter twenty twenty-six data, which pointed at roughly a third of the Easter leftovers. I didn't use the third, because one backtest is one backtest. If it's twenty percent, that's four hundred and sixty thousand against a year-one cost of about a hundred and thirty thousand."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:17:56",
+      "text": "And if it's ten percent?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:11",
+      "text": "Then it's two hundred and thirty thousand, and it still pays for itself in year one, without counting a single praline you didn't run out of. I'd rather you hold me to ten and be pleasantly surprised."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:18:57",
+      "text": "Hm. Okay. I'll hold you to ten. [laughter] Gabriela will hold you to twenty-five."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:19:20",
+      "text": "And the board pack. Priya showed me the cash by month. Can I have that every month in Power BI without asking somebody in Stockholm?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:54",
+      "text": "Yes. The Scenario numbers can be shared to Power BI on a schedule; you'd own the report. Montclair would see the same numbers you see, which I suspect is either the best or the worst feature, depending on the month."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:20:43",
+      "text": "Depending on the month. [laughter] Okay."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:20:59",
+      "text": "Thirty-three. Montclair holds me to a third. Okay. Sophie."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:21:17",
+      "text": "Yes. I have read the proposal and the contract documents. Thank you for the Word versions. I have some questions now and the rest will come in writing."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:21:54",
+      "text": "Please."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:22:05",
+      "text": "Option B. Eight percent for three years. Why eight?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:22:24",
+      "text": "Because it's a three-year commitment, and that's what a three-year commitment gets in our proposals at a fixed scope. It's not a number I picked to have room."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:23:01",
+      "text": "Everybody says that. Second, the indexation. CPI with a cap of five percent. Five is high. Our other software contracts are at three, some at two point five."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:38",
+      "text": "Five is our standard cap, and in most years it's academic, the index sits well below it. But I understand why a cap matters to you after the last few years. Noted."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:24:19",
+      "text": "Third. The SLA. Your schedule has an availability target, ninety-nine point five, and support response times. There are no service credits. A target without consequence is a wish."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:24:56",
+      "text": "That's a fair description of the Growth schedule. Service credits are standard in our Enterprise contracts. I'm not going to argue that a wish is a commitment."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:25:32",
+      "text": "Good. Fourth, liability. Twelve months of fees as the general cap, and two times for data protection. For a supplier that will have all our sales data, our customers' orders, it is low. Our counsel will comment."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:26:18",
+      "text": "Understood. Just so we're precise, there's no personal data of your boutique customers in scope, we work with sales by product and location. But I'd rather your counsel and ours have that conversation directly than me paraphrase it."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:27:05",
+      "text": "Yes. And the webshop?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:27:18",
+      "text": "From Shopify we take orders by product, date and delivery country. No names, no addresses. It's in the DPA annex, and if it isn't clear enough there, we'll make it clearer."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:27:58",
+      "text": "And when we stop? If after three years we leave. What happens with our data?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:28:23",
+      "text": "You can export everything at any time, forecasts, history, overrides, in standard formats. At the end of the contract you have thirty days to take a final export, then we delete it and confirm the deletion in writing. Backups roll off within thirty-five days after that. It's in clause fourteen of the MSA."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:29:24",
+      "text": "I saw clause fourteen. I wanted to hear you say it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:29:45",
+      "text": "Then I'll say it again in writing if you like. It doesn't change."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:30:07",
+      "text": "One more. References. You have customers in food, with shelf life?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:30:28",
+      "text": "Norrlands Dagligvaror in Sweden, a grocery and food wholesaler, three years with us. Fresh waste down thirty-one percent in the first twelve months. Their COO, Maria Öhman, takes reference calls. I can set one up for you and Gabriela."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:31:16",
+      "text": "I'd like to speak to her. Also about how you were as a supplier during the contract. Not only the software."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:31:46",
+      "text": "That's a fair thing to ask, and Maria will tell you without my help. She's direct. I'll ask her this week."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:32:16",
+      "text": "Okay. I will send our redlines and our commercial position together. On the sixth of November."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:32:41",
+      "text": "Sophie, the sixth is the date we said for the signature. For the kickoff in November."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:33:07",
+      "text": "The sixth is the validity of the offer. Procurement has its own timeline, Gabriela. I have the packaging tender for Christmas twenty twenty-seven at the same time."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:33:43",
+      "text": "I know. I'm only saying the date."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:33:59",
+      "text": "And we also have other options. As you know."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:34:18",
+      "text": "I'd heard there was a cathedral involved at some point."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:34:37",
+      "text": "Things change."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:34:49",
+      "text": "They do. Can I say something about the timing, so that nobody's surprised later? If the redlines come on the sixth, then realistically we negotiate in November and sign at the end of November or early December. That's fine from our side. But it means the twelfth of February changes shape. We'd start in January, put the Easter range live first, on the same date if we can, and do the rest of the scope after Easter. I said in Ghent that every week comes out of the Easter preparation. That wasn't a sales line."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:36:32",
+      "text": "Easter range first. That's what we need anyway, the wave two and wave three. But I don't like it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:37:00",
+      "text": "Neither do I, but it's honest. I'd rather tell you in October than in December."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:37:24",
+      "text": "Mr Okafor, the Easter date is not a reason for us to sign a contract that is not right."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:37:53",
+      "text": "Agreed. It's a reason for both of us to get it right quickly. If there are things in the redlines I can solve on my own, I'll answer within two working days. If there are things I can't, I'll bring someone who can."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:38:44",
+      "text": "Good. Then we understand each other."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:39:00",
+      "text": "Last question for today. You are one hundred forty people. If a big company buys you in two years, what happens to our contract and our price?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:39:36",
+      "text": "The contract and the price stay as signed; the MSA doesn't allow either side to change terms on assignment, and if you want a change-of-control clause that lets you terminate in that case, I don't see a problem with it. For context, we raised our Series B in February last year, thirty-two million euros, and we're not for sale. But you shouldn't have to take my word for that, which is what the clause is for."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:41:00",
+      "text": "I will put it in the redlines."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:41:30",
+      "text": "I have to go in two minutes. Daniel, the payment, you come back to me?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:42:14",
+      "text": "I come back to you, through Gabriela and Sophie, once I've spoken to Johan. I'd like to solve Q1 for you without it turning into a loan."
+    },
+    {
+      "speaker": "Vincent Dubois",
+      "timestamp": "00:43:20",
+      "text": "Good. That's the right sentence. Merci, au revoir."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:43:40",
+      "text": "Okay. Actions. Sophie, the redlines and the commercial position on the sixth of November. Daniel, the payment terms with Johan, the reference call with the Swedish lady for Sophie and me, and you prepare plan B for Easter, Easter range first, so we see it on paper with dates. Me, I talk to Laurent about the timing. And I want, eh, a signature in November. That's my action and it's also a wish."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:45:50",
+      "text": "Then it's a wish with an owner, which is better than most. I'll send the plan B outline next week, and I'll ask Maria Öhman for a slot before the sixth so Sophie has spoken to her before writing the redlines."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:47:10",
+      "text": "Thank you. Dag."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:47:30",
+      "text": "Ciao, Daniel. Thank you."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sophie Claes",
+      "description": "Send redlines on the MSA, DPA and SLA schedule and Maison Lefèvre's commercial position",
+      "due": "2026-11-06"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Discuss phased payments for Q1 (quarterly without uplift or alternatives) and discount room with Johan Berg",
+      "due": "2026-10-30"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send an outline of the 'Easter range first' plan for a signature in late November or early December",
+      "due": "2026-10-30"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Set up a reference call with Maria Öhman (COO, Norrlands Dagligvaror) for Sophie and Gabriela, including how Tideline behaves as a supplier",
+      "due": "2026-11-04"
+    },
+    {
+      "owner": "Gabriela Rossi",
+      "description": "Discuss the timing with Laurent",
+      "due": "2026-10-30"
+    }
+  ],
+  "repNotes": "Gabriela: option B (3y). Clusters fine, no per-boutique.\nVincent: cash in Q1 = bunnies in a warehouse. Wants phased payments, rejects 3% uplift ('a loan, I can borrow cheaper'). Holds me to 10% case. Reasonable man.\nSophie: CPI 5 'high', SLA w/o credits 'a wish', liability 12m 'low'. Redlines on 6 Nov = validity date, i.e. she's parking it until the offer expires. Hinted 'other options' – Kinetiq ghost.\nGabriela vs Sophie on timing, visible. Don't take sides in public.\nTo Johan: payment terms (semi-annual Y1?) + discount room up to 12 for 3y. Trade, don't give."
+}

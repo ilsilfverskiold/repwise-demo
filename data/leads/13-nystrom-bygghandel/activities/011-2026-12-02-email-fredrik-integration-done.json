@@ -1,0 +1,41 @@
+{
+  "id": "a-13-011",
+  "leadId": "lead-13",
+  "type": "email",
+  "date": "2026-12-02T16:48:00+01:00",
+  "title": "Fredrik: nightly integration running, timber units for the workshop",
+  "ownerId": "tm-nora",
+  "summary": "Fredrik reports that the nightly BYGGA export has run every night since going into production on 30 November, with about 16,200 items across all six branches loaded and the missing lead times fixed for most items. He attaches the list of timber items with mixed units of measure for the 15 December workshop, confirms that Mälarsoft started on the import file on 1 December, and says Erik is happy.",
+  "stageAtTime": "closed_won",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-13-implementation",
+  "direction": "inbound",
+  "from": {
+    "name": "Fredrik Åberg",
+    "email": "fredrik.aberg@nystrombygghandel.example"
+  },
+  "to": [
+    {
+      "name": "Nora Lind",
+      "email": "nora.lind@tideline.example"
+    }
+  ],
+  "cc": [
+    {
+      "name": "Sofia Lindgren",
+      "email": "sofia.lindgren@tideline.example"
+    },
+    {
+      "name": "Priya Raman",
+      "email": "priya.raman@tideline.example"
+    }
+  ],
+  "subject": "Status: BYGGA integration running + timber units for 15/12",
+  "body": "Hi Nora,\n\nShort status two weeks before the workshop:\n\n1. The nightly export from BYGGA is in production since Monday 30 November, after the lead time fixes, and has run every night. One late file (Strängnäs didn't close the till on Monday, so it came at 02:10 instead of 01:00), otherwise no errors. Priya confirmed all six branches and about 16,200 active items are loaded on your side.\n2. Lead times: fixed for 287 of the 300 items. The last 13 are special-order doors and windows where the supplier doesn't give a fixed lead time. I'll ask the branches on the 15th what they normally get.\n3. Timber units: list attached. 64 items in Eskilstuna and 41 in Sala are in pieces where Västerås uses metres, and I found 9 more in Enköping. I've added the pack sizes I know. The branch people will have to check the rest.\n4. Mälarsoft: Rasmus started on the import file yesterday, as promised. He still says first week of January for test. I still say the middle of January.\n5. Workshop on the 15th: big room upstairs booked from 08:30, lunch ordered (Camilla checked the menu). All six branches are coming, Anders too. Lotta is bringing her Monday plasterboard numbers.\n\nAnd so you know: Erik came into my office yesterday and said it's the first computer project in this company that is ahead of plan. Then he asked if it can order the Christmas tree stands. I said not this year.\n\nPark in the yard on the 15th, by the gate. Erik has told the yard guys.\n\nBest regards,\nFredrik\n\nFredrik Åberg\nLogistics Manager, Nyström Bygghandel AB",
+  "attachments": [
+    {
+      "fileName": "Nystrom_timber_units_per_branch_2026-12-02.xlsx"
+    }
+  ]
+}

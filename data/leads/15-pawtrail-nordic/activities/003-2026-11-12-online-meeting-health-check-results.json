@@ -1,0 +1,524 @@
+{
+  "id": "a-15-003",
+  "leadId": "lead-15",
+  "type": "online_meeting",
+  "date": "2026-11-12T13:00:00+01:00",
+  "title": "Forecast Health Check results walkthrough with Ahmed Yusuf",
+  "ownerId": "tm-marcus",
+  "summary": "Priya presented the Health Check backtest on 26 months of Pawtrail data. On the top 500 SKUs, accuracy (1 - weighted MAPE, 4-week horizon) was 80% for Tideline against 61% for Ahmed's SQL; using the auto-ship schedule as known demand lifted subscription accuracy from 74% to 93%. The report also showed about SEK 6.8M of excess stock, stockouts on 7.2% of top-500 SKU-weeks and wide supplier lead-time variability. Ahmed asked for the raw backtest output, raised the CTO's likely build-it-ourselves objection and invited Marcus to Malmö on 20 November to meet Jakob.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-health-check"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Google Meet",
+  "scheduledMinutes": 45,
+  "durationMinutes": 52,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya",
+      "joinedLateMinutes": 3
+    },
+    {
+      "name": "Ahmed Yusuf",
+      "title": "Head of Inventory & Fulfilment",
+      "side": "prospect",
+      "personId": "p-15"
+    }
+  ],
+  "agenda": [
+    "Data received and how the backtest was run",
+    "Accuracy: top 500 SKUs and full range",
+    "Auto-ship, spikes and stockouts",
+    "Excess stock and supplier lead times",
+    "Questions and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:09",
+      "text": "Hej hej! Ahmed, hi! Can you hear me okay?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:00:19",
+      "text": "Hi. Yes. You're a bit quiet, but fine."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:28",
+      "text": "Let me, hang on, I'll turn this up. Is that better? We're in the Stockholm office and someone's just started the big coffee machine, so if you hear a jet engine, that's what it is. Priya's joining in a sec, she's coming from another meeting."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:00:57",
+      "text": "No problem. I'm in the warehouse office, so I've got forklifts. We're even."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:45",
+      "text": "Hi both, sorry, I was in the wrong Meet link for a moment. Hi Ahmed, nice to finally meet you, after all the emails."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:03:02",
+      "text": "Hi Priya. Thanks for answering the eight questions. That was fast."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:14",
+      "text": "They were good questions. Most people send us one CSV and no questions. Marcus, you're on mute, I think. Your lips are moving."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:32",
+      "text": "Sorry! The coffee machine, I muted myself. Okay. So, I'll keep the intro super short because honestly Priya's the star today. The plan is Priya walks you through the results, maybe twenty-five minutes, then your questions, and then we talk about what, if anything, makes sense next. Sound good? And you have a hard stop?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:04:15",
+      "text": "Two o'clock. Black Friday prep stand-up. Can't move it, I run it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:29",
+      "text": "Then let me share. Can you see the first page? Pawtrail Forecast Health Check. So, what we got from you: twenty-six months of order lines, September twenty-four to October twenty-six, seven thousand four hundred and eighty active SKUs, end-of-day stock snapshots since March twenty-five and weekly before that, purchase orders from Business Central with order and receipt dates, the auto-ship flags, and the forward schedule. And your SQL forecast output for the same weeks, which is what we compared against."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:05:56",
+      "text": "Okay. And you used order lines, not my daily totals?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:06",
+      "text": "Order lines, aggregated to day per SKU on our side, in Swedish time, not UTC, so the late-evening orders land on the right day. And multipacks as sold, like we agreed. How we ran it: it's a rolling-origin backtest. We stand at a week in the past, say the first week of May, we let the model see only what you knew at that point, and we forecast the next four weeks. Then we step forward one week and do it again. Twenty-six times, so May to October. Then we compare every forecast with what actually sold. Your SQL went through exactly the same procedure, so it's like for like."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:07:52",
+      "text": "Why four weeks?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:59",
+      "text": "Because that's roughly your lead time. Your suppliers are between two and five weeks, and the forecast that matters for an order is the one covering the lead time plus the review period. We have one-week and two-week numbers too in the appendix, and they look the same, just a bit better for everyone."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:08:42",
+      "text": "Fine. And the stockouts? That was my question three."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:51",
+      "text": "Right. We flagged a SKU-day as stocked out if end-of-day stock was zero, or if it was below one day of normal sales and it was zero the next morning. That came to four point six percent of SKU-days. Those days are excluded from the error calculation, and in the training data we estimate what demand would have been. And we did the same for your method. So neither of us gets credit for predicting a zero that the empty shelf caused."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:10:04",
+      "text": "Good. That's the thing I wanted to check. Most benchmarks I've seen just skip it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:18",
+      "text": "For the weekly period before March twenty-five we were more careful, we only flagged weeks that ended at zero, so that period is a bit noisier. Okay, page three, the headline. We report accuracy as one minus MAPE, weighted by volume, so a twelve-kilo bag that sells four hundred a week counts more than a cat toy that sells two. Top five hundred SKUs, four-week horizon. Your SQL: sixty-one percent. Tideline: eighty percent."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:11:36",
+      "text": "[pause] Weighted by units or by revenue?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:11:46",
+      "text": "Units on this page. By revenue it's sixty-two against eighty-one, so basically the same story. The top five hundred are about sixty-four percent of your revenue."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:12:12",
+      "text": "And the sixty-one is my SQL with the seasonal index. Not the Business Central reorder points."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:26",
+      "text": "Your SQL. The reorder points would be lower, honestly, so we didn't bother. We wanted to beat your best effort, not your worst."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:12:45",
+      "text": "[laughter] Fair. Nineteen points. Okay. What about the whole range?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:59",
+      "text": "Page four. All seven and a half thousand: fifty-two percent for your method, sixty-six for ours. The long tail is hard for everyone. A lot of those SKUs sell zero, one, zero, three, zero in a week, and a moving average just smears that. We use separate intermittent-demand models there, which forecast how often something sells and how much when it does. It's less about accuracy for those and more about not holding six weeks of a toy that sells twice a month."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:21",
+      "text": "And that's honestly where a lot of the warehouse space goes, right? Like, the long tail?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:14:36",
+      "text": "Partly. The space goes to dry food. Twelve-kilo bags. The long tail takes shelf locations, the food takes pallets. Different problem."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:02",
+      "text": "Got it, got it. Sorry, carry on, Priya."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:09",
+      "text": "Page five is the one I find the most interesting. Auto-ship. Your moving average treats subscription orders like any other demand. They're in the history, so they're in the average, but the model doesn't know that fifty-eight thousand people have told you when they want their next delivery. We used the forward schedule you sent as known future demand, and then forecast only what's uncertain on top of it: skips, cancellations, new subscribers, and the one-off orders. On the subscription volume alone, accuracy goes from seventy-four percent to ninety-three."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:16:50",
+      "text": "[pause] We literally have that schedule in the subscription engine. Jakob's team built it. And I never joined it into the forecast. That's a bit embarrassing."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:16",
+      "text": "It's very common. The subscription system and the planning system are usually built by different people at different times. And to be fair, you can do a version of that join in your SQL tomorrow. It won't get you all the way, the skip and churn behaviour is where most of the work is, but it'll help."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:18:01",
+      "text": "I'll try it on Sunday. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:10",
+      "text": "Ha! Don't fix it too well, Ahmed, we need you to still need us!"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:18:22",
+      "text": "We'll see. Spikes. You said you'd look at spikes."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:32",
+      "text": "Page six. We found three big one-off events in the period. One: the heatwave in June, cooling mats and water fountains at seven to nine times normal. The model uses weather data, so from about five days out it would have raised those forecasts, not to nine times, but to around four times, which is enough to trigger an order if the supplier is quick. Two: the cat litter spike in March. What happened there?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:19:52",
+      "text": "One of the big competitors ran out of the clumping litter for about three weeks. Their customers came to us."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:20:11",
+      "text": "Then nobody would have predicted it, us included. What we'd do is flag it as an exception after two days of abnormal demand and propose an emergency order, instead of the moving average catching up three weeks later. In the backtest that alert would have fired on the fourth of March. And three: the dental chew in September."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:21:03",
+      "text": "The influencer. Marketing paid a dog with four hundred thousand followers. Nobody told us. We found out when the chews were gone."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:26",
+      "text": "Then honestly, no model gets that from sales history. If it's in a campaign calendar, the model can learn what an influencer post typically does to a product like that. Without the calendar, it's the same exception alert, two days late. So that's a process point, not a maths point."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:22:13",
+      "text": "Ha, classic marketing. Every single customer says that, honestly."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:22:25",
+      "text": "It's not funny when it's twelve-kilo bags. Next page?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:37",
+      "text": "Page seven, excess stock. We took your current stock on the thirty-first of October and compared it with what a policy based on our forecast and your supplier lead times would hold at a ninety-seven percent service level, which you told us is your target. About six point eight million kronor of your current stock is above that. Most of it is dry food in the big bags and slow accessories. It's not all wasted, it'll sell, but it's sitting there longer than it needs to."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:24:00",
+      "text": "Six point eight. [pause] That's about what we have in Svedala. The overflow warehouse. We rent it since September. A hundred and forty thousand kronor a month."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:24:26",
+      "text": "Oh wow. So if the stock came down by that much, the overflow could, like, just go?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:24:40",
+      "text": "That's not how warehouses work exactly, the stock isn't all in Svedala. But roughly, yes. If I had six point eight million less in the building, I wouldn't need Svedala. And I'd get my Saturdays back."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:15",
+      "text": "Page eight is the other side. Stockouts. On the top five hundred, seven point two percent of SKU-weeks had at least one day at zero. Using the demand we estimated for those days, that's roughly eight million kronor of lost or delayed sales over twelve months. Delayed, because some of your customers wait or switch to another size. And about half of it is dry food again, which is the interesting part: you have too much of the bags that don't sell and too little of the ones that do."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:26:42",
+      "text": "Which is the lead times. Let me guess. Brandt."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:54",
+      "text": "Page nine. [laughter] Brandt Tiernahrung, your German dry-food supplier. Promised lead time ten days. Actual, from your purchase orders, anywhere from six to twenty-one days, median thirteen. Across your top twenty suppliers, on-time-in-full is about seventy-eight percent. Your SQL uses a fixed lead time per supplier, so for Brandt it under-protects. And for the reliable ones, there are three Swedish suppliers who are almost always on time, it over-protects. Replenish models the lead-time distribution per supplier, so you'd carry more safety stock for Brandt and less for the reliable ones."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:28:38",
+      "text": "We know Brandt is bad. We just never quantified it. Can I ask about expiry? We wrote off two point one million last year. Treats, wet food, supplements. Does your replenishment respect remaining shelf life?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:13",
+      "text": "Replenish can apply a minimum remaining shelf life on receipt and cap the order quantity by what you'll sell before the best-before date. That covers most of what you need. We also have a module called Fresh, with first-expiry-first-out and markdown suggestions, but it's built for days-to-weeks shelf lives, grocery and dairy. Your treats and wet food are nine to twenty-four months. I wouldn't start with Fresh for you."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:30:22",
+      "text": "Yeah, totally, let's not add cost where you don't need it."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:30:31",
+      "text": "Appreciated. Okay. Can I get the raw output? Per SKU, per week, both forecasts and the actuals. I want to run my own error metrics. And I want to see where we lose."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:31:00",
+      "text": "Yes. I'll send the CSV, the same file the report is built on. And you will find SKUs where your SQL beats us. About fourteen percent of the top five hundred, mostly very stable items where a moving average is already close to perfect. I'd rather you find them than someone else."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:31:52",
+      "text": "[laughter] Someone else will find them anyway. Which brings me to the real question. Our CTO, Jakob. He'll look at this and say, why don't we do this ourselves. We have a data team, three people, everything's already in BigQuery. So, honestly, what's in the model? Gradient boosting?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:44",
+      "text": "Honest answer: for the high-volume items, yes, gradient-boosted trees, with features for price, promotions, seasonality, holidays, weather and, in your case, the auto-ship schedule. For the long tail, intermittent-demand models. Then reconciliation, so the SKU forecasts add up to sensible category totals. None of that is secret, and a good data team can build a first version. The model is maybe a third of the work. The rest is the stockout correction, retraining and monitoring every week, the backtests, the replenishment logic with lead-time variability and pallet rules, and a screen that your planners actually trust and use."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:34:32",
+      "text": "Jakob will say three months."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:34:42",
+      "text": "That's a really common estimate, honestly. And, like, I'm not saying he's wrong about the first version. It's more the, the year after."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:35:03",
+      "text": "Jakob's team built our warehouse system in four months. Five, actually. So he's not completely wrong to be confident. But they also have a backlog. Recommendations, the churn model for auto-ship, Finland."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:35:41",
+      "text": "That's a fair point about the WMS. And it's a real choice. If I were Jakob I'd want to see the scope written down, side by side, and decide with real numbers."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:36:06",
+      "text": "Okay. And what does it cost? Ballpark. I need to know if this is a conversation worth having before I spend Jakob's time."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:36:25",
+      "text": "Totally fair. So with seven and a half thousand SKUs and your warehouse setup, you'd be on our Growth tier, which is seventy-two thousand euros a year, all in. Forecast, Replenish, the connectors, a named customer success manager, no per-user fees. And then implementation, one-off, from twenty thousand euros, depending on integrations. Business Central and Shopify are standard connectors, your own warehouse system would be via our API or a file feed, so that's the bit Priya would scope."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:37:48",
+      "text": "Seventy-two thousand euros. That's, what, around eight hundred thousand kronor. [pause] That's one senior data scientist, fully loaded, roughly. That's exactly how Jakob will frame it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:38:19",
+      "text": "Yeah, I totally get that. And honestly that's a comparison we're happy to make with you. Like properly, with real numbers."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:38:38",
+      "text": "Okay. What would the next step be from your side?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:38:47",
+      "text": "So I'd love to come down to Malmö and meet you and Jakob in person. Like, no big deck, just talk it through, hear what Jakob thinks, and then we figure out together if there's something here."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:39:15",
+      "text": "Yes, come to Malmö. Jakob doesn't do video calls with vendors anyway, he says he can't read people on video. Next week. Friday the twentieth? Ten o'clock?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:39:39",
+      "text": "Friday the twentieth, ten o'clock, I'll be there. I'll take the early train."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:39:51",
+      "text": "Fair warning: there's an office dog. Kanelbulle. She'll sit on you."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:40:02",
+      "text": "Oh, that's the best news I've had all week, honestly. Is Priya coming too, or?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:40:14",
+      "text": "I'm flying back from a customer in the Netherlands on the twentieth, I'm afraid. But I can join a call afterwards for anything technical Jakob wants to go deeper on. Ahmed, can I ask you two quick things before you go, so the report is right? The ninety-seven percent target, is that per SKU or overall?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:40:54",
+      "text": "Overall fill rate on the top five hundred. We're at about ninety-three. Per SKU we don't really have targets. Should we?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:13",
+      "text": "Eventually, by class. A twelve-kilo bag of the top food probably deserves ninety-eight or ninety-nine, a rare cat toy maybe ninety. That's where a lot of the stock reduction comes from, actually, being deliberate about which items get the high target. Second question: the Svedala stock, is it in your WMS as a separate location?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:42:10",
+      "text": "Separate location since September. Same system. I can send the split."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:42:22",
+      "text": "Please. Then I'll add a page on what the excess looks like by site. It'll be useful for the conversation with Jakob, and maybe with whoever pays the Svedala invoice."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:42:48",
+      "text": "Felicia pays it. Our Head of Finance. And she mentions it to me every month."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:43:04",
+      "text": "And Sara, your CEO, is she aware of the Health Check? Just so I know who knows what."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:43:18",
+      "text": "She knows I signed up. She said 'go for it, it's free'. [laughter] She hasn't seen results. I'll show her once I've checked your CSV. I don't put numbers in front of Sara that I haven't checked myself."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:43:54",
+      "text": "Totally makes sense. Okay! So, recap from me. Priya sends you the raw CSV and the per-site page. I'll send a recap tomorrow. Friday the twentieth, ten o'clock in Malmö with you and Jakob. Anything else you want from us before then?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:44:36",
+      "text": "Something on the API. Jakob will ask. Not now, but have it ready. And, Priya, the stockout flag rule, can you put it in the report exactly as you said it? He'll want to check it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:45:02",
+      "text": "It's already in the appendix, word for word. But I'll put it on page three as well, so it can't be missed."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:45:21",
+      "text": "Good. I have a few more minutes actually, the stand-up moved to quarter past. Can I ask about the overrides? If a planner changes a number, what happens?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:45:47",
+      "text": "The planner sees the proposal with its drivers, so for a twelve-kilo bag it might say: base demand this much, plus the auto-ship schedule, plus the Christmas effect, minus the price increase last week. If they change it, we log who changed what and why, and after the period we show whether the override improved the forecast or not. Most teams find their overrides help on maybe a third of items, usually where they know something the data doesn't, like a supplier problem. On the rest they add noise. It's not about catching people out. It's about knowing where human judgement adds value."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:47:40",
+      "text": "We have two planners. Both junior. They mostly do what my SQL says on Monday. If the SQL says three hundred bags, they order three hundred bags. So override tracking is, honestly, not the problem. The problem is that the SQL is me. If I'm sick on a Monday, nobody orders."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:48:30",
+      "text": "Oh wow. Okay. That's, yeah, that's a big one, honestly. What happened last time you were sick?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:48:46",
+      "text": "I ran it from my bed. [laughter] With a fever. Sara still talks about it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:49:05",
+      "text": "That's exactly the key-person risk we see a lot. The ordering logic lives in one person's head and one piece of code. It's actually worth putting in front of Jakob too, because the same risk applies if his team builds it. Whoever builds it owns it."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:49:48",
+      "text": "Jakob will say it's documented. It is not documented. [laughter] Okay. I need to look at the CSV before I say anything else. But this is more interesting than I expected, I'll be honest. I expected a sales report with a big number on page one."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:26",
+      "text": "The big number is on page three. [laughter] But it's yours to check."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:50:40",
+      "text": "Love it. Thank you so much, Ahmed. And seriously good luck with Black Friday prep. See you on the twentieth!"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:50:56",
+      "text": "See you. Bye Priya."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the raw backtest CSV (per SKU per week, both forecasts and actuals) and move the stockout flag rule to page three of the report",
+      "due": "2026-11-13"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Add a page on excess stock by site (Malmö versus Svedala) once Ahmed sends the location split",
+      "due": "2026-11-18"
+    },
+    {
+      "owner": "Ahmed Yusuf",
+      "description": "Send the Malmö/Svedala stock split",
+      "due": "2026-11-16"
+    },
+    {
+      "owner": "Marcus Ek",
+      "description": "Send a recap and prepare API material for Jakob",
+      "due": "2026-11-13"
+    },
+    {
+      "owner": "Marcus Ek",
+      "description": "Malmö office meeting with Ahmed and Jakob Persson (CTO)",
+      "due": "2026-11-20"
+    }
+  ],
+  "repNotes": "Health Check landed!! Top 500: 61 -> 80 (+19pp). Auto-ship 74 -> 93, Ahmed had never joined the schedule in.\nExcess 6.8M SEK ~ the Svedala overflow (140k SEK/month!). Stockouts ~8M SEK/yr. Brandt lead times 6-21 days lol.\nAhmed = super sharp, checks everything, wants raw CSV. Champion material.\nCTO Jakob will say 'we can build it in 3 months'. Need to get in a room with him: Malmö Fri 20 Nov.\nKey-person risk: ordering SQL = Ahmed. Ran it from bed with a fever.\nPrice landed as 'one data scientist'. Need build vs buy story."
+}

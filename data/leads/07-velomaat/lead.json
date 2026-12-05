@@ -1,0 +1,450 @@
+{
+  "id": "lead-07",
+  "slug": "07-velomaat",
+  "person": {
+    "id": "p-07",
+    "firstName": "Pieter",
+    "lastName": "Janssen",
+    "fullName": "Pieter Janssen",
+    "pronouns": "he/him",
+    "title": "Supply Chain Manager",
+    "department": "Supply Chain & Logistics",
+    "seniority": "Manager",
+    "email": "pieter.janssen@velomaat.example",
+    "phone": "+31 6 0002 1147",
+    "location": "Utrecht, Netherlands",
+    "timezone": "Europe/Amsterdam",
+    "languages": [
+      "Dutch (native)",
+      "English (fluent)",
+      "German (good)"
+    ],
+    "ageRange": "35-40",
+    "buyingRole": "influencer",
+    "budgetAuthority": "None. Can recommend and run the project. Marloes de Vries (COO) owns the roughly EUR 100,000 earmarked for the 'inventory reset' programme, and the Lindenhoeve Capital board has to see the business case on 17 December 2026.",
+    "reportsTo": "Marloes de Vries, COO",
+    "communicationStyle": "Direct, cheerful Dutch pragmatism. Says what he thinks in the first minute and jokes his way through bad news. Takes calls from the warehouse floor. Short emails, often from his phone. Defers openly to Marloes on anything involving money ('I make noise, Marloes decides').",
+    "preferredChannel": "phone",
+    "motivations": [
+      "Stop the daily stockouts on fast movers (brake pads, chains, inner tubes, popular tyre sizes) while the warehouse is full of the wrong stock",
+      "Never repeat the 2022 e-bike buying spree: the next model-year change should not leave another pile of obsolete motors and displays",
+      "Make purchasing less dependent on Bram Visser's head and spreadsheet ('when Bram is on holiday nobody knows')",
+      "Get supplier lead times and confirmations out of email and into one place",
+      "Be seen by the new COO as the person who fixed it"
+    ],
+    "concerns": [
+      "Bram feeling replaced or embarrassed in front of his team",
+      "Being the person who brought in a tool that fails, in a PE-owned company that is counting every euro",
+      "Kees's three-person IT team is also running a webshop project in Q1 2027",
+      "He is not in the room when the board decides, so he cannot defend the case himself"
+    ],
+    "rapportNotes": [
+      "Cycles 11 km from Utrecht (Lombok) to Nieuwegein every day, rain or not: 'rain is just weather'",
+      "Two kids, a daughter of 6 and a son of 3; takes them to school in a cargo bike",
+      "Restores old steel-frame racing bikes in his shed; currently a 1984 frame he found at a flea market in Utrecht",
+      "Visited supplier factories in Taichung in March 2026 during the Taipei cycle show; ate 'too many dumplings'",
+      "Supports FC Utrecht and suffers accordingly",
+      "Met Daniel and Priya at Utrecht Centraal on his bike on 19 November, put them in a taxi and cycled alongside; arrived first"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/pieter-janssen",
+      "headline": "Supply Chain Manager at Velomaat | Getting the right bike parts to 1,800 shops (most of the time)",
+      "about": "I make sure 1,800 bike shops in the Benelux and Germany get their parts on time. Most of the time. The rest of the time I'm on the phone explaining why a container from Taiwan is three weeks late. I started in logistics because I liked trucks and stayed because I like solving puzzles. These days the puzzle is inventory: how do you plan when your suppliers are 120 days away and your customers decide in 2 minutes? I believe in simple processes, honest numbers and cycling to work every day. Also when it rains. Especially when it rains.",
+      "location": "Utrecht, Netherlands",
+      "connections": 1140,
+      "followers": 1296,
+      "experience": [
+        {
+          "title": "Supply Chain Manager",
+          "company": "Velomaat B.V.",
+          "location": "Nieuwegein, Netherlands",
+          "start": "2022-03",
+          "end": null,
+          "description": "Responsible for inbound logistics, inventory and the purchasing process for 31,000 SKUs of bike parts, accessories and e-bike components. Team of 22 across planning, purchasing support and inbound. Set up the cross-dock for German customers in Mönchengladbach (2026)."
+        },
+        {
+          "title": "Logistics Planning Lead",
+          "company": "Dommelstroom Distributie B.V.",
+          "location": "Tilburg, Netherlands",
+          "start": "2017-06",
+          "end": "2022-02",
+          "description": "Planning for a garden and DIY wholesaler supplying 900 garden centres. Introduced weekly S&OP meetings and cut transport costs by consolidating inbound containers."
+        },
+        {
+          "title": "Inventory Analyst",
+          "company": "Rijnhaven Foodservice B.V.",
+          "location": "Rotterdam, Netherlands",
+          "start": "2013-09",
+          "end": "2017-05",
+          "description": "Stock analysis and reorder-point maintenance for a foodservice distributor. Built the first slow-mover report the company ever had (in Excel, of course)."
+        },
+        {
+          "title": "Supply Chain Trainee",
+          "company": "Brinkhorst Logistics",
+          "location": "Arnhem, Netherlands",
+          "start": "2010-09",
+          "end": "2013-08",
+          "description": "Rotations through warehouse operations, transport planning and customer service at a third-party logistics provider."
+        }
+      ],
+      "education": [
+        {
+          "school": "HAN University of Applied Sciences",
+          "degree": "Bachelor of Business Administration",
+          "field": "Logistics Management",
+          "startYear": 2006,
+          "endYear": 2010
+        }
+      ],
+      "skills": [
+        "Supply Chain Management",
+        "Inventory Management",
+        "Purchasing",
+        "Import Logistics",
+        "Exact Globe",
+        "Microsoft Excel",
+        "Supplier Management",
+        "Warehouse Operations",
+        "S&OP",
+        "Power BI",
+        "Lean",
+        "Team Leadership"
+      ],
+      "certifications": [
+        "ASCM CPIM (2019)"
+      ],
+      "languages": [
+        "Dutch",
+        "English",
+        "German"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-12",
+          "type": "post",
+          "text": "Day 1,000-something of cycling to work. Today: headwind both ways. I don't know how the wind does that but it does. Still faster than the A12 at 8:15.",
+          "reactions": 214,
+          "comments": 31
+        },
+        {
+          "date": "2026-06-23",
+          "type": "post",
+          "text": "Honest question to everyone in the bike trade: are we done with the post-COVID hangover yet? Our warehouse says no. Every distributor I talk to has a corner full of 2022. Ours is a big corner.",
+          "reactions": 167,
+          "comments": 48
+        },
+        {
+          "date": "2026-08-27",
+          "type": "comment",
+          "text": "Lead times from Taiwan are 'back to normal' says everyone. Normal for us means quoted 90 days, real 105, and 140 around Chinese New Year. Plan for the real one.",
+          "reactions": 39,
+          "comments": 6
+        },
+        {
+          "date": "2026-09-28",
+          "type": "repost",
+          "text": "Reading this one tonight. 'Stock that was right when it was ordered and wrong when it arrived' is the story of our last three years.",
+          "reactions": 22,
+          "comments": 3
+        },
+        {
+          "date": "2026-10-21",
+          "type": "post",
+          "text": "Proud of the team: the Mönchengladbach cross-dock is live. German shops now get next-day on 80% of lines. Now we just need to have the right 80% in stock :)",
+          "reactions": 188,
+          "comments": 19
+        },
+        {
+          "date": "2026-11-26",
+          "type": "post",
+          "text": "Buying for spring 2027 right now, in November, with 120-day lead times. Every year I think: what if March is cold? Every year March decides for itself.",
+          "reactions": 96,
+          "comments": 14
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "E-book download form 2026-09-28",
+      "Discovery call 2026-10-06",
+      "Deep-dive meeting 2026-10-16",
+      "Voice memo 2026-11-19",
+      "Call with Pieter 2026-12-03"
+    ]
+  },
+  "company": {
+    "id": "c-07",
+    "name": "Velomaat",
+    "legalName": "Velomaat B.V.",
+    "domain": "velomaat.example",
+    "website": "https://www.velomaat.example",
+    "industry": "Wholesale distribution",
+    "subIndustry": "Bicycle parts, accessories and e-bike components",
+    "description": "Velomaat distributes bike parts, accessories and e-bike components from about 320 suppliers, mostly in Taiwan and China, to roughly 1,800 independent bike shops and small chains in the Netherlands, Belgium, Luxembourg and Germany. Next-day delivery from a 28,000 m² distribution centre in Nieuwegein, with a cross-dock in Mönchengladbach for German shops since October 2026. Owned by private-equity firm Lindenhoeve Capital since 2021, bought near the top of the post-pandemic bike boom.",
+    "founded": 1987,
+    "hq": {
+      "address": "Ravenswade 118",
+      "city": "Nieuwegein",
+      "country": "Netherlands"
+    },
+    "locations": [
+      "Nieuwegein (HQ and central distribution centre, 28,000 m²)",
+      "Mönchengladbach, Germany (cross-dock for German shops, run by a 3PL, opened October 2026)"
+    ],
+    "employees": 260,
+    "employeeGrowthYoY": -4,
+    "revenue": {
+      "amount": 95000000,
+      "currency": "EUR",
+      "year": 2025
+    },
+    "ownership": "Majority-owned by private-equity firm Lindenhoeve Capital since 2021; the founding Van Dam family keeps a minority stake.",
+    "fiscalYearEnd": "31 December",
+    "customers": "About 1,800 independent bike shops and small chains in the Netherlands, Belgium, Luxembourg and Germany",
+    "salesChannels": [
+      "B2B webshop (about 70% of order lines)",
+      "Field sales reps (14)",
+      "EDI with three larger shop chains",
+      "Telephone orders"
+    ],
+    "skuCount": 31000,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "Exact Globe (on-premises, SQL Server)",
+      "wms": "Exact Globe warehouse module with handheld scanners",
+      "ecommerce": "B2B webshop built by a local agency on top of Exact Globe",
+      "bi": "Power BI (a handful of reports maintained by Kees Hendriks's team)",
+      "planning": "Exact Globe reorder points, exported to Excel and corrected in Bram Visser's purchasing model (about 40 tabs, one per major supplier)",
+      "other": [
+        "Supplier order confirmations by email, PDF and Excel",
+        "Freight forwarder's portal for container tracking"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 41000000,
+        "currency": "EUR"
+      },
+      "turnsPerYear": 1.6,
+      "serviceLevel": "Line fill rate to shops 91.5% in 2026 against a 96% target",
+      "wasteOrObsolescence": "About EUR 9M of the EUR 41M is obsolete or slow-moving e-bike components (motors, batteries, displays) bought in 2021-2023 for superseded model years; being cleared through an outlet partner and a Q4 2026 write-down, outside Tideline's scope"
+    },
+    "painPoints": [
+      "EUR 41M of inventory at cost, of which about EUR 9M obsolete e-bike components; the remaining EUR 32M is still the wrong mix (too much slow stock, too little of the fast movers)",
+      "Line fill rate 91.5% against a 96% target: shops ring for brake pads, chains and tyres and buy from a competitor when told 'next week'",
+      "Supplier lead times quoted at 90-120 days; real lead times are longer and vary by supplier (Bram's estimate: median 105, up to 140 days around Chinese New Year); Exact Globe only knows the quoted figure",
+      "Exact reorder points that nobody trusts; seven buyers export to Excel and correct everything in Bram's model, so planning knowledge sits with one person",
+      "Container filling: buyers top up containers with 'filler' items to reach full loads, which adds to overstock",
+      "E-bike brands change motors and displays every model year; buying six months ahead for a model that changes in September recreates obsolete stock",
+      "Of 31,000 SKUs in Exact, only about 23,800 sold anything in the last 12 months"
+    ],
+    "strategicInitiatives": [
+      "'Inventory reset' programme led by COO Marloes de Vries: obsolete-stock clean-up, buying discipline (tooling), supplier terms",
+      "Lindenhoeve Capital value-creation plan: working-capital release and EBITDA margin back above 8%",
+      "Growth in Germany through the Mönchengladbach cross-dock",
+      "New B2B webshop release in Q1 2027"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-02",
+        "headline": "Velomaat appoints Marloes de Vries as Chief Operating Officer",
+        "summary": "Marloes de Vries joins from a Dutch garden-products wholesaler where she led supply chain. She will lead operations, purchasing and logistics and an 'inventory reset' programme.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-06-15",
+        "headline": "Bike distributors still digesting the post-pandemic stock pile",
+        "summary": "Wholesalers across the Benelux report elevated inventories of e-bike components two years after demand normalised. Velomaat is named among distributors clearing older stock through outlet channels.",
+        "source": "Trade press"
+      },
+      {
+        "date": "2026-10-20",
+        "headline": "Velomaat opens cross-dock in Mönchengladbach for next-day delivery to German shops",
+        "summary": "The 3PL-operated cross-dock gives German bike shops next-day delivery on about 80% of order lines.",
+        "source": "Company LinkedIn page"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/velomaat",
+      "followers": 4820,
+      "employeesOnLinkedIn": 187,
+      "tagline": "Parts and accessories for 1,800 bike shops. Next-day across the Benelux and Germany."
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Discovery call 2026-10-06",
+      "Deep-dive meeting 2026-10-16",
+      "Teams meeting with Marloes de Vries 2026-11-05",
+      "Exact Globe data extract shared 2026-11-09",
+      "Trade press"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-07-1",
+      "fullName": "Marloes de Vries",
+      "pronouns": "she/her",
+      "title": "COO",
+      "email": "marloes.devries@velomaat.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Joined in March 2026 and owns the 'inventory reset' programme and its roughly EUR 100k tooling budget. Brisk, PE-literate, thinks in cash. Her one question, asked twice: 'what's the cash release in six months?' Presents to the Lindenhoeve board on 17 December. Evaluated Kinetiq SCM at her previous employer ('nine months and we went live with half of it'). Does not want Tideline to take credit for the EUR 9M obsolete write-down."
+    },
+    {
+      "id": "s-07-2",
+      "fullName": "Bram Visser",
+      "pronouns": "he/him",
+      "title": "Team Lead Purchasing",
+      "email": "bram.visser@velomaat.example",
+      "buyingRole": "user",
+      "attitude": "skeptical",
+      "influence": "medium",
+      "notes": "Leads seven buyers. Owns the Excel purchasing model with a tab per major supplier and his own real lead times. Opened with 'my spreadsheet knows things your algorithm doesn't'. Softened visibly on 19 November when Priya showed lead-time variability per supplier ('that's my tab'). Since then has rebuilt the ROI in his own spreadsheet. Adoption depends on him."
+    },
+    {
+      "id": "s-07-3",
+      "fullName": "Kees Hendriks",
+      "pronouns": "he/him",
+      "title": "IT Manager",
+      "email": "kees.hendriks@velomaat.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "neutral",
+      "influence": "medium",
+      "notes": "Team of three; also running the new B2B webshop release in Q1 2027. Practical. Liked that the Exact Globe connector agent needs no inbound ports. Accepted that SSO is an Enterprise feature ('we're seven buyers, we'll live')."
+    }
+  ],
+  "deal": {
+    "id": "deal-07",
+    "name": "Velomaat: Growth + Supplier Portal",
+    "ownerId": "tm-daniel",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "demo",
+    "probability": 40,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-09-28",
+    "expectedCloseDate": "2027-02-15",
+    "source": "inbound_content",
+    "sourceDetail": "Pieter downloaded the e-book 'Inventory Planning for Distributors After the Boom' on 2026-09-28 after seeing it reposted on LinkedIn; Daniel followed up the next morning.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "supplier_portal"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 81000,
+      "implementation": 30000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 111000
+    },
+    "budget": {
+      "status": "earmarked",
+      "statedAmount": "About a hundred thousand euro set aside for the tooling part of the inventory reset",
+      "maxAnnualEur": 100000,
+      "statedBy": "Marloes de Vries (COO), Teams meeting 2026-11-05",
+      "fiscalTiming": "Calendar-year 2027 money, released when the Lindenhoeve Capital board approves the inventory-reset business case on 17 December 2026",
+      "notes": "Year-one cash at list is EUR 111,000 (EUR 81,000 subscription + EUR 30,000 implementation), slightly above the earmark. Marloes: 'a hundred is not a law of nature if the case is good', but expect pressure on the implementation fee. On 3 Dec Marloes asked, via Pieter, whether year one can be EUR 100k; Daniel promised an answer at the 10 Dec review."
+    },
+    "meddic": {
+      "metrics": [
+        "Cash release within six months of go-live (Marloes's one question; the board paper hinges on it)",
+        "Healthy inventory EUR 32M (excluding the EUR 9M obsolete). Draft base case 18% (EUR 2.3M in six months); Marloes wants the conservative 10% case as the base: EUR 1.28M in six months, EUR 3.2M in twelve. Bram's own model says EUR 1.6M in six months.",
+        "Line fill rate from 91.5% towards the 96% target",
+        "No new obsolete stock from model-year changes on e-bike components",
+        "Buyer time: seven buyers spending most of Monday and Tuesday on reorder proposals"
+      ],
+      "economicBuyer": "Marloes de Vries (COO). The Lindenhoeve Capital board approves the inventory-reset programme on 17 December; contracts above EUR 50k need her and the CFO's signature.",
+      "decisionCriteria": [
+        "Cash release in six months, on conservative assumptions the PE board will believe",
+        "Speed: live before the autumn 2027 buying cycle, ideally by April 2027 ('not another nine-month project')",
+        "Buyers actually use it: Bram must trust the proposals",
+        "Handles real supplier lead times, MOQs and container loads",
+        "Low IT effort on Exact Globe (Kees's team of three)"
+      ],
+      "decisionProcess": "Pieter and Bram evaluate and recommend; Marloes builds the inventory-reset paper for the Lindenhoeve board on 17 December with the conservative ROI on page one; if approved, contract in January and kickoff mid-January. Kees signs off on the integration approach.",
+      "paperProcess": "No procurement function. Tideline order form and MSA reviewed by Velomaat's external lawyer; signed by Marloes and the CFO. The board approves the programme, not the vendor.",
+      "identifiedPain": [
+        "EUR 41M inventory with EUR 9M obsolete e-bike components and the wrong mix in the remaining EUR 32M",
+        "Fill rate 91.5% vs 96% target; lost orders on fast movers",
+        "Quoted vs real supplier lead times only known by Bram",
+        "Key-person dependency on Bram's spreadsheet",
+        "Container-filler buying adds to overstock",
+        "PE owner wants cash back"
+      ],
+      "champion": "No real champion yet. Pieter Janssen is an enthusiastic coach without budget or authority; Bram Visser could become the user champion after the lead-time demo.",
+      "competition": [
+        "Status quo: Exact reorder points plus Bram's Excel model",
+        "Kinetiq SCM: Marloes's reference point from her previous job; she has asked for an indicative price for the board paper"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (Exact Globe reorder points and Bram's Excel model)",
+        "status": "status_quo",
+        "notes": "Bram's model works, slowly, and only while Bram is there. Bram has since rebuilt our ROI in it, which is the best sign we have."
+      },
+      {
+        "name": "Kinetiq SCM",
+        "status": "active",
+        "notes": "Marloes evaluated Kinetiq at her previous employer ('nine months and we went live with half'). Not formally engaged, but she asked them for an indicative price for the board paper: roughly EUR 300k a year and a nine-month implementation (per Pieter, 3 Dec). It sits in the paper as 'alternative considered' next to Tideline and do-nothing."
+      }
+    ],
+    "risks": [
+      "Everything hangs on one date: if the Lindenhoeve board on 17 December does not approve, the deal slips to Q2 2027 at best.",
+      "The draft ROI used mid-range assumptions; Marloes wants a conservative version. With 90-120 day lead times the six-month cash number is structurally modest, and Daniel already gave her 'two to two and a half million' verbally.",
+      "CFO Hans sees 'every tool as a consultant in disguise' and will probe costs after year one (SKU growth above 25,000 active, CPI).",
+      "Pieter is a coach, not a champion; Marloes gives ten minutes at a time and we have no relationship above her.",
+      "Bram's adoption: if he is not won over, the buyers will keep overriding everything.",
+      "Year-one cost EUR 111k against an earmark of about EUR 100k.",
+      "About 23,800 active SKUs is close to the 25,000 Growth limit; a broader definition or growth adds EUR 6,000/yr per 5,000 SKUs.",
+      "The Lindenhoeve operating partner 'likes big names': Kinetiq's indicative quote in the board paper could trigger a 'let's run a proper tender' reaction and push the decision to March.",
+      "Kees's team is also delivering a webshop release in Q1 2027."
+    ],
+    "nextStep": {
+      "date": "2026-12-10",
+      "description": "ROI review on Teams with Marloes and Pieter: walk through the conservative version (10% base, six-month cash on page one, Velomaat's own carrying-cost rate) before the Lindenhoeve board on 17 December.",
+      "ownerId": "tm-daniel"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-09-28",
+      "exitedAt": "2026-10-06",
+      "triggerActivityId": null,
+      "changedBy": "tm-daniel",
+      "note": "Created from the e-book download (Inventory Planning for Distributors After the Boom)."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-10-06",
+      "exitedAt": "2026-11-05",
+      "triggerActivityId": "a-07-002",
+      "changedBy": "tm-daniel",
+      "note": "Discovery call with Pieter: EUR 41M stock, EUR 9M obsolete e-bike parts, fill rate 91.5% vs 96%. Marloes (COO) decides."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-11-05",
+      "exitedAt": "2026-11-19",
+      "triggerActivityId": "a-07-005",
+      "changedBy": "tm-daniel",
+      "note": "Marloes confirmed ~EUR 100k earmarked and the PE board date (17 Dec). On-site demo on their data booked for 19 Nov."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-11-19",
+      "exitedAt": null,
+      "triggerActivityId": "a-07-006",
+      "changedBy": "tm-daniel",
+      "note": "Demo on Velomaat data in Nieuwegein. Bram softened on lead-time variability; Marloes asked for cash release in six months. ROI draft to follow."
+    }
+  ]
+}

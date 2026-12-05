@@ -1,0 +1,49 @@
+{
+  "id": "doc-01-proposal-v2",
+  "leadId": "lead-01",
+  "type": "proposal",
+  "title": "Proposal: Tideline Growth with Fresh for Fjällgård Livs (revised, 3-year term)",
+  "version": "2.0",
+  "date": "2026-11-27",
+  "authorId": "tm-sofia",
+  "status": "sent",
+  "summary": "Revised proposal following the 19 November lunch: 3-year term with 10% off the subscription (EUR 75,600 a year instead of EUR 84,000), quarterly billing in advance at EUR 18,900 a quarter with the usual 3% uplift waived, implementation EUR 28,000 fixed and split 50/50. Three-year contract value EUR 254,800. Scope unchanged from v1.",
+  "sections": [
+    {
+      "heading": "What has changed since version 1",
+      "body": "This version replaces the proposal of 15 October 2026. Scope, modules and the implementation plan are unchanged. The commercial terms reflect what was agreed in principle at lunch in Gothenburg on 19 November 2026 between Henrik Dahl, Peter Svensson, Johan Berg and Sofia Lindgren:\n\n1. Term extended from one year to three years.\n2. 10% discount on the annual subscription in return for the three-year commitment.\n3. Subscription invoiced quarterly in advance instead of annually, without Tideline's standard 3% uplift for quarterly billing.\n4. Implementation fee unchanged and fixed, invoiced 50% at kickoff and 50% at go-live.\n5. Clarified exit and data-return terms, in answer to Peter Svensson's questions of 29 October."
+    },
+    {
+      "heading": "Executive summary",
+      "body": "Fjällgård Livs throws away about SEK 41M of fresh food a year (6.8% of fresh purchases) and orders 3,800 fresh SKUs every morning in Excel. The backtest on Fjällgård's own data raised fresh forecast accuracy from 61% to 78% and cut simulated fresh waste by 28%. Tideline Growth with Fresh gives buyers shelf-life aware purchase proposals they can review and override, and gives management waste reporting by category and reason code. On the revised terms the annual cost falls from SEK 924,000 to about SEK 832,000 (at 11.0 SEK/EUR), which shortens the conservative payback in the ROI analysis of 8 October further. Kickoff is planned for 11 January 2027 with go-live in both warehouses in April, ahead of the summer season."
+    },
+    {
+      "heading": "Objectives",
+      "body": "1. Reduce fresh waste from 6.8% towards under 5% of fresh purchases within 12 months of go-live.\n2. Reduce stockouts below 3% of order lines.\n3. Cut routine fresh-ordering time by about a third so the purchasing team can absorb two retirements in 2027.\n4. Produce food-waste figures that can be used in CSRD reporting.\n5. Keep buyers in control: every proposal can be changed and override accuracy is tracked so the team can see which changes help."
+    },
+    {
+      "heading": "Scope and modules",
+      "body": "- Tideline Growth: Forecast, Replenish (full), Connect, named Customer Success Manager, business-hours support with 4-hour response, quarterly business reviews.\n- Fresh add-on for all fresh and chilled SKUs (about 3,800).\n- Both warehouses (Hisings Backa and Borås), all active SKUs (about 11,000).\n- Standard Business Central connector and one file-based WMS integration for batch and best-before data.\n- Unlimited users.\n- Training for eight buyers, the product owner and two super users.\n\nOut of scope as before: route planning, webshop and EDI integrations, Supplier Portal and Scenario add-ons."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "- Tideline Growth subscription: EUR 72,000 per year (list).\n- Fresh add-on: EUR 12,000 per year (list).\n- Total list subscription: EUR 84,000 per year.\n- Three-year commitment discount: 10% on the subscription, EUR 8,400 per year.\n- Subscription after discount: EUR 75,600 per year.\n- Billing: quarterly in advance, EUR 18,900 per quarter, net 30 days. The standard 3% uplift for quarterly billing is waived.\n- Implementation: EUR 28,000, fixed fee, invoiced EUR 14,000 at kickoff and EUR 14,000 at go-live.\n- Term: 36 months from the subscription start date (planned 1 January 2027).\n- Total contract value over three years: EUR 254,800 (EUR 75,600 × 3 + EUR 28,000).\n- Annual price adjustment linked to CPI, capped at 5%, first applied in January 2028.\n- Prices exclude VAT.\n\nApproved by Johan Berg, VP Sales, Tideline."
+    },
+    {
+      "heading": "Exit, data and security",
+      "body": "- Fjällgård owns its data. All data can be exported at any time through the user interface or the API.\n- On expiry or termination Tideline provides a full export in CSV or Parquet within 30 days at no cost and deletes Fjällgård's data within 90 days, with written confirmation.\n- Either party may terminate for material breach that is not remedied within 30 days of written notice.\n- Data is processed only in the EU (primary region Sweden, disaster recovery in the Netherlands). Tideline holds ISO/IEC 27001:2022 and a SOC 2 Type II report, available under NDA.\n- Fjällgård's data is never used to train models for other customers.\n- The Data Processing Agreement is attached separately for review by Fjällgård's counsel."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "- Weeks 1-2 (from 11 January 2027): kickoff in Gothenburg, a briefing for all buyers led by Lina Karlsson and Henrik Dahl before anyone sees a screen, Business Central connector, historical data load, WMS file agreed.\n- Weeks 3-5: data validation with Lina Karlsson's team; supplier lead times, order days, pack sizes and shelf lives confirmed.\n- Weeks 6-8: dairy and fruit & veg in parallel with Excel in Hisings Backa.\n- Weeks 9-10: all fresh categories in Hisings Backa, Borås added, training and super-user sign-off.\n- Weeks 11-12: go-live in both warehouses (target 5 April 2027), then two weeks of hypercare.\n\nThe plan assumes signature by 18 December 2026. A later signature moves kickoff and go-live by the same number of weeks."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "- Fjällgård provides a project lead (Lina Karlsson) and about 30% of Ali Rezaei's time for the first six weeks.\n- No Business Central upgrade during the first half of 2027.\n- The WMS can export batch and best-before data daily.\n- The implementation fee is fixed; any additional scope is quoted separately and only with Fjällgård's written approval.\n- The discount and quarterly billing terms apply to the three-year commitment; they are not carried into a renewal automatically."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "1. Fjällgård confirms the commercial terms (Henrik Dahl, Peter Svensson).\n2. Review of the subscription agreement and Data Processing Agreement by Fjällgård's counsel; call with Tideline as needed.\n3. E-signature by Annika Fjällgård by 18 December 2026.\n4. Kickoff in Gothenburg on 11 January 2027.\n\nThis proposal is valid until 18 December 2026.\n\nSofia Lindgren, Senior Account Executive, Tideline Technologies AB\nsofia.lindgren@tideline.example, +46 70 174 06 11"
+    }
+  ]
+}

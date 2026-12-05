@@ -1,0 +1,249 @@
+{
+  "id": "a-14-009",
+  "leadId": "lead-14",
+  "type": "call",
+  "date": "2026-11-13T14:00:00+01:00",
+  "title": "Tough call with Sophie: Daniel moves to 10% and holds; Johan is asked to join",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel answers Sophie's redlines point by point: 10% for three years (his limit), validity extended to 17 December, service credits accepted in principle but not uncapped, change-of-control termination accepted, liability for counsel, CPI cap and payment terms held for now, implementation stays 50/50. Sophie invokes an alternative, more flexible offer, says savings are measured against the first written offer and that the Easter deadline 'is not my problem', and asks for someone who can go beyond 10%. Teams meeting with Johan Berg, Gabriela and Sophie set for 20 November.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-14-proposal-v1"
+  ],
+  "direction": "outbound",
+  "durationMinutes": 28,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Sophie Claes",
+      "title": "Procurement Manager",
+      "side": "prospect",
+      "personId": "s-14-2"
+    }
+  ],
+  "outcome": "No agreement. Daniel at 10% for three years with validity to 17 December, service credits in principle, change-of-control clause accepted; Sophie holds at 18% and her other points. Escalation agreed: Teams meeting on 20 November at 10:00 with Johan Berg, Gabriela Rossi and Sophie Claes.",
+  "transcript": [
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:02",
+      "text": "Sophie, good afternoon, it's Daniel Okafor from Tideline. We said two o'clock. Is now still good?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:00:28",
+      "text": "Yes. I have thirty minutes. You received my email last Friday and you have answers."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:53",
+      "text": "I have answers to all seven points. Some you'll like more than others. Do you want them in order?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:01:22",
+      "text": "In order. Start with the price."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:38",
+      "text": "Price. For a three-year term I can move from eight percent to ten percent on the subscription. That's ninety-one thousand eight hundred a year instead of ninety-three eight forty. Ten is as far as I can go on my own authority, and I'd rather tell you that than pretend there's a ladder behind me."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:02:42",
+      "text": "Ten is not eighteen."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:56",
+      "text": "It isn't. Can I ask where eighteen comes from? Not to argue with it, to understand it."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:03:23",
+      "text": "From what we obtain from comparable suppliers. And from the alternative offer we hold, which is considerably more flexible on price than yours. Our packaging suppliers moved more than that this year, and they have cocoa problems too, in their way. Software has no cocoa. Your cost to deliver the third year is lower than the first. I don't see why the price is almost the same."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:40",
+      "text": "The third year has the same people answering your planners' calls in the Easter week, but I take the point. And the alternative offer, is that the cathedral?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:04:54",
+      "text": "I don't discuss other suppliers' offers with you, Mr Okafor. You wouldn't like it if I discussed yours with them."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:05:24",
+      "text": "Fair. I'll say only one thing and then leave it. If it's the supplier I think it is, the number to compare with ours should include their implementation and their nine months. Easter twenty twenty-seven would be over before they'd finished the design phase."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:06:18",
+      "text": "That's your opinion. And the implementation, they would also discount. They said so."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:41",
+      "text": "It is. Point two, indexation. I'm holding the cap at five for now. I understand three is your standard. I'm not saying never; I'm saying not as a stand-alone concession while we're this far apart on price. For what it's worth, the cap has never been reached in any of our contracts. It protects you from a bad year, not from a normal one."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:07:54",
+      "text": "So it's a trading card."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:09",
+      "text": "Everything in a negotiation is a trading card, Sophie. I'm just telling you which ones are on the table. Three, service level. You were right on the twenty-third: a target without consequence is a wish. I accept service credits in principle, on the ninety-nine point five monthly. What I can't accept is ten percent per half point with no cap. No supplier our size signs an uncapped credit, because it turns into an uncapped liability by the back door. A capped structure, yes. And the termination right for persistent failure, yes in principle, though two months is short; one bad month and a half can happen to anyone, including the big ones."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:10:11",
+      "text": "What cap?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:23",
+      "text": "I'd rather propose the full structure in writing than make it up on the phone. It'll be in the next version. Four, liability. Liability I'd like our counsel to discuss with yours directly. I'll tell you our starting point so there are no surprises: the general cap at twelve months of fees, data protection at two times annual fees. We don't process personal data of your customers. I know you want three times and uncapped. I'm not going to negotiate that clause in a phone call, it's how mistakes happen."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:12:03",
+      "text": "Our counsel is Charlotte Wauters. She is not fast, but she is right."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:26",
+      "text": "That's the best kind of lawyer. I'll connect her with ours. Five, payment. Quarterly in arrears without uplift I can't do. I've spoken to Johan Berg, our VP Sales, about Vincent's first quarter, and he wants to talk about it directly, because it's his approval. Implementation thirty-seventy I can't do either. Fifty-fifty is standard because half the work happens before go-live."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:13:37",
+      "text": "So on payment you say no to everything."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:55",
+      "text": "On payment I say not me. That's different from no. Six, change of control: yes. As I said on the twenty-third, if we're acquired and you want to leave, you can leave. Seven, validity: extended. But to the seventeenth of December, not the thirty-first."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:14:49",
+      "text": "Why the seventeenth?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:02",
+      "text": "Because the seventeenth is the last date that lets us start on the fifth of January, and the fifth of January is the last date that gets Ines an Easter forecast before wave two. After that the offer is still an offer, but the plan behind it is a different plan. I'd be selling you something I can't deliver."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:16:11",
+      "text": "Mr Okafor. Your deadline problem is not my problem."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:30",
+      "text": "It isn't my deadline, Sophie. It's Gabriela's. I'll be paid the same whether Maison Lefèvre is live for Easter or for Christmas. Gabriela won't be."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:17:05",
+      "text": "Then Gabriela can discuss it with me. She does. Every day. [pause] I will be very open with you, because you are open with me. My job is not to make Gabriela happy and it is not to make you unhappy. I report savings to Vincent and to the board. Savings are measured against the first written offer. Your first written offer was eight percent. Ten is two points. Two points is not a saving. It's a rounding."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:33",
+      "text": "That's useful to know, and thank you for saying it. So the question isn't really whether Maison Lefèvre can afford us. It's what number you can take to the board."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:19:13",
+      "text": "I didn't say that."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:27",
+      "text": "No, you didn't. I did. Let me put it differently, then. If I came back with more than ten, what would you need to see alongside it to sign by the seventeenth? Not the full list. The things you'd actually walk away over."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:20:20",
+      "text": "[pause] The price. The SLA with real credits. Something for Vincent in the first quarter. The liability for the lawyers. The rest I can live with. And I want the extension in writing today, because the board meets on the twenty-sixth and I don't present an offer that has expired."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:21:19",
+      "text": "That's a much shorter list than seven points. Thank you."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:21:39",
+      "text": "It's not shorter. It's in order. If you come back with more than ten, who decides?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:22:05",
+      "text": "Johan Berg, our VP Sales. Between ten and twenty it's his decision, and payment terms are his decision. He'd want to meet, on Teams, this week or next. And he'd want Gabriela in the meeting."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:22:50",
+      "text": "Why Gabriela? This is a commercial negotiation. I represent Maison Lefèvre in commercial negotiations."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:14",
+      "text": "You do, and nobody's suggesting otherwise. Johan will want to hear from the person who'll live with the system what matters about the start date, and Gabriela holds the budget. He won't negotiate with her. He'll negotiate with you."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:24:03",
+      "text": "Okay. Gabriela joins. Vincent no, I represent finance. When?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:24:22",
+      "text": "Friday the twentieth, ten o'clock Brussels time? An hour."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:24:41",
+      "text": "Ten o'clock on the twentieth. I'll check Gabriela's agenda, but she will move things, I know her. Send the invitation on Teams, not Zoom. And Mr Okafor, I'd like the written answers before the meeting, not during. I read before I talk."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:33",
+      "text": "Teams. And I'll send you the written response to all seven points today, so you have it in front of you, including the extended validity."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:26:08",
+      "text": "Good. And Mr Okafor? The pralines in Ghent were very nice. They were not a discount."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:26:34",
+      "text": "[laughs] I never thought they were. You didn't eat any, so I assumed they weren't part of the negotiation."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:27:03",
+      "text": "Everything is part of the negotiation. Goodbye."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:27:20",
+      "text": "Goodbye, Sophie. Speak on the twentieth."
+    }
+  ],
+  "repNotes": "Sophie: good, hard, straight. Not hostile. Theatre with a purpose.\nKEY: 'Savings are measured against the first written offer.' v1 at 8% = her baseline. She needs a number for Vincent + board, not a cheaper product. Should've opened v1 at 0%/5% – my mistake.\nKinetiq = ghost. Won't name it. Fine.\nHer real list, in order: price, SLA w/ real credits, Q1 cash for Vincent, liability to lawyers. Rest negotiable.\nI gave: 10% (my max), validity to 17 Dec, credits in principle (capped), change-of-control. Held: CPI 5, impl 50/50, payment, liability.\n'Your deadline problem is not my problem.' Gabriela's problem though – and Gabriela talks to her daily.\nJohan Fri 20 Nov 10:00 CET. Brief him: 12% max, trade for 17 Dec + reference. CPI 4 and semi-annual Y1 as sweeteners. No impl discount."
+}

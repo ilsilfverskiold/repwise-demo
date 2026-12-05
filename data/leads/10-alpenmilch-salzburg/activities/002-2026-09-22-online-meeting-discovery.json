@@ -1,0 +1,407 @@
+{
+  "id": "a-10-002",
+  "leadId": "lead-10",
+  "type": "online_meeting",
+  "date": "2026-09-22T15:00:00+02:00",
+  "title": "Discovery with Lena Brandt",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah runs a 45-minute discovery with Lena Brandt. Lena describes the cooperative (2,400 farmers, three plants, 1,900 SKUs, about 58 customer delivery points), the obligation to take all members' milk, retailers' minimum remaining shelf life rules, EUR 6M of write-offs, promotion error of about 48% in promotion weeks, a six-day Excel S&OP and a legacy planning tool retired at the end of 2027. She states EUR 200,000 a year earmarked in the 2027 digitalisation budget, explains that the supervisory board approves anything above EUR 150,000 a year (next meeting 22 January), and mentions Kinetiq. Hannah says up front that Tideline has no customer in Austria and none in dairy; Lena answers that the proof will then have to be a backtest on Alpenmilch's own data, using the weekly legacy-tool forecast snapshots she has kept since autumn 2024. An S&OP deep-dive with the sales director is agreed for 29 September and a plant visit for 13 October.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 45,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Lena Brandt",
+      "title": "Head of S&OP",
+      "side": "prospect",
+      "personId": "p-10"
+    }
+  ],
+  "agenda": [
+    "Introductions",
+    "Alpenmilch today: plants, products, customers, milk intake",
+    "S&OP and planning today: Excel, the legacy tool, promotions",
+    "Where it hurts: write-offs, promotions, shelf-life rules",
+    "What a good solution would do (and not do)",
+    "Decision process, budget and timing",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:04",
+      "text": "Guten Tag, Frau Dr. Brandt, can you hear me?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:00:08",
+      "text": "Servus, yes, perfectly. And please, Lena. If you call me Frau Doktor for forty-five minutes I'll feel like I'm at the dentist."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:16",
+      "text": "[laughter] Okay, Lena, then Hannah. Sorry, I'm in Berlin, we're a bit more formal at first. Thank you for making time."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:00:24",
+      "text": "Thank you for following up so fast. And thank Priya again, that was the first honest answer to that question I've had from a software company. Two things before we start. I talk fast, tell me if I should slow down. And I have a hard stop at quarter to four, the weekly production meeting is at four and the plant managers don't do flexible."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:46",
+      "text": "Understood, quarter to four sharp. I sent a short agenda, seven points. Shall I just ask, or would you like to start with Alpenmilch?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:00:55",
+      "text": "Let me give you Alpenmilch in two minutes, then you ask. So. We're a cooperative. About two thousand four hundred farmers own us. That matters for planning in a way most people don't get: we have to take all the milk our members deliver. All of it. Every day. We can't say, sorry, we have enough yoghurt this week. So supply is not something I plan, it's something that happens to me. Three plants. Salzburg is fresh: milk, yoghurt, desserts. Seekirchen is cheese. St. Johann is butter, cream, ESL milk and a lot of private label. About nineteen hundred SKUs."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:46",
+      "text": "And customers are mainly the supermarket chains?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:02:58",
+      "text": "About sixty percent Austrian chains, including private label for them. Eighteen percent export, Germany and Italy. The rest food service, wholesale, two farm shops. And the chains are the whole story. They decide the promotions, they decide the minimum remaining shelf life, and they fine us if we deliver short."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:03:56",
+      "text": "The minimum remaining shelf life, that was your question in the webinar. Can you give me an example, so I understand the numbers?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:04:24",
+      "text": "Sure. A yoghurt has twenty-eight days. One chain wants two thirds remaining at delivery to their DC, so nineteen days. Another wants twenty-one. Fresh milk has about ten days, they want seven. So for each customer, I have a window, and the window is different per customer for the same product. If the stock in our warehouse is older than the window, I can sell it to someone with a shorter rule, or to food service, or it's write-off."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:53",
+      "text": "Okay. Genau, and that's where the write-offs come from. How much are we talking about?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:06:13",
+      "text": "About six million euros a year. Roughly, two point nine is expired finished goods in our warehouses, one point five is rejections and returns from the chains, mostly short remaining shelf life, and one point six is surplus milk and raw material we sell at a loss or lose. The last part is the milk problem, not a forecasting problem. The first two, four point four, are mine. Ours."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:07:31",
+      "text": "Four point four million that's, let's say, planning-related. And the promotions? You mentioned in the chat that the chains move them."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:07:58",
+      "text": "Promotions. Okay. This is my favourite pain. A chain runs minus twenty-five percent on yoghurt and demand goes three, four, five times normal for a week. Then it drops below normal for a week or two, because everyone has a fridge full of yoghurt. Our sales director, Andreas Pichler, has a spreadsheet with all promotions. He's been doing it for twenty years. And the spreadsheet is, honestly, a good spreadsheet. But it arrives in planning when Andreas has time, and the chains move promotions at ten days' notice. I measured our forecast error last year. In promotion weeks, weighted MAPE at SKU, customer, week: forty-eight percent. In normal weeks about twenty-nine."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:10:01",
+      "text": "You measured it already. At SKU, customer, week, weighted. That's, I'm impressed, most companies can't tell me that."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:10:25",
+      "text": "I have a PhD in this, I'd be embarrassed if I couldn't. [laughter] The problem is I measured it in Python on my laptop, once. Nobody else can repeat it."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:11:01",
+      "text": "Can I ask about the level of detail? When you say customer, is that the chain, or the chain's distribution centre?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:11:28",
+      "text": "The DC. That's important, because the shelf-life rule is per chain but the demand is per DC. We deliver to about fifty-eight delivery points: the chains' regional DCs in Austria, the export customers' DCs in Germany and Italy, the food-service wholesalers, and some direct store delivery for fresh milk in Salzburg city. Fifty-eight times nineteen hundred SKUs, not all combinations exist, thank God, but it's a lot of little time series."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:12:48",
+      "text": "And daily or weekly?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:12:56",
+      "text": "Fresh is daily. The requirements go to the plant every day for the next ten days. Cheese is weekly and honestly cheese is a different world. A Bergkäse ripens six months in Seekirchen, so cheese isn't a shelf-life problem, it's a milk-allocation decision. Where the pain is, is Salzburg fresh and St. Johann."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:57",
+      "text": "So if I understand it right, the first scope would be fresh and St. Johann, and cheese would come in mainly as, how do you say, the place where surplus milk goes, in the scenarios?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:14:39",
+      "text": "Exactly that. The milk sink. You think like a planner."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:14:54",
+      "text": "I was an SAP consultant for many years before sales, MM and WM mostly. So I've seen a lot of warehouses full of things nobody wanted. [laughter] Not yoghurt, mostly screws."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:15:31",
+      "text": "Screws are lucky. Screws don't expire."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:15:42",
+      "text": "And how is the planning done today? The S&OP, the tools?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:15:58",
+      "text": "Monthly S&OP in Excel. One workbook, many tabs, my team of five. Week one, demand review, where Andreas's promotions come in. Week two, supply review, the milk balance, how much milk, where does it go, fresh, cheese, butter. Week three, pre-S&OP, week four, the executive meeting with Georg, our CEO. It takes my team about six working days a month just to build the numbers. Then the production requirements come from a legacy planning tool from the two-thousands, which, and this is the urgent part, the vendor retires at the end of next year. We got the letter in March."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:17:49",
+      "text": "So there's a hard deadline. End of 2027, the legacy tool is gone."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:18:07",
+      "text": "Hard deadline. And SAP, we're on S/4HANA since 2022, so the data is clean-ish. Production scheduling is SAP plus the MES in the plants, and that part works. I don't want anyone to touch scheduling. That's why I liked Priya's answer. You do the shelf-life logic and the requirements, we keep the scheduling."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:19:08",
+      "text": "That's exactly the split. And I'll be honest from the beginning: Tideline doesn't schedule lines and doesn't plan milk intake. In Scenario you'd load the expected milk as a constraint and see the gap, but the decision where surplus milk goes stays with your S&OP. If somebody needs a tool that schedules the plant, we're the wrong vendor."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:20:14",
+      "text": "Good. I don't. What I need, three things. One, requirements per SKU and customer with the shelf-life rules, so we stop producing yoghurt that's already too old for the customer who'll get it. Two, promotions as data, with the uplift and the dip and the cannibalisation, updated the night the chain moves the date, not when Andreas has time. Three, scenarios in S&OP. Heat wave, spring flush, a chain dropping a private-label line. With the milk next to the demand, in euros."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:21:46",
+      "text": "Okay, I'm writing. One, shelf-life aware requirements per customer. Two, promotions as data. Three, scenarios with milk balance in euros. Can I ask about the heat wave? I read it was bad in your region."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:22:28",
+      "text": "Three weeks in August, milk down about eight percent, and demand for drinking yoghurt and cold stuff up. Classic. We ran out of drinking yoghurt for one chain for four days and had to buy milk from a neighbouring cooperative at a terrible price. With a scenario we would have seen it two weeks before. With Excel we saw it when Andreas called me screaming."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:23:42",
+      "text": "[laughter] Andreas seems to be an important person in this story."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:23:58",
+      "text": "Andreas is very important. And I like him. But the promotions spreadsheet is his, and he's been here twenty years, and he's close to Georg. If Andreas thinks a tool takes his promotions away, he'll kill it. Quietly. In the corridor."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:24:46",
+      "text": "Then I'd like to meet Andreas early. Not late. Can I ask about the others who'd be involved? How would a decision like this be made at Alpenmilch?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:25:20",
+      "text": "It's a cooperative, so, ah, it's a bit special. Georg Huber is the CEO, Geschäftsführer. Old school, a vet by training, he's run the place for fourteen years. He'll want to know who else uses it, especially in Austria. Michaela Steiner is CFO, she holds the digitalisation budget. Stefan Gruber is IT and SAP, he's practical, he'll want to know it's standard. Andreas, you know. And then the Aufsichtsrat, the supervisory board. Farmers, elected by the members. Anything above a hundred and fifty thousand a year goes to them."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:26:59",
+      "text": "And when does the board meet?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:27:10",
+      "text": "Next relevant meeting is the twenty-second of January. Then April. If we miss January, we start in summer at the earliest, and the legacy tool dies at the end of 2027. So January."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:27:43",
+      "text": "Twenty-second of January. Okay. And budget, is there anything planned?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:27:56",
+      "text": "Yes. There's a line in the 2027 digitalisation budget. Two hundred thousand euros per year, earmarked for planning, because of the legacy tool. Earmarked, not approved. The board approves the budget and any contract above a hundred and fifty in January."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:28:36",
+      "text": "Thank you, that's very clear. I'll be equally open. From what you describe, one thousand nine hundred SKUs, but per customer and DC, daily planning, Fresh and Scenario, single sign-on, I'd expect our Enterprise tier. It starts at a hundred and forty thousand a year and includes Fresh and Scenario. For you I'd guess around a hundred and fifty to a hundred and sixty, plus a one-time implementation. I don't want to give a precise number before I understand the scope."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:29:53",
+      "text": "Fine. That's inside the line, and it's above a hundred and fifty, so it goes to the board, which it would anyway. A three-year contract would go to the board even at fifty, honestly, they like to see anything long."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:30:33",
+      "text": "And what will the board want to see? I have to admit, I've never presented anything to a cooperative board. In Germany I worked mostly with family-owned Mittelstand."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:31:01",
+      "text": "Farmers. Very sensible people, they run businesses too, with very thin margins. They'll ask three things: what does it cost, what does it save, and who else uses it. In that order. The waste number helps us. We have a target in the sustainability report, minus thirty percent food waste by 2030, and the members actually read that report. When they hear yoghurt is being thrown away, it's their milk."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:32:08",
+      "text": "It's their milk. That's a strong sentence for a board paper."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:32:22",
+      "text": "Write it down, I'll use it too. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:32:32",
+      "text": "And what does the board not like?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:32:42",
+      "text": "Long contracts with companies they've never heard of. Honestly. You're a Swedish company, nobody in Salzburg has heard of you. That's the thing we'll have to work on, more than the price."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:33:15",
+      "text": "Genau. I'd rather say it now than in January: we have customers in Germany and in the Nordics, but nobody in Austria yet, and no dairy producer. Our fresh customers are retailers and distributors. I don't want you to find that out from someone else."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:33:59",
+      "text": "Thank you. That's a problem, but it's a known problem. Then the proof has to be on our own data. A backtest on our numbers is worth more to the board than a logo from Denmark."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:34:35",
+      "text": "Good to know. Have you looked at other solutions?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:34:47",
+      "text": "Kinetiq presented to Georg in the spring, at a dairy industry conference. Big slides, logos of big dairies. Georg loved the logos. I looked at it afterwards. It's a nine to twelve month project and, I estimate, three hundred thousand a year. For nineteen hundred SKUs, that's a cathedral for a chapel. And Stefan would say, there's the SAP planning, but there's no project for it before 2028 and no budget."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:35:54",
+      "text": "A cathedral for a chapel. I like that. Okay. What would make you say no to us?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:36:13",
+      "text": "If it can't do the shelf-life windows per customer on our data. If it's a black box, because then Andreas wins and nobody uses it. And if it takes Stefan's team for half a year."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:36:48",
+      "text": "Noted, all three. Then let me suggest next steps, and please correct me. First, a session on your S&OP and promotions, with Andreas, so he gets to shoot at us early, and with Priya, because I'll be honest, your questions will be at the level where I want Priya in the room. Maybe next week, one hour. Second, a visit to Salzburg in October, a workshop with you, Andreas and Stefan, and ideally Georg for part of it. Third, if all that holds, a demo, and then a backtest on your data before anyone talks about a contract."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:38:20",
+      "text": "Yes. All three. Andreas next week, I'll get him. Tuesday the twenty-ninth, morning? He's in the office on Tuesdays."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:38:43",
+      "text": "Tuesday the twenty-ninth, nine o'clock? I'll check with Priya, but I think that works."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:39:02",
+      "text": "Nine is good. And for the visit, mid-October. The thirteenth? Georg is in the house that day."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:39:23",
+      "text": "Thirteenth of October. I'll block it. Lena, one more question, a slightly anxious one. Is there anything I should know about how to approach Andreas? I don't want to start badly."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:39:58",
+      "text": "Don't tell him his spreadsheet is bad. It isn't. Tell him it's late. And ask him about the chains, he loves talking about the chains. And don't say AI. He thinks AI is what young people say when they don't know the customer."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:40:46",
+      "text": "[laughter] Okay. Spreadsheet good, spreadsheet late, chains, no AI. Noted."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:41:00",
+      "text": "One practical question, so that Priya's data list makes sense. How far back does your sales history go?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:41:22",
+      "text": "In S/4, since the go-live in 2022, by SKU, customer and day, clean-ish. Promotions: Andreas's spreadsheet goes back to 2019, but the first years are, let's say, prose. 'Big yoghurt action with the chain, around Easter.' Shelf-life rules per customer are in the contracts and in an Excel that customer service maintains. And the legacy tool's forecasts, I've saved a weekly snapshot since autumn 2024, because I wanted to measure it and the tool overwrites itself."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:42:44",
+      "text": "You kept the snapshots. Ach, Priya is going to like you very much. That's exactly what she needs to compare fairly, what the old tool really said at the time, not what it says now."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:43:23",
+      "text": "I know. That's why I kept them. [laughter]"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:43:35",
+      "text": "Perfect. And send me Priya's data request already, then I can start the extract in parallel. I'm impatient, sorry."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:43:59",
+      "text": "Not at all, it's the best kind of impatient. I'll send a recap tomorrow with the data list. Thank you, Lena, and good luck with the plant managers."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:44:31",
+      "text": "Danke, Hannah. Pfiat di! Oh, sorry, that's Austrian. Bye!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send recap and Priya's preliminary data list (sales by SKU and customer DC, promotions, shelf-life rules, legacy-tool forecasts, write-offs, milk intake)",
+      "due": "2026-09-23"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Confirm Priya for the S&OP deep-dive on 29 September, 09:00",
+      "due": "2026-09-23"
+    },
+    {
+      "owner": "Lena Brandt",
+      "description": "Invite Andreas Pichler to the S&OP deep-dive",
+      "due": "2026-09-25"
+    },
+    {
+      "owner": "Lena Brandt",
+      "description": "Hold 13 October for a plant visit and workshop in Salzburg; ask Georg Huber for part of the day",
+      "due": "2026-09-29"
+    }
+  ],
+  "repNotes": "Lena = dream champion. PhD OR, measures WMAPE herself (promo wks 48% vs 29% normal). Write-offs EUR 6M, 4.4M planning-related. Legacy tool dies end 2027 = hard deadline. EUR 200k/yr earmarked (2027 digi budget), board approves >150k, next board 22 Jan, then April. Kinetiq presented to Georg ('loved the logos'). Andreas (Sales, promo spreadsheet, close to Georg) = could kill it 'quietly in the corridor'. Spreadsheet good, spreadsheet late. Don't say AI. Gave price range 150-160 + impl. Told her straight: no Austrian customer, no dairy. She took it well ('a known problem') but the board will ask. She has weekly legacy forecast snapshots since autumn 2024 = fair baseline for Priya. Did I talk too much about Enterprise pricing? She didn't seem bothered."
+}

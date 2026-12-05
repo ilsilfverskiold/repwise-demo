@@ -1,0 +1,431 @@
+{
+  "id": "lead-15",
+  "slug": "15-pawtrail-nordic",
+  "person": {
+    "id": "p-15",
+    "firstName": "Ahmed",
+    "lastName": "Yusuf",
+    "fullName": "Ahmed Yusuf",
+    "pronouns": "he/him",
+    "title": "Head of Inventory & Fulfilment",
+    "department": "Operations",
+    "seniority": "Head",
+    "email": "ahmed.yusuf@pawtrail.example",
+    "phone": "+46 70 174 06 86",
+    "location": "Malmö, Sweden",
+    "timezone": "Europe/Stockholm",
+    "languages": [
+      "Swedish (native)",
+      "English (fluent)",
+      "Somali (conversational)"
+    ],
+    "ageRange": "30-34",
+    "buyingRole": "champion",
+    "budgetAuthority": "Owns the fulfilment operating budget (warehouse, overflow storage, packaging). New software above about SEK 250k a year needs Sara Lindqvist (CEO) with Felicia Holm (Head of Finance); in practice Jakob Persson (CTO) has to accept anything that touches the data stack.",
+    "reportsTo": "Sara Lindqvist, CEO & Co-founder",
+    "communicationStyle": "Quick, technical and precise. Replies to emails within minutes, in numbered questions. Writes SQL himself and wants raw data rather than slides. Friendly and direct; laughs easily but will not accept a hand-wavy answer.",
+    "preferredChannel": "email",
+    "motivations": [
+      "Get rid of the overflow warehouse in Svedala (SEK 140k a month since September 2026)",
+      "Stop the expiry write-offs (SEK 2.1M in 2025) and the stockouts on top sellers",
+      "Use the auto-ship schedule as a demand signal instead of hiding it in a moving average",
+      "Stop running the ordering SQL by hand every Monday morning",
+      "Show the business ahead of the Series C that inventory is under control"
+    ],
+    "concerns": [
+      "Jakob (CTO) wants his data team to build it; Ahmed does not want a fight with him",
+      "Lock-in: owning the forecasts and the data, API access, BigQuery",
+      "Cost compared with one data scientist's salary",
+      "Whether Tideline handles one-off spikes (campaigns, influencers, heatwaves)"
+    ],
+    "rapportNotes": [
+      "Grew up in Malmö; did his master's thesis at LTH on warehouse slotting",
+      "Always in sneakers; the whiteboard in his corner of the office is covered in SQL",
+      "Plays five-a-side football on Thursday evenings",
+      "Calls Kanelbulle, Sara's corgi and the office dog, 'the real Head of Fulfilment'",
+      "Tried the auto-ship join Priya suggested on a Sunday the week after the Health Check walkthrough"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/ahmed-yusuf",
+      "headline": "Head of Inventory & Fulfilment at Pawtrail Nordic | SQL, warehouses and very heavy bags of dog food",
+      "about": "I run inventory and fulfilment at Pawtrail, which means I spend my days between a BigQuery console and a warehouse full of 12 kg bags of dog food. I like problems where the data and the physical world meet: why the shelf is empty when the system says it isn't, why a supplier's 10 days is really 6 to 21. Industrial engineer from LTH, previously at a logistics start-up. I write my own SQL and I'm always happy to talk forecasting, stockout censoring or warehouse slotting with anyone who's into that sort of thing.",
+      "location": "Malmö, Skåne County, Sweden",
+      "connections": 1630,
+      "followers": 2210,
+      "experience": [
+        {
+          "title": "Head of Inventory & Fulfilment",
+          "company": "Pawtrail Nordic",
+          "location": "Malmö",
+          "start": "2024-03",
+          "end": null,
+          "description": "Responsible for purchasing execution, inventory and the Malmö warehouse (and now an overflow site). Team of 22 in the warehouse plus two inventory planners. Built the current ordering logic in SQL on BigQuery."
+        },
+        {
+          "title": "Inventory Manager",
+          "company": "Pawtrail Nordic",
+          "location": "Malmö",
+          "start": "2022-01",
+          "end": "2024-03",
+          "description": "First inventory hire. Moved ordering out of spreadsheets into Business Central reorder points and a SQL forecast; set up supplier lead-time tracking."
+        },
+        {
+          "title": "Operations Analyst",
+          "company": "Kollibri Logistics AB",
+          "location": "Malmö",
+          "start": "2019-09",
+          "end": "2021-12",
+          "description": "Same-day delivery start-up. Route and capacity analytics, warehouse KPIs, a lot of SQL and a lot of night shifts."
+        },
+        {
+          "title": "Graduate Trainee, Supply Chain",
+          "company": "Nordhamn Foods AB",
+          "location": "Helsingborg",
+          "start": "2017-08",
+          "end": "2019-08",
+          "description": "Rotations in demand planning, purchasing and warehouse operations at a food manufacturer."
+        },
+        {
+          "title": "Master's Thesis Student",
+          "company": "Öresund Freight Services AB",
+          "location": "Helsingborg",
+          "start": "2017-01",
+          "end": "2017-06",
+          "description": "Thesis on ABC-based slotting and pick-path optimisation in a third-party logistics warehouse."
+        }
+      ],
+      "education": [
+        {
+          "school": "Lund University, Faculty of Engineering (LTH)",
+          "degree": "MSc",
+          "field": "Industrial Engineering and Management",
+          "startYear": 2012,
+          "endYear": 2017
+        }
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "BigQuery",
+        "Inventory Optimisation",
+        "Demand Planning",
+        "Warehouse Operations",
+        "Supply Chain Analytics",
+        "Microsoft Dynamics 365 Business Central",
+        "Lean",
+        "Data Modelling",
+        "E-commerce Fulfilment"
+      ],
+      "certifications": [],
+      "languages": [
+        "Swedish",
+        "English",
+        "Somali"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-12",
+          "type": "post",
+          "text": "Hot take: half of the 'forecasting' problems in e-commerce are actually stockout-censoring problems. If your history says you sold zero because the shelf was empty, your model learns that nobody wanted it. Clean that first.",
+          "reactions": 264,
+          "comments": 41
+        },
+        {
+          "date": "2026-06-26",
+          "type": "post",
+          "text": "Three days of heatwave in Skåne: cooling mats sold nine times normal and water fountains seven times. Every single one of them was in our warehouse because a supplier delivered late in May. Sometimes you get lucky. Not a strategy.",
+          "reactions": 198,
+          "comments": 17
+        },
+        {
+          "date": "2026-08-20",
+          "type": "post",
+          "text": "We just passed 55,000 auto-ship subscribers. It is the most predictable demand we have, and I'm slightly embarrassed by how little our planning uses it. Working on that.",
+          "reactions": 312,
+          "comments": 26
+        },
+        {
+          "date": "2026-09-29",
+          "type": "post",
+          "text": "Warehouse at 94%. 12 kg bags of dry food are the natural enemy of a tidy warehouse. We've rented overflow space this month. Not proud, but the dogs need feeding.",
+          "reactions": 175,
+          "comments": 22
+        },
+        {
+          "date": "2026-11-03",
+          "type": "post",
+          "text": "Signed us up for an external forecast benchmark against our own SQL. If our moving average wins, I'll post it. If it loses, I'll also post it. Probably.",
+          "reactions": 142,
+          "comments": 31
+        },
+        {
+          "date": "2026-11-30",
+          "type": "post",
+          "text": "Black Friday week: 3.1x normal order volume, 98.6% shipped within 24 hours. The warehouse team are heroes. Also: never again will I let marketing launch a campaign on a 12 kg bag without telling me first.",
+          "reactions": 287,
+          "comments": 35
+        }
+      ]
+    },
+    "dataSources": [
+      "Forecast Health Check signup form 2026-11-02",
+      "LinkedIn profile",
+      "Emails 2026-11-03 to 2026-11-05",
+      "Health Check results walkthrough (Google Meet) 2026-11-12",
+      "Malmö office meeting 2026-11-20 (recorded) and Marcus's voice memo",
+      "Call 2026-11-27"
+    ]
+  },
+  "company": {
+    "id": "c-15",
+    "name": "Pawtrail Nordic",
+    "legalName": "Pawtrail Nordic AB",
+    "domain": "pawtrail.example",
+    "website": "https://www.pawtrail.example",
+    "industry": "E-commerce",
+    "subIndustry": "Pet supplies (food, treats, accessories)",
+    "description": "Malmö-based online retailer of pet food, treats and accessories for Sweden, Denmark and Norway, founded in 2019 by Sara Lindqvist. Around 35% of revenue comes from subscription 'auto-ship' orders. Runs its own warehouse in Malmö and, since September 2026, an overflow site in Svedala. Growing about 40% a year and planning a Series C in 2027.",
+    "founded": 2019,
+    "hq": {
+      "address": "Norra Grängesbergsgatan 26",
+      "city": "Malmö",
+      "country": "Sweden"
+    },
+    "locations": [
+      "Malmö (HQ and main warehouse, same building)",
+      "Svedala (rented overflow warehouse since September 2026)"
+    ],
+    "employees": 95,
+    "employeeGrowthYoY": 28,
+    "revenue": {
+      "amount": 520000000,
+      "currency": "SEK",
+      "year": 2025
+    },
+    "ownership": "VC-backed. Founders and employees hold about 45%; Series B in 2024 led by Öresund Growth Capital. Series C planned for 2027.",
+    "fiscalYearEnd": "31 December",
+    "customers": "About 210,000 active customers in Sweden, Denmark and Norway; around 58,000 auto-ship subscribers",
+    "salesChannels": [
+      "Own webshop (Shopify Plus) for SE, DK and NO",
+      "Auto-ship subscriptions (in-house subscription engine)",
+      "Mobile app"
+    ],
+    "skuCount": 7500,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "Microsoft Dynamics 365 Business Central",
+      "wms": "In-house warehouse system built by the CTO's team",
+      "ecommerce": "Shopify Plus storefront with an in-house auto-ship subscription engine",
+      "bi": "BigQuery data warehouse with in-house dashboards",
+      "planning": "Ahmed's SQL in BigQuery (8-week moving average with a seasonal index) feeding Business Central reorder points; supplier orders reviewed in Excel every Monday",
+      "other": [
+        "Data team of three (two data engineers, one data scientist) under the CTO"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 61000000,
+        "currency": "SEK"
+      },
+      "turnsPerYear": 5.6,
+      "serviceLevel": "Fill rate about 93% on the top 500 SKUs against a 97% target",
+      "wasteOrObsolescence": "Expiry write-offs SEK 2.1M in 2025 (treats, wet food, supplements)"
+    },
+    "painPoints": [
+      "One-off demand spikes: influencer campaigns, heatwaves, competitor stockouts; marketing does not share campaign plans in advance",
+      "Bulky dry food (12 kg bags) fills the warehouse: 94% utilisation, overflow warehouse in Svedala at SEK 140k a month since September 2026",
+      "Expiry write-offs SEK 2.1M in 2025",
+      "Unreliable suppliers: top-20 on-time-in-full about 78%; the main German dry-food supplier promises 10 days and delivers in 6 to 21",
+      "Stockouts on 7.2% of top-500 SKU-weeks, an estimated SEK 8M of lost or delayed sales over 12 months (Health Check)",
+      "About SEK 6.8M of stock above what the recommended policy would hold at the same service level (Health Check)",
+      "Auto-ship schedule (35% of revenue) not used as a demand signal",
+      "Ordering depends on Ahmed running his SQL by hand every Monday"
+    ],
+    "strategicInitiatives": [
+      "Series C fundraising in 2027: gross margin and working capital under scrutiny",
+      "Finland launch in 2027",
+      "Own-brand dry food line in 2027",
+      "CTO's data-team roadmap: recommendations, auto-ship churn model, forecasting"
+    ],
+    "recentNews": [
+      {
+        "date": "2024-09-17",
+        "headline": "Pawtrail raises SEK 230M Series B to grow across the Nordics",
+        "summary": "The Malmö pet-supplies retailer's round is led by Öresund Growth Capital. The money goes into the warehouse, the subscription offer and Norway.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-08-20",
+        "headline": "Pawtrail passes 55,000 auto-ship subscribers",
+        "summary": "Subscription deliveries now account for about a third of revenue, the company says.",
+        "source": "Company LinkedIn page"
+      },
+      {
+        "date": "2026-10-14",
+        "headline": "Pawtrail among southern Sweden's fastest-growing companies",
+        "summary": "Revenue up about 40% for the third year running; CEO Sara Lindqvist says the next step is a Series C and a Finland launch in 2027.",
+        "source": "Regional business press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/pawtrail-nordic",
+      "followers": 18700,
+      "employeesOnLinkedIn": 71,
+      "tagline": "Everything your pet needs, delivered before you run out."
+    },
+    "dataSources": [
+      "Company website and LinkedIn page",
+      "Regional business press",
+      "Forecast Health Check data and results (2026-11-12)",
+      "Malmö office meeting 2026-11-20",
+      "Call with Ahmed 2026-11-27"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-15-1",
+      "fullName": "Sara Lindqvist",
+      "pronouns": "she/her",
+      "title": "CEO & Co-founder",
+      "email": "sara.lindqvist@pawtrail.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "Not met. Decides as part of Q1 planning with Felicia (around 17-18 December). Raising a Series C in 2027; per Ahmed she told the all-hands that 'every krona in the warehouse is a krona we have to raise'. Ahmed says she is open; Jakob says she also wants the company to own its data. Owner of Kanelbulle, the office corgi."
+    },
+    {
+      "id": "s-15-2",
+      "fullName": "Jakob Persson",
+      "pronouns": "he/him",
+      "title": "CTO",
+      "email": "jakob.persson@pawtrail.example",
+      "buyingRole": "blocker",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Confident his data team (two data engineers and one data scientist, Leo) could build forecasting in three months with open-source libraries on BigQuery; built the in-house WMS. Calls Ahmed's SQL 'a moving average with a hat on'. Fallback if they don't build: plug in Forecastly. Wants API access, BigQuery data share, data ownership and an exit plan; asked for a real TCO 'with real salaries, and if you lose, you lose'. Doesn't do video calls with vendors. His team's 2027 backlog (recommendations, auto-ship churn model, Finland launch) is the strongest argument against building."
+    },
+    {
+      "id": "s-15-3",
+      "fullName": "Felicia Holm",
+      "pronouns": "she/her",
+      "title": "Head of Finance",
+      "email": "felicia.holm@pawtrail.example",
+      "buyingRole": "influencer",
+      "attitude": "unknown",
+      "influence": "medium",
+      "notes": "Not met. Builds the Series C model and runs Q1 planning with Sara. Gave Ahmed the fully loaded cost per data person (about SEK 88,000 a month) for the TCO."
+    }
+  ],
+  "deal": {
+    "id": "deal-15",
+    "name": "Pawtrail Nordic: Growth (Forecast + Replenish)",
+    "ownerId": "tm-marcus",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "discovery",
+    "probability": 25,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-11-02",
+    "expectedCloseDate": "2027-03-15",
+    "source": "inbound_website",
+    "sourceDetail": "Ahmed signed up for the free Forecast Health Check on the website on 2026-11-02.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 72000,
+      "implementation": 20000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 92000
+    },
+    "budget": {
+      "status": "in_process",
+      "statedAmount": "No figure. Ahmed: \"If it's in Sara's Q1 plan, it's real.\"",
+      "maxAnnualEur": null,
+      "statedBy": "Ahmed Yusuf",
+      "fiscalTiming": "Calendar fiscal year. Sara and Felicia set the Q1 2027 plan around 17-18 December 2026.",
+      "notes": "Sara is open per Ahmed. Jakob frames the price as 'one senior data scientist' (EUR 72k is about SEK 790k). Series C means cost and margin are under scrutiny but working-capital release is also attractive."
+    },
+    "meddic": {
+      "metrics": [
+        "Health Check: top-500 SKU accuracy (1 - weighted MAPE, 4-week horizon) 61% with current SQL vs 80% with Tideline; all SKUs 52% vs 66%",
+        "Auto-ship volume accuracy 74% vs 93% using the subscription schedule",
+        "About SEK 6.8M of stock above the recommended policy at a 97% service level",
+        "Overflow warehouse SEK 140k a month",
+        "Expiry write-offs SEK 2.1M in 2025",
+        "Stockouts on 7.2% of top-500 SKU-weeks, about SEK 8M lost or delayed sales over 12 months"
+      ],
+      "economicBuyer": "Sara Lindqvist, CEO & Co-founder (not met).",
+      "decisionCriteria": [
+        "Build-versus-buy TCO with real salaries",
+        "API access, BigQuery data share and ownership of forecasts",
+        "Accuracy on top sellers and handling of auto-ship and spikes",
+        "Works with Business Central, Shopify Plus and the in-house WMS",
+        "Doesn't take the data team away from the 2027 roadmap"
+      ],
+      "decisionProcess": "Ahmed champions; Jakob must accept anything that touches the stack; Felicia models the numbers; Sara decides in Q1 planning around 17-18 December. Proposed meeting with Sara, Jakob and Ahmed on 16 December.",
+      "paperProcess": "Unknown. No procurement function; contracts signed by Sara.",
+      "identifiedPain": [
+        "Warehouse full of bulky food; overflow site rented",
+        "Expiry write-offs",
+        "Stockouts on top sellers",
+        "Spikes and unreliable supplier lead times",
+        "Manual Monday ordering run by one person"
+      ],
+      "champion": "Ahmed Yusuf: technical, credible, motivated; but avoids open conflict with Jakob.",
+      "competition": [
+        "In-house build by Jakob's data team",
+        "Forecastly (Jakob's 'cheap fallback'; Ahmed tried it in 2024)"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "In-house build",
+        "status": "active",
+        "notes": "Jakob estimates three months for two people using open-source libraries on BigQuery; his scope covers forecasts only, not replenishment, planner workflow or maintenance. His team's 2027 backlog is full."
+      },
+      {
+        "name": "Forecastly",
+        "status": "active",
+        "notes": "Jakob's fallback if they don't build ('switch it on and be done'). Ahmed tried it in 2024: it ignored auto-ship and supplier lead-time variability."
+      }
+    ],
+    "risks": [
+      "CTO prefers to build and effectively has a veto",
+      "Economic buyer (Sara) not met; decision tied to Q1 planning in mid-December",
+      "Champion is technical and avoids open conflict with the CTO",
+      "Series C focus: cost compared with one data scientist's salary",
+      "Marcus told Jakob a sandbox would be possible; a sandbox is Enterprise-only. Correction sent 2026-12-04, alternative not yet confirmed",
+      "Forecastly as a cheap fallback"
+    ],
+    "nextStep": {
+      "date": "2026-12-16",
+      "description": "Proposed Google Meet with Sara, Jakob and Ahmed to walk through the build-versus-buy TCO and the Health Check results (Ahmed asking Sara).",
+      "ownerId": "tm-marcus"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-11-02",
+      "exitedAt": "2026-11-12",
+      "triggerActivityId": null,
+      "changedBy": "tm-marcus",
+      "note": "Created from the Forecast Health Check signup on the website."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-11-12",
+      "exitedAt": null,
+      "triggerActivityId": "a-15-003",
+      "changedBy": "tm-marcus",
+      "note": "Health Check results walked through with Ahmed; strong accuracy gain on top-500 SKUs; Malmö meeting with the CTO agreed."
+    }
+  ]
+}

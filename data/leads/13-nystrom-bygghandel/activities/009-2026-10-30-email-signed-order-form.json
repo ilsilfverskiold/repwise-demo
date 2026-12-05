@@ -1,0 +1,26 @@
+{
+  "id": "a-13-009",
+  "leadId": "lead-13",
+  "type": "email",
+  "date": "2026-10-30T21:52:00+01:00",
+  "title": "Erik signs the order form: \"Board said yes.\"",
+  "ownerId": "tm-sofia",
+  "summary": "Six minutes after the e-signature notification, Erik replies on the order-form thread: the family board approved the deal the day before, he has signed, and he will see everyone at the kickoff on 17 November. The signed order form is attached.",
+  "stageAtTime": "closed_won",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-13-order-form"],
+  "threadId": "thr-13-order-form",
+  "direction": "inbound",
+  "from": { "name": "Erik Nyström", "email": "erik.nystrom@nystrombygghandel.example" },
+  "to": [{ "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }],
+  "cc": [
+    { "name": "Johan Berg", "email": "johan.berg@tideline.example" },
+    { "name": "Camilla Nyström", "email": "camilla.nystrom@nystrombygghandel.example" },
+    { "name": "Fredrik Åberg", "email": "fredrik.aberg@nystrombygghandel.example" }
+  ],
+  "subject": "Re: Order form for signature: Tideline Growth for Nyström Bygghandel",
+  "body": "Signed. Board said yes yesterday. Dad asked three questions. Camilla answered two and your one page answered the third.\n\nJohan, Camilla says eight was fine. Don't tell her I told you.\n\nSee you on the 17th. Fredrik has already started, don't tell Camilla that either.\n\n/Erik\n\n> On 30 Oct 2026, at 21:46, Tideline e-signature <no-reply@tideline.example> wrote:\n> Order Form: Tideline Growth for Nyström Bygghandel AB has been signed by all parties.\n> Signed by Johan Berg (Tideline Technologies AB) 2026-10-30 16:12 CET.\n> Signed by Erik Nyström (Nyström Bygghandel AB) 2026-10-30 21:46 CET.\n> The completed document is attached.",
+  "attachments": [
+    { "fileName": "Tideline_Order_Form_Nystrom_Bygghandel_signed.pdf", "documentId": "doc-13-order-form" }
+  ]
+}

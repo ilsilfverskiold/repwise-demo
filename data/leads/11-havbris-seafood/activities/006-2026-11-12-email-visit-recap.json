@@ -1,0 +1,26 @@
+{
+  "id": "a-11-006",
+  "leadId": "lead-11",
+  "type": "email",
+  "date": "2026-11-12T08:47:00+01:00",
+  "title": "Recap of the Ålesund visit and demo invitation for 26 November",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia thanks Ole Martin, Kjetil and Silje for the visit, summarises the three things Tideline would and would not do, confirms the data extract on 16 November and the tailored demo on 26 November with Priya and Ingrid, and confirms the implementation estimate of about EUR 40,000 for the customised NAV.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-11-visit-recap",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [
+    { "name": "Ole Martin Strand", "email": "olemartin.strand@havbris.example" },
+    { "name": "Kjetil Brekke", "email": "kjetil.brekke@havbris.example" }
+  ],
+  "cc": [
+    { "name": "Silje Havbris", "email": "silje.havbris@havbris.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Thank you for Ålesund + demo on your data, 26 Nov",
+  "body": "Hei Ole Martin, Kjetil and Silje,\n\nThank you for Tuesday. The fog won in the end and I got home at ten, but it was worth it for the fish cakes alone.\n\nTo put in writing what we discussed with Silje, what Tideline would do for Havbris:\n1. A weekly forecast of what each importer is likely to order, per product group and destination, shown as a range, to support the Tuesday air-freight booking.\n2. What-if scenarios on price, and their effect on orders, freight and frozen stock.\n3. Possibly, support for frozen stock and the freeze-or-fly decision. This is the part we are least sure fits and will test rather than promise.\nWhat it would not do: forecast harvests or catches. The farms' harvest plan can be used as an input.\n\nNext steps:\n- Kjetil sends the extract on Monday 16 November via the SFTP link Priya sent yesterday: export orders per day from October 2025 (customer codes, product, kilos, price, destination), Ole Martin's freight bookings and weekly cold-store stock.\n- Priya Raman runs a backtest on it and shows the results in a tailored demo on Thursday 26 November, 10:00-11:00 on Teams. Ole Martin, Kjetil has promised to sit with you.\n- We would very much like Ingrid Lunde to join. If she could name two or three weeks where she thinks the importers did something no model could predict, Priya will look at exactly those.\n\nSilje, you asked about cost. As indicated: Growth with Fresh and Scenario at EUR 102,000 a year. Priya has looked at the NAV setup with Kjetil, and around EUR 40,000 for implementation is a fair estimate because of the customisation. None of this needs deciding before you have seen your own numbers, and if a smaller first step makes more sense for Havbris, I would rather design that with you than push the whole package.\n\nHa det bra,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "a-04-003",
+  "leadId": "lead-04",
+  "type": "email",
+  "date": "2026-10-22T17:58:00+01:00",
+  "title": "Charlotte replies a week later, missed the hold, proposes 5 November",
+  "ownerId": "tm-daniel",
+  "summary": "Charlotte apologises for missing the 21 October hold because of peak preparation, says she is still keen and proposes Thursday 5 November at 14:00, possibly with Nisha.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-04-followup",
+  "direction": "inbound",
+  "from": { "name": "Charlotte Hughes", "email": "charlotte.hughes@thistleandthread.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [],
+  "subject": "Re: Retail Futures: markdowns, size curves and a QR code",
+  "body": "Daniel - so sorry, I saw your hold for yesterday about an hour after it happened. Peak build-up has eaten my whole October.\n\nStill very keen - the margin conversation here is only getting louder.\n\nCould we do Thursday 5 Nov at 2pm? I'll try to drag Nisha along for part of it - she's the one you really need to talk to.\n\nC x\n\nCharlotte Hughes\nVP E-commerce | Thistle & Thread\n+44 7700 900 318",
+  "attachments": []
+}

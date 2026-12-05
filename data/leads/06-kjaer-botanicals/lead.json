@@ -1,0 +1,449 @@
+{
+  "id": "lead-06",
+  "slug": "06-kjaer-botanicals",
+  "person": {
+    "id": "p-06",
+    "firstName": "Freja",
+    "lastName": "Kjær",
+    "fullName": "Freja Kjær",
+    "pronouns": "she/her",
+    "title": "Founder & CEO",
+    "department": "Executive",
+    "seniority": "Founder",
+    "email": "freja@kjaerbotanicals.example",
+    "phone": "+45 2000 0147",
+    "location": "Copenhagen, Denmark",
+    "timezone": "Europe/Copenhagen",
+    "languages": [
+      "Danish",
+      "English",
+      "Swedish (understands)"
+    ],
+    "ageRange": "30-35",
+    "buyingRole": "economic_buyer",
+    "budgetAuthority": "Approves up to DKK 100,000 a year on her own. Anything above goes to the board, where the angel investors' representative, Birgitte Holm, has the deciding voice on spending.",
+    "reportsTo": "Board of directors (Freja chairs; Birgitte Holm represents the angel investors)",
+    "communicationStyle": "Warm, enthusiastic and fast, jumps between topics and laughs a lot. Joins calls from her kitchen in Nørrebro with her dachshund Pebber barking at the postman. Chaotic calendar. Writes long, friendly emails with exclamation marks and the odd Danish word. Very open about money, which nobody acted on.",
+    "preferredChannel": "video",
+    "motivations": [
+      "Never throw away expired product again (sustainability is personal for her)",
+      "Never sell out the Havtorn Serum again after a viral moment",
+      "Give her brother Mads his Sunday evenings back from the reorder sheet",
+      "Grow into Germany in 2027 without drowning in stock"
+    ],
+    "concerns": [
+      "Cost: 'we are 45 people, not a big group'",
+      "Investors scrutinising every recurring cost before a possible Series A",
+      "Complexity for an operations team of two",
+      "Being locked into a long contract"
+    ],
+    "rapportNotes": [
+      "Wire-haired dachshund called Pebber who barks at the postman and at every delivery van",
+      "Grew up on Bornholm; her parents grew herbs and lavender, which is where the brand started",
+      "Studied chemistry at the University of Copenhagen; formulates every product herself",
+      "Winter-bathes at Svanemølle with two of her employees every Friday morning",
+      "Loves the cardamom buns from the bakery on Jægersborggade; brought some to the 2026-09-15 coffee",
+      "Works with her younger brother Mads (COO); they bicker affectionately about money",
+      "Gets visibly upset about the 1,900 jars of winter balm they had to throw away in 2025"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/freja-kjaer",
+      "headline": "Founder & CEO at Kjær Botanicals | Chemist | Skincare with nothing wasted",
+      "about": "I'm a chemist who grew up between lavender rows on Bornholm. In 2018 I started Kjær Botanicals in my kitchen with three products and a lot of glass jars. Today we're 45 people in Nørrebro making natural skincare from Nordic plants, sold online and through about 120 shops in Denmark, Sweden and Germany. I care about two things: products that do what they say, and not wasting anything, not ingredients, not packaging, not jars that expire on a shelf. Always happy to talk formulation, sustainability or how to run a small brand without losing your mind.",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "connections": 1870,
+      "followers": 6420,
+      "experience": [
+        {
+          "title": "Founder & CEO",
+          "company": "Kjær Botanicals ApS",
+          "location": "Copenhagen, Denmark",
+          "start": "2018-03",
+          "end": null,
+          "description": "Founded a natural skincare brand from my kitchen. Formulation, brand, team and far too many spreadsheets. 380 products, 45 people, web shop in three countries and about 120 stockists."
+        },
+        {
+          "title": "Formulation Chemist",
+          "company": "Nordlys Naturkosmetik A/S",
+          "location": "Copenhagen, Denmark",
+          "start": "2016-02",
+          "end": "2018-02",
+          "description": "Developed creams and serums for an organic cosmetics brand; stability testing and EU Cosmetics Regulation documentation."
+        },
+        {
+          "title": "R&D Student Assistant",
+          "company": "Øresund Biolab ApS",
+          "location": "Copenhagen, Denmark",
+          "start": "2013-09",
+          "end": "2016-01",
+          "description": "Part-time during my studies. Plant extracts, emulsions and a lot of washing up."
+        },
+        {
+          "title": "Weekend Barista",
+          "company": "Kaffebaren på Hjørnet",
+          "location": "Copenhagen, Denmark",
+          "start": "2011-09",
+          "end": "2013-08",
+          "description": "Learned more about customers here than anywhere else."
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Copenhagen",
+          "degree": "MSc",
+          "field": "Chemistry",
+          "startYear": 2014,
+          "endYear": 2016
+        },
+        {
+          "school": "University of Copenhagen",
+          "degree": "BSc",
+          "field": "Chemistry",
+          "startYear": 2011,
+          "endYear": 2014
+        }
+      ],
+      "skills": [
+        "Cosmetic Formulation",
+        "Green Chemistry",
+        "Product Development",
+        "EU Cosmetics Regulation",
+        "Direct-to-Consumer",
+        "Shopify",
+        "Brand Building",
+        "Sustainability",
+        "Wholesale",
+        "Team Leadership",
+        "Fundraising"
+      ],
+      "certifications": [],
+      "languages": [
+        "Danish (native)",
+        "English (full professional)",
+        "Swedish (limited working)"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-22",
+          "type": "post",
+          "text": "36 hours. That's how long our Havtorn Serum lasted after that video. THANK YOU. And sorry to the 4,000 of you on the waitlist: new batch in 8 weeks (yes, eight, small brands don't have magic factories). Lesson learned. Somehow.",
+          "reactions": 1240,
+          "comments": 186
+        },
+        {
+          "date": "2026-06-18",
+          "type": "post",
+          "text": "Confession: last year we threw away 1,900 jars of our winter balm. Not because anything was wrong with it, but because it sat in our stockroom until it expired. It still makes me sad. This year's goal: nothing wasted. If you run a small brand and have cracked planning, please teach me.",
+          "reactions": 864,
+          "comments": 97
+        },
+        {
+          "date": "2026-08-06",
+          "type": "comment",
+          "text": "Love this, but every planning tool I look at is priced for companies ten times our size. Is there anything in between a spreadsheet and enterprise software?",
+          "reactions": 41,
+          "comments": 12
+        },
+        {
+          "date": "2026-09-25",
+          "type": "post",
+          "text": "We won! Best sustainable packaging at the design fair for our refill pouch. Huge thanks to the team who spent the summer testing pouches in the shower.",
+          "reactions": 932,
+          "comments": 74
+        },
+        {
+          "date": "2026-11-19",
+          "type": "post",
+          "text": "We're hiring a part-time inventory planner (20 hours a week) in Nørrebro! You'll own our forecast (we just set up a simple Shopify forecasting app), plan batches with our manufacturer and help us waste nothing. Bonus points if you like dogs.",
+          "reactions": 318,
+          "comments": 29
+        },
+        {
+          "date": "2026-12-02",
+          "type": "post",
+          "text": "Gift sets are packed, Pebber has eaten one ribbon, and for the first time ever we planned the Christmas batch with an actual forecast. Fingers crossed.",
+          "reactions": 412,
+          "comments": 38
+        }
+      ]
+    },
+    "dataSources": [
+      "Website demo request 2026-08-11",
+      "LinkedIn profile",
+      "Discovery meeting 2026-08-18",
+      "Demo 2026-09-02",
+      "Email 2026-09-03",
+      "Coffee at the Nørrebro office 2026-09-15 (voice memo)",
+      "Call 2026-10-20",
+      "Email 2026-11-13"
+    ]
+  },
+  "company": {
+    "id": "c-06",
+    "name": "Kjær Botanicals",
+    "legalName": "Kjær Botanicals ApS",
+    "domain": "kjaerbotanicals.example",
+    "website": "https://www.kjaerbotanicals.example",
+    "industry": "Consumer goods",
+    "subIndustry": "Natural skincare (D2C and wholesale)",
+    "description": "Copenhagen natural skincare brand founded in 2018 by chemist Freja Kjær. Serums, creams, balms and cleansers made from Nordic plants (rosehip, sea buckthorn, lavender), produced in batches by a contract manufacturer and packed in-house in Nørrebro. Sells through its own Shopify web shop in Denmark, Sweden and Germany and to about 120 retail stockists. Strong social-media following; the Havtorn Serum went viral in May 2026.",
+    "founded": 2018,
+    "hq": {
+      "address": "Rantzausgade 41, baghuset",
+      "city": "Copenhagen",
+      "country": "Denmark"
+    },
+    "locations": [
+      "Office, small lab and packing room, Nørrebro, Copenhagen",
+      "Rented storage unit in Valby (overflow and gift sets)",
+      "Production at a contract manufacturer in Kolding"
+    ],
+    "employees": 45,
+    "employeeGrowthYoY": 18,
+    "revenue": {
+      "amount": 68000000,
+      "currency": "DKK",
+      "year": 2025
+    },
+    "ownership": "Founder-owned (Freja Kjær about 70%, Mads Kjær about 8%) with four angel investors (about 22%), represented on the board by Birgitte Holm",
+    "fiscalYearEnd": "31 December",
+    "customers": "Consumers in Denmark, Sweden and Germany through the web shop (about 62% of revenue) and about 120 retail stockists: concept stores, health-food shops and a few department-store counters",
+    "salesChannels": [
+      "Shopify web shop (DK, SE, DE)",
+      "Wholesale to about 120 stockists through Shopify B2B",
+      "Pop-ups and Christmas markets"
+    ],
+    "skuCount": 380,
+    "warehouses": 1,
+    "techStack": {
+      "erp": "None; a small Danish cloud accounting system for finance",
+      "ecommerce": "Shopify (with Shopify B2B for stockists)",
+      "planning": "Google Sheets reorder sheet maintained by Mads; batch orders agreed with the contract manufacturer by email",
+      "other": [
+        "Shipping-label app",
+        "Email marketing tool"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 9200000,
+        "currency": "DKK"
+      },
+      "turnsPerYear": 2.6,
+      "serviceLevel": "Not measured. The Havtorn Serum was out of stock for five weeks in May-June 2026.",
+      "wasteOrObsolescence": "About 4% of units expire before sale (12-month shelf life). 1,900 jars of winter balm, about DKK 310,000 at cost, were discarded in 2025."
+    },
+    "painPoints": [
+      "12-month shelf life: about 4% of units expire before they are sold; 1,900 jars of winter balm (about DKK 310,000 at cost) discarded in 2025",
+      "The Havtorn Serum sold out in 36 hours after a viral video in May 2026 and was out of stock for five weeks; Freja estimates DKK 1.2M in lost sales",
+      "Contract manufacturer needs 8-10 weeks and minimum batches of 2,000 units",
+      "An operations team of two plans 380 SKUs in a Google Sheet; Mads spends Sunday evenings on it",
+      "Stockist orders are lumpy, with big gift-set orders in Q4"
+    ],
+    "strategicInitiatives": [
+      "Germany: web shop growth and about 30 new stockists in 2027",
+      "Zero-waste goal: no expired product destroyed by 2028",
+      "Refill pouches for the three best-selling products",
+      "Possible Series A in late 2027"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-10",
+        "headline": "Copenhagen skincare start-up Kjær Botanicals raises DKK 6 million from angel investors",
+        "summary": "The funding will be used for expansion in Germany and a refill range. The angels take a board seat.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-05-21",
+        "headline": "Kjær Botanicals' Havtorn Serum sells out in 36 hours after viral video",
+        "summary": "A skincare creator's review drove more than 4,000 waitlist sign-ups; the next batch was eight weeks away.",
+        "source": "Company LinkedIn page"
+      },
+      {
+        "date": "2026-09-24",
+        "headline": "Kjær Botanicals wins sustainable packaging award for its refill pouch",
+        "summary": "The jury praised the pouch's mono-material design and the brand's goal of zero destroyed stock by 2028.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/kjaer-botanicals",
+      "followers": 14200,
+      "employeesOnLinkedIn": 31,
+      "tagline": "Nordic botanicals. Nothing wasted."
+    },
+    "dataSources": [
+      "Company website",
+      "Website demo request 2026-08-11",
+      "Discovery meeting 2026-08-18",
+      "Regional business press",
+      "Company LinkedIn page",
+      "Coffee at the Nørrebro office 2026-09-15"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-06-1",
+      "fullName": "Mads Kjær",
+      "pronouns": "he/him",
+      "title": "COO",
+      "email": "mads@kjaerbotanicals.example",
+      "buyingRole": "influencer",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Freja's younger brother. Runs operations with one colleague and owns the reorder sheet. Joined the demo on 2026-09-02 halfway through and asked for the price twice. Did the sums on a napkin at the 2026-09-15 coffee and said little. Cautious with money; the person Freja checks with before the board."
+    },
+    {
+      "id": "s-06-2",
+      "fullName": "Birgitte Holm",
+      "pronouns": "she/her",
+      "title": "Board member (angel investors' representative)",
+      "email": "birgitte.holm@holminvest.example",
+      "buyingRole": "blocker",
+      "attitude": "blocker",
+      "influence": "high",
+      "notes": "Never met by Tideline; only surfaced after the proposal. Board approval is needed above DKK 100,000 a year. According to Freja (call 2026-10-20) she said no 'in about four minutes': a 45-person company does not need software at that price."
+    }
+  ],
+  "deal": {
+    "id": "deal-06",
+    "name": "Kjær Botanicals: Starter (\"startup pricing\")",
+    "ownerId": "tm-marcus",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "closed_lost",
+    "probability": 0,
+    "forecastCategory": "omitted",
+    "createdAt": "2026-08-11",
+    "expectedCloseDate": "2026-10-31",
+    "closedAt": "2026-11-13",
+    "source": "inbound_website",
+    "sourceDetail": "Demo request through the website form on 2026-08-11. Freja's message mentioned expired batches, the sold-out serum and 'we're a small company and careful with money'.",
+    "tier": "starter",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 18000,
+      "implementation": 8000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 26000
+    },
+    "budget": {
+      "status": "insufficient",
+      "statedAmount": "\"Max 100,000 kroner a year\" (about EUR 13,400)",
+      "maxAnnualEur": 13400,
+      "statedBy": "Freja Kjær (discovery meeting 2026-08-18; repeated in her email of 2026-09-03)",
+      "fiscalTiming": "Calendar year. Recurring spend above DKK 100,000 a year needs board approval.",
+      "notes": "Starter list is EUR 30,000 a year plus EUR 8,000 implementation (about DKK 284,000 in year one). The EUR 18,000 'startup' annual price sent on 2026-09-30 is 40% below list and was never approved; with implementation it is still about DKK 194,000 in year one, almost twice Freja's ceiling."
+    },
+    "meddic": {
+      "metrics": [
+        "Expired stock: 1,900 jars of winter balm (about DKK 310,000 at cost) discarded in 2025, about 4% of units overall",
+        "Havtorn Serum out of stock for five weeks (estimated DKK 1.2M in lost sales)",
+        "Mads's Sunday evenings on the reorder sheet"
+      ],
+      "economicBuyer": "Freja Kjær up to DKK 100,000 a year; above that the board, in practice Birgitte Holm, who was never met",
+      "decisionCriteria": [
+        "Price within DKK 100,000 a year",
+        "Simple enough for an operations team of two",
+        "Works with Shopify",
+        "Helps with expiry and batch planning"
+      ],
+      "decisionProcess": "Freja decides up to DKK 100,000 a year; above that the board. Never mapped before the demo or the proposal; the board step only became visible on 2026-10-20.",
+      "paperProcess": "Not discussed.",
+      "identifiedPain": [
+        "Expired batches thrown away",
+        "Stockouts on the hero serum after viral demand",
+        "Long contract-manufacturer lead times and minimum batches",
+        "Planning depends on one person's spreadsheet"
+      ],
+      "champion": "Freja Kjær (enthusiastic founder, but without budget authority above DKK 100,000)",
+      "competition": [
+        "Forecastly (chosen)",
+        "Part-time planner plus spreadsheets"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Forecastly",
+        "status": "chosen",
+        "notes": "Self-serve Shopify forecasting app; Freja said 'about 30,000 kroner a year' and set up in a day. Chosen together with a part-time planner (20 hours a week)."
+      },
+      {
+        "name": "Status quo (Mads's Google Sheet)",
+        "status": "eliminated",
+        "notes": "Replaced by Forecastly and the new part-time planner."
+      }
+    ],
+    "risks": [
+      "Budget ceiling of DKK 100,000 a year (about EUR 13,400) stated in the first meeting, against Starter at EUR 30,000 plus EUR 8,000",
+      "Board approval needed above DKK 100,000; the board representative was never met",
+      "EUR 18,000 'startup price' is 40% below Starter list, offered without VP Sales approval; Tideline has no startup programme",
+      "Qualified stage skipped: demo given before budget, authority and decision process were confirmed",
+      "Forecastly covers most of the Shopify use case at a fraction of the price",
+      "Time invested (two sessions with Priya and a visit to Copenhagen) out of proportion to the deal size"
+    ],
+    "nextStep": null,
+    "outcome": {
+      "result": "lost",
+      "date": "2026-11-13",
+      "reason": "Budget / ICP mismatch",
+      "details": "Freja's board (angel representative Birgitte Holm) rejected the EUR 18,000 'startup' proposal in October. On 13 November Freja chose Forecastly, a self-serve Shopify app at about DKK 30,000 a year, plus a part-time planner. The budget ceiling of DKK 100,000 a year was stated in the first meeting and repeated after the price list was sent, but the deal went from discovery straight to a demo and then to an off-policy proposal that Johan Berg had not approved.",
+      "lessons": [
+        "Qualify budget before investing in a demo: Freja said 'max 100,000 kroner a year' on 2026-08-18 and it was never tested against the Starter price",
+        "Do not skip the qualified stage: the board's approval rule and Birgitte Holm only surfaced after the proposal",
+        "Stay inside the discount policy: the 'startup price' (40% off) was hinted on 2026-09-15 and sent on 2026-09-30 without VP Sales approval, and there is no startup programme",
+        "Match effort to deal size: two Solutions Engineer sessions and a Copenhagen visit for a deal worth at most EUR 18,000 a year",
+        "ICP: 380 SKUs, one contract manufacturer, Shopify only and under DKK 100M revenue is well below Tideline's 1,000-100,000 SKU sweet spot; disqualify early or offer the free Forecast Health Check and part ways kindly"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-08-11",
+      "exitedAt": "2026-08-18",
+      "triggerActivityId": "a-06-001",
+      "changedBy": "tm-marcus",
+      "note": "Inbound demo request through the website."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-08-18",
+      "exitedAt": "2026-09-02",
+      "triggerActivityId": "a-06-003",
+      "changedBy": "tm-marcus",
+      "note": "Discovery on Google Meet. Pain is clear (expired batches, serum stockouts). Freja said 'max 100,000 kroner a year'."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-09-02",
+      "exitedAt": "2026-09-30",
+      "triggerActivityId": "a-06-005",
+      "changedBy": "tm-marcus",
+      "note": "Demo with Priya on a sample of their Shopify data. Moved straight from discovery; qualified was skipped."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-09-30",
+      "exitedAt": "2026-11-13",
+      "triggerActivityId": "a-06-009",
+      "changedBy": "tm-marcus",
+      "note": "'Startup proposal' at EUR 18,000 a year sent (doc-06-proposal)."
+    },
+    {
+      "stage": "closed_lost",
+      "enteredAt": "2026-11-13",
+      "exitedAt": null,
+      "triggerActivityId": "a-06-012",
+      "changedBy": "tm-marcus",
+      "note": "Freja chose Forecastly and a part-time planner. Reason: budget / ICP mismatch."
+    }
+  ]
+}

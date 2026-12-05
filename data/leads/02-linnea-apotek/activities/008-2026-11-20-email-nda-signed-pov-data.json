@@ -1,0 +1,26 @@
+{
+  "id": "a-02-008",
+  "leadId": "lead-02",
+  "type": "email",
+  "date": "2026-11-20T15:52:00+01:00",
+  "title": "Amira sends the signed NDA and confirms the PoV data extract",
+  "ownerId": "tm-sofia",
+  "summary": "Amira returns the signed mutual NDA, confirms the 24-month extract for all 74 pharmacies is on Tideline's SFTP, lists data caveats, approves Priya's PoV plan with three changes (baseline is actual orders where proposals were overridden), and fixes 15 December for the results.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-02-pov",
+  "direction": "inbound",
+  "from": { "name": "Amira Haddad", "email": "amira.haddad@linneaapotek.example" },
+  "to": [{ "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }],
+  "cc": [
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" },
+    { "name": "Kristin Aas", "email": "kristin.aas@linneaapotek.example" }
+  ],
+  "subject": "NDA signed + PoV data extract",
+  "body": "Hei Sofia, hei Priya,\n\n1. NDA: signed, attached. Legal accepted the mutual NDA for the PoV. The DPA they will review properly for any contract, so please don't assume it's done.\n\n2. Data: Kristin uploaded the extract to your SFTP at 11:40 today.\n- 24 months daily sales, 1 Nov 2024 to 31 Oct 2026, all 74 pharmacies\n- 9,140 OTC and front-of-store items (prescription excluded, checked twice)\n- Weekly stock snapshots per pharmacy\n- SAP proposals and actual orders from Sept 2025 only. We did not log proposals before that. So 14 months, not 24.\n- Item master with pack sizes and shelf life. Expiry dates only for the 11 suppliers that send them.\n\n3. Known issues, please treat as in the attached note:\n- The 5 Vestland pharmacies opened in March 2026: short history. Report them separately.\n- 3 refits with closures (Sandvika you know; Grünerløkka in May, Asker in August).\n- Linnea Hverdag code change in June, mapping table included.\n\n4. PoV plan: approved, with three changes.\na) Baseline: use what the pharmacies actually ordered where the SAP proposal was overridden, and the proposal where it was accepted. That is what really happened. Show the pure SAP proposal as a second column.\nb) Report the intermittent items (fewer than 1 sale per week on average at that pharmacy) as a separate block. I don't want them averaged away or averaged in.\nc) Stock and availability in kroner and percentage points by quarter, so I can show the working-capital effect over time.\n\n5. Timing: results 15 December, 09:00-10:30, Teams. Invitation follows. I need them before the budget-review preparation in January.\n\nPriya, if anything in the data looks wrong, call me before you assume. I'd rather spend ten minutes on the phone than read a footnote in the results.\n\nThanks,\nAmira\n\nAmira Haddad\nHead of Supply Chain | Linnea Apotek AS\n+47 400 00 172\namira.haddad@linneaapotek.example",
+  "attachments": [
+    { "fileName": "Linnea_Tideline_Mutual_NDA_signed.pdf" },
+    { "fileName": "Linnea_PoV_data_notes_v1.xlsx" }
+  ]
+}

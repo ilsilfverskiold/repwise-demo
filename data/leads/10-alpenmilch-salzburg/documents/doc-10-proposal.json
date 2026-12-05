@@ -1,0 +1,49 @@
+{
+  "id": "doc-10-proposal",
+  "leadId": "lead-10",
+  "type": "proposal",
+  "title": "Proposal: Tideline Enterprise with Fresh and Scenario for Alpenmilch Salzburg eGen",
+  "version": "1.0",
+  "date": "2026-11-24",
+  "authorId": "tm-hannah",
+  "status": "sent",
+  "summary": "Tideline Enterprise (Forecast, Replenish, Connect, Fresh and Scenario) for fresh planning and S&OP at Alpenmilch Salzburg, replacing the legacy planning tool before its end of life in 2027. Recommended option: 3-year term at EUR 142,600 a year (8% off the EUR 155,000 list price) plus EUR 65,000 implementation; year one EUR 207,600; TCV EUR 492,800. Kickoff February 2027, go-live May 2027. Valid until 31 January 2027.",
+  "sections": [
+    {
+      "heading": "1. Executive summary",
+      "body": "Alpenmilch Salzburg writes off about EUR 6 million a year. About EUR 4.4 million of this is finished goods that expire in the warehouse or are rejected by retailers for short remaining shelf life. Promotions raise demand three to five times for a week and depress it afterwards; forecast error in promotion weeks is about 48%. The monthly S&OP takes six working days in Excel, and the legacy planning tool that calculates the daily production requirements will be retired by its vendor at the end of 2027.\n\nIn a Proof of Value on 24 months of Alpenmilch's data (results presented on 17 November 2026), Tideline's plan would have reduced planning-related write-offs by 22%, about EUR 0.97 million a year, at a slightly higher service level (97.1% against 96.4%). Promotion-week forecast error fell from 47.8% to 31.6%. For the board we recommend planning with EUR 0.6-1.0 million a year.\n\nWe propose Tideline Enterprise with Fresh and Scenario, live for the fresh plants before the 2027 summer season, with the first S&OP cycle in Scenario in June 2027 and the legacy tool switched off in the second half of 2027."
+    },
+    {
+      "heading": "2. Objectives",
+      "body": "As discussed with Lena Brandt, Michaela Steiner, Stefan Gruber and Andreas Pichler:\n1. Reduce planning-related write-offs (expired finished goods and retailer rejections) by 15-20% in the first full year, measured against a baseline agreed with Finance.\n2. Plan daily production requirements per SKU and delivery point against each customer's minimum remaining shelf life.\n3. Bring promotions into the plan as data on the day they change, with uplift, cannibalisation and the post-promotion dip; Sales keeps ownership of the promotion calendar.\n4. Run the monthly S&OP on one plan, with scenarios for milk intake and cellar capacity in euros, and reduce the preparation time from six working days.\n5. Replace the legacy planning tool before its end of life."
+    },
+    {
+      "heading": "3. Scope",
+      "body": "- Modules: Forecast, Replenish and Connect, with Fresh and Scenario included in the Enterprise tier.\n- Sites: fresh plants in Salzburg and St. Johann im Pongau; warehouses in Salzburg, St. Johann, Seekirchen and the external cold store in Wals-Siezenheim. Cheese from Seekirchen is planned in Scenario as milk use and cellar capacity.\n- Customers: all delivery points (currently 58), including the new German private-label contract from spring 2027, planned from contract volumes until history is available.\n- Integration: SAP S/4HANA standard connector (OData services and CDS views, read-only technical user); stock by batch and shelf-life expiration date; write-back of the daily requirements as planned independent requirements through Alpenmilch's existing upload program; promotion calendar as a nightly file from SharePoint over SFTP.\n- Users and security: unlimited users, single sign-on and SCIM through Microsoft Entra ID, EU-only hosting (primary in Sweden, disaster recovery in the Netherlands), ISO/IEC 27001:2022, SOC 2 Type II report under NDA, GDPR data processing agreement.\n- Service: premium SLA (99.9% availability, one-hour response for priority-one incidents), a dedicated Customer Success Manager and a Solutions Architect, and a sandbox environment."
+    },
+    {
+      "heading": "4. Implementation plan",
+      "body": "About 14 weeks, following Tideline's implementation playbook for Enterprise:\n- February 2027, weeks 1-3: kickoff in Salzburg; connector, data load and nightly sync; SSO.\n- Weeks 4-6: data validation with Lena Brandt's team; shelf-life rules, promotion calendar template (end date and flyer page added), baseline agreed with Finance.\n- Weeks 7-10: configuration and training of planners and key account staff; write-back of requirements tested in the SAP quality system.\n- Weeks 11-14: parallel run against the legacy tool, avoiding the Easter promotion weeks; go-live of fresh planning in May 2027 with four weeks of hypercare.\n- June 2027: first S&OP cycle in Scenario; legacy tool decommissioned in the second half of 2027.\n\nAlpenmilch's time: executive sponsor (Dr. Georg Huber) about one hour every two weeks; project lead (Lena Brandt) about two days a week; IT (Stefan Gruber's team) an estimated 8-10 days in total, mostly in weeks 1-3 and for the write-back; 2-4 key users half a day a week, more during the parallel run; Sales (Andreas Pichler's team) for the calendar template and training."
+    },
+    {
+      "heading": "5. Commercial proposal",
+      "body": "Recommended: 3-year term\n- Subscription: list price EUR 155,000 a year; 8% discount for a 3-year term: EUR 142,600 a year.\n- Implementation: EUR 65,000, fixed for the scope above.\n- Year one: EUR 207,600. Years two and three: EUR 142,600 each, before CPI adjustment.\n- Total contract value over three years: EUR 492,800.\n\nAlternative: 1-year term\n- Subscription EUR 155,000 plus implementation EUR 65,000: year one EUR 220,000, renewable annually at list price.\n\nAll prices in EUR, excluding VAT."
+    },
+    {
+      "heading": "6. Budget fit and terms",
+      "body": "The 2027 digitalisation budget contains EUR 200,000 a year for planning. Under the recommended option, year one (EUR 207,600) is EUR 7,600 above this line because of the one-off implementation; years two and three are EUR 57,400 below it. We prefer to show this openly.\n\nStandard terms:\n- Subscription billed annually in advance, net 30 days. Quarterly billing is available on Enterprise with a 3% uplift.\n- Implementation invoiced 50% at kickoff and 50% at go-live.\n- The annual price is adjusted in line with CPI, capped at 5% a year.\n- Data processing agreement under Art. 28 GDPR; nightly export of all Alpenmilch data to Alpenmilch's own storage on request.\n\nWe understand that the CFO may have questions on terms that suit the cooperative's cash cycle. We will review any request before the board paper is finalised."
+    },
+    {
+      "heading": "7. How results will be measured",
+      "body": "In the first weeks of the project, Tideline and Alpenmilch's Finance team agree the baseline: write-offs by reason code over the previous twelve months, using the definitions of the Proof of Value, which Finance has already reconciled to the books. Tideline reports forecast accuracy, bias, write-offs and service level monthly, and a formal review with the steering group takes place 90 days after go-live. Every forecast and override can be traced with 'Why this number?', so any shortfall can be attributed to forecast, rules, calendar or execution."
+    },
+    {
+      "heading": "8. Risks and how we address them",
+      "body": "- No Tideline customer in Austria or in dairy yet. Addressed by the Proof of Value on Alpenmilch's own data and a reference call with a fresh-food customer in Sweden (2 December 2026).\n- Promotion calendar discipline. The largest gain depends on changes being entered on the day; Sales keeps ownership, the template adds only two fields, and every file is checked on arrival.\n- A small IT team. Standard connector, no custom code in S/4HANA, existing upload program, and a Tideline Solutions Architect for SSO and architecture.\n- Timing. Board decision on 22 January 2027 and signature by 29 January allow a February kickoff and go-live before summer; a later decision moves go-live into the peak season.\n- Milk. Surplus-milk losses are not part of the business case; Scenario supports the decision but no saving is claimed."
+    },
+    {
+      "heading": "9. Next steps",
+      "body": "1. Questions on the proposal and terms to Hannah Fischer, early December 2026.\n2. Board paper and presentation prepared by Lena Brandt with support from Tideline, final by 8 January 2027.\n3. Supervisory board decision on 22 January 2027.\n4. Contract and data processing agreement signed by 29 January 2027.\n5. Kickoff in Salzburg in February 2027.\n\nThis proposal is valid until 31 January 2027.\n\nHannah Fischer, Account Executive DACH, Tideline\nhannah.fischer@tideline.example, +49 151 0000 4471"
+    }
+  ]
+}

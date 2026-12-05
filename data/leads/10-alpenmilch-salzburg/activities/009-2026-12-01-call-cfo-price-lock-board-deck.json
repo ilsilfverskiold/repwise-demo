@@ -1,0 +1,234 @@
+{
+  "id": "a-10-009",
+  "leadId": "lead-10",
+  "type": "call",
+  "date": "2026-12-01T17:05:00+01:00",
+  "title": "Lena calls: CFO asks for a 3-year price lock and cooperative payment terms; help with the board deck",
+  "ownerId": "tm-hannah",
+  "summary": "Lena calls from the car. Michaela Steiner supports the proposal but asks for a 3-year price lock (no CPI increase) and payment terms that fit the cooperative's cash cycle (quarterly billing without the 3% uplift, implementation split over the year), because year one is above the EUR 200,000 line. The board paper is due around 8 January and the board meets on 22 January; Georg Huber has his reference call tomorrow and will meet board chair Johann Eder before Christmas. Andreas's team has started entering end dates. Lena asks Hannah to help prepare the board deck. Hannah explains that the price lock against the CPI clause and changed payment terms need approval from Johan Berg, VP Sales, promises an answer by the 9 December board-deck call, and does not commit.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-10-proposal"
+  ],
+  "direction": "inbound",
+  "durationMinutes": 24,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Lena Brandt",
+      "title": "Head of S&OP",
+      "side": "prospect",
+      "personId": "p-10"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:04",
+      "text": "Hannah Fischer."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:00:10",
+      "text": "Hannah, it's Lena. I'm in the car, hands-free, on the way back from St. Johann, so if I disappear, it's the Pass Lueg tunnel, not me. Do you have twenty minutes?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:43",
+      "text": "Of course. Hallo Lena. Is everything okay?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:00:53",
+      "text": "Everything is good, mostly. Three things. Michaela, the board, and a favour. Michaela first. She read everything, the proposal and the report, twice. She likes it. She said, and I quote, 'this is the first IT proposal I've read where the risks are on page one'. But she has two requests, and she asked me to tell you before she writes them, so you're not surprised."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:00",
+      "text": "Okay. I'm writing."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:02:06",
+      "text": "One. A price lock for three years. One hundred and forty-two thousand six hundred, the same in year one, two and three. No CPI increase. She says she can't take a contract to a farmer board where the price goes up every year by a number nobody knows today. Farmers have seen milk prices go down for two years. A supplier's price that only goes up, she says, is the one thing the board will discuss for an hour."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:03:25",
+      "text": "A full price lock, no CPI at all. Okay. Even with the cap at five percent?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:03:44",
+      "text": "Even with the cap. She said the cap makes it worse, because then the board sees 'up to five percent' and calculates five percent. Three times. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:04:13",
+      "text": "Na ja, that's how I'd calculate it too, honestly. And the second?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:04:28",
+      "text": "Payment terms. Our cash follows the milk money: we pay the farmers monthly, and the big chains pay us in a quarterly rhythm. She wants to pay quarterly, without the three percent extra in your price list. And the implementation not fifty percent at kickoff, but spread. She suggested three parts: kickoff, go-live, and after the ninety-day review."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:27",
+      "text": "After the ninety-day review. So a third of the implementation depends on the review."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:05:44",
+      "text": "Not depends. She was clear, it's not a success fee. It's timing. But yes, it falls in the second budget year, and then year one is below two hundred thousand. That's the trick. Year one would be about a hundred and eighty-five, she calculated."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:06:29",
+      "text": "Hundred forty-two six plus two thirds of sixty-five, so about a hundred and eighty-six. Yes. Then it's inside the line. That's clever."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:06:54",
+      "text": "Michaela is clever. Don't underestimate her because she's quiet in meetings."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:07:08",
+      "text": "I won't. Lena, let me be honest about what I can and can't say today. The price lock against the CPI clause, and the payment terms, both are outside what I can decide myself. I need approval from Johan Berg, our VP Sales. I don't want to say yes on the phone and then call you back in a week and say no. That would be the worst thing for your board paper."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:08:21",
+      "text": "I know. That's why I'm calling and not Michaela. When can you know?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:08:37",
+      "text": "I'll talk to Johan this week. He was in Oslo today, I'll catch him tomorrow or Thursday. I'd like to give you an answer by our call on the ninth, ideally earlier. Can I ask a question back? If we could do only one of the two, which matters more to Michaela?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:09:30",
+      "text": "Hm. Good question. The price lock, I think. The payment terms she can explain, it's cash. The CPI the board will see as a principle. Farmers like principles. But don't tell her I said that. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:10:08",
+      "text": "I'll keep it between us. And if the price lock came with something in return, would that be a problem? For example, I don't know yet, a slightly different discount, or being a reference in Austria after go-live?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:10:48",
+      "text": "A reference after go-live, Georg would probably say yes, if it works. He'd like being the first in Austria once it's not risky anymore. [laughter] A lower discount, I don't know. Michaela will calculate it."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:11:25",
+      "text": "I'm only thinking aloud. I'll discuss it with Johan and come back with something concrete. Okay. The board."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:11:46",
+      "text": "The board. Twenty-second of January, fixed. The documents go out two weeks before, so the paper must be final around the eighth. I'm off from the twenty-third of December to the sixth of January, Mia has two weeks of kindergarten holidays and I promised her the mountains. So really, the paper must be done by the twenty-second of December. Three weeks."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:12:47",
+      "text": "Three weeks. Okay. And who is presenting it, still Georg?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:13:01",
+      "text": "Georg presents, I sit next to him for the questions. And here's the news: Georg meets Johann Eder before Christmas. Eder is the chair of the board, a dairy farmer in the Pinzgau, sixty cows, very sensible, very careful. Georg always walks a big decision through with him first. If Eder is fine, the board is fine."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:58",
+      "text": "So Herr Eder is the real decision before the decision."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:14:12",
+      "text": "Exactly. And he'll ask what Georg asked. Who else in Austria. That's why tomorrow's call with your Swedish customer is important. Georg has prepared questions. On paper. He showed me. Twelve questions."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:14:46",
+      "text": "Twelve. Ach. I hope they're ready for that. I briefed them to talk about what went wrong too, as he asked. They had a difficult first month with the shelf-life data, and they'll say so."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:15:23",
+      "text": "Good. Georg will like that more than anything else they say. And Andreas, small news. Since last week his people write end dates. Every promotion, with an end date. He sent me an email on Friday, two lines: 'End dates are in. Don't make a big thing of it.' [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:16:14",
+      "text": "Don't make a big thing of it. That's wonderful. That's honestly the best news of the week."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:16:34",
+      "text": "It is. But he's still Andreas. If Georg asks him before the board, he'll say the numbers are real and then he'll say 'but my people have to do it every day'. Which is true. So the paper has to say it before he does."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:17:20",
+      "text": "Then we write it in. As a condition, with his name on the solution, not on the problem. Andreas's team keeps the calendar, and that's why it works."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:17:50",
+      "text": "Yes. Exactly that. Which brings me to the favour. Can you help me with the board deck? Not the paper, I'll write that, but the presentation Georg shows. Ten slides maximum. For farmers. I'm good with models, I'm not good with slides for farmers. My slides have too many numbers, Georg says."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:18:44",
+      "text": "Of course I'll help. Very gladly. Let me suggest a structure, and you correct it. One: the problem in their language, their milk in the bin. Two: what happens if we do nothing, the legacy tool ends in 2027. Three: what we tested, on our own data, in one picture. Four: the result in euros, the range, not the best case. Five: what it costs, year by year. Six: the risks and the conditions, including Andreas's team and the fact that we'd be first in Austria. Seven: the reference. Eight: the plan and the decision we ask for. Maybe that's already too long."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:20:25",
+      "text": "No, that's good. Eight. And the risk slide early, not at the end. Michaela will insist. Farmers trust you more if you show the weather forecast before you sell them the hay."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:20:59",
+      "text": "[laughter] I'll write that down. Can I suggest one more thing? Priya could make one slide that shows the backtest without any maths. A Monday a year ago, what we knew, what we planned, what happened. For a farmer board, one picture."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:21:43",
+      "text": "Yes, please. Priya's picture, my numbers, your structure, Georg's voice. [laughter] When do we meet?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:22:01",
+      "text": "We have the ninth in the calendar. Wednesday, the ninth, at ten? I'd send you a draft structure on Friday, Priya's slide by Monday, and on the ninth we go through it together, plus my answer on the price lock and the terms."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:22:45",
+      "text": "Ninth at ten. Teams. Good. Oh, the tunnel is coming. Hannah, one more thing, quickly. Thank you. Really. You've been very straight with us, and Georg noticed. That counts here."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:23:17",
+      "text": "Thank you, Lena. That means a lot. I'll be in touch about Johan as soon as I know. Gute Fahrt."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:23:40",
+      "text": "Danke. Pfiat di, Hannah!"
+    }
+  ],
+  "outcome": "CFO's requests clarified: 3-year price lock at EUR 142,600 with no CPI adjustment, quarterly billing without the 3% uplift, and implementation invoiced in three parts (kickoff, go-live, after the 90-day review) so that year one falls to about EUR 186,000. Price lock matters more than payment terms. Hannah to get VP Sales approval and answer by 9 December. Board deck: Hannah to draft an eight-slide structure by 4 December, Priya one backtest slide by 7 December; working session on 9 December at 10:00. Georg Huber's reference call on 2 December; Georg will walk the decision through with board chair Johann Eder before Christmas.",
+  "repNotes": "Price lock request is here. Michaela wants: (1) 3 yrs flat at 142,600, NO CPI (even the 5% cap is worse: board calculates 5% x3); (2) quarterly billing without the 3% uplift + implementation in 3 parts (kickoff / go-live / after 90-day review) -> year one ~186k, inside the 200k line. Lena: price lock matters more. I did not commit. Need Johan: price lock vs CPI clause + payment terms. Possible give-get: Austrian reference after go-live (Lena thinks Georg says yes). Board paper done by 22 Dec (Lena off 23 Dec-6 Jan). Georg meets Johann Eder (board chair, Pinzgau farmer) before Christmas = decision before the decision; Eder will ask 'who else in Austria'. Georg has 12 questions for tomorrow's ref call. Andreas's team writes end dates now ('Don't make a big thing of it'). Board deck: 8 slides, risk slide early. Call Johan tomorrow morning, before he flies anywhere."
+}

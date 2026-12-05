@@ -1,0 +1,252 @@
+{
+  "id": "a-09-007",
+  "leadId": "lead-09",
+  "type": "call",
+  "date": "2026-11-06T12:30:00+00:00",
+  "title": "Candid call with Gemma: Rahul leans to Kinetiq because of the marketplace commitment",
+  "ownerId": "tm-daniel",
+  "summary": "Gemma tells Daniel off the record that Rahul favours Kinetiq, mainly because it can be bought through the cloud marketplace against Corvid's committed cloud spend, while she prefers Tideline's planner experience. Averly is out after the RFI. She confirms the scoring weights, the shortlist and January scripted-demo timeline, GBP 250k all-in for year one in the FY27 draft budget, and sets up a meeting in Reading with Rahul and Andrew on 20 November.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 26,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Gemma Clarke",
+      "title": "Supply Chain Director",
+      "side": "prospect",
+      "personId": "s-09-1"
+    }
+  ],
+  "outcome": "Qualified: budget (GBP 250k all-in year one, FY27 draft), decision process and scoring weights confirmed, economic buyers identified (Andrew and Rahul jointly), champion confirmed (Gemma). Competitive position understood: Kinetiq favoured by IT because of the marketplace commitment. In-person meeting in Reading with Rahul, Gemma and Andrew on 20 November.",
+  "transcript": [
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:02",
+      "text": "Gemma, hi, it's Daniel. Is now still okay? I know it's lunchtime."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:00:22",
+      "text": "It's fine, I'm eating a meal deal at my desk like a true professional. Go on. [rustling] Sorry, crisps."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:48",
+      "text": "[laughs] Enjoy. I wanted to see how the RFI landed, and to ask you a couple of things that are easier on the phone than in an email with Louise copied."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:01:24",
+      "text": "Ha. Yes. Okay, good news first. You're through. Averly's out. Rahul said their API section was, and I quote, 'two paragraphs and a hope'. So it's you, Kinetiq, and two others who are probably going to drop off. He's doing the shortlist at the end of the month. And your security questionnaire: he printed it. [laughs] That's a compliment. He only prints the ones he takes seriously. He said, uh, he said you were the only vendor who answered the customer-managed keys question with a straight no, and he quite liked that, though he's still going to mark you down for it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:03:05",
+      "text": "That's fair. I'd rather lose a point than his trust. Can I ask you something candidly, Gemma? Off the record. Where does Rahul lean? Honestly."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:03:36",
+      "text": "[pause] Off the record? Kinetiq."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:03:50",
+      "text": "Okay. Thank you for saying it. Is it the product?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:04:08",
+      "text": "Not really. He actually thought your technical answers were better in places, the SCIM stuff, the write-back, the audit thing. He told me Priya was the best SE he's met this year. No, it's, uh, it's the marketplace. Do you know about that?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:55",
+      "text": "He asked me in the session whether we were on the Azure Marketplace. I said no. I suspected it mattered more than he let on."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:05:27",
+      "text": "It matters a lot. So, last year Andrew signed a three-year committed spend agreement with our cloud provider. Big discount if you commit to spend a certain amount. And we're under-consuming it, because the data warehouse came in cheaper than planned. Kinetiq is on the marketplace, so if we buy it there, it counts against the commitment. For Andrew it's money we've already promised to spend. It's like a gift card that's about to expire."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:43",
+      "text": "So on paper Kinetiq is partly free."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:06:58",
+      "text": "On paper. And Rahul likes it because it's one fewer contract, one fewer supplier to assess every year, it's all on the same bill. It's very tidy. Rahul loves tidy."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:34",
+      "text": "How much is left on the gift card, roughly?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:07:51",
+      "text": "I think about a million one. Pounds. By June twenty-eight. Don't quote me, that's from a corridor conversation with Andrew."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:18",
+      "text": "Not quoted. And you? Where do you lean?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:08:34",
+      "text": "You. Obviously. [laughs] Look, I sat in on Kinetiq's overview. Forty slides before they showed a screen. And when they did show the planner workbench, Marcus, my connectors planner, leaned over and said 'it looks like the cockpit of a jumbo jet'. Your stuff, the bit where the forecast explains itself, my planners would actually use. And I've done the job. I know what they'll ignore."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:09:42",
+      "text": "That's useful, and it's what the January demo needs to show. How is the scoring going to work? Do you know the weights?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:10:12",
+      "text": "Rahul shared them with the panel. Functional fit thirty percent. Technical and security twenty-five. Commercials twenty. Vendor viability fifteen. Implementation and support ten."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:41",
+      "text": "And planner usability sits where?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:10:55",
+      "text": "Inside functional fit. I asked for it to be its own line. I lost. [laughs] So usability is, I don't know, a third of the thirty, if I'm lucky."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:30",
+      "text": "And the marketplace effect, I'm guessing that shows up in commercials as a lower effective cost for Kinetiq."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:11:55",
+      "text": "That's what Andrew wants. Rahul's still deciding whether it's allowed. Louise thinks it is."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:16",
+      "text": "Okay. And vendor viability at fifteen is not our friend either, if I'm honest. Kinetiq is a big name."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:12:42",
+      "text": "No. Rahul asked me what happens if you get bought. I said what happens if they get bought, it's the same question. He laughed, but he wrote it down."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:17",
+      "text": "[laughs] That's a good answer. Can I check the process and dates, so my forecast is honest? Shortlist end of November, then what?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:13:47",
+      "text": "Shortlist first week of December, probably two vendors. Then a scripted demo in January, here in Reading. Rahul writes a script, you get a sample of our data, anonymised, and you demo against the script. Panel scores it: Rahul, me, Andrew, two of my planners, Louise for the commercial bit. Then a recommendation by the end of February, and a contract before the thirty-first of March so it starts in FY27."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:00",
+      "text": "And who signs?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:15:11",
+      "text": "Rahul and Andrew together. And if it's over five hundred thousand total, the group CFO at Halberd has to sign as well. Which is another meeting nobody wants. Rahul would rather keep it under five hundred, I think. Fewer people, fewer questions."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:58",
+      "text": "Noted. Budget: is there a number in the FY27 draft yet?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:16:17",
+      "text": "There is. Andrew put two hundred and fifty thousand all-in for year one under 'demand planning tooling'. Pounds. All-in meaning licence and implementation. Our internal time is separate."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:51",
+      "text": "That helps a lot. For what it's worth, with Enterprise at around a hundred and eighty thousand euro a year and implementation around eighty thousand, year one is about two hundred and sixty thousand euro, which is roughly two hundred and twenty-five thousand pounds. Inside the envelope, with a bit of room. Now, Andrew. You said in September he only engages on cash. If he's the one who sees Kinetiq as partly pre-paid, I think he's the swing vote."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:18:11",
+      "text": "He is. Rahul writes the recommendation, but Andrew decides what it says. If Andrew wants you, Rahul will find a way to make the scoring work. If Andrew wants the gift card, it's Kinetiq."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:50",
+      "text": "Then the job is to show Andrew a working-capital number that's bigger than the gift card, and that he believes. The gift card is a million one once. Five million of stock is his target."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:19:30",
+      "text": "Yes. That's the argument. Then come and say it to his face. He'll give you thirty minutes if you promise there's a cash slide."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:01",
+      "text": "I'll bring a cash slide and nothing else, if that's what it takes. Could we do it in Reading, with Rahul and Andrew together? I'd like Rahul to hear the business case and Andrew to hear the technical answers, so neither of them is translating for the other."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:20:53",
+      "text": "That's sensible. Let me look. [typing] Andrew's around on the twentieth. Friday. Ten o'clock? Rahul's free, he'll make himself free. Ninety minutes?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:21:22",
+      "text": "Friday the twentieth at ten, ninety minutes, I'll be there. Just me, I think. Priya's in Benelux that week, and I'd rather Rahul's technical questions come to her in writing."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:21:57",
+      "text": "Fine. I'll send the invite. And Daniel, the coffee machine. I warned you."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:22:18",
+      "text": "I'll bring a flask. One more thing. For the cash slide, can you share anything on the excess? Even the list of the GBP 6M over twenty-four months' cover, by product family."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:22:56",
+      "text": "I can do it by product family, not by item. Rahul would have kittens if I sent item-level data before the NDA's countersigned. Louise has it, she'll have it done by Monday, she's very efficient. I'll send the family-level summary today."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:41",
+      "text": "Perfect. Last question. Is there anything that would make Rahul change his lean? Anything you've heard him say?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:24:07",
+      "text": "[pause] Rahul's fair. Genuinely. If you're ahead on the scoring, he'll recommend you, even if it's untidy. He's not political. He's just, he likes things that make sense on a spreadsheet, and right now Kinetiq makes sense on a spreadsheet because of the commit. If Andrew's spreadsheet says something else, Rahul follows the spreadsheet."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:04",
+      "text": "Then we'll work on Andrew's spreadsheet. Thank you, Gemma. This was really helpful, and I'll keep it between us."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:25:30",
+      "text": "Please do. I want this. My planners want this. I just don't hold the pen. [laughs] Right, I've got a meeting about pallets. Glamorous. See you on the twentieth."
+    }
+  ],
+  "repNotes": "Off the record: Rahul leans Kinetiq. Not the product, the marketplace: purchase counts against their committed cloud spend (~GBP 1.1M left, June 2028). 'A gift card about to expire.'\nGemma = champion, no pen. Andrew = swing vote; 'Rahul follows the spreadsheet'.\nWeights: functional 30 / tech+sec 25 / commercial 20 / viability 15 / impl 10. Usability buried in functional. Commit will likely reduce Kinetiq's effective cost in commercials.\nBudget: GBP 250k all-in Y1 in FY27 draft. We're ~GBP 225k. >GBP 500k total = Halberd CFO, so keep term short.\nAverly out. Shortlist early Dec, scripted demo Jan, rec end Feb, contract by 31 Mar.\nAction: Reading 20 Nov 10:00 w/ Rahul + Andrew + Gemma. Cash slide > gift card."
+}

@@ -1,0 +1,504 @@
+{
+  "id": "a-05-008",
+  "leadId": "lead-05",
+  "type": "online_meeting",
+  "date": "2026-11-17T14:00:00+02:00",
+  "title": "Technical session with Antti Korhonen (CIO): AX 2012 now or Dynamics 365 later",
+  "ownerId": "tm-marcus",
+  "summary": "Priya presents three integration routes (AX 2012 file feed, waiting for the D365 connector, or a phase 1 on reporting-database extracts). Antti is polite but lukewarm: his only priority is the D365 go-live in September 2027, the item numbering changes in D365, and his team has no hours before then. His recommendation to Mikko will be to start 'after go-live in Q3'. He asks for a one-page description of a no-IT phase 1 before he decides anything.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-integrations",
+    "mat-security"
+  ],
+  "relatedDocumentIds": [
+    "doc-05-mutual-action-plan"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 55,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Riikka Salo",
+      "title": "Head of Supply Chain & Purchasing",
+      "side": "prospect",
+      "personId": "s-05-1"
+    },
+    {
+      "name": "Antti Korhonen",
+      "title": "CIO",
+      "side": "prospect",
+      "personId": "s-05-2",
+      "joinedLateMinutes": 5,
+      "leftEarly": true
+    }
+  ],
+  "agenda": [
+    "Context: the D365 migration and the AX change freeze (Antti)",
+    "Integration routes: AX 2012 file feed, D365 connector, or a phase 1 without live integration (Priya)",
+    "What each route needs from Rautakulma IT",
+    "Security and access",
+    "Timing and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:36",
+      "text": "Hey Riikka! Hi! Oh, you've got snow behind you, is that real?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:00:59",
+      "text": "Real snow! Twenty centimetres on Saturday. [laughter] And this time, Marcus, most of the stores had shovels. Pekka sent me a photo of his empty shelf on Sunday with a thumbs up."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:57",
+      "text": "[laughter] With his hundred and twenty shovels. Amazing. Priya's here too."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:15",
+      "text": "Hi Riikka. Lovely to see you. Is Antti joining?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:02:33",
+      "text": "He is coming. The steering group runs over every Tuesday. Give him five minutes."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:00",
+      "text": "No worries. Riikka, did you get a chance to look at the action plan draft? No pressure."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:03:27",
+      "text": "Yes. I changed some things, I will send it back. The dates are, hmm, optimistic. But that is what today is for, no?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:12",
+      "text": "Exactly, exactly. That's why we need Antti. Oh, there he is."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:05:12",
+      "text": "Hello, sorry. Steering group. Antti. Can you hear me?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:05:26",
+      "text": "Loud and clear. Hi Antti, really nice to finally meet you. I'm Marcus, and this is Priya, our solutions engineer. I know you're incredibly busy, so thank you for the time."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:06:05",
+      "text": "Yes. Sorry I could not come on the twenty-ninth. We had a crash in the nightly batch. Riikka told you."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:29",
+      "text": "She did, she did. Totally understood. So, um, I put a short agenda in the invite. We thought we'd start with you, the migration and the freeze, then Priya goes through the integration options, what each one needs from your team, security, and then timing. We have until three your time. Does that work?"
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:07:32",
+      "text": "That works. Let me be honest from the start, then we save time. I have one priority in 2027 and that is Dynamics 365 go-live in September. Everything that touches AX before that is a risk for me. Since August AX is frozen. No new integrations, no changes, only fixes. We have three test cutovers before go-live. My team is fourteen people and they are all on the migration. That is the context."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:24",
+      "text": "That's really helpful, thank you. Can I ask a couple of things about the migration so I understand? Is the data model changing much, item master, store structure, that kind of thing?"
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:10:10",
+      "text": "Yes. That is the other thing. We change the item numbering. Today the item numbers in AX are from the nineties, some are supplier numbers, some are ours, it is a mess. In D365 we harmonise. New item numbers, new product hierarchy. The partner has a mapping table."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:11:20",
+      "text": "Okay. That's important. So if we built on AX now, every item would get a new number in September, and the history would need to be translated through that mapping."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:11:59",
+      "text": "Exactly. You would do the work twice. And my team would answer the questions twice."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:20",
+      "text": "Understood. Let me go through the options, and I'll try to be honest about the cost of each. Can I share my screen?"
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:12:44",
+      "text": "Please."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:55",
+      "text": "So. Three routes. Route A: we connect to AX 2012 now with our file-based connector. Nightly exports, sales, stock, purchase orders, item master, as CSV over SFTP. Read-only, we never write into AX. Purchase and transfer proposals come back as files or the buyers see them in Tideline and create the orders in AX by hand or through an import. Then in September we switch to the D365 connector and translate history through the mapping table."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:14:54",
+      "text": "Who builds the exports?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:04",
+      "text": "Someone on your side has to set them up and schedule them. If they come from the reporting database, it's queries Jari already knows. If they come from AX batch jobs, that's a change in AX, which I understand is frozen."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:15:53",
+      "text": "Frozen. And the import of purchase orders back into AX, that is also a change. No."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:15",
+      "text": "Okay. So Route A, as I'd normally do it, is out. Route B: wait for D365. We have a native connector for Dynamics 365 Finance and Operations, it uses the standard data entities, several customers run on it. That's the cleanest technically. We'd start the integration after your go-live, so realistically October 2027, and be live on daily replenishment by around the end of the year."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:17:46",
+      "text": "Which is after the winter pre-buy. And after the winter. [laughter] Not funny."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:07",
+      "text": "Yes, that's the problem with B. So Route C is what Riikka and I talked about. A phase 1 that needs no live integration and no change in AX. Jari's reporting database extract, the same one he's doing now for the demo, refreshed, say, weekly. We use it for the seasonal pre-buy planning in the Scenario module, the winter buy in April and May. The buyers work in Tideline for the pre-buy and keep ordering in AX exactly as today. Daily replenishment comes in phase 2, on D365, after go-live. So we'd translate the item numbers once, in September, and only for what phase 1 used."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:20:48",
+      "text": "Hmm. Weekly extract from the reporting database. Who runs it?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:21:05",
+      "text": "Jari. It is a query and an upload."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:21:16",
+      "text": "Jari is in my team. From January Jari is in migration testing, three days a week. And the reporting database broke on the twenty-ninth. If your pre-buy depends on it, who gets the call at six in the morning? My team."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:16",
+      "text": "That's fair. For pre-buy planning it's much less sensitive than daily replenishment, if an extract is a day late, nobody runs out of shovels. But someone has to own it, I agree."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:22:54",
+      "text": "And, um, we could, I mean, could our team run the export, like, take that off Jari's plate?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:19",
+      "text": "We can't run anything inside Rautakulma's network, Marcus. What we can do is make the receiving side robust: validation, alerts to Riikka's team, not to IT, if a file is late or looks wrong. But the query has to be scheduled on Rautakulma's side."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:24:11",
+      "text": "Right, right. Sorry. Yes."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:24:25",
+      "text": "Riikka, if this is a business tool for the pre-buy, maybe your team can own the extract. Not mine."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:24:50",
+      "text": "Then I hire a consultant for it. Or I learn SQL. [laughter] No, really. I can find someone."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:25:14",
+      "text": "Then the consultant needs access to the reporting database, and I approve access. I am not against. I just do not want surprises."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:46",
+      "text": "Very reasonable. Can I ask about security and access while we're there? It might be the easier part."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:26:07",
+      "text": "Go ahead."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:14",
+      "text": "So, hosting is EU only, primary in Sweden, disaster recovery in the Netherlands. ISO 27001, SOC 2 Type II, the report is available under NDA. In Enterprise we include SSO and SCIM, so if you're on Entra ID, your users come in with their Rautakulma accounts and leave when they leave. Data comes in over SFTP or through the API, encrypted in transit and at rest. Your data is never used to train models for other customers."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:27:56",
+      "text": "We are on Entra ID. That is fine. Honestly, security is not my worry. My worry is people. I have no people."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:28:27",
+      "text": "Yeah. Totally. Um, can I ask, Antti, the partner, they've mentioned Kinetiq to you, I think?"
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:28:55",
+      "text": "Yes. They propose it as phase two of the D365 project. After go-live. Same partner, same steering group."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:29:27",
+      "text": "And is that, um, is that something you'd prefer?"
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:29:51",
+      "text": "I am not saying it is better. I have not compared. Riikka says it is too big for us and maybe she is right. I am saying it is one plan, one partner, after go-live. For me that is attractive. You understand."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:30:40",
+      "text": "I do, I do. I'd just say, um, and Priya correct me, that a planning suite like that is usually a six to twelve month project on its own, so after a September go-live you'd be looking at, like, the end of 2028 before the buyers use it."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:31:33",
+      "text": "I do not know their plan in detail. Possible."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:31:50",
+      "text": "I'd rather not talk about their timeline, I don't know it. What I can say is what ours looks like. For Route B, ten to twelve weeks from the start of integration to daily replenishment for an Enterprise customer on D365 is realistic. Route C phase 1 is shorter, because it's extracts and the Scenario module, maybe six weeks."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:33:08",
+      "text": "Ok. Six weeks of what, from my side?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:25",
+      "text": "From your side, ideally: approving access for whoever runs the extract, one review of the data spec, and SSO set-up, which is an hour with your identity person. That's it. No AX change. No interface into D365 until after go-live."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:34:25",
+      "text": "Hmm. And phase 2, after go-live, how many hours?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:42",
+      "text": "Honestly, for phase 2 on D365, someone who knows your data entities, maybe two to three days a week for four to six weeks, plus testing. Our implementation team does the rest. I'd want to write that down properly rather than guess."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:35:38",
+      "text": "Yes. Write it down. That is what I need. One page. What data, how often, who owns it, what happens when it breaks, how many hours from my team, and when. For phase 1 and phase 2."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:31",
+      "text": "I can do that. By the end of next week?"
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:36:45",
+      "text": "Good."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:36:55",
+      "text": "And then, um, Antti, on timing. Riikka's goal is the winter pre-buy in April. With Route C, phase 1 could be ready for that if we, like, decide in Q1. How does that sound to you?"
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:37:52",
+      "text": "I will be honest. My recommendation to Mikko will be: start after go-live in Q3. Everything integrated, one time, on D365. That is the safe plan for IT."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:38:37",
+      "text": "Antti, but phase 1 is not integrated. It is a file. It is like my Excel, only better."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:39:02",
+      "text": "Riikka, I know. If the business wants phase 1 earlier with no hours from IT, that is a business decision. Mikko's decision. Then it is Mikko's risk, not mine. But I will not promise people that I do not have."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:39:51",
+      "text": "Okay. That is fair. I take it to Mikko."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:40:05",
+      "text": "That's really clear, thank you, Antti. So, just so I've got it right: Route A, live integration with AX now, is out because of the freeze and the item numbering. Your recommendation is Route B, after go-live in Q3. Route C, a phase 1 on extracts, is possible if it needs no IT hours and Mikko owns the risk, and you want a one-pager before you say anything about it."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:41:29",
+      "text": "Yes. Correct."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:41:36",
+      "text": "Cool. And we're doing a tailored demo for Riikka and Mikko on the eleventh of December, on your own data, garden and winter. Would you want to join? Even fifteen minutes?"
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:42:14",
+      "text": "Send me the invitation. I cannot promise. December is the second test cutover."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:42:39",
+      "text": "Antti, one last question from me. Is the new item numbering final, and could we get the mapping table at some point? Even a draft. Then I can plan the translation properly instead of guessing."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:43:21",
+      "text": "Draft, yes. Final in May. I can ask the partner to share the draft. Under NDA. You have an NDA with us?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:43:53",
+      "text": "Mikko signed it last week."
+    },
+    {
+      "speaker": "Antti Korhonen",
+      "timestamp": "00:44:03",
+      "text": "Ok. Then I ask them. Not this week. Okay, I have to go, I have another call. Thank you. Good questions, Priya."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:44:35",
+      "text": "Thank you, Antti. Really appreciate your honesty."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:44:45",
+      "text": "Thanks Antti, good luck with the cutover!"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:45:52",
+      "text": "So. That was Antti. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:46:02",
+      "text": "That was Antti. Um, Riikka, honestly, how do you read that? He said after Q3 like four times."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:46:34",
+      "text": "Hmm. For Antti, that was a good meeting. Really. He did not say no. He said write me a page. When Antti says no, he does not ask for pages. He just does not answer the emails. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:47:19",
+      "text": "Okay. Okay, I'll take that. So we write the best one-pager in history, Priya."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:40",
+      "text": "We write an honest one. [laughter] Riikka, I want to flag something, so nobody's surprised later. The item renumbering is a real thing. If phase 1 starts in spring, we'll translate everything through the mapping in September, and the final mapping isn't ready until May. It's manageable, but it's work, and I'd rather plan for it than discover it."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:49:05",
+      "text": "Yes. I know. The new numbers are a pain for me also, my buyers will hate it. [laughter] But I want the pre-buy. If we buy winter 2027 the same way as winter 2026, Mikko does not get his ten million from winter at all."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:49:57",
+      "text": "So how do we get Mikko to say yes to Route C, like, owning the risk?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:50:18",
+      "text": "Numbers. Show him on the eleventh that the pre-buy alone is worth it. If garden and winter show two, three million, he will do it. If it is five hundred thousand, he will say 'hmm, interesting'. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:51:04",
+      "text": "[laughter] Then I'll build the demo around exactly that. Pre-buy for garden and winter, five stores plus the DC, with a stock simulation. When do you think the extract will be ready?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:51:42",
+      "text": "Jari says end of the month. Before he goes into testing. I will push. And I find someone for the weekly extract in the spring. Maybe Jari's colleague in finance, she knows SQL. Mikko's team. [laughter] Then it is Mikko's people, not Antti's."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:52:38",
+      "text": "Oh, that's smart. Riikka, you're, honestly, you're a genius."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:52:56",
+      "text": "I know. [laughter] Okay. Send me the one-pager also, before Antti, I want to read it first. And change the action plan. April is still my deadline. But put Antti's Q3 in it, honestly, otherwise Mikko will not believe the plan."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:53:45",
+      "text": "Will do. Version 0.2 with both scenarios. Thanks Riikka. Enjoy the snow!"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:54:06",
+      "text": "I will ski in the evening. Moi moi!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Write a one-page integration description for phase 1 (reporting-database extracts, no AX change) and phase 2 (D365 connector after go-live): data, frequency, ownership, failure handling, IT hours, timing",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Antti Korhonen",
+      "description": "Ask the D365 implementation partner to share the draft item-number mapping table under NDA",
+      "due": "2026-12-04"
+    },
+    {
+      "owner": "Riikka Salo",
+      "description": "Deliver the two-year extract via Jari before he moves into migration testing",
+      "due": "2026-11-30"
+    },
+    {
+      "owner": "Riikka Salo",
+      "description": "Find an owner outside IT for a weekly extract in phase 1 (possibly in Mikko's finance team)",
+      "due": "2027-01-15"
+    },
+    {
+      "owner": "Marcus Ek",
+      "description": "Send the demo invitation for 11 December to Riikka, Mikko and Antti; update the mutual action plan to version 0.2 with both the April and the post-Q3 scenarios",
+      "due": "2026-11-20"
+    }
+  ],
+  "repNotes": "Antti: polite, lukewarm. 'My recommendation to Mikko: start after go-live in Q3.' Said it 3-4x.\nAX route dead (freeze + D365 renumbers ALL items). Only shot = Route C phase 1 on extracts, Mikko owns the risk.\nAntti wants a one-pager. Riikka: 'he doesn't ask for pages if it's no' - good sign??\nOops: offered our team to run exports. Priya corrected me. Don't do that again.\nDemo 11 Dec must show pre-buy value (Riikka: 2-3M from garden+winter or Mikko says 'interesting')."
+}

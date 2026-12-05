@@ -1,0 +1,45 @@
+{
+  "id": "doc-06-proposal",
+  "leadId": "lead-06",
+  "type": "proposal",
+  "title": "Proposal: Tideline Starter for Kjær Botanicals (startup pricing)",
+  "version": "1.0",
+  "date": "2026-09-30",
+  "authorId": "tm-marcus",
+  "status": "sent",
+  "summary": "One-year Starter subscription (Forecast, basic Replenish, Shopify connector) at a 'startup price' of EUR 18,000 a year against a list price of EUR 30,000, plus the fixed EUR 8,000 implementation; year one EUR 26,000. Shelf-life planning (Fresh) is not included. Valid until 31 October 2026. Sent on 2026-09-30 and declined after the board said no; the 40% reduction had no VP Sales approval and Tideline has no startup programme.",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "body": "Kjær Botanicals makes 380 natural skincare products in batches of at least 2,000 units, with 8-10 weeks' lead time from its contract manufacturer and a 12-month shelf life. In 2025 that meant 1,900 jars of winter balm (about DKK 310,000 at cost) were destroyed, and in May 2026 the Havtorn Serum was out of stock for five weeks after a viral video (about DKK 1.2M in lost sales). Planning today is a Google Sheet updated by hand every Sunday.\n\nThis proposal puts Kjær Botanicals on Tideline Starter: daily forecasts per product from your Shopify data, reorder proposals that respect your minimum batches and lead times, and an approval queue that replaces the Sunday-evening sheet. As one of the first young brands on Tideline, Kjær Botanicals is offered startup pricing of EUR 18,000 per year for the first year."
+    },
+    {
+      "heading": "Your objectives",
+      "body": "1. Zero destroyed product: no more jars in the container, in line with your public goal of nothing destroyed by 2028.\n2. A plan instead of panic when a product goes viral: spot spikes the same day and reorder early, with a higher safety stock on hero products.\n3. Give the operations team (Mads and Sofie) their time back.\n4. Grow into Germany in 2027 without filling every corner with stock."
+    },
+    {
+      "heading": "Proposed solution",
+      "body": "Tideline forecasts demand for every product every day, learning seasonality (winter balm, Christmas gift sets), trend and campaign effects from your own sales. Forecasts feed reorder proposals that take your contract manufacturer's lead time (8-10 weeks) and minimum batch (2,000 units) into account, so you get smaller batches closer to the season instead of one large order. Every proposal shows its drivers, so Mads can see why a number is what it is and override it.\n\nIn the demo on 2 September, a quick backtest on your top 50 products showed forecast accuracy (1 - MAPE, volume-weighted) of 71% against 58% for a 12-week average, and roughly 1,400 fewer winter-balm jars expiring in the 2025 season. These figures are indicative and were not produced by a full Proof of Value."
+    },
+    {
+      "heading": "Scope and modules",
+      "body": "Included in Starter:\n- Forecast: daily demand forecasts per product with explainable drivers\n- Replenish (basic): reorder proposals with lead times, minimum batches and safety stock per product; approval queue; export of approved orders to Excel or CSV per supplier\n- Connect: standard Shopify connector (web shop and B2B orders), nightly sync\n- Up to 5,000 active products and 2 locations (Nørrebro and Valby)\n- Email support and onboarding webinars; no per-user fees\n\nNot included: the Fresh module (shelf-life planning, batch expiry and near-expiry suggestions), which is available as an add-on on the Growth tier only; component planning for gift sets (bill of materials); multi-echelon planning."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "Starter subscription, list price: EUR 30,000 per year.\nStartup pricing for Kjær Botanicals: EUR 18,000 per year, for a one-year term.\nImplementation: EUR 8,000 fixed, invoiced 50% at kickoff and 50% at go-live.\nTotal for year one: EUR 26,000 excluding VAT.\nBilling: subscription invoiced annually in advance, net 30.\nRenewal: after the first year the subscription renews at Tideline's then-current Starter terms; the annual price adjustment is linked to CPI and capped at 5%.\nStartup pricing is a one-off offer made at Tideline's discretion and is not transferable."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "Week 1: kickoff, Shopify connector set up (about ten minutes of access on your side), lead times and minimum batches confirmed with Mads.\nWeeks 2-3: data validation and model training on your history (Shopify since 2019, B2B since 2021).\nWeek 4: onboarding webinars for Mads, Sofie, Line and Freja; safety-stock targets agreed for the top 10 products.\nWeeks 5-6: go-live; first reorder proposals in the approval queue; review after the first month.\nIf signed by 31 October, kickoff in the week of 9 November and go-live before Christmas, in time to plan the spring 2027 batches."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "Shopify is the single source of sales data, including stockist orders through Shopify B2B. Kjær Botanicals provides lead times and minimum batches per product and keeps them up to date. The Valby storage is counted as the second location. Tideline does not connect to the contract manufacturer; approved orders are exported and sent by Kjær Botanicals. No integration with the accounting system is included."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "1. Questions to Marcus (+46 70 174 06 23) or a short call with Freja and Mads.\n2. Sign the order form, which Tideline sends on acceptance.\n3. Kickoff within two weeks of signature.\n\nThis proposal and the startup pricing are valid until 31 October 2026."
+    }
+  ]
+}

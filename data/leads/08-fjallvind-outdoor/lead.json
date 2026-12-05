@@ -1,0 +1,404 @@
+{
+  "id": "lead-08",
+  "slug": "08-fjallvind-outdoor",
+  "person": {
+    "id": "p-08",
+    "firstName": "Karin",
+    "lastName": "Holmqvist",
+    "fullName": "Karin Holmqvist",
+    "pronouns": "she/her",
+    "title": "Head of Purchasing",
+    "department": "Purchasing",
+    "seniority": "Head",
+    "email": "karin.holmqvist@fjallvind.example",
+    "phone": "+46 70 174 06 76",
+    "location": "Umeå, Sweden",
+    "timezone": "Europe/Stockholm",
+    "languages": [
+      "Swedish",
+      "English",
+      "Norwegian (understands)"
+    ],
+    "ageRange": "40-45",
+    "buyingRole": "champion",
+    "budgetAuthority": "Owns the open-to-buy for goods, not software. Software investments above SEK 500,000 go to the CEO, Gustav Nordin, and are set in the February-March budget process for the fiscal year starting 1 May.",
+    "reportsTo": "Gustav Nordin, CEO",
+    "communicationStyle": "Cautious and reserved at first, dry and funny once she warms up. Prefers meeting in person and phone calls to video; writes short, polite emails. Talks about 'the buyers' gut feeling'. Goes quiet when the 2023 BI project comes up and does not like being rushed.",
+    "preferredChannel": "in_person",
+    "motivations": [
+      "Fewer end-of-season leftovers: about 18% of each season's range is cleared at 40-50% off",
+      "Tools 'that buyers actually use', which support their judgement instead of replacing it",
+      "Better allocation between northern and southern stores and the web shop",
+      "Unspoken: a project that works, after the 2023 BI project she sponsored"
+    ],
+    "concerns": [
+      "Another failed project with her name on it",
+      "Buyers rejecting a black box that tells experienced people they are wrong",
+      "Vendors who overpromise ('the BI people had twenty references, all perfect')",
+      "No comparable seasonal retailer in the Nordics to call",
+      "Timing with the May fiscal year and the February-March budget"
+    ],
+    "rapportNotes": [
+      "Cross-country skier: has done Vasaloppet nine times and is training for her tenth in March 2027",
+      "Her husband waxes her skis and, according to her, always gets it wrong",
+      "Two teenagers; her son plays floorball",
+      "Grew up in Lycksele; studied at Umeå University",
+      "Drinks tea, not coffee",
+      "Loves reindeer stew and said the conference version was 'fine for Stockholm'",
+      "Teases Stockholmers for treating snow as an event"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/karin-holmqvist",
+      "headline": "Head of Purchasing at Fjällvind Outdoor | Outdoor and ski retail | Umeå",
+      "about": "I have bought outdoor and ski gear for northern Swedish stores for almost twenty years. I believe in good products, honest supplier relationships and buyers who know their customers. Data helps, but a buyer who has stood in the Kiruna store in February knows things no report knows. I lead a team of twelve buyers at Fjällvind Outdoor in Umeå. Outside work I am usually on skis.",
+      "location": "Umeå, Västerbotten County, Sweden",
+      "connections": 934,
+      "followers": 1120,
+      "experience": [
+        {
+          "title": "Head of Purchasing",
+          "company": "Fjällvind Outdoor AB",
+          "location": "Umeå, Sweden",
+          "start": "2019-03",
+          "end": null,
+          "description": "Responsible for purchasing and assortment for 22 stores and e-commerce: twelve buyers, pre-season buying, open-to-buy, supplier negotiations and allocation."
+        },
+        {
+          "title": "Category Manager, Ski & Winter",
+          "company": "Fjällvind Outdoor AB",
+          "location": "Umeå, Sweden",
+          "start": "2014-08",
+          "end": "2019-02",
+          "description": "Category responsibility for alpine and cross-country ski, winter clothing and footwear."
+        },
+        {
+          "title": "Buyer, Outdoor",
+          "company": "Norrsport Kedjan AB",
+          "location": "Luleå, Sweden",
+          "start": "2008-06",
+          "end": "2014-07",
+          "description": "Buyer for outdoor clothing and hiking equipment for a regional sports chain."
+        },
+        {
+          "title": "Assistant Buyer",
+          "company": "Kustens Varuhus AB",
+          "location": "Umeå, Sweden",
+          "start": "2005-08",
+          "end": "2008-05",
+          "description": "Assistant buyer for sports and leisure in a department store."
+        }
+      ],
+      "education": [
+        {
+          "school": "Umeå University",
+          "degree": "Master of Science in Business and Economics (Civilekonom)",
+          "field": "Business Administration",
+          "startYear": 2001,
+          "endYear": 2005
+        }
+      ],
+      "skills": [
+        "Purchasing",
+        "Seasonal Buying",
+        "Open-to-Buy",
+        "Assortment Planning",
+        "Category Management",
+        "Supplier Negotiation",
+        "Retail Buying",
+        "Merchandise Planning",
+        "Outdoor Industry",
+        "Team Leadership"
+      ],
+      "certifications": [],
+      "languages": [
+        "Swedish (native)",
+        "English (professional)",
+        "Norwegian (limited working)"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-04",
+          "type": "post",
+          "text": "End of the winter season. 18% of the range left. Every year we say 'next year we will buy smarter'. I would like to say it less often.",
+          "reactions": 143,
+          "comments": 21
+        },
+        {
+          "date": "2026-06-10",
+          "type": "comment",
+          "text": "Data is great. But a buyer who has stood in our Kiruna store in February knows things no dashboard knows. The trick is to combine them, not to choose.",
+          "reactions": 88,
+          "comments": 9
+        },
+        {
+          "date": "2026-08-21",
+          "type": "repost",
+          "text": "Our Åre store is open. Proud of the team who built it in record time.",
+          "reactions": 210,
+          "comments": 14
+        },
+        {
+          "date": "2026-10-09",
+          "type": "post",
+          "text": "Two good days at Nordic Retail Days. The best conversation was over reindeer stew at lunch, not on the stage. (The stew was fine. For Stockholm.)",
+          "reactions": 97,
+          "comments": 12
+        },
+        {
+          "date": "2026-11-16",
+          "type": "post",
+          "text": "First real snow in Umeå. The ski wall is selling, and for once we have the right sizes. For now.",
+          "reactions": 121,
+          "comments": 8
+        }
+      ]
+    },
+    "dataSources": [
+      "Lunch at Nordic Retail Days 2026-10-08 (voice memo)",
+      "LinkedIn profile",
+      "Email 2026-10-20",
+      "Teams discovery 2026-11-04",
+      "Phone call 2026-11-24"
+    ]
+  },
+  "company": {
+    "id": "c-08",
+    "name": "Fjällvind Outdoor",
+    "legalName": "Fjällvind Outdoor AB",
+    "domain": "fjallvind.example",
+    "website": "https://www.fjallvind.example",
+    "industry": "Retail",
+    "subIndustry": "Outdoor and sports retail",
+    "description": "Outdoor and sports retailer founded in Umeå in 1984 by ski instructor Sture Lindgren. 22 stores in northern and central Sweden, from Kiruna to Falun and Sälen, plus e-commerce. Sells ski and winter gear, outdoor clothing, footwear, hiking and camping equipment. Extremely seasonal: winter versus summer, with most of each season bought 6-9 months ahead. Owned by Bothnia Invest AB since 2021.",
+    "founded": 1984,
+    "hq": {
+      "address": "Formvägen 18",
+      "city": "Umeå",
+      "country": "Sweden"
+    },
+    "locations": [
+      "HQ and central warehouse, Umeå",
+      "22 stores in Norrbotten, Västerbotten, Västernorrland, Jämtland, Gävleborg and Dalarna (including Kiruna, Luleå, Skellefteå, Östersund, Åre, Sundsvall, Falun and Sälen)",
+      "E-commerce shipped from the Umeå warehouse"
+    ],
+    "employees": 350,
+    "employeeGrowthYoY": 3,
+    "revenue": {
+      "amount": 1100000000,
+      "currency": "SEK",
+      "year": 2025
+    },
+    "ownership": "Owned by Bothnia Invest AB since 2021, when the founder retired",
+    "fiscalYearEnd": "30 April",
+    "customers": "Consumers in northern and central Sweden (hikers, skiers, families) and online; a small share of club and school sales",
+    "salesChannels": [
+      "22 stores",
+      "E-commerce (about 24% of sales)",
+      "Club and school sales"
+    ],
+    "skuCount": 18000,
+    "warehouses": 1,
+    "stores": 22,
+    "techStack": {
+      "erp": "Microsoft Dynamics 365 Business Central with a retail add-on (since 2021)",
+      "wms": "Business Central warehouse module",
+      "ecommerce": "Shopify Plus",
+      "bi": "Power BI (finance reports only)",
+      "planning": "Excel open-to-buy sheets per category; pre-season quantities from last season's sell-through and the buyers' judgement; store allocation by A/B/C store grade",
+      "other": [
+        "POS integrated with the ERP retail add-on",
+        "A BI and assortment-planning platform implemented in 2022-2023 and switched off in 2024"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 260000000,
+        "currency": "SEK"
+      },
+      "turnsPerYear": 2.5,
+      "serviceLevel": "Not measured per SKU. Maja estimates about 92% online availability on core sizes in peak weeks.",
+      "wasteOrObsolescence": "About 18% of each season's range left at season end and cleared at 40-50% off; markdown cost estimated at SEK 45-55M a year."
+    },
+    "painPoints": [
+      "Pre-season buys committed 6-9 months ahead (the winter range is ordered January-March for September-October delivery), based on last season's sell-through and the buyers' gut feeling",
+      "About 18% of each season's range left at season end, sold at 40-50% off",
+      "Snow arrives in Kiruna in October and in Falun in December, but initial allocation uses the same A/B/C store grades",
+      "Size curves: core sizes in men's jackets sell out in the first weeks while XS and XXL remain",
+      "The web shop gets what is left after store allocation and sells out of core sizes while southern stores still hold them",
+      "A BI and assortment-planning project in 2023 (sponsored by Karin) was abandoned, and the buyers distrust new tools"
+    ],
+    "strategicInitiatives": [
+      "Profitability programme from the owner: gross margin up 2 points by FY 2027/28",
+      "Grow e-commerce from 24% to 30% of sales",
+      "New store in Åre (opened August 2026)",
+      "Fewer, deeper ranges with stronger supplier partnerships"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-06-12",
+        "headline": "Fjällvind Outdoor reports flat sales and higher markdowns after a late winter",
+        "summary": "Sales for the fiscal year ending April 2026 were flat at about SEK 1.1bn. Late snow in central Sweden left winter stock that had to be discounted.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-08-20",
+        "headline": "Fjällvind opens its 22nd store, in Åre",
+        "summary": "The new store is in the village centre and focuses on ski touring and rental.",
+        "source": "Company LinkedIn page"
+      },
+      {
+        "date": "2026-10-01",
+        "headline": "Bothnia Invest appoints new chair at Fjällvind Outdoor",
+        "summary": "The owner names a new board chair with a retail background and says profitability is the priority for the next two years.",
+        "source": "Company press release"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/fjallvind-outdoor",
+      "followers": 9800,
+      "employeesOnLinkedIn": 140,
+      "tagline": "Outdoor gear for the real north."
+    },
+    "dataSources": [
+      "Company website",
+      "Regional business press",
+      "Company press release 2026-10-01",
+      "Lunch at Nordic Retail Days 2026-10-08",
+      "Teams discovery 2026-11-04",
+      "Phone call 2026-11-24"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-08-1",
+      "fullName": "Gustav Nordin",
+      "pronouns": "he/him",
+      "title": "CEO",
+      "email": "gustav.nordin@fjallvind.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "CEO since 2022, appointed by Bothnia Invest. Not met; Karin has not told him about Tideline ('I want to understand it myself first'). Owns the February-March budget process and is under pressure from the new chair on margins."
+    },
+    {
+      "id": "s-08-2",
+      "fullName": "Maja Eriksson",
+      "pronouns": "she/her",
+      "title": "E-commerce Manager",
+      "email": "maja.eriksson@fjallvind.example",
+      "buyingRole": "influencer",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Runs Shopify Plus and the web assortment; joined Fjällvind in 2024, after the BI project. Data-driven and keen: asked about web versus store allocation and a free Forecast Health Check in the 2026-11-04 discovery. Mentioned 'the old platform' and was cut off by Karin."
+    }
+  ],
+  "deal": {
+    "id": "deal-08",
+    "name": "Fjällvind Outdoor: Growth + Scenario for seasonal buying",
+    "ownerId": "tm-marcus",
+    "supportingTeam": [],
+    "stage": "discovery",
+    "probability": 20,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-10-08",
+    "expectedCloseDate": "2027-04-30",
+    "source": "event",
+    "sourceDetail": "Marcus and Karin sat at the same lunch table at Nordic Retail Days, Stockholm, on 2026-10-08 (reindeer stew).",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 90000,
+      "implementation": 25000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 115000
+    },
+    "budget": {
+      "status": "unknown",
+      "statedAmount": "Not stated. Karin: \"Budget for next year is set in February and March. Nothing new gets in unless Gustav sees a case.\"",
+      "maxAnnualEur": null,
+      "statedBy": "Karin Holmqvist (Teams discovery 2026-11-04)",
+      "fiscalTiming": "Fiscal year starts 1 May; the budget process runs February-March 2027.",
+      "notes": "Estimate: Growth (EUR 72,000) plus Scenario (EUR 18,000) = EUR 90,000 a year, implementation about EUR 25,000. 22 stores plus the warehouse and the web shop exceed Growth's 10-location limit, so extra capacity (EUR 6,000 a year per 5 locations) or a phased store rollout still has to be scoped; the estimate does not include it."
+    },
+    "meddic": {
+      "metrics": [
+        "About 18% of each season's range left at season end, cleared at 40-50% off (markdown cost estimated at SEK 45-55M a year)",
+        "Pre-season buys committed 6-9 months ahead",
+        "Core sizes selling out in the first weeks while XS and XXL remain",
+        "Online availability on core sizes about 92% in peak weeks"
+      ],
+      "economicBuyer": "Gustav Nordin (CEO); not met and not yet aware of the evaluation",
+      "decisionCriteria": [
+        "Buyers actually use it and keep their judgement ('things that buyers actually use')",
+        "A comparable seasonal retailer in the Nordics to talk to",
+        "A slow, low-risk start",
+        "Fits the 1 May fiscal year and the February-March budget"
+      ],
+      "decisionProcess": "Unclear. Karin wants to understand it herself, then meet Marcus and her senior buyers in Umeå in January, then build a case for Gustav in the February-March budget round. Larger investments may go to the Bothnia Invest board.",
+      "paperProcess": "Unknown.",
+      "identifiedPain": [
+        "Season leftovers and markdowns",
+        "Pre-season quantities decided in Excel on last season's sell-through and gut feeling",
+        "Allocation by store grade that ignores when snow arrives where",
+        "Size-curve mismatches",
+        "Web shop gets leftovers after store allocation"
+      ],
+      "champion": "Karin Holmqvist (potential; cautious, sponsored the failed 2023 BI project and has not yet taken this to her CEO)",
+      "competition": [
+        "Status quo: Excel open-to-buy and the buyers' judgement",
+        "The memory of the failed 2023 BI project"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (Excel open-to-buy and buyers' judgement)",
+        "status": "status_quo",
+        "notes": "The buyers trust their own experience and their Excel sheets more than any system."
+      },
+      {
+        "name": "The 2023 BI and assortment-planning project",
+        "status": "status_quo",
+        "notes": "Not a competitor but the real objection: SEK 4.2M over 14 months with an external consultancy, dashboards the buyers called 'the Christmas tree' and never used, switched off in 2024. Karin sponsored it and presented it to the board."
+      }
+    ],
+    "risks": [
+      "CEO Gustav Nordin not engaged; Karin has not brought him in",
+      "The emotional scar of the failed 2023 BI project is the real objection; Karin wants to 'go slowly'",
+      "No seasonal-retail reference in the Nordics: Nyström Bygghandel signed in October and is not referenceable, and Wild Fern is UK fashion",
+      "Marcus told Karin at the event that Tideline has 'loads of seasonal retail customers in the Nordics', which is not true",
+      "Timing tied to the 1 May fiscal year: missing the February-March budget round means waiting a year",
+      "Budget unknown",
+      "22 stores exceed Growth's 10-location limit; the EUR 90,000 estimate may rise"
+    ],
+    "nextStep": {
+      "date": "2027-01-14",
+      "description": "Proposed visit to Fjällvind HQ in Umeå with Karin, Maja and two senior buyers (dates offered: 14, 15 or 20 January). Ask Karin to bring Gustav Nordin in for part of the day; bring Priya; have an honest answer on references.",
+      "ownerId": "tm-marcus"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-10-08",
+      "exitedAt": "2026-11-04",
+      "triggerActivityId": "a-08-001",
+      "changedBy": "tm-marcus",
+      "note": "Met Karin at the lunch table at Nordic Retail Days."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-11-04",
+      "exitedAt": null,
+      "triggerActivityId": "a-08-005",
+      "changedBy": "tm-marcus",
+      "note": "Teams discovery with Karin and Maja. Pain clear (18% leftovers at 40-50% off); budget and CEO not yet in play."
+    }
+  ]
+}

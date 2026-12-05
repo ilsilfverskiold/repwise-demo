@@ -1,0 +1,23 @@
+{
+  "id": "a-05-003",
+  "leadId": "lead-05",
+  "type": "email",
+  "date": "2026-09-11T10:02:00+02:00",
+  "title": "Elin sends the one-pager and ROI methodology and books a call with Marcus",
+  "ownerId": "tm-elin",
+  "summary": "Elin sends the one-pager and the ROI methodology workbook with a worked example at Rautakulma's scale, and proposes a 20-minute call with Marcus on 24 September.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager", "mat-roi"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-05-outreach",
+  "direction": "outbound",
+  "from": { "name": "Elin Sjöberg", "email": "elin.sjoberg@tideline.example" },
+  "to": [{ "name": "Mikko Lahtinen", "email": "mikko.lahtinen@rautakulma.example" }],
+  "cc": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "subject": "Re: A forecasting problem that shows up in the balance sheet",
+  "body": "Hi Mikko,\n\nFair request. Two attachments:\n\n1. Tideline at a Glance: one page, results from customers in numbers.\n2. Our ROI & Business Case workbook: the method we use to estimate inventory release, markdown reduction and planner time. The assumptions are visible in every cell, so you can change them.\n\nA rough example at your scale, using public figures and our most conservative range: on EUR 95M of inventory, a 10% reduction is EUR 9.5M released; the typical range we see is 15-30%. We would not quote a number for Rautakulma without backtesting on your own sales history first.\n\nMarcus Ek (cc) covers Finland. He has Thursday 24 September at 10:00 Finnish time (09:00 Swedish) for 20 minutes. I have sent a placeholder; feel free to move it.\n\nKind regards,\nElin\n\nElin Sjöberg\nSales Development Representative, Tideline\n+46 70 174 06 48\nelin.sjoberg@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" },
+    { "fileName": "Tideline_ROI_Calculator.xlsx", "materialId": "mat-roi" }
+  ]
+}

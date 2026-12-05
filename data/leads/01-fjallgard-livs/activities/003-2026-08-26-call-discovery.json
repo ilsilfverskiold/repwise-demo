@@ -1,0 +1,242 @@
+{
+  "id": "a-01-003",
+  "leadId": "lead-01",
+  "type": "call",
+  "date": "2026-08-26T10:00:00+02:00",
+  "title": "Discovery call with Henrik Dahl",
+  "ownerId": "tm-sofia",
+  "summary": "First discovery call. Henrik describes 11,000 SKUs (3,800 fresh), Excel ordering by eight buyers, fresh waste of 6.8% (about SEK 41M), stockouts on about 4% of order lines and two senior buyers retiring in 2027. He can sign up to SEK 1M; above that the CEO decides. Agreed a deep-dive with Lina Karlsson on 4 September.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 25,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Henrik Dahl",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-01"
+    }
+  ],
+  "outcome": "Pain confirmed and roughly quantified. Decision authority outlined (Henrik up to SEK 1M, Annika above, Peter reviews). Deep-dive with Henrik and Lina booked for 2026-09-04 on Teams.",
+  "transcript": [
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:02",
+      "text": "Dahl."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:04",
+      "text": "Hi Henrik, Sofia Lindgren from Tideline. Is this still a good time?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:18",
+      "text": "It's ten o'clock, so yes. That's what we agreed. [laughter] Hej Sofia. Give me one second, I'm walking out of the, there's a truck reversing here. [pause] Okay. Door closed. So. Maria says nice things about you, which is unusual for Maria, she's not a, she doesn't hand out compliments."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:07",
+      "text": "I'll take it. She's been a great customer, and honest, which helps. So I said no slides, and I meant it. I'd like to mostly listen for twenty minutes and then tell you honestly whether I think we can help. Does that work?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:01:51",
+      "text": "That works. I wrote down your three questions. I'm an engineer, I like a list. One. We have about eleven thousand active SKUs. Of those, uh, thirty-eight hundred are fresh or chilled. Dairy, fruit and veg, meat, fish, ready meals, bread. Most of the fresh is ordered every day, some suppliers twice a week. Two warehouses, here in Hisings Backa and in Borås. Two. How we order today. All three of your options, you were right. Each buyer has an Excel workbook, they built them themselves, some of them are, uh, works of art, some of them are a disaster. Business Central has reorder points on some of the ambient range, but nobody really trusts them. And then the gut feeling. The gut feeling is very good, actually, for two of them. Eight buyers, Under Lina Karlsson, she's head of purchasing. And here is the problem, or one of them. Gunnel, who does dairy, has been here thirty-one years. Bosse on fruit and veg, twenty-eight or twenty-nine. Both retire in 2027. Gunnel in May, Bosse after the summer. And what they know is not written down anywhere. Gunnel knows that a certain hotel in Lysekil orders double cream the week before a, a wedding fair. That's in her head."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:14",
+      "text": "That's a very specific piece of knowledge."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:05:23",
+      "text": "There are ten thousand of those. That's the point."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:33",
+      "text": "Okay. And the cost side of it. Do you measure waste on the fresh range?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:05:49",
+      "text": "We do, more or less. Fresh waste was six point eight percent of fresh purchases last year. That's, uh, about forty-one million kronor. Dairy and ready meals are the worst. And on the other side, stockouts, about four percent of order lines are short or missing. Mostly Fridays and before holidays, and mostly the basics, which is what makes the restaurants angry. Nobody gets angry about a missing truffle oil. They get angry about missing cream on a Friday."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:07",
+      "text": "Six point eight is, I'll be honest, on the high side for a wholesaler with your mix. Norrlands were around six when they started. Which, uh, in a strange way is good news, there's room."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:42",
+      "text": "How good is the waste data itself? Do you have reason codes, expired, damaged, returned, that kind of thing?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:08:02",
+      "text": "We have reason codes. Whether people use them correctly is a different question. Borås uses 'other' for about half. [laughter] We're hiring a sustainability manager now because of CSRD, she'll have to fix that. We'll need to report food waste properly from next year anyway."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:47",
+      "text": "That's useful, the reporting part is something the Fresh module does as a side effect. And the systems, Business Central you said. How long have you been on it?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:09:17",
+      "text": "Since 2024. And I'll be honest with you too, it was a, uh, let's say it was an experience. The first half year the item numbers were a mess, we rebuilt the whole item master in January 2025. So if you want history, the clean data starts around March last year. Before that, I wouldn't, I wouldn't trust it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:15",
+      "text": "That's about eighteen months by now. That's enough for what we'd want to do. Seasonality we'd see once and a half, which isn't ideal, but workable."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:10:42",
+      "text": "Good. Because I'm not doing another data migration project in a hurry, I can tell you that."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:00",
+      "text": "Noted. And the WMS, is that where batches and best-before dates live?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:11:13",
+      "text": "Yes. A local vendor here in Gothenburg. Small company, good people, slow. Ali, our IT manager, knows that side. Your third question. What should be different a year from now. Three things. Fresh waste under five percent. Buyers finished with ordering by nine and doing something useful afterwards, talking to suppliers, not typing. And when Gunnel leaves, the dairy doesn't fall over. If I can have those, I'm happy. Also I want it live before the summer. Summer is our, uh, west coast, hotels, restaurants, it's crazy June to August. I'm not starting anything new in June."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:48",
+      "text": "Okay, so live in April or May at the latest, which means starting in January. That's realistic if we decide things in the autumn. Let me ask the boring question. If you decide you want to do this, how does a decision get made at Fjällgård?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:13:34",
+      "text": "I can sign up to a million kronor a year on my own budget. Above that it's Annika, our CEO. She's the third generation, her grandfather started the company. She trusts me, but she'll want to see it. And Peter, our CFO, will want to see the numbers. Peter is, uh, careful. Let's say careful."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:29",
+      "text": "Careful in general or careful about something specific?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:14:38",
+      "text": "Both. [laughter] You'll meet him. Bring payback."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:46",
+      "text": "I always bring payback. Have you looked at other solutions, or is this the first conversation?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:15:03",
+      "text": "First real one. We had a, an ERP partner who wanted to sell us a planning add-on during the migration, but they were so busy fixing the migration that it never happened. Maria's recommendation is worth more to me than a tender, honestly. But I don't buy on a recommendation either."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:54",
+      "text": "Nor should you. Let me give you the two-minute version of what we do, and then you tell me if it's worth a second meeting. Tideline, uh, forecasts demand per SKU, per warehouse, per day, so for you, cream in Borås on a Thursday. It takes in seasonality, holidays, school breaks, weather, promotions. Then it turns that into purchase proposals, using lead times, order days, pack sizes and, for fresh, the shelf life. The buyer sees a queue, the unusual lines first, and approves, changes or rejects. Every forecast shows why it is what it is. And if the buyer changes something, we track whether the change made it better or worse, so over time Gunnel's knowledge, the stuff that can be learned, goes into the system."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:17:59",
+      "text": "You didn't say AI once. I noticed."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:07",
+      "text": "Maria warned me. [laughter] It's machine learning under the hood, but you'll judge it on whether the numbers are right, not on what it's called."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:18:33",
+      "text": "Correct. How do I know the numbers are right before I pay for it?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:48",
+      "text": "We run a backtest on your data. You give us the eighteen months, we pretend it's, say, a year ago, forecast forward without seeing what happened, and compare with what actually happened. Week by week. Then we replay the orders and see what the waste would have been. Our solutions engineer, Priya, runs it. It takes two to three weeks once we have the data and it costs you nothing except Ali's time for the extract."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:20:03",
+      "text": "That I like. What does Ali need to pull?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:20:13",
+      "text": "Sales per SKU, warehouse and day, purchase orders and receipts, waste with reason codes, even the bad ones, shelf life per item, supplier lead times. I'll send a list. But before the data I'd like to understand how the buyers actually work, because that's where these projects succeed or fail. Could we do a deeper session with Lina?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:21:10",
+      "text": "Yes. Lina should be there. She will, uh, she will want to know what happens to her buyers. Be ready for that."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:21:33",
+      "text": "What do you think she's worried about?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:21:42",
+      "text": "That a system tells her people what to do. That they become, uh, button pushers. She's protective. It's a good quality, mostly."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:04",
+      "text": "That's a fair worry and I'd rather hear it early. The honest answer is the buyers stay in charge, but their job changes. Less typing, more judgment. Some people love that and some don't."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:22:39",
+      "text": "Tell her that, exactly like that. Okay. When?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:48",
+      "text": "Next week? Friday the fourth, nine o'clock, Teams, forty-five minutes?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:22:59",
+      "text": "Hold on. [pause] Friday the fourth at nine works for me. I'll check with Lina and forward the invite. Teams is fine, we're a Microsoft house."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:23:26",
+      "text": "Great. I'll send the invite and a short agenda. And Henrik, one more question, the summer deadline. Is that yours or is that the company's?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:23:51",
+      "text": "It's reality's. [laughter] If we're not live by May we don't start until September, and then it's 2028 before we see a full year. I'm not waiting that long."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:24:21",
+      "text": "Understood. Then let's not waste time. Thanks for being so prepared, it makes my job easy."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:24:38",
+      "text": "I've had a lot of vendors take an hour to ask me what we sell. Thanks, Sofia. Hej då."
+    }
+  ],
+  "repNotes": "Henrik = dream champion. Prepared, numbers ready, said 'bring payback' twice.\nFresh waste 6.8% ~ SEK 41M. Stockouts 4% of lines. 2 buyers retire 2027 (Gunnel dairy, Bosse F&V).\nBC since 2024, 'an experience'. Clean data from Mar 2025 only. Touchy subject?\nHenrik ≤ SEK 1M, Annika above, Peter 'careful'. Find out what careful means.\nLina worried about buyers becoming button pushers. Prepare for that on 4 Sep."
+}

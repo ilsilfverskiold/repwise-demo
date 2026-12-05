@@ -1,0 +1,461 @@
+{
+  "id": "a-06-005",
+  "leadId": "lead-06",
+  "type": "online_meeting",
+  "date": "2026-09-02T13:00:00+02:00",
+  "title": "Demo with Priya on Kjær Botanicals' Shopify data",
+  "ownerId": "tm-marcus",
+  "summary": "Priya demos forecasts and reorder proposals on 24 months of Kjær's Shopify data: the serum spike flagged on day one, smaller staggered balm batches, and a quick backtest on the top 50 products. She points out that shelf-life planning is the Fresh add-on on Growth, not Starter. Freja loves it; Mads joins late and asks for the price twice, and Marcus promises to send pricing afterwards.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck",
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Google Meet",
+  "scheduledMinutes": 60,
+  "durationMinutes": 55,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Freja Kjær",
+      "title": "Founder & CEO",
+      "side": "prospect",
+      "personId": "p-06"
+    },
+    {
+      "name": "Mads Kjær",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "s-06-1",
+      "joinedLateMinutes": 22
+    }
+  ],
+  "agenda": [
+    "Your data in Tideline: what Priya loaded",
+    "Havtorn Serum: what happens when demand spikes",
+    "Winter balm: batch sizes, MOQ and expiry",
+    "Quick backtest on the top 50 products",
+    "Questions and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Google Meet (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:00:32",
+      "text": "Hi! Hi both! I'm in the office today, in the packing room, so if you hear tape, that's the girls packing orders. It smells amazing in here, lavender, you can't smell it, sorry. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:05",
+      "text": "[laughter] I'm jealous. My office smells of the microwave. Hi Freja! This is Priya, I've told you about her."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:23",
+      "text": "Hi Freja, lovely to meet you. Thanks for sending the export so quickly, it was really clean."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:01:40",
+      "text": "That was Mads. He's coming, he's at the door with a truck from Kolding. He says start without him. And Pebber is here, he comes to the office too. He's asleep. For now. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:12",
+      "text": "[laughter] Okay, we'll start, and when the head of security wakes up we'll know. Priya, all yours."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:28",
+      "text": "Great. Let me share my screen. Can you see a blue screen with Kjær Botanicals at the top?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:02:50",
+      "text": "Oh my god, our name! Yes. That's so exciting. Sorry. Yes."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:03",
+      "text": "[laughter] Normally I'd show you our demo tenant, Nordic Grocers, but this is a separate workspace where I've loaded your data. Twenty-four months of web-shop orders and twenty months of the B2B orders from the stockists. Three hundred and eighty products, of which three hundred and forty-one sold something in the last six months. One location, Nørrebro, and I've treated Valby as part of it for now. And I've put in the lead time from Kolding, eight to ten weeks, and the minimum batch of two thousand. Everything else, the model has learned from your sales."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:04:40",
+      "text": "Okay. Wow. Okay."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:48",
+      "text": "Let's start with the famous one. I'm clicking into Havtorn Serum, thirty millilitres. So the blue line is what you sold, the orange line is what the model would have forecast at the time, and the shaded band is the uncertainty. You can see before May it's very steady, around three hundred a month, a little bump at Christmas from the gift sets. And then, there it is. The nineteenth of May."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:06:03",
+      "text": "The video. [laughter] That's the day. I remember, my phone just, it didn't stop."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:20",
+      "text": "So, honestly, no model would have predicted that video. That's not what forecasting can do. What it can do is react. Here, on the nineteenth, the system flags an exception, demand fourteen times the forecast, and it recalculates. On the twentieth there's a proposal in the queue: order a new batch now, and here's the size. In your data, the batch was ordered on the twenty-fifth. So you'd have gained about five days."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:07:43",
+      "text": "Five days. Hmm. That's, okay. Mads only saw it on the Sunday, in the sheet."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:02",
+      "text": "Right. And I want to be straight with you: with eight to ten weeks from Kolding, five days doesn't prevent a stockout. What would have helped more is this. I'm clicking on safety stock. For your hero products, the top ten, the system can hold a higher buffer, say for a ninety-eight percent service level. For the serum that means roughly eleven hundred more units on the shelf on average. At your cost price that's about forty-five thousand kroner of extra stock. That's a business decision. It wouldn't have covered four thousand people on a waiting list, but it would have covered the first two or three weeks."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:09:55",
+      "text": "That's, that's really clear. I like that you don't say it's magic. Everyone in my world says things are magic. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:19",
+      "text": "Priya's allergic to magic. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:27",
+      "text": "Very allergic. Okay, now the one you cried about. Winter balm, fifty millilitres."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:10:46",
+      "text": "Oh no. [laughter] Okay. Show me."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:54",
+      "text": "So in August 2025 the order to Kolding was five thousand jars. Here. Based on your sales from October to March the year before, plus some growth. And here's what actually sold from that batch before it expired: about three thousand one hundred. If the model had been running, its forecast for October to March was around three thousand two hundred, so quite close. With your minimum of two thousand, the proposal would have been two thousand in August, and then a second batch of two thousand in early November, only if the season was going well. And it wasn't, December was warm, so it would probably have suggested a much smaller second batch, or none."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:13:03",
+      "text": "So we would have thrown away, what, nothing?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:14",
+      "text": "Not nothing, I'd never promise nothing. But roughly fourteen hundred fewer jars expiring, on this product, in this backtest. The pattern is: smaller batches, more often, closer to the season. Which only works if Kolding will do two batches. That's your call with them."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:14:02",
+      "text": "They will if Mads asks nicely. [laughter] Fourteen hundred jars. Marcus, that's, that's the whole thing. That's literally the whole thing."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:27",
+      "text": "I know! I got goosebumps a bit, honestly."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:14:37",
+      "text": "Can I see the expiry? Like, which jars are getting old? That's what I want to see every morning."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:56",
+      "text": "Sure. I've switched on the shelf-life view so you can see it. Here, per product, you see the batches you have, the production date, and the remaining shelf life. Red means less than nine months left, which for you means it can't go to the stockists any more. And this list on the right is near-expiry suggestions: push it online, bundle it, or discount it. To be transparent, Freja, this view is our Fresh module, and Fresh is an add-on on our Growth tier. It's not part of Starter."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:16:30",
+      "text": "Oh. Okay. But the expiry is, like, my main thing."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:16:44",
+      "text": "Yeah, so, um, let's not worry about the packaging yet, we can figure that out later. Let's just see if it fits first."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:03",
+      "text": "And to be fair to Starter, most of the waste reduction comes from ordering better in the first place, the balm example is ordering, not the shelf-life view. The near-expiry flags are the extra layer. You could also get a simple version of the expiry list from your batch dates in a spreadsheet."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:17:54",
+      "text": "Mm. Okay. Okay, good to know."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:05",
+      "text": "Let me show you one more thing, and then I want to stop and listen. I ran a quick backtest on your top fifty products, which is about seventy percent of your volume. Quick, so take it as an indication, not a promise. I hid the last twelve months from the model, and then had it forecast week by week, as if we were standing there each Monday. Then I compared it with a simple twelve-week average, which is close to what Mads's sheet does."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:19:25",
+      "text": "Mads will say his sheet is smarter than an average. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:39",
+      "text": "He's probably right, and his judgement is on top. So treat this as a floor. We measure accuracy as one minus MAPE, so the average percentage error, weighted by volume, so a big product counts more than a tiny one. The twelve-week average gets fifty-eight percent. The model gets seventy-one. Most of the gain is on the seasonal products and the gift sets."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:20:49",
+      "text": "Fifty-eight to seventy-one. Is that good? I'm a chemist, I need context. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:05",
+      "text": "It's a solid improvement for a catalogue your size. Our customers usually see twelve to twenty-five points over their baseline. Small catalogues with very spiky products are harder, because there's less data per product. I'd expect a proper Proof of Value to land somewhere similar."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:22:05",
+      "text": "Hej. Sorry. The truck. Mads."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:22:27",
+      "text": "Mads! Finally. You missed the balm. They would have saved fourteen hundred jars."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:23:01",
+      "text": "Okay. In a backtest."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:17",
+      "text": "In a backtest, exactly. Hi Mads, I'm Priya. Your export was really clean, thank you. I can show you the balm again quickly if you like."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:24:02",
+      "text": "No, it's fine. Freja will tell me fifty times. [laughter] Can I ask, what does it cost?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:24:41",
+      "text": "Hi Mads! Great to meet you. So, um, it depends on the setup, which modules and so on. I'll send you the pricing sheet after the call, I want to make sure I get you the right package."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:25:47",
+      "text": "Okay. Ballpark? Just order of magnitude."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:26:15",
+      "text": "Our smallest package is Starter, and I'll send the details tonight, promise. Honestly, let's look at the fit first, and then we'll sort out the numbers. We're flexible."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:27:16",
+      "text": "Mads is our money guy. [laughter]"
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:27:33",
+      "text": "Someone has to be."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:27:55",
+      "text": "Mads, maybe a practical question for you: when you order from Kolding today, what do you send them?"
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:28:34",
+      "text": "An email with a list. Product, quantity, wanted date. They confirm by email. Sometimes. [laughter] So, can I get the proposals out in a format I can just send them?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:47",
+      "text": "Yes. You approve the proposals here, in this queue, and export them as Excel or CSV, grouped by supplier. Some customers just email that. Here, I'm clicking export. That's what it looks like."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:30:59",
+      "text": "Hmm. Okay. And the Shopify part, who connects that? We don't have IT. I'm the IT."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:31:43",
+      "text": "We do. There's a standard Shopify connector, it pulls orders, products and stock every night, including the B2B orders. You give us access in Shopify, that's about ten minutes. Onboarding on Starter is four to six weeks, with webinars and email support."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:33:23",
+      "text": "Webinars. Hmm. And my sheet. My sheet does most of this, more or less."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:02",
+      "text": "Honestly, your sheet is pretty good. I looked at the order history and you can see someone careful is behind it. The difference is mainly three things: it learns the season per product instead of you doing it in your head, it reacts the same day rather than on Sunday, and it calculates the safety stock per product for a service level you choose. And it doesn't need you on Sunday evenings."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:36:27",
+      "text": "My girlfriend would like that last part. [laughter]"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:36:49",
+      "text": "She would! She really would. [laughter] [dog barking] Oh, Pebber's awake. Pebber, shh. The tape gun. He hates the tape gun."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:37:39",
+      "text": "[laughter] Head of security reporting for duty."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:38:01",
+      "text": "What happens with the gift sets? They are a nightmare. Twenty percent of the year in six weeks, and the shops order in September."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:51",
+      "text": "Good one. Let me click into the Christmas gift box. So, last year the shops' pre-orders came in September and October, here, and then web demand peaks in the first three weeks of December. The model treats the gift set as its own product, with the Christmas pattern from the two years you have. Two years is thin, I'll be honest, so the band is wide. What it would give you is a planned quantity in July, when you order the components, and an update every week as the shop orders come in."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:41:55",
+      "text": "And the components? The box, the ribbon, the small jars? Those I order from three different suppliers."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:42:34",
+      "text": "On Starter, it plans the finished products. It doesn't explode a gift set into its components, a bill of materials. You'd still do that part yourself. I don't want to oversell it."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:43:35",
+      "text": "Okay. Thank you for saying that."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:43:57",
+      "text": "But Mads, the balm! And the serum. And the expiry list, you saw, no, you didn't see the expiry list. Priya, can you show him the red jars?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:44:42",
+      "text": "Of course. This is the shelf-life view, the one I mentioned is our Fresh module. Each batch, its date, how long it has left. Red is under nine months."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:45:37",
+      "text": "Hmm. That's nice. That is nice. Sofie does this by hand with a label printer."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:46:11",
+      "text": "This is it. This is what I want. Honestly, I'm a bit in love. [laughter] Sorry, is that unprofessional?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:46:50",
+      "text": "[laughter] No, that's the best thing anyone's said in a demo this year. Priya, you hear that?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:17",
+      "text": "I'll frame it. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:47:34",
+      "text": "Okay, so, any other questions? Mads, Freja?"
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:48:02",
+      "text": "Contract length. Is it one year? Three years?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:48:30",
+      "text": "Standard is one year, billed annually. Some customers go for three years for a better price. But, um, all that will be in what I send you."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:49:25",
+      "text": "Okay. Send the price, then we talk."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:49:48",
+      "text": "Will do, tonight or first thing tomorrow. And Freja, I'm actually in Copenhagen on the fifteenth, I have a meeting in the morning. Could I come by in the afternoon? I'd love to see the packing room. And smell the lavender. [laughter]"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:51:00",
+      "text": "Yes! Come for coffee! The fifteenth, that's a Tuesday? I'm in the office. Two o'clock? I'll get cardamom buns from Jægersborggade."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:51:55",
+      "text": "You had me at cardamom buns. Two o'clock on the fifteenth."
+    },
+    {
+      "speaker": "Mads Kjær",
+      "timestamp": "00:52:23",
+      "text": "Send the price first."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:52:40",
+      "text": "[laughter] Price first. Got it, Mads."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:02",
+      "text": "And I'll send you both a short summary of the backtest, so you have the numbers, with the caveats written down."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:53:41",
+      "text": "Thank you, Priya. Really. Thank you both. This was the best hour of my week. Pebber says thank you too. [dog barking]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:54:20",
+      "text": "[laughter] Bye Pebber! Bye both, hej hej!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Send pricing to Freja and Mads",
+      "due": "2026-09-03"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send a short written summary of the quick backtest with caveats",
+      "due": "2026-09-04"
+    },
+    {
+      "owner": "Marcus Ek",
+      "description": "Book coffee at the Nørrebro office on 15 September, 14:00",
+      "due": "2026-09-04"
+    }
+  ],
+  "repNotes": "Freja: 'I'm a bit in love' !!! Best demo reaction ever.\nPriya flagged Fresh = Growth add-on, not Starter. Freja: 'expiry is my main thing'. Hmm. Figure out packaging later.\nMads: asked price twice, 'send the price first'. Money guy. Didn't give ballpark (didn't want to scare them before they saw the value).\nBacktest top 50: 58% -> 71% (1-MAPE). Balm: ~1,400 fewer jars.\nCPH coffee 15 Sep 14:00. Cardamom buns."
+}

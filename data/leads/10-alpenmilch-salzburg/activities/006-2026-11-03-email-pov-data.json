@@ -1,0 +1,26 @@
+{
+  "id": "a-10-006",
+  "leadId": "lead-10",
+  "type": "email",
+  "date": "2026-11-03T21:47:00+01:00",
+  "title": "Lena sends the Proof of Value data (24 months, legacy snapshots, 412 promotions)",
+  "ownerId": "tm-hannah",
+  "summary": "Late in the evening Lena uploads the PoV data: 24 months (November 2024 to October 2026) of daily shipments for 1,186 fresh SKUs to 58 delivery points, weekly legacy-tool snapshots with the planners' promotion additions, 412 promotion events with weekly calendar versions from Andreas's assistant, shelf-life rules, weekly stock by batch and write-offs by reason. She flags the known gaps: three missing snapshot weeks in February 2025, 37 promotions without an end date, and new SKUs without a legacy forecast. NDA signed; Michaela Steiner confirmed for 17 November.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-10-pov",
+  "direction": "inbound",
+  "from": { "name": "Lena Brandt", "email": "lena.brandt@alpenmilch-salzburg.example" },
+  "to": [
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" },
+    { "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" }
+  ],
+  "cc": [{ "name": "Andreas Pichler", "email": "andreas.pichler@alpenmilch-salzburg.example" }],
+  "subject": "PoV data Alpenmilch: uploaded",
+  "body": "Hi Priya, hi Hannah,\n\nas promised, everything is in the upload folder since 21:30. Short overview, details in the README.\n\n1. Shipments: daily, SKU x delivery point, 01.11.2024 to 31.10.2026. 1,186 active fresh SKUs (Salzburg and St. Johann), 58 delivery points. Cheese not included, only as milk use per week in a separate file, as agreed.\n2. Legacy-tool snapshots: weekly, every Monday, SKU x delivery point, horizon 10 weeks. The planners' promotion additions are in a separate column, so you can see the statistical part and what we added. Known gap: three weeks in February 2025 are missing (server migration, before my time with the snapshots was properly automated). Sorry.\n3. Promotions: 412 events in the 24 months, all chains. Andreas's assistant had every weekly version of the calendar since March 2024, so you have the first and the last estimate with dates, and every change in between. Thank you, Andreas! Warning: 37 events have no end date, only a week. Mostly 2025. I didn't invent end dates, I'd rather you decide how to treat them.\n4. Shelf-life rules: per customer and delivery point, with date ranges (the summer rule is there), plus 9 exceptions per product group.\n5. Stock by batch and production date: weekly, Monday morning, all three warehouses plus the external cold store in Wals.\n6. Write-offs: SKU, date, quantity, value at cost, reason code. Expired in our warehouse and retailer rejections/returns are separate codes. Total for the 24 months matches the books within 0.4%; Michaela's team checked.\n7. New SKUs: 64 SKUs were launched in the period and have no legacy forecast in the first weeks. Exclude those weeks on both sides, as you said.\n\nNDA: signed by Georg on Thursday, the scan is in the folder too.\n\nMichaela has confirmed 17 November, 10:00. She asked me to tell you she wants to see the write-off numbers in euros \"before any accuracy percentages\". Her words.\n\nIf something doesn't load, call me tomorrow from 7:30. I'm curious, honestly. And nervous.\n\nLena\n\nDr. Lena Brandt\nHead of S&OP\nAlpenmilch Salzburg eGen\nBergheimer Straße 120, 5020 Salzburg\n+43 664 000 2718",
+  "attachments": [
+    { "fileName": "Alpenmilch_PoV_README_2026-11-03.pdf" },
+    { "fileName": "Alpenmilch_PoV_Datenbeschreibung.xlsx" }
+  ]
+}

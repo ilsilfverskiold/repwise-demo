@@ -1,0 +1,587 @@
+{
+  "id": "a-09-008",
+  "leadId": "lead-09",
+  "type": "in_person_meeting",
+  "date": "2026-11-20T10:00:00+00:00",
+  "title": "Reading office: security red pen, planners, and the working-capital case for Andrew",
+  "ownerId": "tm-daniel",
+  "summary": "Rahul works through his printed, annotated security answers (customer-managed keys still a gap, pen-test retest verified) and says Tideline is a close second on his technical scoring. Gemma presses the planner case. Andrew is on his phone until the working-capital slide (conservatively GBP 4M of Corvid's GBP 5M target by March 2028), then engages, confirms GBP 250k all-in for year one, and states that Kinetiq's use of the committed cloud spend counts in commercials. Daniel commits to a one-page cash comparison for Andrew.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-pitch-deck",
+    "mat-case-ekberg",
+    "mat-security"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Corvid Components HQ",
+    "address": "Kennet Point, 12 Arkwright Road",
+    "city": "Reading",
+    "country": "United Kingdom"
+  },
+  "durationMinutes": 90,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Rahul Mehta",
+      "title": "Head of IT",
+      "side": "prospect",
+      "personId": "p-09"
+    },
+    {
+      "name": "Gemma Clarke",
+      "title": "Supply Chain Director",
+      "side": "prospect",
+      "personId": "s-09-1"
+    },
+    {
+      "name": "Andrew Fenwick",
+      "title": "Finance Director",
+      "side": "prospect",
+      "personId": "s-09-2"
+    }
+  ],
+  "agenda": [
+    "Where the evaluation stands (Rahul)",
+    "Open points from the security review",
+    "How planners would work: the long tail and end-of-life buys (Gemma)",
+    "Working capital: the business case (Andrew)",
+    "Commercials and the decision process",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Daniel's phone with everyone's consent. Rahul asked for a copy of the transcript."
+  },
+  "transcript": [
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:00:04",
+      "text": "Come in, come in. Did you find it okay? Everyone goes to the wrong Kennet something."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:17",
+      "text": "I went to Kennet Place first, so yes, I'm everyone. Morning, Gemma. I've just met your coffee machine."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:00:30",
+      "text": "Oh no. You used it. I did warn you. Twice."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:40",
+      "text": "You did. It made a noise I've only heard from geese and produced something beige. I'm drinking it out of politeness."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:00:55",
+      "text": "Don't. We have a kettle for people we like. Morning, Daniel. [thud] Sorry, that's your questionnaire. All hundred and twenty. Printed, read, annotated. The red bits are questions. Don't panic, most of the red is small."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:17",
+      "text": "I haven't seen anyone annotate a security questionnaire in red pen since my consulting days. Genuinely, respect."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:01:30",
+      "text": "It's the only way I can concentrate. Screens make me skim. Andrew's coming, he's on a call."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:03:10",
+      "text": "Morning, morning. Sorry. Andrew. Carry on, I'm listening. [typing]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:03:33",
+      "text": "Morning, Andrew, Daniel Okafor. Thanks for the time. Shall I suggest how we use the ninety minutes? Rahul's open points first, then how the planners would work, then the working capital, then the process. I'll keep the slides to a minimum."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:04:37",
+      "text": "Works for me. Let me tell you where we are first, so nobody wastes words. The RFI's done. Two vendors dropped out, Averly we eliminated. Shortlist decision is next week or the first week of December. You're likely on it. That's not a promise, it's a likely."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:05:47",
+      "text": "I'll take a likely. What would make it less likely?"
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:06:12",
+      "text": "Today. [laughs] No. Answers to my red bits, mainly. Let me go through them. Question forty-seven. Customer-managed keys. Still a no?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:50",
+      "text": "Still a no. Not today, on the roadmap, no date. I asked our CTO again this week in case anything had changed. It hasn't."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:07:32",
+      "text": "Fine. It's scored as a gap. Not a knockout. Question fifty-two. Sub-processor changes, thirty days' notice with a right to object. What actually happens if I object?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:18",
+      "text": "We talk first. If we can't resolve it, you can terminate the affected service without penalty and get a pro-rata refund. It's clause nine in the DPA. I checked before I came, because I suspected you'd ask."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:09:16",
+      "text": "I would have. Seventy-one. Pen test. I read the summary under the NDA. Your testers found one medium on session handling, fixed in nine days, and I checked the retest letter. The dates match."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:10",
+      "text": "You checked the dates?"
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:10:28",
+      "text": "I always check the dates. You'd be amazed how often the retest letter is older than the finding. Last year a payroll vendor failed on exactly that. Eighty-three. In the SCIM note, the department attribute maps to nothing. Deliberate?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:28",
+      "text": "My understanding is yes: roles and data permissions come from group membership, not from department, so you don't get someone's access changing because HR renamed a department. But I'd rather Priya confirm that in writing than have me improvise on SCIM in front of you."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:12:36",
+      "text": "Correct answer, and correct instinct. Put it in writing. [writing] Ninety-four. Retention after termination. You say export within thirty days, then deletion. What about backups? And one-oh-three, your SLA. Ninety-nine point nine, measured how, and when is maintenance?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:36",
+      "text": "Export of everything in standard formats within thirty days of termination, then deletion from production. Backups age out within thirty-five days of that, so the deletion certificate states the date by which the backups are gone as well. The SLA on Enterprise is ninety-nine point nine percent monthly availability, excluding planned maintenance, which is announced at least five days ahead and runs on Sunday nights, two till six Central European time, so one till five for you. Service credits if we miss it. P1 incidents get a response within an hour, around the clock."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:15:44",
+      "text": "Good. Put the backup purge date in the contract, not just in the certificate. [writing] And the last red bit isn't a question, it's an observation. Your DR test summary is the clearest one I've seen this year. Tell whoever wrote it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:49",
+      "text": "I will. She'll be insufferable."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:17:07",
+      "text": "[laughs] Okay. So, since you'll ask, I'll tell you where you stand technically. On my matrix today, you're second. Close second. You beat the other vendor on SCIM, on audit and reproducibility, on how you explain the models, and frankly on honesty. They beat you on integration with our estate. They have a certified F and O connector, they're on the marketplace, they're already in our cloud tenancy for billing. And customer-managed keys."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:50",
+      "text": "That's useful, and fair. Can I ask how much of 'integration with our estate' is the connector, and how much is the marketplace?"
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:19:31",
+      "text": "[pause] Honestly? More marketplace than connector. Your Snowflake approach is actually cleaner for us. But one bill, one tenancy, one supplier relationship managed through the provider. That has value to me. Fewer things to audit."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:26",
+      "text": "Understood. I won't argue with fewer things to audit. Shall we move to the planners? Gemma, this is your part."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:21:03",
+      "text": "Yes. So, Rahul, Andrew, I want to say this in front of both of you, because it's the bit that doesn't fit in a spreadsheet. My planners have four thousand three hundred SKUs each. They don't look at ninety-five percent of them. Whatever we buy, the question is whether Priti and Marcus and the others actually use it on a Monday morning or keep their Excel. I've seen both tools now. Marcus's words about the other one were 'it looks like the cockpit of a jumbo jet'."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:23:03",
+      "text": "Marcus also said that about Teams."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:23:23",
+      "text": "[laughs] He did. But he's not wrong about this one. Let me tell you what Monday looks like for Priti today. Master planning runs on Sunday night. She comes in to about nine hundred planned orders for her lines. She exports them to Excel, sorts by value, checks and firms the top two hundred, and the rest she firms without looking, or deletes if they look odd. By Tuesday lunchtime she's done, and she's looked properly at maybe one item in five."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:17",
+      "text": "Can I show you one thing on this, briefly? It's from our demo environment, not your data, so it's a grocery wholesaler, but the mechanics are the same. This is what a planner sees on a Monday. The approval queue. Nineteen hundred proposals, of which eighteen hundred are within tolerance and can be approved in bulk, and seventy-six exceptions, sorted by value at risk. For Gemma's team the equivalent would be, out of four thousand three hundred, perhaps fifty that need a human that week."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:27:14",
+      "text": "And the long tail? The stuff that sells twice a year?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:27:40",
+      "text": "Intermittent-demand models, as Priya described to Rahul. The forecast for a part that sells twice a year isn't 'point one seven a week', which is useless, it's a probability of demand and a likely size, and safety stock is set to the service level you want for that class. So you might decide C items get ninety percent, A items ninety-eight. That decision is yours, and it's where a lot of the working capital comes from."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:29:27",
+      "text": "And end-of-life. Show them the end-of-life thing."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:29:48",
+      "text": "When a part gets an end-of-life notice, you set the last-order date, and the system gives you a last-time-buy quantity with a range, based on how similar parts have run down, plus the reasoning. Then it tracks what happened, so next time the guess is better informed. Gemma described the current process as a wet finger in the air."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:31:13",
+      "text": "I did. And three point four million says I was being kind."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:31:40",
+      "text": "[looks up from phone] Sorry. Is this the cash bit yet?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:32:06",
+      "text": "Not yet, Andrew. Ten minutes. [laughter]"
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:32:26",
+      "text": "Where does the end-of-life notice come from? Our notices arrive as PDFs and emails from forty manufacturers."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:32:59",
+      "text": "Today, someone on your side sets the flag, the same way someone reads the email today. Some customers feed it through the API from a parts-data service. I won't pretend we read manufacturers' PDFs for you."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:33:56",
+      "text": "Good. I'd have marked you down if you'd said you did."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:34:22",
+      "text": "And the customer schedules? The key-account managers email Priti schedules from the contract manufacturers in six different formats, and she spends half of Tuesday adjusting by hand."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:35:08",
+      "text": "They come in as a signal. The key-account team drops them into a template, or you land them in Snowflake, and the model learns per customer how much to trust them. Some customers' schedules are good, some are fiction, and two years of history shows which. The planner then sees 'customer schedule plus six hundred' in the forecast explanation, with the weighting next to it. Not by email, Rahul, before you ask."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:36:49",
+      "text": "Can I ask about the overrides? Priti's worried she'll be measured."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:37:15",
+      "text": "Overrides are measured, honestly, it's called forecast value added: did the override make the forecast better or worse. But you choose the level. Most customers report it per team or category, and per-person reporting can be switched off. The point is learning where human knowledge helps, customer schedules, a key account's project, and where it doesn't."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:38:37",
+      "text": "Per team. Good. I'll tell her."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:38:57",
+      "text": "One scenario I'll put in the script, so you may as well hear it now. A manufacturer goes on allocation again. What does your system do?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:39:41",
+      "text": "Lead times are tracked per manufacturer from your receipts, so when they jump, safety stock recalculates and the exceptions queue flags every item whose open orders are now at risk. What it won't do is stop your planners ordering three hundred to get a hundred; that's a policy decision. But it will show you the over-ordering while it's happening, as bias, instead of eighteen months later as a write-down. [pause] Andrew, can I move to the part that I think matters to you? It's one slide."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:41:40",
+      "text": "[typing] Go ahead, I'm listening."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:42:30",
+      "text": "Forty-six million pounds of stock. Six million of it more than twenty-four months' cover. Halberd's target is eight million across the group by March twenty-eight, five million of it here. Our typical customers end up fifteen to thirty percent lower on inventory value at the same or better service. Ekberg Industri, industrial spare parts, which is the closest to you, came down nineteen percent. I'm not going to use nineteen. If we only touch the stock you'd keep anyway, the forty million that isn't flagged as excess, and take a conservative ten percent, that's four million pounds. Four million of your five, by March twenty-eight, from stock you'd hold anyway, without claiming a penny of the six million excess."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:45:35",
+      "text": "[pause] Say that again."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:45:55",
+      "text": "Conservatively, four million of your five million target, by March twenty-eight, from the healthy stock. The excess six million we don't claim. We'd stop you creating the next six million."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:46:52",
+      "text": "[phone down] From where, exactly? Show me how you get to four."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:47:24",
+      "text": "Three places. Safety stock set per item for the service level you actually want, instead of 2022 min-max levels, that's the biggest. Fewer orders placed on parts that are already overstocked, because the planners see the exceptions instead of firming everything overnight. And better end-of-life decisions, smaller last-time buys with a reason. The timing: if you sign by March, go-live is roughly July, and the effect builds over the following eight months as replenishment cycles turn over. Most of your lines are on four to twelve week lead times, so it moves faster than for a company importing from Asia."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:50:02",
+      "text": "And service level? Gemma tells me every month that if I squeeze stock, availability drops."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:50:37",
+      "text": "Because it does. That's what happened with the eight thousand items the contractor redid."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:51:12",
+      "text": "That's the trade-off with rule-based approaches: you can buy availability with stock, or stock with availability. The point of forecasting per item is that you move the buffer from where it isn't needed to where it is. Ekberg went from eighty-eight to ninety-six percent service while their inventory came down nineteen. I'd expect your availability to go up, not down. But I'd want to prove it on your data before you believe me."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:53:11",
+      "text": "How would you prove it?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:53:32",
+      "text": "A backtest on your history: what our forecasts and proposals would have done over the last twelve months, against what master planning did, on the same weeks. Priya runs it. It's free. Rahul's scripted demo in January will use an anonymised sample of your data, so some of it will come out of that anyway."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:55:06",
+      "text": "Mm. What's the first-year number? Not March twenty-eight. March twenty-seven, twenty-eight, by quarter."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:55:39",
+      "text": "Honestly, by the end of your FY27, so March twenty-eight, the four million is the full-year effect. In the first quarter after go-live, very little, maybe half a million, because orders already placed still arrive. I'd rather show you a slow curve you believe than a fast one you don't."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:57:05",
+      "text": "Fine. And cost."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:57:23",
+      "text": "Enterprise is around a hundred and eighty thousand euro a year for your scope, implementation around eighty thousand, so year one about two hundred and sixty thousand euro, roughly two hundred and twenty-five thousand pounds. Carrying cost on four million of stock, at whatever rate you use, is several hundred thousand a year on its own, before the cash."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "00:59:02",
+      "text": "Two-fifty all-in for year one is what's in my draft budget. I'm not putting more in. So you fit. Now, the other vendor. Kinetiq goes against our cloud commitment. I signed a three-year commit last year and we're under it. I've got about a million one I need to consume by June twenty-eight, or I've paid for it anyway. That's not nothing, Daniel. In my world that's free money."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:00:55",
+      "text": "It's not nothing. It's real money, once. I'd make two points, and then I'll stop selling. One: the commit is a million one, one time, and it covers part of the licence, not the implementation and not your people's time. Kinetiq is a serious product, but it's a bigger one, typically two to five hundred thousand a year with a six to twelve month implementation, so the commit pays for part of it once. Two: your target is five million of working capital, and carrying cost recurs every year. If the commit tips the decision towards the slower route, it may cost more than it saves. But that's your maths, not mine. I'd rather put both on one page so you can compare them honestly: cash out, cash released, and when."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "01:04:18",
+      "text": "[pause] Do that. One page. My format: cash out by quarter, cash released by quarter, net, through March twenty-nine. Assume the commit offsets licence for the other one. Don't flatter yourselves."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:05:16",
+      "text": "One page, your format, no flattery. By next Friday."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:05:44",
+      "text": "For transparency, Daniel, commercials are scored on three-year total cost. Whether the commit counts as a reduction was still open."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "01:06:27",
+      "text": "It counts."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:06:44",
+      "text": "Then it counts. [writing]"
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "01:07:04",
+      "text": "Unless the working-capital story is materially better. Then it doesn't matter what the licence costs. That's the honest version."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:07:45",
+      "text": "That's very clear, and I appreciate the honest version. Can I ask about term? If we were the choice, would you want one year or three?"
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "01:08:37",
+      "text": "Three years total over five hundred goes to the group CFO, and he'll want to know why we're not using the commit. So one year, with an option to extend, keeps it in this room."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:09:42",
+      "text": "One year with an option is fine for us. We'd rather earn year two."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:10:16",
+      "text": "Vendor viability, while Andrew's here. If you're acquired in year one, what protects us?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "01:10:50",
+      "text": "And if they get acquired? It's the same question."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:11:18",
+      "text": "She says that every time. [laughs] It's a fair point, I still have to ask it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:11:55",
+      "text": "It's a fair question both ways. Contractually: the price increase is capped at CPI with a ceiling, so a new owner can't double it. You can export everything at any time, through the API or the Snowflake share. On exit, full export within thirty days and deletion with a certificate. And if your lawyers want a change-of-control clause that lets you terminate, we've agreed that with other customers."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:13:47",
+      "text": "Put the change-of-control clause in your response to the script. It'll help in viability."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:14:21",
+      "text": "Will do. Can I ask about the January demo? What will the script look like?"
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:14:57",
+      "text": "Three hours per vendor, here, on the thirteenth of January if the diaries work. I'll send the script and an anonymised sample before Christmas. About two thousand SKUs across four product families, two years of history, receipts, open orders. Twelve scenarios: a long-tail item, an end-of-life notice, a customer schedule that's wrong, a manufacturer going on allocation, an SSO and SCIM walkthrough, an audit query. Each scored by the panel."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "01:16:52",
+      "text": "And two of my planners on the panel. I won that one."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:17:23",
+      "text": "Good. Then I'd like to bring Priya, if that's acceptable."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:17:52",
+      "text": "I'd insist. If you came without her I'd assume something was wrong."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:18:23",
+      "text": "She'll be pleased. Gemma, Andrew, would a reference call with Ekberg Industri help before January? Their supply chain director, Patrik Sandell, took them from eighty-eight to ninety-six percent service level with inventory down nineteen percent, on SAP. He talks numbers."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "01:19:35",
+      "text": "If he'll talk about cash, yes. Not about features."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:20:02",
+      "text": "He's a supply chain director at a company with a CFO, he talks about cash. I'll set it up for early December."
+    },
+    {
+      "speaker": "Andrew Fenwick",
+      "timestamp": "01:20:48",
+      "text": "Fine. [standing] I've got to go, I'm sorry. Daniel, the one page. Next Friday. That's the thing."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:21:27",
+      "text": "[pause] Well. You got him off his phone. That's rarer than a straight 'no' on customer-managed keys."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "01:22:06",
+      "text": "He asked eleven questions. I counted. He asked me three last month."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:22:37",
+      "text": "I counted too. Rahul, can I ask you something directly, since we're nearly done? Is there anything we could do before January that would move us on your matrix? Not the marketplace, I know where that stands."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:23:45",
+      "text": "[pause] Two things. The SCIM department answer in writing, so I can close it. And show me in the scripted demo, live, an audit query: a forecast from six months ago, the drivers, who overrode it, who approved the order. If that works live, not on a slide, the explainability and audit lines move."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:25:16",
+      "text": "Live, not on a slide. Priya will enjoy that. Anything else?"
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:25:47",
+      "text": "A copy of this recording's transcript, please. I'll check the dates."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:26:17",
+      "text": "[laughs] You'll have it Monday. Let me play back the actions. From me: the one-page cash comparison for Andrew by next Friday, in his format. The Ekberg reference call for Andrew and Gemma, early December. Change-of-control wording for the viability section. From Priya: the SCIM department answer in writing, and the live audit scenario prepared for January. From Rahul: shortlist decision, and the script and data sample before Christmas."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:28:10",
+      "text": "That's right. And don't drink the coffee on your way out."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "01:28:40",
+      "text": "I'll walk you down. There's a decent café by the station, if you've got time. On me. I owe you for the machine."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-11-20T11:45:00+00:00",
+    "recordedBy": "tm-daniel",
+    "durationSeconds": 228,
+    "transcript": "Corvid, Friday the twentieth. Sitting in the car park at Kennet Point, engine off, rain on the roof, which is the most English sentence I'll say this week. Right. Three people in the room. On paper, Rahul runs the evaluation, Andrew signs with him, Gemma is the business owner. In reality, Andrew decides, Rahul writes it up so it's defensible, and Gemma has the problem and the least power of the three. Rahul. Had printed all hundred and twenty security answers. Red pen. Margin notes. He'd checked the dates on our pen-test retest letter against the summary. Respect. Genuinely, I'd hire him. He says we're second on technical, close second, and I believe him because he more or less showed me the column. We win on SCIM, audit, explainability and, his word, honesty. We lose on integration with their estate, which, when you press him, is more marketplace than connector. Andrew. Checked his phone for the first forty minutes. I think he approved several expense claims and possibly a small acquisition. Then the working-capital slide. Phone face down. Say that again. Four million of his five, conservative, by March twenty-eight. From that point he asked eleven questions. Gemma counted too. And then he said the quiet part out loud. The cloud commit counts in commercials. A million one he has to burn by June twenty-eight or lose it. So that's the structural problem, and it's not one we fix by January, we're not on anyone's marketplace. What we can do is make the working-capital number bigger and more believable than the gift card. One page, his format, cash out and cash released by quarter, no flattery. If I flatter, he'll see it and Rahul will check the dates. Gemma. Ally. Brave, actually, she said the jumbo-jet line in front of Rahul. She lost the argument on weighting usability, so the January demo has to win functional fit outright with her planners in the room. And Rahul told me exactly how to move his matrix. Live audit query, not a slide. That's a gift. Uh, the coffee. Worst coffee machine in Berkshire. Possibly the whole South East. A noise like a dying goose and something beige. I drank it out of politeness and I'm regretting it now. Scoring. Second on paper, first with the users. Finance is the swing vote and finance likes free money. Thirty percent stays. If the shortlist comes through and Andrew's one-pager lands, thirty-five. Not more until January. Actions. One-pager by next Friday. Ekberg reference, Patrik, for Andrew and Gemma, with a CFO-friendly angle. Priya on SCIM department and the live audit scenario. And ask Johan whether a marketplace listing is on anyone's roadmap, because this will not be the last Rahul. Right. M4. Wish me luck."
+  },
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "One-page cash comparison for Andrew in his format: cash out and cash released by quarter through March 2029, Kinetiq with the commit offset, no flattery",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Set up an Ekberg Industri reference call (Patrik Sandell) for Andrew and Gemma, focused on cash and service level",
+      "due": "2026-12-04"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Provide change-of-control clause wording for the vendor-viability section",
+      "due": "2026-12-11"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Confirm in writing why the SCIM 'department' attribute is unmapped and how to map it if wanted",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Prepare a live audit scenario for the scripted demo: a six-month-old forecast with drivers, overrides and approval",
+      "due": "2027-01-08"
+    },
+    {
+      "owner": "Rahul Mehta",
+      "description": "Shortlist decision; send the demo script and anonymised data sample",
+      "due": "2026-12-18"
+    }
+  ]
+}

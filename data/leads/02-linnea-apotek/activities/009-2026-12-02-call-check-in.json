@@ -1,0 +1,227 @@
+{
+  "id": "a-02-009",
+  "leadId": "lead-02",
+  "type": "call",
+  "date": "2026-12-02T08:30:00+01:00",
+  "title": "Check-in call: PoV status and the CFO's SAP comparison",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia checks in with Amira. The PoV is on track for 15 December. Amira says the CFO wants a comparison with SAP's planning module before any budget and has asked IT to arrange a session with their SAP partner in January. Torbjørn will not join on 15 December; Amira will consider bringing him in January if the results are good. Data residency has resurfaced as a 'data sovereignty' question from the new chair.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 21,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Amira Haddad",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-02"
+    }
+  ],
+  "outcome": "PoV results confirmed for 15 December (Teams). CFO not attending; he wants an SAP planning-module comparison before any budget decision, with an SAP partner session in January. Sofia to prepare a CFO-ready summary and propose a January slot with Torbjørn.",
+  "transcript": [
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:00:09",
+      "text": "Amira. Hi Sofia. Sorry, I'm, give me one second. [coughing] Sorry."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:28",
+      "text": "Hi Amira. That sounds like the season's arrived."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:00:41",
+      "text": "The season has arrived in my throat personally. Very good for the forecast, very bad for me. It came early again. Vestland lozenges up forty percent week on week."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:15",
+      "text": "I saw your comment on LinkedIn. Do you at least have lozenges?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:01:28",
+      "text": "[laughter] I took a pack from the Majorstuen pharmacy yesterday. Paid for it. They had nine. The system said they needed four, which Priya would enjoy."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:59",
+      "text": "She will. Okay, I'll keep it short, I know December is mad. Two things: where we are with the PoV, and what happens after the fifteenth."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:02:31",
+      "text": "PoV first. Priya called me last week about the Asker refit dates, which were wrong in my note, my mistake, and about one supplier with pack sizes of zero in the master data. Which is, yes. We fixed both. She says she's on track. Is she?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:27",
+      "text": "She is. She's running the backtest this week and next, then a week to check everything twice and write up the method. The fifteenth at nine holds. She'll send you the results file the evening before, so you can look at it before the meeting rather than during."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:04:18",
+      "text": "Good. I want that. I'll read it at six in the morning with coffee."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:33",
+      "text": "And after the fifteenth. What happens next on your side? Has anything changed?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:04:52",
+      "text": "Hmm. Yes. A bit. I had my one-to-one with Torbjørn on Monday and I told him where we are. He was, he's interested in the working-capital part. But he said, clearly, before he puts any budget towards this, he wants a comparison with the SAP planning module. Properly. Not my opinion, a comparison."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:58",
+      "text": "Okay. Before any budget, meaning before the Q1 review?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:06:11",
+      "text": "Before the Q1 review, yes. He's asked Kristin to set up a session with our SAP partner in January. So they will present their planning module to us. Probably mid-January, I don't have a date."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:52",
+      "text": "That's fair, and honestly I'm not surprised, he asked you about it in August. Can I ask how you feel about it?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:07:17",
+      "text": "Honestly? It's the right thing for him to ask. I'd ask the same in his chair. And I'll use your list of questions. I've sent it to Kristin already, so the SAP partner gets the same questions you'd have to answer. Store level, intermittent items, expiry, how long to go live, what my team does every day, all-in cost over three years."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:23",
+      "text": "Good. That's what it was for. What I'd worry about, and I'll say it openly, is that Torbjørn makes this decision having seen SAP in a room and us only in your summary. He's never met us."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:09:04",
+      "text": "I know."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:07",
+      "text": "So could he join on the fifteenth? Even the first twenty minutes, when Priya shows the headline numbers?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:09:29",
+      "text": "No. He's in budget meetings with Skarven most of December, and, to be honest, I don't want him seeing the results before I have. If the numbers are good, I'll bring them to him myself and then you'll get time with him. If they're not good, there's no point."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:22",
+      "text": "I understand. Can we agree a placeholder, then? Say the fifteenth is with you, and if the results hold up, thirty minutes with Torbjørn in the first half of January, before the SAP session rather than after. Priya and I, and if useful our VP Sales."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:11:16",
+      "text": "Before the SAP session. Hmm. You want to go first."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:28",
+      "text": "I want him to have seen your own data before he sees anyone's slides. Including ours."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:11:47",
+      "text": "[laughter] That's a good line. Okay. I can't promise. I'll ask him after the fifteenth. If the PoV is good, I think he'll say yes. He likes numbers more than he likes vendors."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:25",
+      "text": "That's all I'm asking. And what would make the PoV 'good' in his eyes? Is there a number he's waiting for?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:12:47",
+      "text": "Working capital. Skarven's fifteen percent. If the PoV shows we'd have held, I don't know, ten percent less OTC stock at the same availability, he'll listen. If it shows accuracy points, he won't. He doesn't care about accuracy, he cares about kroner."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:37",
+      "text": "That's why you asked for stock in kroner by quarter. Priya has it in the plan. One more thing. Kristin. Anything new since the residency answers?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:14:12",
+      "text": "Kristin was happy with the answers. Really, she said it was the clearest she's had from a vendor. But. The new chair, the one from grocery, asked in a board meeting about data sovereignty. That's the word he used. Where all our data is, who could access it. And Kristin asked me whether you'd ever host in Norway. In the future."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:18",
+      "text": "Honest answer: not today, and not on any roadmap I can promise you. EU only, Sweden primary. Norway is EEA, so legally it's the same. But if 'in Norway' becomes a requirement, I'd rather know now. Is it a requirement?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:16:05",
+      "text": "I don't think it's a requirement. I think it's a question. But it could become one if the chair decides it's a theme. I'd say, keep the answer you gave Kristin. And maybe be ready to say it to the chair's face one day."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:49",
+      "text": "Noted. I'll ask our security lead for a one-pager written for a board, not for an IT architect. Shorter, fewer acronyms."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:17:14",
+      "text": "Fewer acronyms would be good for everyone."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:23",
+      "text": "Last thing, timing. If it all goes your way, Q1 review, then the DPA with legal. When would you want to be live?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:17:52",
+      "text": "Before next cold season. Properly live, not half. So in the stores by September, October at the latest. Otherwise we lose a whole season and I have this conversation again next December."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:29",
+      "text": "Then the maths is simple. Enterprise rollouts for your size are twelve to twenty weeks. To be safely live by September, we'd want to sign by the end of March, start in April, and pilot in a few pharmacies over the summer. If it slips into May, it gets tight."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:19:23",
+      "text": "End of March is the Q1 review. So it's tight anyway."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:19:35",
+      "text": "It's tight anyway. That's why I'd like January with Torbjørn and not February."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:19:51",
+      "text": "Yes. I hear you. Okay. Fifteenth, nine o'clock. Results the evening before. I'll ask Torbjørn after. And send me the board version of the security thing when you have it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:20:26",
+      "text": "Will do. And get some rest, Amira."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:20:35",
+      "text": "Rest is not in the plan in December. Ha det."
+    }
+  ],
+  "repNotes": "Still single-threaded. CFO Torbjørn wants SAP module comparison BEFORE any budget; SAP partner session in Jan. Not coming 15/12. Amira will 'ask after'. Must get CFO slot in early Jan, before SAP. He cares about kroner of working capital, not accuracy. New chair asking about 'data sovereignty', Kristin asked if we'd host in Norway. Board-level security one-pager needed. Go-live target before cold season 2027 -> sign by end of March."
+}

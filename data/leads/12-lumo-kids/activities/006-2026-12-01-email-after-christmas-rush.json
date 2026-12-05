@@ -1,0 +1,20 @@
+{
+  "id": "a-12-006",
+  "leadId": "lead-12",
+  "type": "email",
+  "date": "2026-12-01T12:18:00+02:00",
+  "title": "Sanna's one-line reply: after the Christmas rush",
+  "ownerId": "tm-marcus",
+  "summary": "Sanna replies within hours with a single line: thanks, and they will pick it up after the Christmas rush. She does not confirm 8 January or say whether she has forwarded anything to Petri.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-12-recap",
+  "direction": "inbound",
+  "from": { "name": "Sanna Virtanen", "email": "sanna.virtanen@lumokids.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [],
+  "subject": "Re: Lumo Kids x Tideline: one page for Petri + 8 January",
+  "body": "Thanks Marcus, let's talk properly after the Christmas rush!\n\nSanna\n\nSanna Virtanen | Inventory & Category Lead | Lumo Kids Oy | +358 40 000 0263\nSent from my phone",
+  "attachments": []
+}

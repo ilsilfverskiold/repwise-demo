@@ -1,0 +1,515 @@
+{
+  "id": "a-09-005",
+  "leadId": "lead-09",
+  "type": "online_meeting",
+  "date": "2026-10-22T10:00:00+01:00",
+  "title": "Technical deep-dive: Rahul grills Priya on architecture, identity, residency, API and models",
+  "ownerId": "tm-daniel",
+  "summary": "Rahul questions Priya for an hour: tenant isolation and pen testing, EU-only hosting and UK GDPR transfers, just-in-time support access, SAML/OIDC SSO with SCIM 2.0 provisioning, the D365 F&O connector and throttling, write-back as planned orders only, the REST API, and how forecasts are explained and audited. Gaps: no customer-managed keys today and no cloud-marketplace listing. Rahul calls it the most useful vendor hour this year.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-security",
+    "mat-integrations"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 62,
+  "participants": [
+    {
+      "name": "Rahul Mehta",
+      "title": "Head of IT",
+      "side": "prospect",
+      "personId": "p-09"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    }
+  ],
+  "agenda": [
+    "Architecture and tenant isolation",
+    "Hosting, data residency, sub-processors and support access",
+    "Identity: SSO and SCIM with Entra ID",
+    "Integration: D365 F&O, Snowflake, API, write-back",
+    "Models: how forecasts are produced, explained and audited",
+    "Open questions"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:00:03",
+      "text": "Morning. Rahul. I've got a hard stop at eleven, so I'll be rude and skip the weather."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:32",
+      "text": "Morning, Rahul. Skipping the weather is very efficient for an English meeting. This is Priya Raman, our senior solutions engineer. I'll be the silent salesperson you were promised."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:01:13",
+      "text": "[laughs] Appreciated. Morning, Priya. I've read your security overview. It's well written. It's also written by marketing, so I'd like to hear it from someone who gets woken up at three in the morning."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:01",
+      "text": "That's my colleagues in the platform team, mostly, but I know where they sleep. Ask me anything. If I don't know, I'll say so and get it in writing."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:02:43",
+      "text": "Good. Architecture first. Single-tenant or multi-tenant?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:00",
+      "text": "Multi-tenant application tier. Tenant data is logically separated in the data layer, each tenant has its own encryption keys, and Enterprise customers get a separate sandbox environment as well as production."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:03:44",
+      "text": "'Logically separated' is doing a lot of work in that sentence."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:07",
+      "text": "Fair. Concretely: every query goes through a data-access layer that injects the tenant ID, and there's no code path to the data that bypasses it. On every release we run automated tests that try to read across tenants. And it's the first thing the external pen testers go for every year, because it's the most interesting thing to break."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:05:22",
+      "text": "Pen test. Who, how often, and can I see it?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:05:43",
+      "text": "Annual, by an external CREST-accredited firm, plus targeted tests after major changes. The executive summary and the retest letter are shared under NDA. The last one was in May. Since you'll read it anyway: one medium finding on session handling, fixed in nine days and retested. No criticals or highs open."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:06:49",
+      "text": "You've just told me the finding before I read it. That's either very honest or very good sales."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:19",
+      "text": "I'm on mute on purpose, but for the record, I didn't brief her on that."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:07:46",
+      "text": "[laughs] Noted. Hosting. Where exactly is my data?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:06",
+      "text": "EU only. Primary region in Sweden, disaster-recovery region in the Netherlands. Backups are encrypted and replicated between the two. Nothing is stored or processed outside the EU, and that includes our sub-processors."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:08:51",
+      "text": "RPO and RTO? And are they tested, or aspirational?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:12",
+      "text": "One hour and four hours for production. And tested: we do a failover exercise twice a year. The last one was in September and full service was back in three hours ten. The report's available under the same NDA."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:10:05",
+      "text": "Okay. We're UK. Post-Brexit our DPO will ask about transfers. Daniel, I assume that's your bit."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:33",
+      "text": "It is. Our DPA covers UK GDPR as well as EU GDPR. The UK treats the EEA as adequate, so sending your data from Reading to Sweden doesn't need extra transfer mechanisms. The DPA includes the UK addendum anyway, for completeness. I'll send the DPA so your DPO can read it rather than take my word for it."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:11:46",
+      "text": "And onward transfers. Any sub-processor outside the EU, even for support tooling?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:10",
+      "text": "No sub-processor processes your data outside the EU. The list is an annex to the DPA. Changes get thirty days' notice with a right to object."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:12:49",
+      "text": "Support access. Where are your engineers, and who can see production data?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:13",
+      "text": "Engineers are in Stockholm, London and Berlin. Nobody has standing access to production data. Access is just-in-time: a named engineer requests it against a support ticket, someone else approves it, it's time-boxed, and it's logged. On Enterprise you can see that access log for your tenant."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:14:13",
+      "text": "So your London engineers access EU-hosted data from the UK. Which makes the UK the third country in that sentence."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:46",
+      "text": "The irony isn't lost on us. It's covered by the EU's adequacy decision for the UK, and it's in the DPA."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:15:19",
+      "text": "[laughs] Fine. Identity. This is where vendors usually go quiet. SSO?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:42",
+      "text": "SAML 2.0 and OpenID Connect, and Entra ID is the most common identity provider among our customers. Included in Enterprise."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:16:14",
+      "text": "SCIM. And before you answer: is it actually SCIM, or is it 'we have an API you can script against'?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:47",
+      "text": "Actual SCIM 2.0. Users and Groups endpoints, tested against Entra's provisioning service. You assign users and groups to the enterprise app in Entra, they're created in Tideline, and groups map to roles. I'll send you the tenant URL format and the attribute mapping in writing."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:17:46",
+      "text": "Deprovisioning. Someone leaves on a Friday afternoon. How long until they can't log in?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:12",
+      "text": "When Entra pushes the deactivation, the user is disabled and their active sessions are revoked immediately. The lag is however often Entra runs its provisioning cycle, which is typically up to forty minutes, unless you trigger it on demand. And with SSO enforced, they can't get a new session anyway once Entra blocks them."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:19:21",
+      "text": "Can I enforce SSO-only? No local passwords at all?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:41",
+      "text": "Yes, it's a tenant setting. With one exception you control: a break-glass local admin account, for when your identity provider is down. MFA is required on it and every use triggers an alert."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:20:28",
+      "text": "Whose MFA? Yours or mine?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:20:44",
+      "text": "Yours. You hold the credentials and the second factor. We can't use it."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:21:09",
+      "text": "Good answer. [pause] Roles?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:24",
+      "text": "Planner, approver, admin and read-only out of the box, and you can restrict data by site or product group. So a connectors planner only sees connectors, if you want that. Session timeout is configurable per tenant."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:22:14",
+      "text": "Okay. Integration. We're on F and O, everything lands in Snowflake overnight. How do you get the data?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:44",
+      "text": "Two options, and you can mix them. One, our prebuilt F and O connector, using data entities over OData with change tracking for incremental loads, scheduled outside business hours. Two, ingest from Snowflake: either a share or a scheduled extract to our SFTP or object storage. Several customers with a warehouse prefer the second."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:23:53",
+      "text": "OData on F and O at sixty thousand SKUs will hit the throttling. I've been bitten by that."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:23",
+      "text": "Agreed, and we'd plan around it. The nightly incremental for you would be in the order of a hundred and fifty to two hundred and fifty thousand rows: sales lines, receipts, stock movements, open orders. We batch it and back off when the service-protection limits kick in. For the initial three years of history we don't use OData at all, we take a one-off export. And honestly, given your Snowflake, I'd suggest we read history and daily changes from Snowflake and only use F and O for anything that needs to be current within the day."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:26:18",
+      "text": "That I like. Write-back. I don't want an external system creating firmed purchase orders in F and O. Ever."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:49",
+      "text": "Nor do we. The default is that approved proposals come back as planned purchase orders, and your planners firm them in F and O. The alternative is a file for a data-management import. Firming always stays in F and O, under your controls."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:27:47",
+      "text": "Who builds and maintains the F and O side?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:07",
+      "text": "We give you the data-entity list and the permissions. Your team or your partner creates the app registration and grants the access. Everything on our side is ours to maintain, including when Microsoft ships an F and O update that changes an entity. That's in the support terms."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:29:10",
+      "text": "And the other direction? I don't want planners exporting your forecasts to Excel and emailing them round."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:39",
+      "text": "Forecasts, proposals and accuracy metrics can be shared into your Snowflake every night, so Power BI reads them like any other table. No Excel required, although I'm sure someone will find a way."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:30:25",
+      "text": "Someone always does. API?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:30:40",
+      "text": "REST, with an OpenAPI 3 spec that's public. OAuth 2.0 client credentials, tokens scoped to read or write and to specific resources. Rate limits per tenant, with the headers to tell you where you are. Webhooks for events like a proposal approved or a forecast run completed, signed with HMAC so you can verify them. Versioned, with at least twelve months' notice before we retire a version."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:32:04",
+      "text": "Audit logs? And encryption, while we're there."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:22",
+      "text": "User and admin actions, logins, permission changes, overrides, approvals. Viewable in the app and exportable through the API, so you can pull them into your SIEM. Encryption: TLS 1.2 or higher in transit, AES-256 at rest, keys per tenant held in our key management service and rotated automatically."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:33:25",
+      "text": "Customer-managed keys? Bring your own key?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:42",
+      "text": "Not today. It's on the roadmap. I won't give you a date, because I don't control it and I'd rather not be quoted on it in your scoring."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:34:23",
+      "text": "So that's a no."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:38",
+      "text": "That's a no."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:34:52",
+      "text": "Thank you. You'd be amazed how many people can't say that word. I've had vendors spend four minutes saying 'yes, in a sense'. Three quick ones I ask everyone, and then the models. Breach notification: how fast do I hear? Vulnerability management: how fast do you patch? And the people with production access: vetted how?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:02",
+      "text": "Breach: without undue delay, and contractually within forty-eight hours of us confirming a personal-data breach that affects you, with a named contact and updates until it's closed. In practice your admin hears much earlier through the incident process and the status page. Patching: dependency and container scanning on every build, criticals fixed within seven days, highs within thirty, and images rebuilt weekly regardless. People: background checks at hire for anyone in a production-access role, security training every year, managed and encrypted laptops, and access reviews every quarter. Every code change is peer-reviewed, infrastructure is defined as code, and nobody deploys from a laptop."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:38:04",
+      "text": "'Nobody deploys from a laptop.' I'm putting that on a poster for my own team. [laughs] Okay. Now the bit I'm most skeptical about. Every vendor in this space has 'AI' on the homepage. Last month one told me their AI was 'self-learning'. So is my twelve-year-old, allegedly. So, Priya. In plain English. What is it? A neural network nobody can explain, or gradient-boosted trees with a nice UI?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:39:30",
+      "text": "[laughs] Closer to the second, and I mean that as a compliment to trees. There isn't one magic model. For each item we run several candidates: gradient-boosted trees where there's enough history and there are drivers to learn from, classical statistical models for stable items, and intermittent-demand methods for the long tail, the Croston family and its variants, which is most of your sixty thousand. Then we pick per item, and per horizon, based on a backtest on your own history."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:41:08",
+      "text": "Picked by what? Accuracy on what?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:25",
+      "text": "Rolling-origin backtest. We pretend it's a Monday a year ago, forecast the coming weeks with only what we'd have known then, check against what actually happened, move forward a week, repeat, fifty-two times. We score one minus weighted MAPE, weighted by volume so a slow resistor doesn't count as much as a fast connector, and we report bias separately, because a forecast that's consistently ten percent high fills your Daventry warehouse."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:42:53",
+      "text": "And the explanation. When a planner asks why the forecast for a capacitor is two thousand, what does he get?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:25",
+      "text": "A waterfall on the screen. Baseline so much, trend so much, seasonality, a customer schedule if one applies, a price or promotion effect, an end-of-life run-down. For the tree models we compute each driver's contribution with Shapley values and group them into those business drivers, so the planner sees 'customer schedule plus six hundred', not feature forty-three."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:44:38",
+      "text": "So a planner gets a bar chart, not a philosophy lecture."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:45:00",
+      "text": "A bar chart and a confidence band. Every forecast has a P10 to P90 range, and safety stock is set from that uncertainty, not from a fixed number of weeks."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:45:43",
+      "text": "Is there an LLM anywhere in this?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:46:02",
+      "text": "Not in the forecasting or replenishment path. Nothing generative decides a quantity."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:46:26",
+      "text": "Training data. Is my data used to train models for anyone else?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:46:49",
+      "text": "No. Your models are trained on your data only. We reuse code and methods across customers, not data. That's in the contract, not just the brochure."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:47:28",
+      "text": "Retraining? Drift?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:41",
+      "text": "Forecasts run daily, models retrain weekly. We monitor accuracy and bias per segment every week, and if a segment drifts beyond a threshold, it raises an alert to us and to your admin. In a disruption, say a manufacturer goes on allocation again, planners can override at any level, and the override is tracked."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:48:50",
+      "text": "Auditability. Our auditors ask why we bought twenty thousand of a capacitor in March. Eighteen months later. Can I reproduce the forecast as it was, with the reasons?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:49:31",
+      "text": "Yes. Forecasts are versioned and stored with their drivers, the model version and any overrides, for the retention period you set. On Enterprise, retention is configurable. So you'd see the forecast on that date, the drivers, who overrode what and why, and who approved the order."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:50:32",
+      "text": "[pause] Okay. That's better than what I have today, which is an Excel file on a planner's desktop called 'final final v3'."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:51:06",
+      "text": "Every company has a 'final final v3'. Some have a v4."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:51:29",
+      "text": "We have a v7. [laughs] Two more areas. Vendor viability. You're a hundred and forty people. What happens to my data if you're bought, or if you go under?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:52:11",
+      "text": "I'll take that one. We raised a Series B of thirty-two million euro in February last year, two hundred and twelve customers, and we're not for sale that I know of. But your question is the right one regardless. You can export all your data at any time through the API or the Snowflake share, in standard formats. On termination we provide a full export within thirty days and then delete, with a deletion certificate. If your legal team wants additional protections, escrow or step-in terms, that's a contract conversation we've had with other customers."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:54:05",
+      "text": "Noted. Last area. Are you on the Azure Marketplace?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:54:25",
+      "text": "Not today. We contract directly."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:54:41",
+      "text": "Noted. [pause] That's not a criticism, it's a fact I have to score. Okay. Let me look at what I've got. Things I need in writing, and I'll put them in an email so there's no ambiguity, but roughly: the SCIM attribute mapping and tenant URL format. The F and O data-entity list and the permissions you need. The API spec link. The sub-processor list. The DR test summary and pen test summary under NDA, and the SOC 2 report. And your answer on customer-managed keys exactly as Priya said it. 'Not today, on the roadmap, no date.' Don't let anyone polish it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:56:43",
+      "text": "I'll make sure it says exactly that."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:57:02",
+      "text": "The questionnaire is due tomorrow and you'll have it tomorrow, with all of the above attached or referenced, and our mutual NDA so you can have the confidential reports straight away."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:57:46",
+      "text": "Good. One more, off the list. What's the most common reason your implementations go wrong?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:58:13",
+      "text": "Honestly? Not the technology. The customer's planners don't trust the first forecasts, keep their spreadsheets running in parallel for too long, and the project loses momentum. Data problems are second, usually item master data. Integration is a distant third."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "00:59:06",
+      "text": "That's the first honest answer I've had to that question this year. Most people say 'data quality' and look at me."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:59:40",
+      "text": "Your data's in Snowflake and Gemma says it's clean. I'm saving the look for someone else."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:00:08",
+      "text": "[laughs] Okay. Thank you, Priya. That was the most useful hour I've had with a vendor this year, and it ran over, which I never allow, so take that as a compliment. Daniel, you were admirably quiet."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:00:58",
+      "text": "It's a rare skill. I'll put it on my LinkedIn."
+    },
+    {
+      "speaker": "Rahul Mehta",
+      "timestamp": "01:01:20",
+      "text": "Please don't. I'd have to read it. Questionnaire tomorrow. Thanks both."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Submit the 120-question security questionnaire with evidence references, plus mutual NDA so the SOC 2 report, pen-test and DR test summaries can be shared",
+      "due": "2026-10-23"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send SCIM attribute mapping and tenant URL format, F&O data-entity list and permissions, API spec link, sub-processor list",
+      "due": "2026-10-23"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "State customer-managed keys exactly as 'Not today; on the roadmap; no date committed'",
+      "due": "2026-10-23"
+    },
+    {
+      "owner": "Rahul Mehta",
+      "description": "Review responses and score the technical and security sections",
+      "due": "2026-11-06"
+    }
+  ],
+  "repNotes": "Rahul: sharp, fair, funny. Read the security overview already. Asked everything I'd ask, plus three I wouldn't.\nPriya was superb. Telling him the pen-test medium before he read it = trust.\nGaps he'll score: no customer-managed keys (said 'no' cleanly, he liked that), not on Azure Marketplace ('a fact I have to score'). Second one worries me more.\nHe liked: SCIM is real SCIM, SSO enforcement + break-glass with HIS MFA, planned orders only (no firming), read from Snowflake, audit reproducibility.\nDon't polish anything in writing."
+}

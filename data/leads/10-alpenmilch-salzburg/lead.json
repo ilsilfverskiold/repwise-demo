@@ -1,0 +1,506 @@
+{
+  "id": "lead-10",
+  "slug": "10-alpenmilch-salzburg",
+  "person": {
+    "id": "p-10",
+    "firstName": "Lena",
+    "lastName": "Brandt",
+    "fullName": "Lena Brandt",
+    "pronouns": "she/her",
+    "title": "Head of S&OP",
+    "department": "Supply Chain and S&OP",
+    "seniority": "Head",
+    "email": "lena.brandt@alpenmilch-salzburg.example",
+    "phone": "+43 664 000 2718",
+    "location": "Salzburg, Austria",
+    "timezone": "Europe/Vienna",
+    "languages": [
+      "German (native)",
+      "English (fluent)",
+      "Italian (conversational)"
+    ],
+    "ageRange": "35-40",
+    "buyingRole": "champion",
+    "budgetAuthority": "Can commit up to EUR 50,000 a year from her own department budget. The 2027 digitalisation budget is held by CFO Michaela Steiner. Any contract above EUR 150,000 a year, counting one-off costs in the first year, needs approval by the cooperative's supervisory board (Aufsichtsrat).",
+    "reportsTo": "Dr. Georg Huber, CEO (Geschäftsführer)",
+    "communicationStyle": "Fast, technical and enthusiastic. Thinks out loud in models (safety stock, promotion uplift, milk balance), jumps ahead of the agenda, draws on whiteboards. Writes short, dense emails, sometimes late in the evening. Wants the method, not the marketing, and is generous with credit when something works.",
+    "preferredChannel": "video",
+    "motivations": [
+      "Turn the monthly S&OP from a six-day Excel exercise into a real decision process with scenarios",
+      "Cut the EUR 6M of annual write-offs, and show progress on the cooperative's food-waste target",
+      "Get promotions into the plan as data instead of a spreadsheet that arrives late",
+      "Replace the legacy planning tool before the vendor retires it at the end of 2027",
+      "Show the board and the farmer members that the cooperative can plan like a modern food company"
+    ],
+    "concerns": [
+      "Andreas Pichler (Sales) may resist handing the promotion calendar over as data",
+      "The supervisory board is conservative and Georg Huber wants local references Tideline does not have",
+      "A black-box tool that planners and sales will not trust",
+      "Stefan Gruber's small SAP team and the daily planning cycle",
+      "That Tideline plans demand but not production scheduling or milk intake (she accepts the split, but must explain it)"
+    ],
+    "rapportNotes": [
+      "PhD in operations research from WU Wien; her thesis was on stochastic production planning for perishable goods, so she reads safety-stock maths for fun",
+      "Climbs and does via ferratas on the Untersberg; hikes the Gaisberg on Sundays with her daughter in a carrier",
+      "Daughter Mia is four and in kindergarten in Maxglan; Lena leaves at 16:30 on most days and answers emails after 20:30",
+      "Had the entire S&OP cycle drawn on a whiteboard when Hannah and Priya arrived on 13 October",
+      "Drinks a Verlängerter; brought the visitors to the cheese tasting herself and knew the age of every cheese",
+      "Asked the most upvoted question at the 15 September webinar; Priya's answer ('the shelf-life logic is there, the scheduling isn't') is why she got in touch"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/lena-brandt",
+      "headline": "Head of S&OP at Alpenmilch Salzburg | Operations research for fresh food supply chains",
+      "about": "I run sales and operations planning for Alpenmilch Salzburg, a dairy cooperative owned by about 2,400 farming families. My job is to balance three things that never balance by themselves: the milk our members deliver, the products our customers order, and the shelf life in between. I did my PhD on stochastic production planning for perishable goods, so I believe in models, but I believe more in models people actually use. Interested in S&OP, scenario planning, promotions and food waste. Outside work: mountains, mostly vertical ones.",
+      "location": "Salzburg, Austria",
+      "connections": 1280,
+      "followers": 1730,
+      "experience": [
+        {
+          "title": "Head of S&OP",
+          "company": "Alpenmilch Salzburg eGen",
+          "location": "Salzburg, Austria",
+          "start": "2023-03",
+          "end": null,
+          "description": "Responsible for the monthly S&OP cycle, demand planning, milk balance and supply planning across three plants and about 1,900 SKUs (fresh dairy, cheese, private label). Team of five. Leading the replacement of the legacy planning tool."
+        },
+        {
+          "title": "Demand and Supply Planning Manager",
+          "company": "Alpenmilch Salzburg eGen",
+          "location": "Salzburg, Austria",
+          "start": "2020-06",
+          "end": "2023-02",
+          "description": "Built the first consolidated demand plan across fresh, cheese and private label; introduced forecast-accuracy reporting and the monthly S&OP meeting."
+        },
+        {
+          "title": "Senior Consultant, Supply Chain Analytics",
+          "company": "Donauwerk Consulting GmbH",
+          "location": "Vienna, Austria",
+          "start": "2015-09",
+          "end": "2020-05",
+          "description": "Planning and optimisation projects for food producers, breweries and retailers in Austria and Bavaria: safety-stock models, production planning for short shelf-life products, S&OP design."
+        },
+        {
+          "title": "Research and Teaching Associate, Production Management",
+          "company": "WU Vienna University of Economics and Business",
+          "location": "Vienna, Austria",
+          "start": "2011-10",
+          "end": "2015-08",
+          "description": "Doctoral research on stochastic production planning for perishable goods; taught operations management and linear optimisation."
+        }
+      ],
+      "education": [
+        {
+          "school": "WU Vienna University of Economics and Business",
+          "degree": "PhD (Dr. rer. soc. oec.)",
+          "field": "Operations Research",
+          "startYear": 2011,
+          "endYear": 2015
+        },
+        {
+          "school": "WU Vienna University of Economics and Business",
+          "degree": "MSc",
+          "field": "Supply Chain Management",
+          "startYear": 2009,
+          "endYear": 2011
+        },
+        {
+          "school": "WU Vienna University of Economics and Business",
+          "degree": "BSc",
+          "field": "Business, Economics and Social Sciences",
+          "startYear": 2006,
+          "endYear": 2009
+        }
+      ],
+      "skills": [
+        "Sales and Operations Planning (S&OP)",
+        "Operations Research",
+        "Stochastic Optimization",
+        "Demand Planning",
+        "Supply Planning",
+        "Promotion Planning",
+        "Fresh Food Supply Chain",
+        "Scenario Planning",
+        "Python",
+        "R",
+        "SAP S/4HANA",
+        "Mathematical Modeling",
+        "Change Management"
+      ],
+      "certifications": [
+        "APICS CPIM (2018)"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "Italian"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-14",
+          "type": "post",
+          "text": "Spring flush: milk intake 11% above January. Every year it surprises someone in a meeting. The cows do not read our S&OP calendar, so our S&OP calendar has to read the cows.",
+          "reactions": 214,
+          "comments": 23
+        },
+        {
+          "date": "2026-07-06",
+          "type": "post",
+          "text": "Weekend on the Untersberg. Route finding is scenario planning with consequences: you decide at the junction with incomplete information, and you keep a plan B for the weather.",
+          "reactions": 167,
+          "comments": 12
+        },
+        {
+          "date": "2026-08-21",
+          "type": "post",
+          "text": "Third week of the heat wave and milk deliveries are down about 8%. Demand for drinking yoghurt is up. A demand forecast alone does not help you here. You need a supply scenario next to it, in the same room, on the same day.",
+          "reactions": 298,
+          "comments": 41
+        },
+        {
+          "date": "2026-09-16",
+          "type": "post",
+          "text": "Asked a question in a webinar yesterday about shelf life: for a producer the clock starts at our plant and the retailer rejects anything below its minimum remaining shelf life. The honest answer was: we do the shelf-life logic, you keep the production scheduling. That is exactly the split I would want. Now show me on dairy data.",
+          "reactions": 186,
+          "comments": 27
+        },
+        {
+          "date": "2026-10-21",
+          "type": "comment",
+          "text": "Promotions moved at ten days' notice are the norm in our industry, not the exception. The question is only whether the plan follows the same night or the next month.",
+          "reactions": 64,
+          "comments": 8
+        },
+        {
+          "date": "2026-11-19",
+          "type": "post",
+          "text": "Lesson of the month: a promotion calendar is only useful to planning if it is data, with start and end dates, the same day it changes. Ours is getting there, thanks to a very patient sales team.",
+          "reactions": 133,
+          "comments": 16
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Webinar Q&A 2026-09-15",
+      "Discovery meeting 2026-09-22",
+      "S&OP deep-dive 2026-09-29",
+      "Salzburg plant visit 2026-10-13",
+      "Voice memo 2026-10-13",
+      "PoV results meeting 2026-11-17",
+      "Call 2026-12-01"
+    ]
+  },
+  "company": {
+    "id": "c-10",
+    "name": "Alpenmilch Salzburg",
+    "legalName": "Alpenmilch Salzburg eGen",
+    "domain": "alpenmilch-salzburg.example",
+    "website": "https://www.alpenmilch-salzburg.example",
+    "industry": "Food and beverage manufacturing",
+    "subIndustry": "Dairy cooperative: fresh dairy, cheese and private label",
+    "description": "Dairy cooperative owned by about 2,400 farmer members in Salzburg and the neighbouring regions. Three plants produce fresh milk, yoghurt and desserts, cheese, butter and cream under its own brand and as private label for supermarket chains in Austria and Germany. About 1,900 SKUs with short shelf lives, variable milk intake and frequent retail promotions.",
+    "founded": 1953,
+    "hq": {
+      "address": "Bergheimer Straße 120",
+      "city": "Salzburg",
+      "country": "Austria"
+    },
+    "locations": [
+      "Salzburg (HQ and fresh-dairy plant: milk, yoghurt, desserts)",
+      "Seekirchen am Wallersee (cheese plant and ripening cellars)",
+      "St. Johann im Pongau (butter, cream, ESL milk, private label)",
+      "External cold store in Wals-Siezenheim"
+    ],
+    "employees": 780,
+    "employeeGrowthYoY": 2,
+    "revenue": {
+      "amount": 420000000,
+      "currency": "EUR",
+      "year": 2025
+    },
+    "ownership": "Registered cooperative (eGen) owned by about 2,400 farmer members",
+    "fiscalYearEnd": "31 December",
+    "customers": "Austrian supermarket chains (about 62% of revenue, including private label), retail in Germany and Italy (about 18%), food service and wholesale, two farm shops",
+    "salesChannels": [
+      "Retail under own brand",
+      "Private label for supermarket chains",
+      "Export to Germany and Italy",
+      "Food service and wholesale",
+      "Farm shops"
+    ],
+    "skuCount": 1900,
+    "warehouses": 4,
+    "techStack": {
+      "erp": "SAP S/4HANA (since 2022)",
+      "bi": "Power BI",
+      "planning": "Monthly S&OP in an Excel workbook run by Lena's team, plus a legacy planning tool for production requirements that its vendor retires at the end of 2027",
+      "other": [
+        "Promotions spreadsheet owned by Sales (Andreas Pichler)",
+        "EDI with supermarket chains",
+        "Milk intake and quality system for member farms",
+        "MES in the three plants"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 31000000,
+        "currency": "EUR"
+      },
+      "turnsPerYear": 13.5,
+      "serviceLevel": "About 96.5% delivery service level to retail distribution centres; contractual penalties for short deliveries and for deliveries below a customer's minimum remaining shelf life",
+      "wasteOrObsolescence": "Write-offs about EUR 6M a year: about EUR 2.9M expired finished goods, EUR 1.5M retailer rejections and returns (mostly short remaining shelf life), EUR 1.6M surplus milk and raw-material losses"
+    },
+    "painPoints": [
+      "Write-offs of about EUR 6M a year, of which about EUR 4.4M are finished goods that expire or are rejected by retailers for short remaining shelf life",
+      "Supermarket promotions cause demand spikes of three to five times normal; forecast error in promotion weeks is about 48% (WMAPE), and the promotion calendar lives in a sales spreadsheet that reaches planning late",
+      "Milk intake swings about 12% between the spring flush and the winter low, and fell about 8% in the August 2026 heat wave; the cooperative must take all members' milk",
+      "Short shelf lives (fresh milk about 10 days, ESL milk 21 days, yoghurt 28 days) combined with retailers' minimum remaining shelf life rules",
+      "The monthly S&OP cycle in Excel takes Lena's team about six working days",
+      "The legacy planning tool for production requirements is retired by its vendor at the end of 2027"
+    ],
+    "strategicInitiatives": [
+      "2027 digitalisation programme, including EUR 200,000 a year earmarked for planning",
+      "Replace the legacy planning tool before the end of 2027",
+      "Food-waste reduction of 30% by 2030, reported in the sustainability report",
+      "Grow private label and exports to Germany",
+      "A monthly S&OP with executive sign-off and scenarios for milk supply"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-04-22",
+        "headline": "Alpenmilch Salzburg reports stable 2025 results despite lower milk prices",
+        "summary": "The cooperative kept revenue at EUR 420 million and paid members a slightly higher milk price than the regional average; the management board announced a digitalisation programme for 2027.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-08-19",
+        "headline": "Heat wave cuts milk deliveries in the Salzburg region",
+        "summary": "Dairy cooperatives in the region reported milk volumes down by up to 8% during three weeks of high temperatures, while demand for chilled drinks and yoghurt rose.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-10-06",
+        "headline": "Alpenmilch wins a private-label yoghurt contract in Germany",
+        "summary": "From spring 2027 the cooperative will produce a private-label yoghurt range for a German supermarket chain, adding about 9 million cups a year at the Salzburg plant.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/alpenmilch-salzburg",
+      "followers": 5200,
+      "employeesOnLinkedIn": 236,
+      "tagline": "Milk from 2,400 farms. Made in Salzburg."
+    },
+    "dataSources": [
+      "Company website",
+      "Company press release 2026-04-22",
+      "Regional business press",
+      "Discovery meeting 2026-09-22",
+      "Salzburg plant visit 2026-10-13",
+      "Company LinkedIn page"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-10-1",
+      "fullName": "Dr. Georg Huber",
+      "pronouns": "he/him",
+      "title": "CEO (Geschäftsführer)",
+      "email": "georg.huber@alpenmilch-salzburg.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Old-school, 61, a veterinarian by training, CEO for 14 years. Sponsors any proposal to the supervisory board. Joined only the last 30 minutes of the plant visit and asked who else in Austria uses Tideline (nobody yet). Likes known names; was impressed by Kinetiq's dairy logos in the spring."
+    },
+    {
+      "id": "s-10-2",
+      "fullName": "Michaela Steiner",
+      "pronouns": "she/her",
+      "title": "CFO",
+      "email": "michaela.steiner@alpenmilch-salzburg.example",
+      "buyingRole": "influencer",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Holds the 2027 digitalisation budget. Constructive at the PoV results meeting. Asks for a 3-year price lock (no CPI increase) and payment terms that suit the cooperative's cash cycle, because year one (EUR 207,600 with implementation) is above the EUR 200,000 budget line."
+    },
+    {
+      "id": "s-10-3",
+      "fullName": "Stefan Gruber",
+      "pronouns": "he/him",
+      "title": "Head of IT and SAP",
+      "email": "stefan.gruber@alpenmilch-salzburg.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "neutral",
+      "influence": "medium",
+      "notes": "Practical, small team of four. Natural default would be the ERP vendor's planning module, but he has no project or budget for it. Satisfied with the S/4HANA connector and EU hosting; wants SSO via the cooperative's Microsoft Entra ID."
+    },
+    {
+      "id": "s-10-4",
+      "fullName": "Andreas Pichler",
+      "pronouns": "he/him",
+      "title": "Sales Director",
+      "email": "andreas.pichler@alpenmilch-salzburg.example",
+      "buyingRole": "influencer",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Owns the promotions spreadsheet and the relationships with the supermarket chains. Defended his spreadsheet at the S&OP deep-dive ('the chains tell me, not a model'). Cooperated on the PoV data but grudgingly; the promotion results are the strongest PoV number and depend on his calendar. Could derail the project in front of Georg or the board. Close to Georg; they have worked together for 20 years."
+    },
+    {
+      "id": "s-10-5",
+      "fullName": "Johann Eder",
+      "pronouns": "he/him",
+      "title": "Chair of the Supervisory Board (Aufsichtsrat), dairy farmer",
+      "email": "johann.eder@alpenmilch-salzburg.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "Chairs the cooperative's supervisory board, which approves any contract above EUR 150,000 a year; next meeting 2027-01-22. Not met. The board is made up of farmer members and is careful with money and with promises from software vendors."
+    }
+  ],
+  "deal": {
+    "id": "deal-10",
+    "name": "Alpenmilch Salzburg: Enterprise (Fresh and Scenario) for S&OP and fresh planning",
+    "ownerId": "tm-hannah",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "proposal",
+    "probability": 60,
+    "forecastCategory": "best_case",
+    "createdAt": "2026-09-16",
+    "expectedCloseDate": "2027-01-29",
+    "source": "inbound_webinar",
+    "sourceDetail": "Asked the most upvoted question in the Q&A of the Tideline webinar 'Forecasting in Volatile Categories' on 2026-09-15: whether Fresh plans production against customers' minimum remaining shelf life. Hannah followed up the next day.",
+    "tier": "enterprise",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "fresh",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 155000,
+      "implementation": 65000,
+      "termYears": 3,
+      "discountPercent": 8,
+      "tcv": 492800
+    },
+    "budget": {
+      "status": "earmarked",
+      "statedAmount": "200,000 euros per year in the 2027 digitalisation budget",
+      "maxAnnualEur": 200000,
+      "statedBy": "Lena Brandt",
+      "fiscalTiming": "2027 digitalisation budget (calendar year); subject to supervisory board approval on 2027-01-22",
+      "notes": "Year one under the proposal is EUR 142,600 subscription plus EUR 65,000 implementation = EUR 207,600, slightly above the EUR 200,000 line. The CFO asks for a 3-year price lock (no CPI increase) and cooperative-friendly payment terms. Anything above EUR 150,000 a year goes to the supervisory board."
+    },
+    "meddic": {
+      "metrics": [
+        "Write-offs about EUR 6M a year, of which about EUR 4.4M finished-goods expiry and retailer rejections (in scope)",
+        "PoV backtest: in-scope write-offs down 22% (about EUR 0.97M a year)",
+        "PoV backtest: forecast error in promotion weeks (WMAPE) from 47.8% to 31.6%, down by a third",
+        "PoV backtest: accuracy (1 − WMAPE) at SKU × customer DC × week from 66.1% to 78.4%",
+        "Monthly S&OP in Excel takes about six working days",
+        "Legacy planning tool retired by its vendor at the end of 2027"
+      ],
+      "economicBuyer": "The cooperative's supervisory board (chair Johann Eder) approves on 2027-01-22. Dr. Georg Huber (CEO) sponsors the proposal to the board; Michaela Steiner (CFO) holds the digitalisation budget.",
+      "decisionCriteria": [
+        "PoV results on Alpenmilch's own data (done)",
+        "References, ideally local or in dairy (Georg Huber)",
+        "3-year price lock and payment terms that fit the cooperative (Michaela Steiner)",
+        "SAP S/4HANA integration, SSO and support for daily planning (Stefan Gruber)",
+        "Sales keeps ownership of the promotion calendar (Andreas Pichler)",
+        "Fits the EUR 200,000 a year digitalisation budget"
+      ],
+      "decisionProcess": "Lena (champion) prepares the board paper with Georg Huber; Michaela Steiner signs off the financials; Stefan Gruber confirms IT; the supervisory board decides on 2027-01-22; signature expected by 2027-01-29.",
+      "paperProcess": "Board paper and presentation due mid-January (Hannah helps Lena with the deck); contract and DPA review by the legal service of the cooperative auditing association; the price lock and payment terms need Tideline VP Sales approval.",
+      "identifiedPain": [
+        "Write-offs from expiry and short remaining shelf life",
+        "Promotion spikes planned from a sales spreadsheet",
+        "Variable milk intake not connected to the demand plan",
+        "Six-day Excel S&OP cycle",
+        "Legacy planning tool end of life in 2027"
+      ],
+      "champion": "Lena Brandt, Head of S&OP: strong, technical, will co-write the board presentation",
+      "competition": [
+        "Kinetiq SCM (presented to Georg Huber in spring 2026)",
+        "ERP vendor's own planning module (Stefan's natural default; no project planned)",
+        "Status quo: Excel S&OP and the legacy tool (ends 2027)"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Kinetiq SCM",
+        "status": "active",
+        "notes": "Presented to Georg Huber at a dairy industry conference in spring 2026; Lena estimates EUR 300,000 a year and a 9-12 month project. Georg liked the logos of large dairies; Lena finds it too big."
+      },
+      {
+        "name": "ERP vendor's own planning module",
+        "status": "active",
+        "notes": "Stefan Gruber's natural default as the cooperative runs S/4HANA; no budget or project for it before 2028."
+      },
+      {
+        "name": "Status quo (Excel S&OP and legacy planning tool)",
+        "status": "status_quo",
+        "notes": "Not viable beyond 2027 because the legacy tool is retired."
+      }
+    ],
+    "risks": [
+      "The decision belongs to the supervisory board on 22 January; Tideline has not met the board and depends on Georg Huber and Lena to present it",
+      "No reference in Austria; Georg asked 'who else in Austria uses this?'",
+      "Andreas Pichler owns the promotions spreadsheet and the chain relationships; he could resist making the promotion calendar data, and he is close to Georg",
+      "The CFO's request for a 3-year price lock conflicts with the standard CPI clause (capped at 5%) and needs VP Sales approval, as do changed payment terms",
+      "Year-one cost (EUR 207,600) is slightly above the EUR 200,000 budget line",
+      "Little time over Christmas to finish the board paper",
+      "Kinetiq's brand appeals to an old-school CEO and a farmer board"
+    ],
+    "nextStep": {
+      "date": "2026-12-09",
+      "description": "Board-deck preparation call with Lena (Teams): storyline for a farmer board, PoV results in euros, references, and Tideline's answer on the price lock and payment terms",
+      "ownerId": "tm-hannah"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-09-16",
+      "exitedAt": "2026-09-22",
+      "triggerActivityId": "a-10-001",
+      "changedBy": "tm-hannah",
+      "note": "Webinar attendee with the most upvoted Q&A question on Fresh for a dairy producer."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-09-22",
+      "exitedAt": "2026-09-29",
+      "triggerActivityId": "a-10-002",
+      "changedBy": "tm-hannah",
+      "note": "Discovery with Lena: write-offs EUR 6M, promotions, legacy tool retired end 2027; EUR 200k/yr earmarked in the 2027 digitalisation budget; board decides above EUR 150k."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-09-29",
+      "exitedAt": "2026-10-27",
+      "triggerActivityId": "a-10-003",
+      "changedBy": "tm-hannah",
+      "note": "S&OP deep-dive with Lena and Andreas. Champion confirmed; plant visit and workshop booked for 13 Oct."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-10-27",
+      "exitedAt": "2026-11-24",
+      "triggerActivityId": "a-10-005",
+      "changedBy": "tm-hannah",
+      "note": "Demo with promotion-uplift modelling; PoV agreed."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-11-24",
+      "exitedAt": null,
+      "triggerActivityId": "a-10-008",
+      "changedBy": "tm-hannah",
+      "note": "Proposal sent after PoV results (in-scope write-offs -22%, promo error down a third): Enterprise, 3 years, 8% discount."
+    }
+  ]
+}

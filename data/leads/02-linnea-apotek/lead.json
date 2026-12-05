@@ -1,0 +1,475 @@
+{
+  "id": "lead-02",
+  "slug": "02-linnea-apotek",
+  "person": {
+    "id": "p-02",
+    "firstName": "Amira",
+    "lastName": "Haddad",
+    "fullName": "Amira Haddad",
+    "pronouns": "she/her",
+    "title": "Head of Supply Chain",
+    "department": "Supply Chain",
+    "seniority": "Head",
+    "email": "amira.haddad@linneaapotek.example",
+    "phone": "+47 400 00 172",
+    "location": "Oslo, Norway",
+    "timezone": "Europe/Oslo",
+    "languages": [
+      "Arabic (native)",
+      "Norwegian (fluent)",
+      "English (fluent)",
+      "French (basic)"
+    ],
+    "ageRange": "40-45",
+    "buyingRole": "champion",
+    "budgetAuthority": "Can sign up to NOK 250,000 on her own. Anything larger goes to CFO Torbjørn Lie, who owns the budget; a new annual commitment of this size has to go through the Q1 2027 budget review.",
+    "reportsTo": "Torbjørn Lie, CFO (supply chain and purchasing were moved under Finance after the 2022 private-equity acquisition)",
+    "communicationStyle": "Fast, precise and analytical. Wants the maths and the method, and challenges vague claims on the spot ('accuracy at what level?'). Protective of her team's time: expects an agenda, keeps meetings short and ends them early if they drift. Dry, quick humour once she trusts you.",
+    "preferredChannel": "video",
+    "motivations": [
+      "Deliver her share of Skarven Equity Partners' working-capital target (inventory down 15% by end of 2027) without hurting availability",
+      "Stop the cold-and-flu and allergy-season stockouts that the regional managers complain about every year",
+      "Get 74 pharmacies to order in one consistent way instead of 74 different ways",
+      "Give her team of six analysts time back from chasing store orders and expiry lists",
+      "Build a supply chain function that decides on data; she has been in the job three years and wants a visible win"
+    ],
+    "concerns": [
+      "Vendor claims she cannot verify; she will check every number in the Proof of Value",
+      "Integration burden on Kristin Aas's small SAP team",
+      "Pharmacy managers are pharmacists with a lot of autonomy and may ignore order proposals",
+      "The CFO's preference for comparing against SAP's own planning module first",
+      "Price: the indicative Enterprise price sits at the top of her NOK 1.5-2 million range",
+      "Being seen to be 'shopping' for a tool her CFO then refuses to fund"
+    ],
+    "rapportNotes": [
+      "Runs half-marathons; ran the Oslo half in September in 1:41 and wants to go under 1:40 in Bergen in the spring",
+      "Born in Beirut, moved to Oslo at fourteen; her mother still cooks for the whole family every Sunday",
+      "Has a ten-year-old son who plays football; jokes about the parents' group chat being 'the most demanding stakeholder I have'",
+      "Drinks her coffee black and fast; at the workshop she was on her third cup by 10:00",
+      "Liked that Sofia admitted the MAPE slide was sloppy instead of defending it",
+      "Recommended a Lebanese restaurant in Grünerløkka to Sofia and Priya for next time they are in Oslo"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/amira-haddad",
+      "headline": "Head of Supply Chain at Linnea Apotek | Forecasting, inventory and keeping 74 pharmacies stocked",
+      "about": "I run supply chain for Linnea Apotek: purchasing, replenishment and inventory for 74 pharmacies in Oslo, Viken and Vestland. Before that I spent six years building supply chain analytics in grocery retail and five years as a consultant, so I have seen a lot of forecasting slides. I care about two things: the shelf should have what the customer needs, and the number on the slide should be the number in the data. I like teams that question everything, including me. Outside work you'll find me on a running trail somewhere around Sognsvann.",
+      "location": "Oslo, Norway",
+      "connections": 1640,
+      "followers": 2210,
+      "experience": [
+        {
+          "title": "Head of Supply Chain",
+          "company": "Linnea Apotek AS",
+          "location": "Oslo, Norway",
+          "start": "2023-09",
+          "end": null,
+          "description": "Responsible for purchasing, store replenishment and inventory for 74 pharmacies (OTC, wellness and cosmetics; prescription supply runs through the wholesaler). Team of six. Leading the 'one way of ordering' programme and Linnea's part of the owner's working-capital programme."
+        },
+        {
+          "title": "Supply Chain Analytics Manager",
+          "company": "Nordhavn Dagligvare AS",
+          "location": "Oslo, Norway",
+          "start": "2017-05",
+          "end": "2023-08",
+          "description": "Built the analytics team for a 210-store grocery chain. Forecast accuracy reporting, promotion evaluation, store-ordering KPIs and the first automated replenishment pilot for dry goods."
+        },
+        {
+          "title": "Senior Consultant, Operations",
+          "company": "Fjordlys Consulting AS",
+          "location": "Oslo, Norway",
+          "start": "2012-08",
+          "end": "2017-04",
+          "description": "Supply chain and inventory projects for retail and wholesale clients in Norway and Sweden: network studies, safety-stock reviews and planning-tool selections."
+        },
+        {
+          "title": "Logistics Analyst",
+          "company": "Borealis Logistikk AS",
+          "location": "Lørenskog, Norway",
+          "start": "2009-09",
+          "end": "2012-07",
+          "description": "Transport and warehouse analytics for a third-party logistics provider; built the first weekly volume forecast for the Oslo hub."
+        }
+      ],
+      "education": [
+        {
+          "school": "BI Norwegian Business School",
+          "degree": "MSc",
+          "field": "Logistics, Operations and Supply Chain Management",
+          "startYear": 2007,
+          "endYear": 2009
+        },
+        {
+          "school": "University of Oslo",
+          "degree": "BSc",
+          "field": "Economics",
+          "startYear": 2004,
+          "endYear": 2007
+        }
+      ],
+      "skills": [
+        "Demand Planning",
+        "Inventory Optimization",
+        "Retail Replenishment",
+        "Statistical Forecasting",
+        "SAP S/4HANA",
+        "SQL",
+        "Python",
+        "Power BI",
+        "Supply Chain Analytics",
+        "Category Management",
+        "Team Leadership",
+        "Stakeholder Management"
+      ],
+      "certifications": [
+        "APICS Certified Supply Chain Professional (CSCP), 2015"
+      ],
+      "languages": [
+        "Arabic",
+        "Norwegian",
+        "English",
+        "French"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-12",
+          "type": "post",
+          "text": "Birch pollen came two weeks early in Oslo this year and antihistamines disappeared from half our shelves in four days. The forecast was fine for 'May'. It was wrong for 'the second week of May in Bærum'. Level matters.",
+          "reactions": 186,
+          "comments": 31
+        },
+        {
+          "date": "2026-06-24",
+          "type": "comment",
+          "text": "Good post, but I'd ask the same question I ask every vendor: 85% accuracy at what level? Chain-month is easy. Store-SKU-week is where the money is.",
+          "reactions": 74,
+          "comments": 9
+        },
+        {
+          "date": "2026-08-30",
+          "type": "post",
+          "text": "Long run done: 21 km around Sognsvann and Ullevålseter. Three weeks to the Oslo half. Training plans and safety stock have the same problem: everyone overestimates how consistent they'll be.",
+          "reactions": 212,
+          "comments": 18
+        },
+        {
+          "date": "2026-09-16",
+          "type": "post",
+          "text": "Watched a webinar on forecasting volatile categories yesterday. The useful bit: stop forecasting 'cold and flu' as one category and start forecasting the shape of the season per store. The less useful bit: everyone still shows accuracy without saying how it's weighted. We'll get there.",
+          "reactions": 143,
+          "comments": 22
+        },
+        {
+          "date": "2026-10-28",
+          "type": "post",
+          "text": "We're hiring a demand planner in Oslo. You like SQL, you're not scared of pharmacists, and you want your work to decide what's on the shelf in 74 pharmacies. Message me.",
+          "reactions": 98,
+          "comments": 14
+        },
+        {
+          "date": "2026-11-18",
+          "type": "repost",
+          "text": "Reposting because this is exactly our discussion right now: working capital in retail is not about cutting stock everywhere, it's about moving it from where it sits to where it sells.",
+          "reactions": 61,
+          "comments": 4
+        },
+        {
+          "date": "2026-12-01",
+          "type": "comment",
+          "text": "Same here. Throat lozenges up 40% week on week in Vestland. Season's early again.",
+          "reactions": 37,
+          "comments": 3
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Webinar registration and poll answers 2026-09-15",
+      "Qualification call (Elin) 2026-09-22",
+      "Discovery meeting 2026-09-30",
+      "Oslo workshop 2026-10-21",
+      "Voice memo 2026-10-21",
+      "Tailored demo 2026-11-06",
+      "Check-in call 2026-12-02"
+    ]
+  },
+  "company": {
+    "id": "c-02",
+    "name": "Linnea Apotek",
+    "legalName": "Linnea Apotek AS",
+    "domain": "linneaapotek.example",
+    "website": "https://www.linneaapotek.example",
+    "industry": "Retail pharmacy",
+    "subIndustry": "Pharmacy chain: OTC medicines, wellness and cosmetics",
+    "description": "Norwegian pharmacy chain with 74 pharmacies in Oslo, Viken and Vestland and a click-and-collect webshop. Prescription medicines come through a regulated pharmaceutical wholesaler; Linnea plans and buys the OTC, front-of-store wellness and cosmetics range itself (about 9,000 of its 14,000 SKUs). Owned by private-equity firm Skarven Equity Partners since 2022.",
+    "founded": 1998,
+    "hq": {
+      "address": "Karenslyst allé 18",
+      "city": "Oslo",
+      "country": "Norway"
+    },
+    "locations": [
+      "Oslo (HQ)",
+      "31 pharmacies in Oslo",
+      "27 pharmacies in Viken",
+      "16 pharmacies in Vestland (Bergen area)",
+      "Small e-commerce and campaign-material hub in Lørenskog"
+    ],
+    "employees": 1100,
+    "employeeGrowthYoY": 4,
+    "revenue": {
+      "amount": 3400000000,
+      "currency": "NOK",
+      "year": 2025
+    },
+    "ownership": "Private equity: Skarven Equity Partners (since 2022); previously owned by the founding pharmacist families",
+    "fiscalYearEnd": "31 December",
+    "customers": "Consumers; about 9 million pharmacy visits a year",
+    "salesChannels": [
+      "74 pharmacies",
+      "Click-and-collect webshop",
+      "Home delivery in Oslo"
+    ],
+    "skuCount": 14000,
+    "warehouses": 1,
+    "stores": 74,
+    "techStack": {
+      "erp": "SAP S/4HANA (since 2023)",
+      "ecommerce": "Adobe Commerce (Magento)",
+      "bi": "Power BI on an Azure data platform",
+      "planning": "SAP reorder-point proposals per pharmacy, overridden by pharmacists' judgement; seasonal plans in Excel at HQ",
+      "other": [
+        "Pharmacy POS system",
+        "EDI ordering with the wholesaler",
+        "Azure data platform run by a two-person data team"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 520000000,
+        "currency": "NOK"
+      },
+      "turnsPerYear": 6.5,
+      "serviceLevel": "About 95% on-shelf availability on average; drops to about 88% on the top 200 cold-and-flu SKUs in peak weeks (target 97%)",
+      "wasteOrObsolescence": "Expiry write-offs about NOK 14 million a year, mostly vitamins, supplements and skincare"
+    },
+    "painPoints": [
+      "Each pharmacy orders differently: some follow SAP proposals, some override everything, some order by walking the shelves on Mondays",
+      "Stockouts in cold-and-flu season (October-March) and allergy season (April-June): availability on the top 200 seasonal SKUs drops to about 88% in peak weeks",
+      "Expiry write-offs of about NOK 14 million a year on vitamins, supplements and skincare",
+      "OTC and front-of-store inventory of about NOK 260 million (of NOK 520 million in total); the owner wants inventory down 15% by end of 2027",
+      "Cosmetics seasonality (sun care, Christmas gift sets) planned in Excel by one category manager",
+      "The supply chain team of six spends an estimated 60% of its time chasing store orders and expiry lists instead of improving the range"
+    ],
+    "strategicInitiatives": [
+      "Skarven working-capital programme: inventory down 15% by end of 2027",
+      "'One way of ordering': standardise store replenishment across all 74 pharmacies",
+      "Own-brand vitamin range 'Linnea Hverdag' launched in 2026",
+      "Grow click-and-collect and home delivery in Oslo"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-18",
+        "headline": "Linnea Apotek opens five new pharmacies in Vestland",
+        "summary": "The chain opened five pharmacies in and around Bergen, bringing the total to 74, and said it plans further openings in shopping centres in 2027.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-06-09",
+        "headline": "Linnea Apotek launches own-brand vitamin range",
+        "summary": "The 'Linnea Hverdag' range of 40 vitamins and supplements is sold in all pharmacies and online, as the chain looks for higher-margin front-of-store sales.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-09-02",
+        "headline": "New chair at Linnea Apotek as owner Skarven targets efficiency",
+        "summary": "Skarven Equity Partners appointed a former grocery executive as chair of Linnea Apotek; the owner says it wants better working-capital discipline and more consistent store operations.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/linnea-apotek",
+      "followers": 8400,
+      "employeesOnLinkedIn": 612,
+      "tagline": "Your local pharmacy, 74 times over."
+    },
+    "dataSources": [
+      "Company website",
+      "Company annual report 2025",
+      "Discovery meeting 2026-09-30",
+      "Oslo workshop 2026-10-21",
+      "Regional business press",
+      "Company LinkedIn page"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-02-1",
+      "fullName": "Torbjørn Lie",
+      "pronouns": "he/him",
+      "title": "CFO",
+      "email": "torbjorn.lie@linneaapotek.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "Owns the budget; Amira reports to him. Has not met Tideline at all. Wants a comparison with SAP's own planning module before he allocates anything. Close to the owner Skarven and measured on the working-capital target."
+    },
+    {
+      "id": "s-02-2",
+      "fullName": "Kristin Aas",
+      "pronouns": "she/her",
+      "title": "IT Architect, SAP",
+      "email": "kristin.aas@linneaapotek.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "neutral",
+      "influence": "medium",
+      "notes": "Runs the SAP S/4HANA landscape with a small team. Skeptical at the workshop about data leaving Norway; moved to neutral after the written security and data-residency answers on 9 Nov. Norway is EEA, not EU: she may raise residency again in the DPA review."
+    },
+    {
+      "id": "s-02-3",
+      "fullName": "Jørgen Moe",
+      "pronouns": "he/him",
+      "title": "Category Manager, Cosmetics and Skincare",
+      "email": "jorgen.moe@linneaapotek.example",
+      "buyingRole": "user",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Enthusiastic user. Plans sun care and Christmas gift sets in his own Excel file. Loved the cosmetics seasonality view in the demo. Good voice inside the chain but no budget influence."
+    }
+  ],
+  "deal": {
+    "id": "deal-02",
+    "name": "Linnea Apotek: Enterprise, store replenishment for 74 pharmacies",
+    "ownerId": "tm-sofia",
+    "supportingTeam": [
+      "tm-elin",
+      "tm-priya"
+    ],
+    "stage": "demo",
+    "probability": 40,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-09-17",
+    "expectedCloseDate": "2027-03-31",
+    "source": "inbound_webinar",
+    "sourceDetail": "Attended the Tideline webinar 'Forecasting in Volatile Categories' on 2026-09-15 and answered the poll that seasonal OTC categories were her biggest problem. Elin Sjöberg followed up and booked the discovery meeting.",
+    "tier": "enterprise",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "fresh",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 165000,
+      "implementation": 60000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 225000
+    },
+    "budget": {
+      "status": "in_process",
+      "statedAmount": "somewhere between 1.5 and 2 million kroner a year",
+      "maxAnnualEur": 171000,
+      "statedBy": "Amira Haddad",
+      "fiscalTiming": "Not allocated for 2026. Amira will bring it into the Q1 2027 budget review; the fiscal year is the calendar year.",
+      "notes": "CFO Torbjørn Lie owns the budget and wants a comparison with SAP's planning module before allocating anything. The owner's working-capital programme is the budget argument. The indicative Enterprise price (EUR 165,000, about NOK 1.9 million) is at the top of Amira's range; implementation (about NOK 700,000) comes on top."
+    },
+    "meddic": {
+      "metrics": [
+        "Expiry write-offs about NOK 14 million a year (vitamins, supplements, skincare)",
+        "Availability on the top 200 cold-and-flu SKUs drops to about 88% in peak weeks against a 97% target",
+        "OTC and front-of-store inventory about NOK 260 million; owner target is 15% less inventory by end of 2027",
+        "Supply chain team of six spends about 60% of its time chasing store orders"
+      ],
+      "economicBuyer": "Torbjørn Lie, CFO. Not met; Amira reports to him.",
+      "decisionCriteria": [
+        "Proof of Value accuracy against current SAP proposals at store-SKU-week level, volume-weighted, with intermittent items reported separately",
+        "Comparison with SAP's own planning module (CFO's request)",
+        "Integration effort on SAP S/4HANA for Kristin Aas's team",
+        "Data residency and DPA acceptable to IT (EU hosting, Norway is EEA)",
+        "Annual cost within NOK 1.5-2 million"
+      ],
+      "decisionProcess": "Amira builds the case; PoV results on 15 Dec; the CFO wants an SAP-module comparison; Amira takes it into the Q1 2027 budget review; the CFO approves. Kristin Aas must sign off the architecture and DPA. No date or meeting with the CFO yet.",
+      "paperProcess": "Mutual NDA signed 2026-11-20. DPA review by Kristin Aas and Linnea's legal counsel expected. Any procurement requirements from the owner Skarven are unknown.",
+      "identifiedPain": [
+        "Seasonal stockouts in cold-and-flu and allergy season",
+        "Expiry write-offs on vitamins and skincare",
+        "74 pharmacies ordering in 74 different ways",
+        "Owner pressure on working capital",
+        "Planner and analyst time lost to manual order chasing"
+      ],
+      "champion": "Amira Haddad: strong and credible, but demands rigour and has not yet been tested in front of her CFO",
+      "competition": [
+        "SAP's own planning module (CFO's suggestion)",
+        "Kinetiq SCM (presented in spring 2026; Amira finds it too expensive)",
+        "Status quo: SAP reorder points and pharmacist judgement"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "ERP vendor's own planning module",
+        "status": "active",
+        "notes": "Torbjørn Lie wants a comparison before any budget decision. Kristin's team would like one vendor. No timeline or scope from SAP that we know of; Amira thinks it is a longer project."
+      },
+      {
+        "name": "Kinetiq SCM",
+        "status": "active",
+        "notes": "Presented to Amira in spring 2026 via their implementation partner. Amira: 'a lot of software and a lot of consultants'; too expensive. Not formally out."
+      },
+      {
+        "name": "Status quo (SAP reorder points and pharmacist judgement)",
+        "status": "status_quo",
+        "notes": "Pharmacy managers like their autonomy; doing nothing costs nothing in the budget."
+      }
+    ],
+    "risks": [
+      "Single-threaded through Amira: the CFO and economic buyer Torbjørn Lie has never met Tideline",
+      "The CFO wants a comparison with SAP's planning module before any budget, which could push the decision into Q2 2027",
+      "Kristin Aas's data-residency concern was answered (EU hosting, Sweden primary) but Norway is EEA, not EU, and it may come back in the DPA review",
+      "The PoV has to be airtight: Amira checks every number, and the sloppy MAPE slide at the workshop already cost some credibility",
+      "Indicative price at the top of the stated budget range, with implementation on top",
+      "They may be shopping for a benchmark to strengthen an SAP or Kinetiq decision",
+      "Adoption: pharmacists have strong autonomy over ordering"
+    ],
+    "nextStep": {
+      "date": "2026-12-15",
+      "description": "PoV results presentation on Teams: Priya presents, Sofia runs the meeting. Push for Torbjørn Lie to join, or a 20-minute slot with him right after.",
+      "ownerId": "tm-priya"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-09-17",
+      "exitedAt": "2026-09-30",
+      "triggerActivityId": "a-02-001",
+      "changedBy": "tm-elin",
+      "note": "Webinar attendee with a strong poll answer on seasonal categories; Elin followed up."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-09-30",
+      "exitedAt": "2026-10-21",
+      "triggerActivityId": "a-02-003",
+      "changedBy": "tm-sofia",
+      "note": "Discovery held with Amira. Pain is real (seasonal stockouts, expiry write-offs, owner pressure on working capital). Budget range stated, not allocated."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-10-21",
+      "exitedAt": "2026-11-06",
+      "triggerActivityId": "a-02-005",
+      "changedBy": "tm-sofia",
+      "note": "Oslo workshop with Amira, Kristin and Jørgen. Amira is the champion; CFO identified as economic buyer; tailored demo booked for 6 Nov."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-11-06",
+      "exitedAt": null,
+      "triggerActivityId": "a-02-006",
+      "changedBy": "tm-sofia",
+      "note": "Tailored store-replenishment demo on Linnea sample data. PoV agreed in principle, pending NDA and data extract."
+    }
+  ]
+}

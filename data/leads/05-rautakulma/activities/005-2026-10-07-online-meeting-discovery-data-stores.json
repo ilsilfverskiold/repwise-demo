@@ -1,0 +1,523 @@
+{
+  "id": "a-05-005",
+  "leadId": "lead-05",
+  "type": "online_meeting",
+  "date": "2026-10-07T10:00:00+03:00",
+  "title": "Deeper discovery with Mikko and Riikka: seasonal buying, stores and data",
+  "ownerId": "tm-marcus",
+  "summary": "Riikka walks through seasonal pre-buys, DC-to-store replenishment and store overrides; Marcus outlines how a cash-release estimate would be calculated. Data exists per store per day since 2019, but AX 2012 is in a change freeze before the D365 migration. Antti declined because of a cutover rehearsal. Agreed to an on-site visit in Tampere on 29 October.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-roi"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 50,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Riikka Salo",
+      "title": "Head of Supply Chain & Purchasing",
+      "side": "prospect",
+      "personId": "s-05-1"
+    },
+    {
+      "name": "Mikko Lahtinen",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "p-05"
+    }
+  ],
+  "agenda": [
+    "Goals of the Kassavirta 2027 working-capital programme",
+    "Seasonal buying and store replenishment today",
+    "Data: what exists in AX 2012, the webshop and the POS",
+    "How Tideline would estimate the cash release (the method)",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:14",
+      "text": "Hi! Hello, hello. Can you, can you hear me okay?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:00:23",
+      "text": "Yes, we hear you. Wait, there is an echo. Mikko, is your laptop also, yes, close it, close it. [laughter] Okay. We are in the same room, Marcus, Mikko is here with me."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:56",
+      "text": "Oh, nice, a two-for-one. Hi Mikko! Hi Riikka, really nice to meet you. I'm Marcus, I've heard a lot about you already."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:01:15",
+      "text": "Only good things, I hope. Mikko does not say many things, so I think yes. [laughter]"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:01:29",
+      "text": "Good things."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:36",
+      "text": "[laughter] Okay, perfect. So, um, quick check, I'd invited Antti as well, is he joining, or?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:01:52",
+      "text": "He said sorry. They have a cutover rehearsal for the new ERP this week, all IT is in a bunker. He said send him the recording."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:02:13",
+      "text": "Antti says sorry a lot this year."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:23",
+      "text": "[laughter] Okay, no worries, we'll record it. So I put a little agenda in the invite. Um, the goals, then how buying and replenishment works today, what data you have, and then, Mikko, the thing you asked me for, the method, how we'd actually count the ten percent. Cool. Cool. So Riikka, Mikko told me about Kassavirta 2027, the ten to fifteen million. How does that look from your side? Like, is that a number your team, um, feels?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:03:38",
+      "text": "Oh, we feel it. [laughter] Every month I get a list from Mikko's controllers, the top hundred SKUs by stock value with no sales in ninety days. It is a long list. And then in November it snows and the stores call me because they have no shovels. So I am the person who has too much and too little at the same time."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:41",
+      "text": "So walk me through it. Let's say garden. When do you buy, how do you decide how much?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:04:55",
+      "text": "Okay. Garden we buy in October and November for delivery in March, April, May. So we are buying now, actually, this month. The buyers take last year's sales by store, they look at what was left over, they add their feeling, and they put it in Excel. Then there is a big Excel per category that sums it up, and that is the pre-buy. Most of it comes to the DC in Lempäälä and goes to stores in waves. Some things, soil, peat, the big bags, the supplier delivers directly to stores. And once the season starts, it is AX. Reorder points. Min and max per SKU per store. The stores get proposals every night and the store manager approves or changes. And they change a lot. A store manager in, let us say, Hämeenlinna, he remembers that two years ago he ran out of grills on the first warm weekend, and he never forgets, so he orders for the worst case. Every store keeps its own small safety stock on top of our safety stock."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:30",
+      "text": "The hidden buffer. Yeah. We see that a lot. And the min and max, who sets those?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:07:44",
+      "text": "My team, once a year, in January. Twenty-eight thousand SKUs times thirty-eight stores. Nobody does it properly, it is impossible. So half of them are from 2021."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:08:09",
+      "text": "Some from 2019."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:08:14",
+      "text": "Some from 2019. [laughter] Thank you, Mikko."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:23",
+      "text": "So they don't move with the season at all? Like, the min for a snow shovel in July is the same as in December?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:08:37",
+      "text": "For some items we switch them on and off by hand. Seasonal flag. But in between, yes, it is the same. And the result is what Mikko said: this spring we had twenty-two percent of the garden range left at the end of June. We sold it at thirty, forty, fifty percent off. And last November, nine stores without shovels on the Saturday, and four thousand sitting in Lempäälä."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:09:31",
+      "text": "Twenty-two percent. Okay. And roughly, what's the value of the garden range, like the pre-buy?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:09:45",
+      "text": "The pre-buy for garden is around twenty-four million at cost. Winter and heating is maybe eighteen. Mikko knows exactly."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:10:06",
+      "text": "Twenty-three point eight. Seventeen point five."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:16",
+      "text": "[laughter] Of course you do. Okay, I'm writing that down. And the twelve buyers, how much of their week goes into the Excel side of this?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:10:37",
+      "text": "I would say one day a week. More in pre-buy season. Two of my buyers are very experienced, they have been here twenty-five years, and the big Excel is really their brain. One of them retires in 2028. I do not sleep well about that."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:17",
+      "text": "Yeah. That's a, that's a real risk. Um. And, Riikka, Mikko mentioned you looked at Averly in the spring?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:11:33",
+      "text": "Yes. Nice people. It looks like Excel, which my buyers liked. But when I asked about thirty-eight stores and transfers between stores and the DC, it was, hmm. Nice for ten stores. Not for thirty-eight."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:06",
+      "text": "Yeah, multi-location is really where we're different. We do the DC-to-store planning, what we call multi-echelon, and transfers between stores, so if Tampere has forty shovels and Lahti has none, it, it proposes the move."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:12:39",
+      "text": "That would be nice. Today the stores call each other. [laughter] Really. They call each other."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:53",
+      "text": "I love that. Okay, the store phone network. [laughter] So, the ERP partner and Kinetiq, Mikko mentioned that last time. Riikka, did you see their demo?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:13:14",
+      "text": "I saw forty slides. Antti saw the demo. He liked that it is the same partner as for D365. One project, one partner, he says. I think it is very big for us. And it starts after the migration anyway."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:49",
+      "text": "Got it. Okay, so, data. This is the boring part but it's, like, the most important part. What do you actually have, and where does it live?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:14:10",
+      "text": "Sales receipts per store per day, in AX, since 2019. Stock per store per day we have since 2022 only, because before that the reporting database did not keep history. The webshop is Magento, orders are there, and they come into AX also as one, how do you say, one virtual store. Trade customers are invoices in AX. Purchase orders and receipts from suppliers, also in AX."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:15",
+      "text": "Okay, that's actually a really good starting point. Promotions, campaigns, is that somewhere?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:15:29",
+      "text": "The weekly flyer. It is in, uh, in marketing's Excel. Every week we have a flyer with maybe forty items. I can get the list for two years."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:53",
+      "text": "Perfect. And to get an extract out, two years of sales and stock, is that something Antti's team has to do?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:16:09",
+      "text": "Normally yes. But now, hmm. AX is frozen. Since August, no changes in AX, no new integrations, nothing, until the migration. Antti is very strict. Any request that touches AX, he says after go-live. But an extract is not a change, it is only reading. That is my argument. [laughter] We have Jari, he is our Power BI person, he can export from the reporting database, that is a copy, it does not touch AX. I think I can do it without bothering Antti too much."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:17:41",
+      "text": "The extract is easy. The integration is not the extract."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:17:52",
+      "text": "No, true, true. Fair point. The live integration is a separate conversation, and we should have that with Antti. Um, we have a file-based connector for AX 2012 that a few customers use, and then there's a native D365 connector for after the migration. So there are options. Okay, Mikko, the method. You asked me how we'd count the ten percent. So, let me share my screen. Can you see the, the spreadsheet?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:19:00",
+      "text": "Yes. It is small. Okay, now it is big."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:19:10",
+      "text": "Cool. So this is our ROI workbook, the one Elin sent, but I've, um, I've started filling it in with what you told me. There are basically three places the money comes from. One, safety stock. Today the safety stock is whatever the min and max and the store managers' buffer adds up to. We calculate the safety stock each SKU in each store actually needs for a target service level, given how volatile it is and how reliable the supplier is. For a lot of fast, stable items that's lower than today; for some it's higher. Two, the seasonal pre-buy, the twenty-three point eight and the seventeen point five. If the forecast per store is better, you buy less of what ends up left over. And three, rebalancing, moving stock to where it sells instead of marking it down. And then, um, the way we prove it is the backtest. We take, say, two years of your history, we let the model forecast a period it hasn't seen, and we simulate what stock you would have had if you'd followed its proposals, against what you actually had."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:23:04",
+      "text": "How do you separate the effect of the tool from the weather? Last spring was early. This spring could be late."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:23:29",
+      "text": "Yeah, so, um, that's a really good question. The model has the weather in it, so, I mean, it, it knows when it was warm, so, uh. Honestly, Mikko, I'd rather have Priya answer that properly than give you a half answer. She's our solutions engineer, she does this all day. Can I bring her next time?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:24:28",
+      "text": "Ok. Bring her."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:24:35",
+      "text": "That is a typical Mikko question. [laughter] He asked our auditor the same about the inventory write-downs."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:24:51",
+      "text": "[laughter] I believe it. Okay, so the shape of it, just so you see the logic. If I take the numbers you gave me and our lowest typical range, it looks something like this. On the seasonal pre-buys, if we cut the leftovers from twenty-two percent to, say, fifteen, on twenty-three point eight million at cost, that's about one point seven million less garden stock at the end of the season, plus whatever you'd have lost on the markdown. Similar logic on winter. And then the safety stock part across the core range is usually the biggest chunk. So the ten million, um, from the outside it looks very doable, but I want to say it carefully, I won't put a number in front of you until we've run it on your data."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:26:58",
+      "text": "Good. Do not."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:27:07",
+      "text": "Can I ask, the store managers. If the system says ten grills and the store manager wants twenty. What happens?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:27:24",
+      "text": "Great question. So, they can override, and the override is tracked. We show the store manager why the forecast says ten, like, um, last year's sales, the weather forecast, the flyer, and if he still wants twenty, fine, he can do that. And then over time you see whose overrides help and whose don't. Some customers use that in their monthly reviews. Gently. [laughter]"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:28:24",
+      "text": "Gently. Hmm. I have some store managers who will need not so gently. [laughter] No, but this is important. In Rautakulma the store managers are kings. Juha likes that. Our CEO. It is a family company, the store managers are like family also, some of them. If they feel controlled, they will order by phone. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:29:32",
+      "text": "The famous phone network. Okay. Um, Riikka, how does a normal week look for your buyers, like what actually happens on a Monday?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:29:53",
+      "text": "Monday morning the buyers look at the DC stock and the supplier deliveries. Big suppliers, paint, tools, we have EDI. Small suppliers, email and phone. Then the stores have their proposals every night, the DC picks Tuesday to Friday, trucks go to the stores two to five times a week depending on size. Tampere flagship every day. Small stores in, let's say, Kankaanpää, twice. Lead times, domestic two to ten days. Import from Asia, garden furniture, grills, some tools, twelve to sixteen weeks. Germany and Poland, two to four weeks. And some suppliers are, hmm, creative with their lead times. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:31:36",
+      "text": "[laughter] We have a, a feature for exactly that, we model the lead-time variability per supplier, so the safety stock knows that supplier X is always a week late. Okay, I'm going to stop sharing. [inaudible] There."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:32:12",
+      "text": "What does it cost?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:32:19",
+      "text": "So, um, like I said on the phone, for your size, twenty-eight thousand SKUs and thirty-eight stores, you're in our Enterprise tier. That starts at a hundred and forty thousand euro a year, and I'd expect you around a hundred and fifty with the S&OP scenario module included, which you'd want for the seasonal buys. Plus implementation, for Enterprise that's forty-five to ninety thousand one-off, depending on the integration. I'd guess, um, seventy-ish for you. No per-user fees, so all the buyers and all the store managers."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:33:45",
+      "text": "Two hundred and twenty the first year."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:33:55",
+      "text": "Roughly, yeah. If we're in the right ballpark on the ten million, that's, um, paid back pretty fast."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:34:46",
+      "text": "Ok."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:34:55",
+      "text": "That is a good ok. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:35:02",
+      "text": "[laughter] I'm learning the different oks. Okay. So, timing, Riikka, from your side, when would you want something like this working?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:35:21",
+      "text": "Honestly? Yesterday. [laughter] But realistic, I want it for the winter season 2027. Pre-buy for winter is in April and May. So if we could have it before April, then we can use it for the winter pre-buy. And the garden pre-buy for 2028 is October 2027."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:36:10",
+      "text": "Before April. Okay. That's, um, that's ambitious but let's see. And Antti's migration, go-live is Q3 next year, right?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:36:31",
+      "text": "September. If everything goes well. Everything never goes well. [laughter]"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:36:45",
+      "text": "September is the plan."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:36:52",
+      "text": "So the question will be whether we connect to AX now and switch later, or wait for D365. I think we can make the first one work, but I definitely want Antti in that conversation."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:37:18",
+      "text": "I will try. He is, how do you say, he is protecting his project. I understand him. If the migration fails, it is his head."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:37:39",
+      "text": "Totally. Okay. Um, so what I'd love to do next is come to Tampere. See a store, see the DC maybe, sit with you, Riikka, and your team, and bring Priya, our solutions engineer, so she can answer Mikko's weather question properly and look at what data we'd need. Would that work?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:38:17",
+      "text": "Yes! Come. We can go to the Hervanta store, it is fifteen minutes from HQ and it is a typical one, not too big, not too small. And the store manager there, Pekka, he is a good one to show you the overrides. [laughter] And in our coffee room we have karjalanpiirakka on Thursdays. They are famous."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:39:01",
+      "text": "Karjala, karjalan-piirakka? The little rice pies? Okay, you had me at karjalanpiirakka. [laughter] Thursday it is then. What about Thursday the twenty-ninth of October?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:39:27",
+      "text": "Let me look. Twenty-nine. Yes, I am free. Mikko?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:39:41",
+      "text": "Morning. Half an hour. I have the board in the afternoon."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:39:55",
+      "text": "Half an hour is great. And could you ask Antti to join, even for an hour? I think that one's important."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:40:11",
+      "text": "I will ask him. I promise nothing."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:40:18",
+      "text": "Fair. Okay, um, so before I let you go. Riikka, what would make this a success for you, if we look back in, like, two years?"
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:40:40",
+      "text": "Hmm. That my buyers stop living in Excel. That when it snows, the shovels are already in the store. And that the list from Mikko's controllers is short. [laughter] And that my two old buyers can retire and I do not lose their brain."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:41:22",
+      "text": "Beautiful. Mikko?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:42:13",
+      "text": "Ten million."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:42:18",
+      "text": "[laughter] Ten million. Clear. Okay, so let me summarise what I've got, and correct me. Today: AX reorder points set once a year, some from 2019, store managers adding their own buffer, Excel pre-buys of about twenty-four million garden and seventeen and a half winter, twenty-two percent garden left over this year, stockouts on the first snow. Data: sales per store per day since 2019, stock since 2022, webshop as a virtual store, flyer list in marketing's Excel. AX is frozen until go-live in September, so a live integration is Antti's call, but Jari can export from the reporting database. Goal: ten million, before the winter pre-buy if possible."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:44:08",
+      "text": "Yes. Correct. You listen well, for a fast talker. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:44:20",
+      "text": "[laughter] Mikko's been training me. Okay, then next steps. I'll send the invite for the twenty-ninth, with an agenda. Priya and I will write up the backtest method properly, one page, so Mikko can poke holes in it. Riikka, you'll check with Jari what can be exported without touching AX, and ask Antti about the twenty-ninth."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:45:06",
+      "text": "Yes. And I send you the store list, which stores are big, which are small, so you know."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:46:03",
+      "text": "Thank you both! Mikko, I'll let you go."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:46:12",
+      "text": "Hei."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:46:28",
+      "text": "He has gone. [laughter] Okay, Marcus, I have five more minutes, can I ask you something about the store transfers? How does it decide which store gives and which store takes?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:46:52",
+      "text": "Yeah, of course. So, um, simplified, it looks at the forecast for each store for the next, say, two weeks, and the stock each store has, and the cost of moving it, the truck is going anyway or not. If store A has more than it'll sell before the season ends and store B will run out, it proposes moving from A to B. And the buyer approves. It's not automatic unless you want it to be."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:47:55",
+      "text": "And it knows that the truck to Kankaanpää goes only Tuesday and Friday?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:48:07",
+      "text": "You'd set the delivery schedule per store, yeah. Priya can show you exactly in Tampere. I don't want to, um, overpromise the details."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:48:28",
+      "text": "Good. I hate overpromise. Our ERP partner overpromises. [laughter] Okay. Thank you Marcus. This was good."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:48:47",
+      "text": "Thank you Riikka! Hey, can I ask, quick one. Was that good for Mikko? I honestly can't tell."
+    },
+    {
+      "speaker": "Riikka Salo",
+      "timestamp": "00:49:03",
+      "text": "He stayed until the end. And he asked the price. That is a good sign. [laughter] See you in Tampere. Bring warm shoes, end of October can be snow already."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:49:24",
+      "text": "Warm shoes. Noted. Moi moi!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Send the invite and agenda for the Tampere HQ and Hervanta store visit on 29 October",
+      "due": "2026-10-09"
+    },
+    {
+      "owner": "Marcus Ek",
+      "description": "Write up the backtest and cash-release method on one page with Priya, including how weather effects are separated",
+      "due": "2026-10-23"
+    },
+    {
+      "owner": "Riikka Salo",
+      "description": "Check with Jari (Power BI) what can be exported from the reporting database without touching AX",
+      "due": "2026-10-23"
+    },
+    {
+      "owner": "Riikka Salo",
+      "description": "Ask Antti Korhonen to join the Tampere visit, at least for the integration discussion",
+      "due": "2026-10-16"
+    },
+    {
+      "owner": "Riikka Salo",
+      "description": "Send the store list with sizes and delivery schedules",
+      "due": "2026-10-16"
+    }
+  ],
+  "repNotes": "Riikka = gold. Talks, laughs, knows every number. Champion material.\nMikko asked 1 real question (separate tool effect from weather) and I fumbled it. Bring Priya.\nAX FROZEN since Aug until migration go-live Sept 2027!! Antti skipped (cutover rehearsal). Extract via Jari/reporting DB is ok.\nPre-buy garden 23.8M, winter 17.5M. 22% garden left over. Riikka wants it live before winter pre-buy in April. Hmm.\nTampere 29 Oct, Mikko 30 min. Karjalanpiirakka!"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "a-06-009",
+  "leadId": "lead-06",
+  "type": "email",
+  "date": "2026-09-30T16:12:00+02:00",
+  "title": "Marcus sends the \"startup proposal\" at EUR 18,000 a year",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus sends a one-year Starter proposal at a 'startup price' of EUR 18,000 a year (list EUR 30,000) plus EUR 8,000 implementation, valid until 31 October, and offers to join a board conversation.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-06-proposal"],
+  "threadId": "thr-06-proposal",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Freja Kjær", "email": "freja@kjaerbotanicals.example" }],
+  "cc": [{ "name": "Mads Kjær", "email": "mads@kjaerbotanicals.example" }],
+  "subject": "Your Tideline proposal: startup pricing",
+  "body": "Hej Freja, hej Mads,\n\nGood news! I've managed to get you onto our startup pricing, so the proposal is attached:\n\n- Tideline Starter: EUR 18,000 per year instead of the list price of EUR 30,000\n- Implementation: EUR 8,000 fixed (50% at kickoff, 50% at go-live)\n- One-year term, so no long lock-in\n- Live in 4-6 weeks: sign by 31 October and you'd be up and running before Christmas, ready for the spring batches\n\nI know it's still above the 100,000 kroner you mentioned, Freja, but it's a big step, and with 1,400 fewer balm jars in the bin in one season alone (from Priya's backtest) I really think it pays for itself. Happy to join a call with your board if that helps, I can explain the numbers.\n\nThanks again for the coffee and the cardamom buns. My partner is using the Havtorn Serum every night and says thank you!\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Kjaer_Botanicals_2026-09-30.pdf", "documentId": "doc-06-proposal" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "a-13-003",
+  "leadId": "lead-13",
+  "type": "email",
+  "date": "2026-08-13T23:14:00+02:00",
+  "title": "Erik replies at 23:14: Thursday next week",
+  "ownerId": "tm-elin",
+  "summary": "Erik replies late at night agreeing to a meeting on Thursday the following week and says he will bring Fredrik.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-13-first-contact",
+  "direction": "inbound",
+  "from": { "name": "Erik Nyström", "email": "erik.nystrom@nystrombygghandel.example" },
+  "to": [{ "name": "Elin Sjöberg", "email": "elin.sjoberg@tideline.example" }],
+  "cc": [{ "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }],
+  "subject": "Re: Six branches, one stock picture: Tideline for Nyström Bygghandel",
+  "body": "OK. Thursday next week. 13:00. Fredrik comes too.\n\n/Erik",
+  "attachments": []
+}

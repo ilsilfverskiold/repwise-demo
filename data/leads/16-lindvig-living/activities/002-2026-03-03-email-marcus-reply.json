@@ -1,0 +1,22 @@
+{
+  "id": "a-16-002",
+  "leadId": "lead-16",
+  "type": "email",
+  "date": "2026-03-03T14:22:00+01:00",
+  "title": "Marcus replies to Mette and proposes a Google Meet",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus replies the same afternoon, proposes a 30-minute Google Meet on 10 March and attaches the one-pager. On her price question he says it 'depends a lot on the setup' and suggests talking first.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-16-mette",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Mette Kragh", "email": "mette.kragh@lindvigliving.example" }],
+  "cc": [],
+  "subject": "Lindvig Living x Tideline",
+  "body": "Hej Mette,\n\nThanks so much for reaching out! Eleven weeks sold out on your bestseller, through Black Friday, ouch. And a warehouse full of chairs at the same time is pretty much the exact problem we wake up for, so I'd love to hear more.\n\n(Full disclosure: I ordered a sofa last autumn and it took fourteen weeks. We sat on beanbags until January. So I feel this one personally.)\n\nHow about a 30-minute Google Meet next Tuesday, 10 March, at 10:00? I'll send an invite; just move it if it doesn't suit. I'd mostly like to listen: how you plan today, the Poland and Vietnam lead times, and what good would look like for you.\n\nOn pricing: it depends a lot on the setup (number of products, locations, which modules), so let's talk first and then I'll make sure you get the right package. I've attached a one-pager in the meantime.\n\nLooking forward to it!\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" }
+  ]
+}

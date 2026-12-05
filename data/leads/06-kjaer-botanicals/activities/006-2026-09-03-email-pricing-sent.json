@@ -1,0 +1,25 @@
+{
+  "id": "a-06-006",
+  "leadId": "lead-06",
+  "type": "email",
+  "date": "2026-09-03T08:52:00+02:00",
+  "title": "Marcus sends pricing: Starter at EUR 30,000 a year plus EUR 8,000 implementation",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus sends the pricing sheet and recommends Starter at EUR 30,000 a year plus a fixed EUR 8,000 implementation, noting that the shelf-life module Fresh would require Growth.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": ["mat-pricing"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-06-pricing",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [
+    { "name": "Freja Kjær", "email": "freja@kjaerbotanicals.example" },
+    { "name": "Mads Kjær", "email": "mads@kjaerbotanicals.example" }
+  ],
+  "cc": [],
+  "subject": "Tideline pricing for Kjær Botanicals",
+  "body": "Hej Freja, hej Mads,\n\nThanks again for yesterday! Priya is still smiling about \"a bit in love\".\n\nAs promised (Mads, price first!), here's our pricing. The full sheet is attached; the short version for you:\n\nStarter: EUR 30,000 per year\n- Forecast and Replenish (reorder proposals with your lead times and minimum batches)\n- Standard Shopify connector, including the B2B orders\n- Up to 5,000 products and 2 locations, so plenty of room to grow into Germany\n- No per-user fees, so Freja, Mads, Sofie and Line can all use it\n- Email support and onboarding webinars\n- Implementation: EUR 8,000 fixed, live in 4-6 weeks\n\nThe shelf-life view Priya showed (the red jars) is our Fresh module. It's an add-on on our Growth tier (EUR 72,000 plus EUR 12,000 for Fresh), which honestly is built for much bigger catalogues, so I wouldn't push you there. Starter covers the ordering side, and that's where most of the waste reduction comes from, like the balm example.\n\nI know this is more than the number you mentioned, Freja, but I really believe in the fit, and I'd love to talk it through properly when I'm in Copenhagen on the 15th. I'm sure we can find a way to make it work.\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Pricing_2026.pdf", "materialId": "mat-pricing" }
+  ]
+}

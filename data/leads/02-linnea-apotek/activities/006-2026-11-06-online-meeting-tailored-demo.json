@@ -1,0 +1,519 @@
+{
+  "id": "a-02-006",
+  "leadId": "lead-02",
+  "type": "online_meeting",
+  "date": "2026-11-06T13:00:00+01:00",
+  "title": "Tailored demo: store-level replenishment on Linnea sample data",
+  "ownerId": "tm-sofia",
+  "summary": "Priya demos store-level forecasts and order proposals on a sample of 12 Linnea pharmacies (18 months), including data issues she found, intermittent items in the smallest pharmacy, expiry-aware ordering and an exceptions-first approval queue. Jørgen is enthusiastic about the cosmetics seasonality view. Kristin asks for the read-only S/4HANA connector details and repeats her request for written data-residency answers. A free Proof of Value on all 74 pharmacies is agreed in principle, with metrics fixed in advance, pending NDA and data extract.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 62,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Amira Haddad",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-02"
+    },
+    {
+      "name": "Kristin Aas",
+      "title": "IT Architect, SAP",
+      "side": "prospect",
+      "personId": "s-02-2",
+      "leftEarly": true
+    },
+    {
+      "name": "Jørgen Moe",
+      "title": "Category Manager, Cosmetics and Skincare",
+      "side": "prospect",
+      "personId": "s-02-3",
+      "joinedLateMinutes": 8
+    }
+  ],
+  "agenda": [
+    "Recap of the workshop and what we built (Sofia)",
+    "What we found in the sample data (Priya)",
+    "Store-level forecasts for seasonal and slow items, including Odda (Priya)",
+    "Order proposals: approval queue, pack sizes, expiry (Priya)",
+    "Cosmetics seasonality and pre-season buys (Priya, Jørgen)",
+    "S/4HANA connector and data flow (Kristin, Priya)",
+    "Proof of Value: scope, data, method, timeline (Priya, Sofia)"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:06",
+      "text": "Hi everyone, happy Friday. Amira, Kristin, can you hear us?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:00:15",
+      "text": "Yes. Hi. Jørgen is on a supplier call, he'll be a few minutes late."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:00:26",
+      "text": "Hi. I have to leave at quarter to two, just so you know. Change advisory board, again."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:40",
+      "text": "Noted, we'll do the SAP part before you go. Quick recap and then Priya takes over. Since Oslo, Kristin sent us the sample, thank you, twelve pharmacies, eighteen months, sales and stock, no customer fields. Priya has built a sandbox on it. Today is about whether it looks like your reality, and then the Proof of Value. Priya?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:19",
+      "text": "Thanks. Let me share. Can you see my screen?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:01:27",
+      "text": "We see Nordic Grocers. I thought nobody cared about Nordic Grocers."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:35",
+      "text": "[laughter] Wrong tab, sorry. There. Now you should see Linnea sample. That's your data. Before I show anything pretty, I want to show you three things I found in the data, because if I don't understand your data, nothing after this matters."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:02:05",
+      "text": "Go on."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:08",
+      "text": "One. Sandvika has two weeks of almost zero sales in February. I'm guessing that's not a demand collapse."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:02:22",
+      "text": "Refit. They were closed for a new counter. Good catch."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:31",
+      "text": "So I've flagged it as a closure, otherwise the model thinks Sandvika has a February problem. Two. There's a vitamin D range where the item codes stop in June and new ones start the same week. I think that's your own-brand relaunch?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:03:00",
+      "text": "Linnea Hverdag. Yes. We replaced the old private label."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:09",
+      "text": "So I've linked old to new, so the new items inherit the history. And three, Majorstuen has negative stock on about forty items. Returns at the till, I'd guess, booked before the goods receipt."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:03:33",
+      "text": "That's, yes. That's a known POS thing. It corrects itself overnight. Mostly."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:43",
+      "text": "Mostly is fine, I just treat negative as zero. I'm telling you this because in a Proof of Value I'd write every one of these into the method, so you can see what I changed and why."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:04:09",
+      "text": "Good. That's, honestly, that's more than the last vendor found in six weeks."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:20",
+      "text": "Okay. Now the forecasts. Let me start where Amira's problem starts, the cold season. This is Lillestrøm, a medium pharmacy, and this is a nasal spray, top-twenty seasonal item. Blue is actual, orange is what the model would have forecast. And you can see the season starting here, week forty-one, and the forecast picks it up in the same week, not two weeks later. If I click 'Why this number?' on week forty-two, here's the breakdown. Base level, seasonality, a temperature drop of about six degrees in the week before, and a small negative from autumn break."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:05:24",
+      "text": "And what did SAP propose that week?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:05:30",
+      "text": "I don't have the proposals in the sample, only sales and stock. But I can see stock. Lillestrøm hit zero on this item on day three of week forty-two and stayed at zero for four days."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:05:56",
+      "text": "Yes. That's, that's the pattern. Okay."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:02",
+      "text": "And I want to be careful here. I ran a quick backtest on the sample, and I'm deliberately not going to give you a headline accuracy number from twelve pharmacies. You'd quite reasonably remember it, and it's too small a sample to defend. That's what the Proof of Value is for."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:06:37",
+      "text": "Good. Don't give me a number you can't defend. I'll remember it forever."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:48",
+      "text": "She will. I'm still hearing about the slide."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:06:55",
+      "text": "[laughter] Not from me."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:00",
+      "text": "Now Odda. My favourite pharmacy. This is a throat lozenge in Odda. It sells, look, zero, zero, one, zero, two, zero, zero. A normal forecast would say zero point four a week and be useless. What we show for items like this is the probability of selling at least one in a week, here about thirty percent, and how many it sells when it sells. And then the stock decision. At your availability target, the system says hold two. Not five, which is what's there now."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:07:58",
+      "text": "Why two and not one?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:03",
+      "text": "Because when it sells, it sometimes sells two, and the replenishment from the wholesaler to Odda takes two days, not one. If the lead time were one day, it would say one. If you click here, it shows the trade-off: one unit gives you about eighty-nine percent availability on this item, two gives ninety-seven."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:08:40",
+      "text": "Hi, hi, sorry, sorry. The supplier wanted to talk about Christmas, of course. What did I miss?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:09:27",
+      "text": "Odda has five lozenges and should have two."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:09:55",
+      "text": "[laughter] That's a sentence."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:13",
+      "text": "Welcome, Jørgen, your part is coming. Let me show the order proposal, because that's what a pharmacy manager would see. This is the approval queue for Lillestrøm for a Monday. Three hundred and twelve proposal lines, but the manager sees eleven first. These are the exceptions. This one is a big jump, cold season. This one is a new item. This one, look, is an expiry risk: a multivitamin, pack of six, the pharmacy sells about one every five weeks, and the remaining shelf life on the next delivery is fourteen months. So the system says, order the six, but flags that two of them will probably expire unless you move them."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:14:35",
+      "text": "Where does the fourteen months come from? Kristin said we don't have expiry per pharmacy."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:18",
+      "text": "Right. In the sample it's the shelf life from the item master minus the typical time since production, which I estimated from goods receipts. It's an approximation. If you get real expiry dates from the suppliers who send them, it gets better. I'd rather show you the approximation and say so."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:17:22",
+      "text": "Okay. And the pack-of-six problem. Can it say don't stock it here?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:58",
+      "text": "It can flag it. This list, range review candidates: items where the pack size is more than a year of sales at this pharmacy. In Odda that's two hundred and forty items. That's not a forecasting decision, that's a range decision, so we don't automate it, we give it to you."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:20:03",
+      "text": "Two hundred and forty items in Odda. Hmm. That's, I suspected something like that. Okay."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:20:46",
+      "text": "Some of those are mine, I'm sure. The premium skincare."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:17",
+      "text": "Some of them are definitely yours. Speaking of which, Jørgen, this is the seasonal view. Sun care, your file, but built from the data. The system has clustered your twelve pharmacies by how they sell sun care, not by size. Look, Bergen Sentrum clusters with the small ones, because, well, Bergen."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:23:22",
+      "text": "[laughter] Because it rains. Yes. That's true, actually. We always overstock Bergen in sun care."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:05",
+      "text": "And this is the season curve per cluster, with a range, so when you do the pre-season buy in February, you see the expected volume and the low and high case. And here, this is what I think you'll like, during the season it re-plans the allocation from the hub to the pharmacies every week, based on how each one actually started."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:26:34",
+      "text": "Can you show the Christmas gift sets? I sent those in the sample too."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:27:15",
+      "text": "Yes. Gift sets are one-shot buys, there's no history for the exact item, so the model uses look-alike items from last year. Here, last year's set from the same brand. And it gives you a pre-season quantity with a range. For this one, the model would have bought about thirty percent less for the Viken cluster and about the same for Oslo."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:29:44",
+      "text": "Okay. Okay, this is, yes. This is my whole June. In one screen. Can I have this tomorrow?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:30:33",
+      "text": "Jørgen."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:30:45",
+      "text": "I know, I know. Data first. But honestly, Amira, I'd use this. I'd actually use it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:30",
+      "text": "I'll take that as a data point. Kristin, before you have to go, shall we do the connector?"
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:31:54",
+      "text": "Yes, please. So, the sample was a flat file I built by hand. For production you said the standard S/4 connector. Which interfaces exactly, and what kind of user? I need to know if it's a technical user, what authorisations, and whether anything writes back."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:46",
+      "text": "Technical user, read-only, no dialogue access. The connector reads standard OData services and CDS views for material master, plant and storage-location stock, sales from the POS postings, open purchase orders and goods receipts. I'll send you the exact list with the authorisation objects. Nightly delta after an initial full load. Nothing writes back by default. The order proposals come out as a file or through our API, and you decide whether they become purchase requisitions in SAP or stay in our approval screen first."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:34:20",
+      "text": "Okay. Send me the list. And the residency answers. I still don't have them in writing, and my CISO asked me again yesterday. Apparently our new chair asked in a board meeting where our data is. All our data. So now everyone wants to know."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:35:13",
+      "text": "That's on me, I wanted to send them together with the connector details and I should have sent them separately. You'll have both on Monday. In writing, with the sub-processors and the DPA template."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:35:53",
+      "text": "Monday is fine. And to be clear, I'm not blocking anything. I just need to be able to answer when they ask me."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:36:22",
+      "text": "Completely understood. It's your name on it."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:36:34",
+      "text": "Exactly. Okay, I'll stay ten more minutes."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:46",
+      "text": "Then let me do the Proof of Value now, so you hear the data part. Amira, this is what I'd propose. Three to four weeks from when I have the data. All seventy-four pharmacies, the full OTC and front-of-store range, about nine thousand items. Twenty-four months of daily sales, weekly stock snapshots, and, important, the SAP proposals and what the pharmacies actually ordered, for as far back as you have them. Then the same backtest I described in Oslo. We pretend it's a Monday six months ago, forecast with only what you'd have known then, no peeking, check against what really sold, move a week forward, repeat, every week to the end of October."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:38:35",
+      "text": "Which six months?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:42",
+      "text": "May to October, if your data runs to the end of October. That gives you the end of allergy season, the summer and sun care, and the start of the cold season. I'd love a full cold season, but that would mean waiting until April."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:39:35",
+      "text": "No. May to October is fine. And the metrics?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:39:49",
+      "text": "Three numbers. Accuracy against your current method, one minus weighted MAPE at item-pharmacy-week, with the intermittent items reported separately, and bias next to it. The stock you would have held, in kroner. And the availability and expiry you would have had, from the simulation. Same data, same rules for both methods. And the item-level file."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:40:47",
+      "text": "I want the method written down and agreed before you see any results. All of it. Metric, level, weighting, what counts as baseline, how you treat the refits and the code changes. So that nobody, and I mean nobody, chooses the metric after seeing the numbers."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:40",
+      "text": "Yes. Completely agree. I'll send a one-page PoV plan next week and we sign it off before I touch the data. One question for you now, actually, because it matters. What's the baseline? The SAP proposal, or what the pharmacy actually ordered?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:42:29",
+      "text": "Hmm. That's a good question. The proposal is what the system says. The order is what really happened. Both, I think. Let me think about it and put it in writing."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:07",
+      "text": "Perfect. Both is fine, it's just two columns."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:43:20",
+      "text": "For the full extract, the NDA and the DPA come first. I said that in Oslo."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:43:41",
+      "text": "Yes. Our mutual NDA is with Amira already. The DPA template comes with Monday's email. If your legal can live with the NDA for the PoV and do the DPA properly for the contract, that's the fastest route. If not, we'll do the DPA first and I'll live with the delay."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:44:40",
+      "text": "I'll ask legal. Okay, I have to go. Thanks, Priya, the data part was good. Bye."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:45:21",
+      "text": "Thanks Kristin. Bye."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:45:35",
+      "text": "Amira, on timing. When would you want the results?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:46:02",
+      "text": "Before Christmas. I want to have them before I prepare the budget review in January. If I get the NDA signed next week and the extract to you by, say, the twentieth?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:15",
+      "text": "If I have the data by the twentieth, I can present the week of the fourteenth of December. Say the fifteenth."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:48:06",
+      "text": "The fifteenth works. I'll block it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:48:27",
+      "text": "And Amira, I'll ask my question again, politely. The fifteenth is the moment I'd want Torbjørn in the room. Even for twenty minutes."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:49:22",
+      "text": "I know. When I have the results. If the results are good, he'll see them. If they're not, there's nothing to see. That's the deal."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:50:21",
+      "text": "Fair. Can I ask what he's likely to ask, so we prepare for it either way?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:51:02",
+      "text": "Three things. What does it cost all-in, three years. How does it compare to doing it in SAP. And what does Skarven get, in working capital, by when. He'll ask about SAP first, I promise you."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:52:23",
+      "text": "Then we'll make sure the PoV gives you the working-capital number in kroner, by quarter. On SAP, I'll say again, I won't tell you what their module does. But I can give you the questions we'd ask any vendor, ourselves included, so you can compare on the same page."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:54:11",
+      "text": "That would actually help. Send that."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:54:32",
+      "text": "Can I ask something small? In the PoV, can you include the sun care and the gift sets separately? So I have my own numbers?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:55:31",
+      "text": "Yes. I'll report cosmetics and skincare as its own section. Christmas gift sets from last year will be a small sample, I'll tell you how small."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:56:32",
+      "text": "Amira, honestly, before we wrap up. What do you think? Not the polite version."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:57:09",
+      "text": "Not the polite version. It's the first time a vendor showed me Odda and didn't pretend. The data issues, the approximation on expiry, you said what you didn't know. I'm interested. I'm not convinced. The PoV decides."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:58:33",
+      "text": "That's exactly where I'd want you to be. Okay. Actions: Priya sends the PoV plan and the connector list, I send Kristin the security pack on Monday and you the comparison questions, you sign the NDA and get the extract to us by the twentieth, and we present on the fifteenth of December."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:00:29",
+      "text": "Yes. Good. Thank you both. And Priya, nice catch on Sandvika."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:01:00",
+      "text": "Thank you. Have a good weekend!"
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "01:01:20",
+      "text": "God helg! Bye."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the one-page PoV plan (metrics, level, weighting, baseline, data treatment) for sign-off before any analysis",
+      "due": "2026-11-12"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send Kristin the S/4HANA connector interface list and authorisation objects for the technical user",
+      "due": "2026-11-11"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send Kristin the security overview, written data-residency answers, sub-processor list and DPA template",
+      "due": "2026-11-09"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send Amira a neutral list of vendor-comparison questions she can use with any vendor",
+      "due": "2026-11-13"
+    },
+    {
+      "owner": "Amira Haddad",
+      "description": "Sign the mutual NDA and deliver the 24-month extract for all 74 pharmacies via SFTP; decide the baseline (proposals, actual orders or both)",
+      "due": "2026-11-20"
+    },
+    {
+      "owner": "Amira Haddad",
+      "description": "Block 15 December for the PoV results presentation",
+      "due": "2026-11-13"
+    }
+  ],
+  "repNotes": "Good demo. Priya's data catches (Sandvika refit, Hverdag code change) won Amira over more than any feature. Jørgen = fan ('my whole June'). Kristin: CISO + new chair asking where data is -> my bad, residency answers should have gone out already. Send Monday. PoV agreed, results 15/12. Still no CFO. Amira: 'interested, not convinced'."
+}

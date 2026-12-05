@@ -1,0 +1,518 @@
+{
+  "id": "a-07-003",
+  "leadId": "lead-07",
+  "type": "online_meeting",
+  "date": "2026-10-16T10:00:00+02:00",
+  "title": "Purchasing deep-dive with Pieter and Bram (Bram's spreadsheet)",
+  "ownerId": "tm-daniel",
+  "summary": "Bram Visser walks through the weekly buying process and his supplier-by-supplier Excel model, and is openly skeptical: 'my spreadsheet knows things your algorithm doesn't'. Daniel maps which of Bram's knowledge sits in the data (real lead times, Chinese New Year, pre-orders, model-year changes) and which needs overrides. Bram admits container 'filler' adds to overstock. Data request agreed; next step a meeting with Marloes.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-case-ekberg"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 50,
+  "durationMinutes": 50,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Pieter Janssen",
+      "title": "Supply Chain Manager",
+      "side": "prospect",
+      "personId": "p-07"
+    },
+    {
+      "name": "Bram Visser",
+      "title": "Team Lead Purchasing",
+      "side": "prospect",
+      "personId": "s-07-2"
+    }
+  ],
+  "agenda": [
+    "How a buying week works today",
+    "Bram's purchasing model: what it knows that Exact doesn't",
+    "Data available in Exact Globe",
+    "How Tideline would approach it (10 minutes)",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:04",
+      "text": "Morning, Pieter. Morning, Bram. Can you hear me okay?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:00:16",
+      "text": "Yes, loud and clear. Bram is here, he's, uh, Bram, you're on mute."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:00:36",
+      "text": "I was saying good morning. It was a very nice good morning. You missed it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:48",
+      "text": "[laughter] I'll take it as read. Thanks for making time on a Friday, Bram. Pieter tells me you're human on Fridays."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:01:07",
+      "text": "Pieter says a lot of things. On Friday the containers for next week are booked, so yes, I have one hour of being human."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:34",
+      "text": "Then I'll try not to waste it. What I'd like is mostly to listen. How a buying week works, what your model does that Exact doesn't, what data there is. Then ten minutes at the end on how we'd approach it, and you can tell me where I'm wrong. Is that okay?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:02:20",
+      "text": "That's okay. I'll tell you where you're wrong. That part is easy."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:45",
+      "text": "Noted. So, Monday morning. What happens?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:02:57",
+      "text": "Monday seven o'clock, Exact runs the order proposal. Reorder points, min-max, per item. That gives maybe two thousand five hundred lines. Nobody orders those lines. We export them to Excel, into my model, and then per supplier we look. Tab per supplier, forty tabs for the big ones, and the small suppliers are in one tab together, the, uh, 'rest of the world' tab."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:10",
+      "text": "And what does a supplier tab do that the Exact proposal doesn't?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:04:22",
+      "text": "Okay. I'll share. Can you see it? [pause] This is Shen Wei, they make brake parts, Taichung. In Exact the lead time is ninety days. Here, column F, my lead time, a hundred and four. Because they say ninety and they mean ninety from when they feel like starting. And here, January, February, I add five weeks. Chinese New Year. The whole factory goes home and when they come back, half the workers don't come back. So everything ordered in December is late. Every year. Exact doesn't know this. Exact thinks every month is the same."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:11",
+      "text": "That's a great example. What else is in there?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:06:21",
+      "text": "Column H is MOQ, which is also wrong in Exact for half of the suppliers because they change it and they tell me, not the system. Column J is my factor for the season. In spring I multiply. And here, these yellow ones, these are items with a new model coming. If a brand tells me the display changes in September, I mark it yellow and I stop buying in, uh, May, June. Depends on the lead time."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:36",
+      "text": "And the season factor, where does that come from?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:07:46",
+      "text": "From me. Twenty-two years. [pause] Look, I'll say it now so we don't have to be polite for one hour. My spreadsheet knows things your algorithm doesn't. It knows Shen Wei is late in January. It knows when the shops do their pre-orders in February. It knows that if March is warm, everything goes three weeks early, and if Easter is early, the same. It knows that one brand changes the model in September and the other in November. Your algorithm will look at the history and say, nice line, going up, going down. And it's wrong at exactly the moments that matter."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:09:43",
+      "text": "There it is. I warned you, Daniel."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:09:53",
+      "text": "No, I'm glad he said it. Bram, I'd actually agree with the first half of that. Your spreadsheet knows things Exact doesn't. I'm not sure yet whether it knows things the data doesn't. That's the bit I'd like to pull apart, if you'll indulge me."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:10:37",
+      "text": "Go on."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:41",
+      "text": "Let's take your list. Shen Wei late in January. You worked that out by watching when things arrived, right? That's in Exact. Every purchase order has an order date and every goods receipt has a receipt date. If we look at three years of those per supplier, we don't get one lead time, we get the whole spread. Median, the bad cases, and whether it gets worse for orders placed in December. That's your column F, calculated rather than remembered."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:11:59",
+      "text": "The receipts, okay, those are correct. The promised dates in Exact are rubbish. The suppliers confirm by email and nobody updates it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:24",
+      "text": "Good to know, we'd ignore the promised dates then and use order to receipt. Second, pre-orders in February. That's known demand, the shops have literally told you. If the pre-orders sit in Exact as sales orders with a future delivery date, the forecast takes them as fact instead of guessing. Is that how they're entered?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:13:12",
+      "text": "Mostly. The chains send them by EDI. The small shops, the reps type them in. Some reps type them in in April. [laughs] Okay, that's a different problem."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:44",
+      "text": "That's a rep problem, I'll leave that to Pieter. Warm March and early Easter: the model uses weather data per region and the holiday calendar, and it learns how sensitive each item is. Tyres and inner tubes probably react a lot to the first warm weekend, a torque wrench probably doesn't care. Model-year changes, your yellow cells: that's a phase-out date on the item. If someone enters it, the forecast for the old item runs down and the new item can borrow history from the one it replaces."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:15:14",
+      "text": "If someone enters it. Who is someone?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:21",
+      "text": "Probably you, honestly. Same as today, but in one place rather than in a yellow cell only you can see."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:15:43",
+      "text": "Hm. [pause] And the things that are not in any data? The rep tells me a chain is opening three new stores in Germany. A brand tells me at the fair that they will push one product very hard in spring. That's not in Exact."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:27",
+      "text": "No. That's where you override. You change the forecast, you give a reason, and the system keeps it. And then, this is the part people either like or hate, it measures whether the override made the forecast better or worse. We call it forecast value added."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:17:08",
+      "text": "So it checks on me."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:17:15",
+      "text": "It checks on the override, not on you. You can report it per team rather than per person, by the way, most customers do. But yes. What we usually see is that good buyers add a lot of value on the unusual stuff, the chain opening stores, the brand push, and lose a bit on the ordinary weeks where they adjust out of habit."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:18:09",
+      "text": "And you think I lose."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:16",
+      "text": "I've no idea. I think you'd want to know where you win. I would."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:18:33",
+      "text": "[pause] Okay. That's a fair answer. And when it's wrong? When your algorithm buys two containers of the wrong tyre? Who gets the phone call? Me. Not you in London."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:10",
+      "text": "Nothing gets ordered without a buyer approving it. The system proposes, you decide. If it proposes two containers of the wrong tyre, it'll show you why it thinks so, and you'll say no. The phone call is still yours, I'm afraid. But you'd have fewer of them."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:19:56",
+      "text": "Bram gets the phone call anyway. Even on holiday. That's the point."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:20:08",
+      "text": "Ja, ja. Pieter and my holiday. He talks about my holiday more than my wife."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:25",
+      "text": "[laughs] Can we talk about containers for a minute? How do you build a container order today?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:20:42",
+      "text": "Per supplier. For the big ones a forty-foot every two, three weeks. The order from the model is maybe sixty, seventy percent of a container. The freight is per container, not per cubic metre, so you fill it. You don't send a container two-thirds empty from Kaohsiung, it's crazy money."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:21:36",
+      "text": "Fill it with what?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:21:41",
+      "text": "With things we will need anyway. Inner tubes, standard stuff from the same supplier. Things that don't go bad."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:22:03",
+      "text": "And do you need them, by the time they arrive?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:22:12",
+      "text": "Eventually. [pause] Some. Maybe. [pause] Ja, okay, some of the slow stock is filler. I won't say how much. Pieter will say a number."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:22:51",
+      "text": "That's not a criticism, by the way, it's the rational thing to do if the only question is freight cost. The question is whether the filler is the item you'll be short of in three months or the item you already have nine months of. That's a calculation the system can do per container, the freight versus the carrying cost."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:23:45",
+      "text": "Hm. We do it by feel. Ja."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:54",
+      "text": "Can I ask about the e-bike stock? Pieter mentioned about nine million."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:24:09",
+      "text": "That wasn't my spreadsheet. I want to be very clear. In twenty-two management said buy, the brands said buy, the shops said we need everything, so we bought. My spreadsheet said it was too much. Nobody asked my spreadsheet."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:24:53",
+      "text": "That's true, actually. That was the old management. Before Marloes, before me."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:07",
+      "text": "Understood, and it's useful. So the problem we'd be solving isn't really 'the buyers got it wrong'. It's the day-to-day mix, the fast movers out of stock, the slow ones piling up, and not repeating the model-year thing in smaller form every September."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:25:51",
+      "text": "Ja. That's, that's correct."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:58",
+      "text": "How much time does the team spend on this? Monday and Tuesday, Pieter said."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:26:13",
+      "text": "Monday and Tuesday is ordering, full day, seven people. Wednesday is chasing confirmations. Thursday and Friday is the expediting, the 'where is my container', and the phone calls from sales. So, ordering is, I would say, forty percent of the week. Chasing is twenty. The rest is firefighting."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:27:09",
+      "text": "Chasing confirmations, how does that work? Email?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:27:19",
+      "text": "Email, PDF, Excel. Shen Wei sends a PDF that is a scan of a printout of an Excel. I'm serious. One supplier, I have the sales manager, Annie, on WhatsApp, because that's the only way she answers. On Sunday evening, often."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:28:05",
+      "text": "There's a supplier portal in our platform where suppliers see your forecast and confirm orders and dates themselves."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:28:22",
+      "text": "Shen Wei will not log into a portal. They don't log into anything. They will send a PDF of the portal."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:28:39",
+      "text": "[laughs] Then for Shen Wei we're no worse than today, they'd get an emailed export and Annie stays on WhatsApp. The question is how many of the top thirty would use it. The European ones probably would."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:29:16",
+      "text": "The tyre suppliers in Germany, the two big ones, they have portals themselves. They would like it. And actually some Taiwanese are very modern. It's not all PDFs."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:29:42",
+      "text": "Some. Ja. Ten of thirty, maybe."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:29:52",
+      "text": "Ten of thirty would already change your Wednesdays. Okay. Data. If we wanted to show you what this looks like on your own numbers, not a Swedish sample, what can Exact give us? Let me tell you what I'd ask for and you tell me what's realistic. One, sales order lines for three years. Item, customer, quantity, order date, delivery date. Two, purchase order lines for three years with order date and goods receipt date, and the supplier. Three, the item master, supplier, MOQ, pack size, and if possible volume or carton size per item for the containers. Four, stock per location today and open purchase orders. Five, if you'd be willing, a copy of the supplier tabs, just the lead-time and MOQ columns, so we can compare your numbers with what the data says."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:32:08",
+      "text": "One, two, four, Kees can give you, it's SQL, it's easy. Three, the MOQ is wrong in Exact as I said, and volume we have for maybe half. Five..."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:32:40",
+      "text": "Five is optional. I'm not after your secrets."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:32:50",
+      "text": "No, five is okay. I'm curious, actually. If your data says Shen Wei is a hundred and four days, I will buy you a beer. If it says ninety, I will send you a PDF."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:33:19",
+      "text": "[laughs] Deal. A PDF of the beer."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:33:29",
+      "text": "Kees will want an NDA. And he'll want to know where the data goes."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:33:41",
+      "text": "Of course. EU-only hosting, Sweden primary, the Netherlands as backup, and we never use one customer's data to train anyone else's models. I'll send our standard NDA today so it isn't the thing that slows us down. Can I take my ten minutes now? I'll keep it to ten."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:34:32",
+      "text": "Take twelve. You listened. That's unusual."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:34:44",
+      "text": "I'll frame that. So. Three pieces. The forecast: per item, per location, per week, with the drivers visible. If you click on an inner tube in week eleven, it says baseline this much, season plus this much, pre-orders this much, warm-weather effect this much. You can disagree with any line. The proposals: forecast over the lead time, plus safety stock based on how variable the demand is and how variable that supplier is, minus what you have and what's on the water. Then rounded to MOQ and pack size, then grouped into containers. And the approval queue: out of your two and a half thousand lines on a Monday, most are boring and can be approved in bulk, and the system puts the exceptions first. A supplier that's slipping, a phase-out coming, an item that suddenly sells double."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:37:17",
+      "text": "Safety stock from the supplier variability. Not a fixed number of weeks?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:37:32",
+      "text": "Not a fixed number of weeks. A target service level, say ninety-six percent for A items, lower for the long tail, and the system works out per item how much buffer that needs given the demand and the lead-time spread. So Shen Wei items would carry more buffer than an item from a German supplier who's always on time. Which, I suspect, is what you do in your head."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:38:30",
+      "text": "In my head, ja. And in column K. [laughs]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:38:42",
+      "text": "Column K. Right. The closest customer to you is Ekberg Industri in Sweden. Industrial spare parts, so not bikes, but lots of slow, lumpy items and long supplier lead times. Service level went from eighty-eight to ninety-six percent and inventory value down nineteen percent, live in ten weeks on SAP. I'll send you the case study."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:39:38",
+      "text": "Swedish spare parts are not bike parts."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:39:48",
+      "text": "No. But lumpy demand and long lead times are the same maths. And their supply chain director said almost exactly what you said in the first five minutes, at the start. He's a reference, you can ask him yourself."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:40:25",
+      "text": "Daniel, what does Marloes need to see? Because she will ask me on Monday, 'so what is this', and I need to say something smarter than 'Bram didn't hate him'."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:40:51",
+      "text": "[laughs] That's a decent start. Honestly, I think she needs thirty minutes with me before anyone spends more time. Three questions: what result she needs and by when, how the decision gets made with the board, and whether there's budget in the inventory reset for tooling. If the answers are good, the next step is a session on site with our solutions engineer, Priya, showing your data, with Bram and Kees in the room."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:42:04",
+      "text": "On site? Then I have to wear a shirt."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:42:14",
+      "text": "You always wear a shirt, Bram. It's the same shirt, but it's a shirt. [laughter]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:42:29",
+      "text": "I'll pretend I didn't hear that. Bram, one more question before we wrap, because you've been generous. If this worked, what would you want out of it, personally? Not the company, you."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:43:03",
+      "text": "[pause] Personally. Hm. I would like Monday to be Monday. Not Monday and Tuesday. And I would like the new buyers to not need three years before they are useful. We have two new ones since summer. They are good, but they ask me everything. Because everything is in my head and in my file."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:44:13",
+      "text": "That's more than he told me in four years. [laughs]"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:44:23",
+      "text": "You never asked. You ask about my holiday."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:44:35",
+      "text": "Let me recap what I've got, and correct me. Buying runs Monday and Tuesday, seven buyers, Exact proposal of about twenty-five hundred lines that nobody trusts, corrected in Bram's model with real lead times, MOQs, season factors and phase-outs. Shen Wei and friends quote ninety and deliver around a hundred and four, worse in January. Containers get topped up with filler, some of which becomes slow stock. Confirmations by email, PDF and WhatsApp. Two new buyers who depend on Bram. The nine million is history and not what we'd claim to fix."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:46:20",
+      "text": "Ja. Precies. Add that the forecast is not the only problem. Even if you know the demand, the supplier still does what he wants."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:46:44",
+      "text": "Fair, I'll add it. You can't forecast your way out of a supplier who ships when he feels like it, but you can carry the right buffer for him and see it coming earlier. Next steps from my side: recap email today with the data list and the Ekberg case, and the NDA for Kees. Pieter, could you ask Marloes for thirty minutes, ideally in the next two or three weeks?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:47:50",
+      "text": "I'll ask on Monday. She's in Germany next week for the cross-dock, so maybe first week of November."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:48:09",
+      "text": "That's fine. And Bram, if you send the supplier tabs, only the lead-time and MOQ columns, I'll make sure only Priya and I see them."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:48:34",
+      "text": "I'll send to Pieter, Pieter sends to you. Then if it goes wrong, it was Pieter."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:48:48",
+      "text": "Always me. [laughs] Okay, thanks Daniel. Good session."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:48:58",
+      "text": "Thank you both. Bram, I owe you twelve minutes. Have a good weekend."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:49:10",
+      "text": "Fijn weekend. Doei."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send recap with data request list, Ekberg Industri case study and Tideline mutual NDA",
+      "due": "2026-10-19"
+    },
+    {
+      "owner": "Pieter Janssen",
+      "description": "Ask Marloes de Vries for a 30-minute meeting with Daniel",
+      "due": "2026-10-19"
+    },
+    {
+      "owner": "Bram Visser",
+      "description": "Share lead-time and MOQ columns from the supplier tabs (via Pieter)",
+      "due": "2026-10-30"
+    },
+    {
+      "owner": "Kees Hendriks",
+      "description": "Review NDA and prepare the Exact Globe extract (sales lines, PO lines with receipts, stock, open POs)",
+      "due": "2026-11-06"
+    }
+  ],
+  "repNotes": "Bram: 'my spreadsheet knows things your algorithm doesn't.' Said in minute 4, which is good, now it's on the table.\nMost of what he knows IS in the data (PO-to-receipt lead times, pre-orders, phase-outs). The rest = overrides. Don't sell 'replace Bram'; sell 'Monday is Monday'.\nAdmitted container filler -> slow stock. Defensive on the e-bike 9M (old management).\nPersonal win for Bram: new buyers not dependent on him.\nNext: Marloes, ~early Nov."
+}

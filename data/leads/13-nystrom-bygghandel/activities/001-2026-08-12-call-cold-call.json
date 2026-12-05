@@ -1,0 +1,107 @@
+{
+  "id": "a-13-001",
+  "leadId": "lead-13",
+  "type": "call",
+  "date": "2026-08-12T10:40:00+02:00",
+  "title": "Elin's cold call to Erik Nyström",
+  "ownerId": "tm-elin",
+  "summary": "On her fourth attempt, Elin reaches Erik Nyström in the timber yard. In six minutes she learns that the six branches order independently and that transfers are messy; Erik asks her to send an email he will read that night.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 6,
+  "participants": [
+    {
+      "name": "Elin Sjöberg",
+      "title": "Sales Development Representative",
+      "side": "seller",
+      "personId": "tm-elin"
+    },
+    {
+      "name": "Erik Nyström",
+      "title": "CEO and co-owner",
+      "side": "prospect",
+      "personId": "p-13"
+    }
+  ],
+  "outcome": "Erik engaged: branches order independently, transfers are a pain. Asked for an email; will read it tonight.",
+  "transcript": [
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:00:02",
+      "text": "Nyström. [forklift noise]"
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:00:06",
+      "text": "Hi Erik, this is Elin Sjöberg from Tideline in Stockholm. I've tried you a few times, I promise this is the last time if it's a bad moment."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:00:29",
+      "text": "A few times. You've called four times. I've seen the number. [laughter] Okay, you get points for that. I'm in the timber yard, you have two minutes. What do you sell?"
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:00:55",
+      "text": "Two minutes, deal. We help companies with several locations forecast what each one will sell and order the right amount, and move stock between locations before buying more. Builders' merchants with a few branches often have the same item missing in one branch and gathering dust in the next. Is that something you recognise?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:01:39",
+      "text": "[pause] Who told you that? [laughter] Yes. Every week. We have six branches and six branch managers and every one of them is a king. They order their own stock. Then on Friday, Köping is out of plasterboard and Enköping has a full pallet and someone calls someone and a truck goes. Or doesn't."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:02:22",
+      "text": "How often does the truck go?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:02:28",
+      "text": "Too often. My logistics guy, Fredrik, counted it once. Over a thousand transfers a month. He has a dashboard. He has dashboards for everything."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:02:49",
+      "text": "Then Fredrik sounds like someone we'd love to talk to. Would it make sense to book thirty or forty-five minutes with one of our account executives, Sofia Lindgren, and you and Fredrik? She works with distributors and retailers in Sweden and she won't waste your time."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:03:26",
+      "text": "Everybody says they won't waste my time. [forklift noise] Hold on. [inaudible] ...no, the forty-five by one-twenty goes to Sala! Sorry. Okay. Listen, Elin. I don't book meetings from a timber yard. Send me an email. Short. What you do, what it costs roughly, who else uses it. I'll read it tonight."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:04:08",
+      "text": "I'll send it within the hour. Short. And a price range, I promise."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:04:20",
+      "text": "A price range. Good. Most of you hide the price until the third meeting."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:04:32",
+      "text": "Not us. It's on our website, actually. Can I ask one more thing, quickly? If this worked, what would you want to be different by next spring?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:04:55",
+      "text": "That my builders get their plasterboard at seven in the morning, in every branch. And that I don't have twenty-eight million kronor of stuff nobody has bought in a year. Fredrik will give you the real numbers. Okay. Email. Tonight. I have to go."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:05:31",
+      "text": "Thank you, Erik. Have a good day in the yard."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:05:40",
+      "text": "It's raining. But thanks. Hej."
+    }
+  ],
+  "repNotes": "4th attempt, finally! Erik picked up in the timber yard. Liked that I kept calling.\n6 branches, 'every branch manager is a king'. >1,000 transfers/month (Fredrik counted). SEK 28M of stock unsold in a year.\nWants: short email, price range, references. Will read tonight.\nFredrik = logistics, dashboards. Get him in the meeting."
+}

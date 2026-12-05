@@ -1,0 +1,20 @@
+{
+  "id": "a-01-002",
+  "leadId": "lead-01",
+  "type": "email",
+  "date": "2026-08-20T08:42:00+02:00",
+  "title": "Sofia replies to the referral and proposes a call",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia thanks Maria for the introduction and proposes a 30-minute call with Henrik on 26 or 27 August, with three questions to think about beforehand.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-01-referral",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [{ "name": "Henrik Dahl", "email": "henrik.dahl@fjallgardlivs.example" }],
+  "cc": [{ "name": "Maria Öhman", "email": "maria.ohman@norrlandsdagligvaror.example" }],
+  "subject": "Re: Introduction: Henrik Dahl (Fjällgård) <> Sofia Lindgren (Tideline)",
+  "body": "Hej Henrik,\n\nThank you, Maria, for the introduction (moving you to cc so your inbox can recover).\n\nHenrik, nice to meet you over email. Would a 30-minute phone call next week work? I can do Wednesday 26 August at 10:00 or Thursday 27 August at 14:00.\n\nNo slides. If you have a minute beforehand, three things would help me use your time well:\n1. Roughly how many fresh and chilled SKUs you order, and how often.\n2. How ordering is done today (Excel, the ERP, gut feeling, all three).\n3. What you would most like to be different a year from now.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": []
+}

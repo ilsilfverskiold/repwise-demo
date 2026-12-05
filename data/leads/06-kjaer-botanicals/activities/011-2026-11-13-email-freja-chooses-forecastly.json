@@ -1,0 +1,20 @@
+{
+  "id": "a-06-011",
+  "leadId": "lead-06",
+  "type": "email",
+  "date": "2026-11-13T09:41:00+01:00",
+  "title": "Freja chooses Forecastly and a part-time planner",
+  "ownerId": "tm-marcus",
+  "summary": "Freja writes that they have chosen Forecastly plus a part-time planner, thanks Marcus and Priya, and leaves the door open for the future.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-06-proposal"],
+  "threadId": "thr-06-proposal",
+  "direction": "inbound",
+  "from": { "name": "Freja Kjær", "email": "freja@kjaerbotanicals.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [{ "name": "Mads Kjær", "email": "mads@kjaerbotanicals.example" }],
+  "subject": "Re: Your Tideline proposal: startup pricing",
+  "body": "Hej Marcus,\n\nAs promised, I'm not disappearing! We've made a decision, and I wanted you to hear it from me.\n\nWe're going with Forecastly and we're hiring a part-time planner (20 hours a week, she starts in December, and she likes dogs, which was a requirement). Mads's trial went fine. It's basic, and it doesn't do the shops or the batches from Kolding the way Priya showed us, but together with a real person it fits our budget, and the board is happy.\n\nI want to say thank you. You and Priya were honestly the best sales experience I've had. Priya's balm example changed how we order, even without the software: we did two smaller batches this autumn for the first time. Please tell her that.\n\nMaybe in a few years, when we're bigger and in Germany for real, we'll call you. I mean that.\n\nKh,\nFreja\n\nP.S. Pebber says hej.\n\nFreja Kjær\nFounder & CEO, Kjær Botanicals ApS\n+45 2000 0147",
+  "attachments": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a-01-008",
+  "leadId": "lead-01",
+  "type": "email",
+  "date": "2026-10-08T09:15:00+02:00",
+  "title": "ROI analysis sent to Henrik and Peter",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia sends the ROI analysis built on half of the backtest result: conservative payback about 9 months from kickoff, break-even at a 2.3% relative reduction in fresh waste, WMS vendor fee included. She offers to rerun it with Fjällgård's own assumptions.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": ["mat-roi"],
+  "relatedDocumentIds": ["doc-01-roi"],
+  "threadId": "thr-01-roi",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [
+    { "name": "Peter Svensson", "email": "peter.svensson@fjallgardlivs.example" },
+    { "name": "Henrik Dahl", "email": "henrik.dahl@fjallgardlivs.example" }
+  ],
+  "cc": [],
+  "subject": "Fjällgård Livs: ROI analysis based on your backtest",
+  "body": "Hej Peter and Henrik,\n\nAs promised on 23 September, the business case is attached. Three numbers first, Peter, since you asked for the payback and what has to be true for it:\n\n1. Break-even: the subscription is paid for if fresh waste falls by 2.3% relative, from 6.8% to about 6.64% of fresh purchases. The backtest showed 28%.\n2. Conservative case: we assume only half of the backtest result (14% less fresh waste). Payback about 9 months from a January kickoff, about 5 months after go-live. Three-year return about 4.7 times the cost.\n3. Costs include everything we know of: list price on a one-year term, the fixed implementation fee, an estimate of Fjällgård's own time, the WMS vendor's fee for the batch file (Ali's quote) and a 20% contingency on all one-off costs.\n\nWe have not counted buyer time as a saving, and the expected case (the full backtest result, close to what Norrlands achieved) is shown separately so it does not carry the argument.\n\nI used 11.00 SEK/EUR, an 18% gross margin and an 8% carrying cost. If any of those is wrong for Fjällgård, send me your figures and I will rerun it the same day. The methodology note is attached as well; I can also send the workbook itself if your team would like to change the inputs directly.\n\nThe written proposal follows by 15 October.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Fjallgard_Livs_Tideline_ROI_Analysis_2026-10-08.pdf", "documentId": "doc-01-roi" },
+    { "fileName": "Tideline_ROI_Calculator.xlsx", "materialId": "mat-roi" }
+  ]
+}

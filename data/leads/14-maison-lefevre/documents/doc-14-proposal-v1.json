@@ -1,0 +1,45 @@
+{
+  "id": "doc-14-proposal-v1",
+  "leadId": "lead-14",
+  "type": "proposal",
+  "title": "Tideline for Maison Lefèvre: seasonal and shelf-life aware planning (proposal)",
+  "version": "1.0",
+  "date": "2026-10-09",
+  "authorId": "tm-daniel",
+  "status": "superseded",
+  "summary": "First proposal: Tideline Growth with Fresh and Scenario (EUR 102,000/yr list) plus EUR 32,000 implementation. Option A one year at list (EUR 134,000 in year one); Option B three years at 8% off (EUR 93,840/yr, TCV EUR 313,520). Standard terms: annual billing in advance, implementation 50/50, CPI cap 5%. Kickoff 16 November 2026, go-live 12 February 2027 ahead of Easter production wave 2. Valid until 6 November 2026. Superseded by v2 after the negotiation.",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "body": "Maison Lefèvre makes about 60% of its revenue in three short seasons and writes off what those seasons leave behind: EUR 2.3M in 2025 (Easter EUR 0.9M, Christmas EUR 1.0M, Valentine's EUR 0.4M). With cocoa costs roughly three times the 2023 level, every unsold egg or gift box now costs far more to produce and throw away. At the same time core pralines run out in the boutiques in peak weeks (92% availability against a 97% target) and department-store fill rate is 94%.\n\nToday seasonal planning lives in one 41-tab workbook that only Ines Peeters fully understands, and the third Easter production wave is, in Gabriela's words, planned blind. Tideline replaces the workbook with explainable forecasts per SKU, channel and boutique cluster, plans with the best-before date and the 8-week boutique pull rule in mind, and connects demand to the Ghent production plan and the packaging orders in a monthly S&OP cycle.\n\nWe propose Tideline Growth with the Fresh and Scenario add-ons, live for the planners on 12 February 2027, before Easter production wave 2 starts on 15 February. Easter 2027 is on 28 March, eight days earlier than in 2026."
+    },
+    {
+      "heading": "Objectives agreed with Maison Lefèvre",
+      "body": "1. Reduce seasonal write-offs by 20-25% in the first year after go-live (EUR 460,000-575,000 at 2025 volumes), on the way to the one-third reduction agreed with Montclair Partners for 2028.\n2. Raise core praline availability in the boutiques in peak weeks from 92% towards 97%, and department-store fill rate from 94% towards 98%.\n3. Forecast new seasonal launches from look-alike items instead of last year plus an uplift, and make every number explainable to the planners and to Laurent.\n4. Free Ines and her colleague from about three days a week in the workbook during pre-season, and remove the single point of failure.\n5. Give Finance a view of seasonal production in money: stock, cash and write-off risk per wave."
+    },
+    {
+      "heading": "Proposed solution",
+      "body": "Forecast: machine-learning forecasts per SKU, channel and location per day, with the Easter, Christmas and Valentine's effects aligned to the actual holiday date rather than the calendar week. Every forecast shows its drivers in the 'Why this number?' view and a P10-P90 range, so planners choose how much risk to take on a product with a 6-9 month shelf life. New launches are forecast from look-alike items (price point, pack size, channel mix, launch timing and range family), as shown to Laurent in Ghent on 25 September with the 2026 Valentine's box.\n\nReplenish: replenishment proposals from Ghent to the Wavre hub and the Dartford 3PL and allocation to boutique clusters, with safety stock per SKU against a target service level, pack sizes and supplier lead-time variability (including the foil and printed-packaging suppliers at 10-14 weeks). Planners work an approval queue with exceptions first; overrides are tracked so the team can see which ones add value.\n\nFresh: planning on sellable life (best-before minus the 8-week boutique pull window), first-expiry-first-out between Ghent, Wavre and Dartford, near-expiry suggestions for the staff shop and the Wavre outlet, and waste reporting by season.\n\nScenario: a monthly S&OP workspace that ties channel demand to the three moulding lines in Ghent, plus what-if scenarios on production waves, cocoa cost and launch volumes, with every scenario shown in units and in euros (stock, cash, write-off risk).\n\nConnect: standard connectors for SAP Business One and Shopify, the department-store EDI orders as they land in SAP Business One, and the travel-retail operator's weekly sell-out as a file over SFTP."
+    },
+    {
+      "heading": "Scope",
+      "body": "In scope: all 1,200 SKUs including seasonal one-offs; up to 10 planning locations within the Growth tier (Ghent finished goods, the Wavre hub, the Dartford 3PL and seven boutique clusters: Brussels, Antwerp and Ghent, Wallonia, the Netherlands, Paris, rest of France, London); three years of sales history; users without per-seat fees.\n\nNot in scope: replenishment to each of the 40 boutiques individually (an option for phase 2 at EUR 6,000 per year per additional 5 locations); production scheduling at line and shift level, which stays in Ghent; raw-material MRP, which stays in SAP Business One."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "Subscription, list price per year: Tideline Growth EUR 72,000; Fresh add-on EUR 12,000; Scenario add-on EUR 18,000. Total EUR 102,000 per year.\n\nImplementation (fixed price): EUR 32,000, covering the SAP Business One and Shopify connectors, the SFTP feed for travel-retail sell-out, seasonal calendars and look-alike configuration for launches, model build and backtest, training for planners and the S&OP team, and hypercare until the first Easter wave is through.\n\nOption A, one-year term: EUR 102,000 subscription plus EUR 32,000 implementation, EUR 134,000 in year one.\n\nOption B, three-year term: 8% off the subscription for the full term, EUR 93,840 per year, EUR 281,520 over three years. With implementation, total contract value EUR 313,520.\n\nPayment terms: subscription billed annually in advance, net 30. Implementation 50% at kickoff and 50% at go-live. Annual price adjustment linked to the Belgian consumer price index, capped at 5%. Support: business hours with 4-hour response, a named Customer Success Manager and quarterly business reviews. Service availability target and support terms as in the Tideline SLA schedule; liability and data protection as in the Tideline MSA and DPA, attached."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "Based on Tideline's 12-week playbook, adjusted for the Christmas peak and a two-week break over the holidays.\n\nWeek of 16 November 2026: kickoff in Ghent; data access to SAP Business One and Shopify.\nBy 11 December: connectors live, three years of history loaded, data quality report.\nBy 22 January 2027: models built, rolling-origin backtest on Easter and Valentine's 2025-2026 reviewed with Ines; Fresh rules and boutique clusters configured.\nBy 5 February: planner training and parallel run against the workbook for the Easter range.\n12 February: go-live for the planners, before production wave 2 (from 15 February) and wave 3 (from 8 March).\nApril 2027: first post-Easter review of leftovers against 2026; first monthly S&OP cycle in Scenario, starting with the Christmas 2027 pre-season and packaging orders."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "1. Contract signed by 6 November 2026 so the kickoff can take place in the week of 16 November.\n2. Ines Peeters is available two days a week in December and January, and Bart Willems (production) attends the S&OP design workshops.\n3. Read access to SAP Business One and Shopify; the travel-retail operator can provide its weekly sell-out as a CSV file.\n4. Production wave 1 for Easter (from mid-January) is planned with the current process; Tideline supports waves 2 and 3 and boutique allocation.\n5. Prices exclude VAT. Travel for on-site workshops in Ghent and Wavre is included."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "Review of this proposal with Gabriela, Vincent and Sophie on Friday 23 October. Tideline MSA, DPA and SLA schedule to Sophie for review. Signature by 6 November 2026 for a kickoff in the week of 16 November.\n\nThis proposal is valid until 6 November 2026.\n\nDaniel Okafor, Senior Account Executive, Tideline. daniel.okafor@tideline.example, +44 7700 900 412."
+    }
+  ]
+}

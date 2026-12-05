@@ -1,0 +1,187 @@
+{
+  "id": "a-02-002",
+  "leadId": "lead-02",
+  "type": "call",
+  "date": "2026-09-22T13:30:00+02:00",
+  "title": "Elin's qualification call with Amira",
+  "ownerId": "tm-elin",
+  "summary": "Elin qualifies Amira in a 15-minute call: 74 pharmacies on SAP S/4HANA, OTC scope of about 9,000 SKUs, seasonal stockouts and expiry write-offs, owner pressure on working capital. Kinetiq was looked at in spring. A 40-minute discovery with Sofia is booked for 30 September.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 15,
+  "participants": [
+    {
+      "name": "Elin Sjöberg",
+      "title": "Sales Development Representative",
+      "side": "seller",
+      "personId": "tm-elin"
+    },
+    {
+      "name": "Amira Haddad",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-02"
+    }
+  ],
+  "outcome": "Qualified. 40-minute Teams discovery with Sofia booked for 2026-09-30 at 10:00. Amira wants an agenda in advance and no company presentation.",
+  "transcript": [
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:00:05",
+      "text": "Amira."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:00:10",
+      "text": "Hi Amira, it's Elin from Tideline, we, uh, we had fifteen minutes booked at half past?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:00:23",
+      "text": "Yes. Hi. I have fifteen minutes. Not sixteen, I have a store managers' call right after, so."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:00:39",
+      "text": "Perfect, I'll keep an eye on the clock. So I saw in the poll that seasonal categories are the big headache. Can you tell me a bit how you plan today? Like who orders what, and from where."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:01:10",
+      "text": "Sure. Short version. We're seventy-four pharmacies, Oslo, Viken and Vestland. Prescription medicines come through the wholesaler, that's regulated, we don't plan that, so forget that part. What we plan is OTC, front of store, wellness, vitamins, skincare, cosmetics. That's about nine thousand SKUs. And every pharmacy orders it themselves."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:02:12",
+      "text": "Themselves as in manually, or..."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:02:20",
+      "text": "As in seventy-four different ways. SAP gives them reorder proposals, we went live on S/4 in 2023, and the min and max values were set during the migration and, honestly, nobody has touched them since. So some pharmacies accept the proposal, some delete it and walk the shelves on Monday morning, some do a mix. It depends on the pharmacy manager."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:03:27",
+      "text": "And the managers are pharmacists, right? So they have a lot of say."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:03:38",
+      "text": "They have all the say. Which is fine for the prescription counter. It's less fine for sun cream."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:03:53",
+      "text": "[laughter] Okay. And where does it hurt most? Is it the stockouts in season, or..."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:04:11",
+      "text": "Both ends. In cold and flu season, so from about now until March, we run out of the things people actually come in for. Throat lozenges, nasal sprays, the paracetamol packs that aren't prescription. On the top two hundred seasonal products availability goes down to something like eighty-eight percent in the bad weeks. And then in spring it's allergy, antihistamines. This year the birch pollen came two weeks early and we were empty in half of Bærum. And on the other end we throw away vitamins and skincare that expire on the shelf. Around fourteen million kroner a year in write-offs."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:06:00",
+      "text": "Fourteen million. Okay. That's, yeah. And is there a push from above on this, or is it more your team wanting to fix it?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:06:21",
+      "text": "There's a push. We're owned by Skarven, the private-equity firm, since 2022. They want inventory down fifteen percent by end of next year. Working capital is the word of the year. So I need less stock and fewer stockouts at the same time, which is, you know, the usual magic trick."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:07:10",
+      "text": "That's pretty much what tide line is built for, to be fair. Have you looked at any tools already?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:07:25",
+      "text": "We had Kinetiq in, in the spring. Through their partner. Very impressive, very big. A nine-month project and a lot of consultants and a price that made me laugh, a little bit, in the meeting, which was not very professional of me."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:08:10",
+      "text": "[laughter] I'll pretend I didn't hear that. And internally, if this became a project, who'd be involved besides you?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:08:30",
+      "text": "I report to the CFO, Torbjørn Lie. Supply chain sits under finance since the acquisition. So any budget is his. Then IT, that's Kristin Aas, she's our SAP architect, she'll have opinions about anything that touches SAP. And probably Jørgen, he's category manager for cosmetics, he plans the seasonal stuff in his own Excel and he's been asking for help for a year."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:09:35",
+      "text": "Great, that's really helpful. And timing, is there a date you're working towards? Budget round, anything like that?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:09:53",
+      "text": "The budget for next year is basically closed. There's a review in Q1. If I want something new, that's where it goes. But I want to understand options before Christmas, not after."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:10:27",
+      "text": "Makes sense. So what I'd suggest is a proper conversation with Sofia Lindgren, she's our senior account exec for Norway and Sweden, she's worked with a few retail chains on store-level ordering. Forty minutes, she'll ask you a lot of questions, and then you can decide if it's worth more of your time. Would next week work? I have Wednesday the thirtieth at ten in her calendar."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:11:24",
+      "text": "Wednesday at ten works. Two conditions."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:11:34",
+      "text": "Go on."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:11:37",
+      "text": "An agenda in my inbox before. And no forty-slide company presentation. I've seen the history of every software company in Scandinavia. I want to talk about my problem."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:12:05",
+      "text": "Noted. No forty slides. I'll tell Sofia, she'll actually be relieved, I think. Should I invite Torbjørn or Kristin already?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:12:29",
+      "text": "No. Just me first. I don't bring people into meetings until I know it's worth their time. Especially not Torbjørn."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:12:49",
+      "text": "Understood. And one last thing, the SKU count you mentioned, nine thousand, is that per pharmacy or across the chain?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:13:07",
+      "text": "Across the chain. A big pharmacy in Oslo carries maybe five, six thousand. A small one in, I don't know, Odda, maybe two and a half. And a lot of it sells one or two units a month. That's the part I'm most curious how you forecast, to be honest. Most people just forecast the average and hope."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:13:54",
+      "text": "That's a great question for Sofia, and probably for Priya, our solutions engineer, she loves exactly that kind of question. I'll put it on the agenda."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:14:17",
+      "text": "Good. Put it first. Okay, I have to go, the store call is starting. Thanks, Elin."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:14:30",
+      "text": "Thank you, Amira! Invite and agenda coming this afternoon. Bye bye."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:14:38",
+      "text": "Ha det."
+    }
+  ],
+  "repNotes": "Strong lead. Real pain (seasonal stockouts ~88% avail in peak, NOK 14M expiry write-offs) + PE owner pushing working capital. Reports to CFO Torbjørn Lie (budget owner). Kinetiq looked at in spring, 'made me laugh'. Wants agenda, NO deck. Put slow-mover forecasting first on the agenda. Booked w/ Sofia 30/9 10:00."
+}

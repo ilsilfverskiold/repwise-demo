@@ -1,0 +1,239 @@
+{
+  "id": "a-04-007",
+  "leadId": "lead-04",
+  "type": "call",
+  "date": "2026-11-25T14:00:00+00:00",
+  "title": "Daniel and Nisha Patel on size curves and how drops are planned",
+  "ownerId": "tm-daniel",
+  "summary": "Two days before Black Friday, Nisha walked Daniel through how a drop is planned. Guarded at first, she opened up about her returns-bracketing macro, the end-size problem (sizes 6 and 18 are about 14% of sales but about 40% of units sold at 50% off or more) and her worry about what her role would be. She agreed in principle to a Health Check in the second week of January and asked to see anything before Tom does.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-health-check"
+  ],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 22,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Nisha Patel",
+      "title": "Head of Merchandise Planning",
+      "side": "prospect",
+      "personId": "s-04-3"
+    }
+  ],
+  "outcome": "Nisha moved from guarded to cautiously interested. Health Check pencilled for the second week of January ('not promising'). Agreed that nothing goes to Tom that Nisha has not seen first. Daniel to send the Health Check data spec.",
+  "transcript": [
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:00:04",
+      "text": "Nisha Patel."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:07",
+      "text": "Nisha, hi, it's Daniel from Tideline. Is now still okay? I know it's two days to Black Friday."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:00:19",
+      "text": "It's fine. I've blocked thirty minutes. I've got the allocation file open in the other window though, so if I go quiet, that's why."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:35",
+      "text": "Understood. Is it okay if our note-taker records? Saves me scribbling. [pause] Thanks. I said no slides and I meant it. Can you take me through a drop from the moment buying hands it over? Say the March one."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:01:10",
+      "text": "Buying gives me the range plan. Styles, colours, target units by style from the range review. I give it depth and the split. Then it goes to the suppliers. That's it, really."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:44",
+      "text": "Where does the target units number come from?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:01:51",
+      "text": "Buying and Charlotte's trading team. Gut feel and last year's best sellers, honestly. Then I'm meant to sense-check it against the WSSI, which means I'm the one saying no. So."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:24",
+      "text": "So you're the brake."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:02:30",
+      "text": "I'm the brake. Everyone loves the brake. [laughter]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:41",
+      "text": "What happens to returns in your numbers? Charlotte guessed net."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:02:52",
+      "text": "Net, at size level, but with a lag. A return takes about nine days on average to get back on sale from the 3PL, so for the first three weeks of a drop the stock position is wrong and I'm making reorder calls on wrong stock. And the bracketing, people ordering two sizes, I strip out with a rule. If the same customer orders two adjacent sizes of the same style and returns one within fourteen days, I count it as one sale of the size she kept. It's a macro. It's ugly."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:21",
+      "text": "That's not ugly, that's clever. Most brands we talk to don't do that at all. Is it written down anywhere?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:04:36",
+      "text": "In my head and in the macro. Which is the problem, isn't it. [pause] And don't, that's the bit I worry about with your thing, honestly. If your tool does the curves, what am I for?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:05:09",
+      "text": "Deciding. The bit you just described, the bracketing rule, that's judgement. We'd want that rule in the model, not instead of you. What the tool takes away is the two days a drop of copying curves into sheets. You'd spend that time on the fourth-colour argument with buying, which nobody else can have."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:06:01",
+      "text": "Hm. [pause] Sorry, allocation. Okay. Go on."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:49",
+      "text": "On Tuesday you said, show me the eighteens. How big is the ends problem, in numbers? Roughly."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:07:06",
+      "text": "Roughly. Last spring-summer, of the units that went to fifty percent off or deeper, about forty percent were sixes and eighteens. And sixes and eighteens are only about fourteen percent of what we sell. So it's, yeah. It's out of all proportion. Half of it is the ratio packs and the Portugal minimums, like I showed you. The other half is me getting the curve wrong on styles that don't behave like their category."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:16",
+      "text": "Which styles don't behave like their category?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:08:23",
+      "text": "Anything with a waist. Anything bias-cut. Anything Isla designed personally, because she designs for herself and she's a ten. [laughter] Don't put that in your notes. And satin, satin skews small, everyone sizes up. I know all this. I just can't do it for fifty styles a drop in Excel. I do it for the hero styles and the rest get the category curve and then I get the email. Every season. Isla sends a photo of a sale rail of eighteens from the outlet. No message. Just the photo. And nobody ever looks at the ratio pack thing, because it's not in the margin bridge, it's in row four hundred. So, can I be honest? If your tool could show that in black and white, before the buy, by style, I'd... that would be a different conversation. With buying and with Isla."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:35",
+      "text": "That's exactly what I'd want the Health Check to test. Two things, separately: how much of the end-size overstock was the curve, and how much was the pack and minimum rounding. If we can't separate those on your data, it's not worth Tom's time."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:11:13",
+      "text": "Okay. Can I ask you something about Forecastly, since you keep, well, you haven't actually said anything bad about it, which I noticed. It was easy. It took an afternoon. It's a Shopify app, it just switched on. Yours won't just switch on, will it? And it was a few hundred a month. Charlotte said yours is sixty-odd thousand pounds a year."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:03",
+      "text": "No, it won't just switch on. Eight to twelve weeks, with NetSuite, Shopify and the 3PL file, and some of your time. And yes, Growth is seventy-two thousand euros a year, so a bit over sixty thousand pounds. If core replenishment were your problem, I'd tell you to keep Forecastly and save the money. It isn't. Your problem is new styles, end sizes and supplier rounding, and that's the bit that doesn't switch on in an afternoon for anyone."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:13:16",
+      "text": "[pause] That's a fair answer. Tom will still ask why we'd pay twenty times more."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:32",
+      "text": "He should. That's what the backtest is for. If the end-size number doesn't move enough to pay for it, I'll say so."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:13:51",
+      "text": "Okay. What would you actually need from me? Data-wise. Exactly."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:02",
+      "text": "Twenty-four months of orders at style-colour-size by day, from Shopify. Returns with the return date, and if you're willing, the output of your bracketing macro so we can compare. Stock positions, weekly is fine, from the 3PL. Product attributes: category, price, fabric, fit, colour. And if you have them, the purchase orders with the ratio packs and minimums. I'll send you a one-page spec so it's not a guessing game."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:15:10",
+      "text": "The attributes are a mess. Fabric is in the description text in Shopify, not a field. Fit is sometimes in the title. Sometimes not."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:31",
+      "text": "That's very common. Our solutions engineer, Priya, has parsed worse. Worst case we start with category and price band and add the rest as we clean it. It shouldn't be a reason not to start."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:15:58",
+      "text": "And this would be, two weeks, you said. Of yours. And half a day of mine."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:09",
+      "text": "About two weeks once we have the data. Half a day of yours is probably optimistic given the attributes. Call it a day."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:16:28",
+      "text": "At least you said that. Everyone else says half an hour. [pause] January. Second week. After the sale's launched and settled. I'm not promising."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:54",
+      "text": "Second week of January, not promised. That works. Can I ask about Tom? Charlotte's going to set up a meeting after Black Friday."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:17:14",
+      "text": "Tom will ask me. He always asks me. 'Nisha, does this work?' He did it with the returns portal, he did it with the WMS change at the 3PL. Charlotte gets him to the meeting and then he walks over to my desk afterwards. So whatever you show him, show me first. I'm not walking into his office having seen your numbers for the first time on his screen."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:06",
+      "text": "Deal. Nothing goes to Tom that you haven't seen. And if you think something's overstated, tell me and it comes out."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:18:26",
+      "text": "Okay. Then I'm, okay. I'm interested. Don't tell Charlotte I said that, she'll book a launch party. [laughter]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:45",
+      "text": "My lips are sealed. Can I ask one more practical thing, how many people are in your team, and would they use it?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:19:00",
+      "text": "Two planners, Jess and Callum, and an allocator who's shared with the 3PL side. Jess would love it, she's twenty-six and hates Excel. Callum built half the WSSI with me, he'd want to see it beat the WSSI first. Which is fair. Same as me."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:48",
+      "text": "Same test for both of you, then. The eighteens. I'll send the data spec and the Health Check outline today, and I'll check in after the January sale has launched. Anything else you'd want me to know before I talk to Tom?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:20:17",
+      "text": "Don't say 'AI' to Tom. He thinks it means 'expensive'. Say 'backtest' and 'payback'. And don't promise him four points of margin. If you promise four and we get two, he'll remember the four."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:47",
+      "text": "Noted. Backtest, payback, no four points. Good luck on Friday."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:20:58",
+      "text": "Thanks. The allocation file's just gone red, so. Bye, Daniel."
+    }
+  ],
+  "repNotes": "Nisha: guarded first five minutes, then opened up. Calls herself 'the brake'.\nBracketing macro lives in her head and one spreadsheet. Key-person risk for them, job fear for her ('what am I for?').\nSizes 6+18 = ~14% of sales, ~40% of units at 50%+ off. Half ratio packs/MOQ, half curve.\nForecastly price comparison will come from Tom. Answer: not the same problem.\nWants to see everything before Tom does. Tom asks her. Treat as champion-in-waiting.\nHC: 2nd week Jan, 'not promising'. Don't say AI to Tom. Don't promise 4 pts."
+}

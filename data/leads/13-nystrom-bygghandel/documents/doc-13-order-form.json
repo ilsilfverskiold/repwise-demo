@@ -1,0 +1,49 @@
+{
+  "id": "doc-13-order-form",
+  "leadId": "lead-13",
+  "type": "order_form",
+  "title": "Order Form: Tideline Growth for Nyström Bygghandel AB",
+  "version": "1.0",
+  "date": "2026-10-30",
+  "authorId": "tm-sofia",
+  "status": "signed",
+  "summary": "Signed order form: Tideline Growth for six branches, 36-month term from 1 November 2026, EUR 72,000 list less 8% = EUR 66,240 a year billed annually in advance, implementation EUR 22,000 fixed (50% at kickoff, 50% at go-live). Total contract value EUR 220,720. E-signed by Erik Nyström and Johan Berg on 30 October 2026.",
+  "sections": [
+    {
+      "heading": "1. Parties",
+      "body": "Supplier: Tideline Technologies AB, Götgatan 48, 118 26 Stockholm, Sweden (\"Tideline\").\nCustomer: Nyström Bygghandel AB, Sågverksgatan 7, Västerås, Sweden (\"Customer\").\n\nThis Order Form is governed by the Tideline Subscription Agreement (version 2026.1) and the Tideline Data Processing Agreement (version 2026.1), both of which the Customer has received and accepts by signing. If this Order Form conflicts with the Subscription Agreement, this Order Form prevails."
+    },
+    {
+      "heading": "2. Subscription",
+      "body": "Product: Tideline Platform, Growth tier.\nModules: Forecast, Replenish (full, including branch-to-branch transfers), Connect.\nLimits: up to 25,000 active SKUs and 10 locations. At signature the Customer uses about 16,000 active SKUs and 6 locations (Västerås, Eskilstuna, Enköping, Köping, Sala, Strängnäs).\nUsers: unlimited named users.\nSupport: business hours (Monday to Friday, 08:00-17:00 CET), 4-hour response time; named Customer Success Manager; quarterly business reviews.\nData hosting: EU only (primary region Sweden, disaster recovery in the Netherlands)."
+    },
+    {
+      "heading": "3. Term",
+      "body": "Subscription start date: 1 November 2026.\nInitial term: 36 months, ending 31 October 2029.\nRenewal: the subscription renews for successive 12-month periods unless either party gives written notice at least 90 days before the end of the current term. The multi-year discount in section 4 applies to the initial term only."
+    },
+    {
+      "heading": "4. Fees",
+      "body": "Growth subscription, list price: EUR 72,000 per year.\nMulti-year discount for the 36-month commitment: 8%, EUR 5,760 per year.\nSubscription fee after discount: EUR 66,240 per year.\nImplementation: EUR 22,000, fixed fee, covering the BYGGA file integration (export and import), configuration for six branches including transfer lanes, data validation, training and two weeks of hypercare.\n\nTotal contract value for the initial term: EUR 66,240 × 3 + EUR 22,000 = EUR 220,720.\n\nAll fees exclude VAT. The discount was agreed between Erik Nyström and Johan Berg, VP Sales, on 7 October 2026."
+    },
+    {
+      "heading": "5. Invoicing and payment",
+      "body": "Subscription: invoiced annually in advance. First invoice on the subscription start date (EUR 66,240), then on 1 November 2027 and 1 November 2028.\nImplementation: EUR 11,000 invoiced at kickoff (planned 17 November 2026) and EUR 11,000 at go-live (planned 15 February 2027).\nPayment terms: net 30 days from invoice date.\nPrice adjustment: from the second contract year the subscription fee is adjusted annually by the Swedish CPI, capped at 5% per year."
+    },
+    {
+      "heading": "6. Implementation",
+      "body": "Kickoff: 17 November 2026, led by Nora Lind (Customer Success Manager) with Priya Raman (Senior Solutions Engineer).\nCustomer project lead: Fredrik Åberg, Logistics Manager.\nPlanned go-live in all six branches: 15 February 2027, ahead of the spring building season, followed by two weeks of hypercare.\nThe implementation fee is fixed. Additional scope is quoted separately and carried out only with the Customer's written approval. Fees charged by the Customer's ERP vendor (Mälarsoft AB) for exports or imports are the Customer's responsibility."
+    },
+    {
+      "heading": "7. Data",
+      "body": "The Customer owns its data and can export it at any time. On expiry or termination Tideline provides a full export within 30 days and deletes Customer data within 90 days, with written confirmation. Customer data is never used to train models for other customers. Processing follows the Data Processing Agreement."
+    },
+    {
+      "heading": "8. Special terms",
+      "body": "8.1 Success baseline. At kickoff the parties will record a baseline for inventory value per branch, service level on the top-500 trade items, monthly inter-branch transfers and stock with no sale in 12 months. Tideline's Customer Success Manager reports against this baseline at each quarterly business review.\n8.2 Reference. Tideline may mention the Customer's name as a customer. Tideline will not arrange reference calls or publish case material about the Customer without its written consent. The Customer will consider acting as a reference after go-live; this is not a condition of the agreement.\n8.3 Additional locations. A seventh branch or a separate warehouse can be added within the Growth limits at no additional subscription fee; implementation work for a new location is quoted separately."
+    },
+    {
+      "heading": "9. Signatures",
+      "body": "Signed electronically on 30 October 2026.\n\nFor Nyström Bygghandel AB: Erik Nyström, CEO (signed 2026-10-30 21:46 CET).\nFor Tideline Technologies AB: Johan Berg, VP Sales (signed 2026-10-30 16:12 CET).\n\nAccount Executive: Sofia Lindgren. Customer Success Manager from signature: Nora Lind."
+    }
+  ]
+}

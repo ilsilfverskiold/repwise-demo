@@ -1,0 +1,197 @@
+{
+  "id": "a-11-008",
+  "leadId": "lead-11",
+  "type": "call",
+  "date": "2026-12-04T14:35:00+01:00",
+  "title": "Ole Martin: Silje wants a small paid pilot first",
+  "ownerId": "tm-sofia",
+  "summary": "Ole Martin reports back after talking to Silje and Ingrid: Silje wants a small, paid, live pilot (about two months, over Lunar New Year, fresh salmon to Asia and the Tuesday booking), with a budget of around NOK 200,000. Ingrid accepts if it is small and live. Sofia explains that paid pilots need VP Sales approval (EUR 15,000-25,000 for 8 weeks, credited against year one) and agrees to send a pilot proposal with success criteria by 11 December.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "inbound",
+  "durationMinutes": 17,
+  "participants": [
+    {
+      "name": "Ole Martin Strand",
+      "title": "Logistics Director",
+      "side": "prospect",
+      "personId": "p-11"
+    },
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    }
+  ],
+  "outcome": "Silje wants a paid live pilot before any subscription: about 8 weeks from early January through Lunar New Year (6 February 2027), scope fresh salmon to Asia and the weekly air-freight booking, Kjetil as project lead, budget around NOK 200,000. Sofia to get Johan Berg's approval and send a pilot proposal with success criteria by 2026-12-11.",
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:02",
+      "text": "Sofia Lindgren."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:00:05",
+      "text": "Hei Sofia, Ole Martin. You have five minutes? Maybe ten. It's Friday, I'm not in a hurry, but you are maybe."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:27",
+      "text": "Hei Ole Martin! I have time. How's the weather in Ålesund?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:00:40",
+      "text": "Sleet. Sideways. Normal. [laughter] And tonight is our Christmas party, the julebord, so the whole office is, uh, not working very hard this afternoon. Kjetil is wearing a Christmas jumper with a salmon on it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:15",
+      "text": "I'd pay to see that. Have a lovely evening. So, did you talk to Silje?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:01:31",
+      "text": "Ja, on Tuesday. Kjetil and me, and then she talked to Ingrid alone. I told her everything. The good, the ten million, the Shanghai, the two weeks Ingrid won. Priya's paper also, Silje read it twice. With a pen."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:11",
+      "text": "And?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:02:13",
+      "text": "And she said, I'll tell you exactly, she said: we try it small, and we pay for it, so it's serious on both sides. She doesn't want free things. She says free things nobody takes seriously, not us and not the supplier. And she wants it live. Not last year. Ingrid's point, the clever way of being right afterwards. Silje liked that sentence very much. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:19",
+      "text": "It's a good sentence. I've been thinking about it all week. So a small, paid, live pilot. Did she say what small means?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:03:43",
+      "text": "Two months. And over the Chinese new year, because she says that's the real test. If it can help me book the planes for the new year, then she believes it. Only the fresh salmon to Asia. Only the Tuesday booking. Not the freezer, not the cod, nothing else. Kjetil leads it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:35",
+      "text": "That's actually a very sensible scope. Narrow and measurable. And Ingrid?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:04:48",
+      "text": "Ingrid said, fine, if it's small and it's live, she'll give it a chance. Her team will tell Kjetil about the news weeks. That's, from Ingrid, that's a big yes. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:19",
+      "text": "That's great news, honestly. Did Silje mention money?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:05:29",
+      "text": "She said something like two hundred thousand kroner. For the two months. She asked me, is that a normal number? I said I don't know, I'm a sailor. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:58",
+      "text": "Okay. Let me be honest with you about how this works on our side, so there are no surprises. We don't normally do paid pilots. Our standard is the free demo you've had, and then a subscription. A paid pilot is possible, but it needs approval from Johan Berg, our VP of Sales. The usual range is fifteen to twenty-five thousand euros for eight weeks, and if you then sign for the full subscription, the pilot fee is credited against the first year. So you don't pay twice."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:07:26",
+      "text": "Fifteen to twenty-five thousand euros. That's, uh..."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:34",
+      "text": "Two hundred thousand kroner is about seventeen thousand euros, so it's inside the range. I think it can work. But I need Johan's approval first, and I need to be clear about what's included, because a pilot that grows into a full implementation for seventeen thousand euros isn't fair to either of us."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:08:27",
+      "text": "Clear edges. [laughter] I know. I know."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:36",
+      "text": "Exactly. Area of operations. So for the pilot I'd suggest: no full integration with NAV, Kjetil sends a file once or twice a week, which he already knows how to do. Priya sets it up for the Asian fresh lanes. Every Monday you get the forecast per destination with the range, before the Tuesday booking, and you book as you normally would, but with the forecast in front of you. And we measure it honestly: the forecast against what really happened, the forecast against your booking, and the empty kilos."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:10:05",
+      "text": "And if I'm better than the forecast?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:13",
+      "text": "Then we'll know, and so will Silje. That's what a fair test is. I'd also like to agree before we start what Silje needs to see at the end to say yes to the full thing. Otherwise a pilot can end with everyone saying 'interesting' and nothing happening. What do you think she'd want?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:11:07",
+      "text": "Better than my nose. On the planes. Not perfect, better. And Ingrid must say it's not nonsense. That's it, I think. Silje is simple. Not easy, but simple."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:36",
+      "text": "Not easy, but simple. I like that. Then I'll write it down as two or three numbers, and you and Silje tell me if they're right. Timing: to have the new year in it, we'd want to start in the first or second week of January. Lunar New Year is the sixth of February, so the peak orders start mid-January."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:12:36",
+      "text": "Ja. The bookings for the new year I start in the middle of January. So we start in January, first week."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:58",
+      "text": "Then here's my plan. I talk to Johan this afternoon or Monday. I send you and Silje a short pilot proposal by next Friday, the eleventh, with the scope, the price, what's credited, and the success criteria. If Silje is happy, we sign before Christmas, Kjetil sends the first file in the first week of January, and we're live for the second week."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:14:01",
+      "text": "Good. Send it to Silje directly, and me in copy. She likes to read it herself. Short, she said. Two pages."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:23",
+      "text": "Two pages. I can do two pages. Can I ask one more thing? Is Silje still talking to the consultancy in Bergen?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:14:46",
+      "text": "[laughter] She said, they want to build a cathedral, I want to rent a boat first. So, no. Not now. But if the boat sinks, maybe she calls them."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:16",
+      "text": "Then let's not sink the boat. Thank you, Ole Martin. Really. This is a good outcome, and I know you pushed for it."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:15:40",
+      "text": "I didn't push. I told the story. [laughter] No, not the storm. I promised Kjetil, no storm today."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:59",
+      "text": "I'm almost disappointed. Have a wonderful julebord. And tell Kjetil I want a photo of the jumper."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:16:17",
+      "text": "I'll send it. By email, even. Two lines. [laughter] God helg, Sofia."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:30",
+      "text": "God helg!"
+    }
+  ],
+  "repNotes": "Silje: 'we try it small, and we pay for it.' Paid LIVE pilot, ~2 months over Lunar New Year (6 Feb). Scope: fresh salmon to Asia + Tuesday booking only. Kjetil leads.\nBudget ~NOK 200k ≈ EUR 17k. Inside 15-25k range but needs Johan. Talk to him today/Mon.\nSuccess criteria = 'better than my nose, on the planes' + Ingrid says not nonsense. Make it 2-3 numbers.\nIngrid: 'fine, if small and live'. Big move.\nBergen consultancy parked ('cathedral vs rent a boat'). Comes back if pilot fails.\nProposal to Silje (cc OM) by Fri 11 Dec, 2 pages. Pilot fee credited vs year one."
+}

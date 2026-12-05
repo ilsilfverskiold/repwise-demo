@@ -1,0 +1,438 @@
+{
+  "id": "lead-04",
+  "slug": "04-thistle-and-thread",
+  "person": {
+    "id": "p-04",
+    "firstName": "Charlotte",
+    "lastName": "Hughes",
+    "fullName": "Charlotte Hughes",
+    "pronouns": "she/her",
+    "title": "VP E-commerce",
+    "department": "E-commerce",
+    "seniority": "VP",
+    "email": "charlotte.hughes@thistleandthread.example",
+    "phone": "+44 7700 900 318",
+    "location": "Manchester, United Kingdom",
+    "timezone": "Europe/London",
+    "languages": [
+      "English (native)",
+      "French (conversational)"
+    ],
+    "ageRange": "35-39",
+    "buyingRole": "influencer",
+    "budgetAuthority": "None for a project this size. Owns the e-commerce platform and marketing budget, but any new tool above about GBP 25k a year needs Tom Barrett (CFO) to sign, and anything that changes how the business buys needs Isla McLeod (Founder & CEO).",
+    "reportsTo": "Isla McLeod, Founder & CEO",
+    "communicationStyle": "Fast, energetic and enthusiastic. Talks quickly, jumps between topics, thinks out loud and goes big-picture rather than detail. Emails are short, full of dashes, and arrive in bursts, often days late. Moves meetings when trading or the board needs her.",
+    "preferredChannel": "video",
+    "motivations": [
+      "Get gross margin back up before the FY2027 board plan: it fell from 61% to 55% in a year",
+      "Prove to Harbourline Capital that the brand can grow profitably, not just grow",
+      "Stop selling a third of units on markdown; protect full-price sell-through",
+      "Be the exec who fixed the size-curve problem rather than the one who kept running promotions"
+    ],
+    "concerns": [
+      "Her team's bandwidth during peak (Black Friday 27 November, Christmas, January sale)",
+      "Another tool that the merchandise planning team will not actually use",
+      "Cost while the business is under pressure to cut spend",
+      "Implementation landing on top of peak or the spring/summer buy"
+    ],
+    "rapportNotes": [
+      "Grew up in Harrogate; studied at Leeds and still calls herself 'Yorkshire, technically'",
+      "Has a two-year-old son, Alfie; hard stop for nursery pick-up on Tuesdays and Thursdays",
+      "Was on her third oat flat white at the summit; photographed the QR code on our stand rather than take a card ('I lose cards, I don't lose my camera roll')",
+      "Runs parkrun at Heaton Park on Saturdays when peak allows",
+      "Knows Hollie Marsh at Wild Fern Apparel from the London trade circuit; jokes that Thistle & Thread is 'the northern Wild Fern, don't tell them I said that'",
+      "Asked us not to contact Isla directly (\"she hates that, go through me\") and not to ring anyone in Black Friday week"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/charlotte-hughes",
+      "headline": "VP E-commerce at Thistle & Thread | D2C growth that actually makes money",
+      "about": "I've spent my whole career on the trading side of online fashion, first on a big marketplace and now building a D2C brand I genuinely love. I care about growth, but I care more about growth that pays for itself: margin, full-price sell-through, customers who come back without a discount code. Right now I'm obsessed with the unglamorous stuff: size curves, returns and why we keep ending up with the wrong stock in the wrong sizes. Always happy to swap notes with other D2C operators, especially over coffee.",
+      "location": "Manchester, England, United Kingdom",
+      "connections": 2840,
+      "followers": 6120,
+      "experience": [
+        {
+          "title": "VP E-commerce",
+          "company": "Thistle & Thread",
+          "location": "Manchester",
+          "start": "2024-04",
+          "end": null,
+          "description": "Lead the online business (around 92% of revenue): trading, site, CRM, performance marketing and the e-commerce roadmap. Team of 24. Working with merchandise planning and finance on profitable growth after our Series B."
+        },
+        {
+          "title": "Head of E-commerce",
+          "company": "Thistle & Thread",
+          "location": "Manchester",
+          "start": "2021-09",
+          "end": "2024-04",
+          "description": "Joined when we were a GBP 14M brand. Replatformed to Shopify Plus, launched the IE and EU storefronts and built the trading team from three to eleven."
+        },
+        {
+          "title": "Senior Trading Manager, Womenswear",
+          "company": "Stitchwell Marketplace",
+          "location": "London",
+          "start": "2017-03",
+          "end": "2021-08",
+          "description": "Ran trading for the womenswear category on a multi-brand online fashion marketplace: brand partnerships, promotions calendar, markdown strategy and weekly trade reviews."
+        },
+        {
+          "title": "Trading Executive",
+          "company": "Stitchwell Marketplace",
+          "location": "London",
+          "start": "2014-06",
+          "end": "2017-03",
+          "description": "Weekly trading, homepage merchandising and promotions for dresses and tops."
+        },
+        {
+          "title": "Graduate Merchandiser",
+          "company": "Halloran & Finch Department Stores",
+          "location": "Leeds",
+          "start": "2011-09",
+          "end": "2014-05",
+          "description": "Graduate scheme in merchandising: WSSI, intake planning and markdown analysis for ladieswear."
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Leeds",
+          "degree": "BA (Hons)",
+          "field": "Fashion Marketing",
+          "startYear": 2008,
+          "endYear": 2011
+        }
+      ],
+      "skills": [
+        "E-commerce Strategy",
+        "Direct-to-Consumer (D2C)",
+        "Online Trading",
+        "Shopify Plus",
+        "Markdown Strategy",
+        "Conversion Rate Optimisation",
+        "CRM and Retention",
+        "Performance Marketing",
+        "P&L Management",
+        "Merchandising",
+        "Team Leadership"
+      ],
+      "certifications": [],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-19",
+          "type": "post",
+          "text": "Unpopular opinion: the D2C playbook of 2021 (grow at any cost, discount your way to a big Black Friday) is finished. Investors are asking a different question now and honestly it's a better one: does each order make money? We're rebuilding a lot of how we trade around that question.",
+          "reactions": 412,
+          "comments": 57
+        },
+        {
+          "date": "2026-06-24",
+          "type": "post",
+          "text": "If your customer orders a 10 AND a 12 because she isn't sure, your size data is lying to you. Returns aren't just a cost line, they quietly wreck your size curves for next season. Would love to hear how other womenswear brands deal with this.",
+          "reactions": 288,
+          "comments": 64
+        },
+        {
+          "date": "2026-07-30",
+          "type": "article",
+          "text": "Profitable growth in D2C: five things we changed this year. 1) Fewer, deeper styles per drop. 2) Promotions planned with finance, not after a bad Monday. 3) Retention before acquisition. 4) Returns reasons in the weekly trade. 5) The one we haven't cracked yet: buying the right sizes in the first place.",
+          "reactions": 530,
+          "comments": 48
+        },
+        {
+          "date": "2026-09-09",
+          "type": "repost",
+          "text": "We're hiring a Senior CRM Manager in Manchester. Come and help us make customers come back without a discount code.",
+          "reactions": 96,
+          "comments": 8
+        },
+        {
+          "date": "2026-10-16",
+          "type": "post",
+          "text": "Two days at Retail Futures Summit in London. My takeaway: every panel was about margin, almost none about markdowns, which is where the margin actually goes. Also met some very good people on the stands who know more about size curves than I'd like to admit.",
+          "reactions": 344,
+          "comments": 29
+        },
+        {
+          "date": "2026-11-30",
+          "type": "post",
+          "text": "Black Friday weekend done. We ran 20% off for 48 hours and not a pound more, and I've never been prouder of a team for NOT doing something. Now: January sale planning, which is where we find out what we really bought.",
+          "reactions": 618,
+          "comments": 72
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Conversation at the Tideline stand, Retail Futures Summit London 2026-10-14 (recorded on Daniel's phone)",
+      "Voice memo 2026-10-14",
+      "Email thread 2026-10-15 to 2026-11-04",
+      "Discovery meeting (Zoom) 2026-11-10",
+      "Email 2026-12-01",
+      "Call between Daniel and Nisha Patel 2026-11-25"
+    ]
+  },
+  "company": {
+    "id": "c-04",
+    "name": "Thistle & Thread",
+    "legalName": "Thistle & Thread Ltd",
+    "domain": "thistleandthread.example",
+    "website": "https://www.thistleandthread.example",
+    "industry": "Fashion and apparel retail",
+    "subIndustry": "Direct-to-consumer womenswear",
+    "description": "Manchester-based direct-to-consumer womenswear brand founded by Isla McLeod. Sells dresses, knitwear, tailoring and occasionwear online in sizes 6 to 18, with two new drops a month. Around 92% of revenue comes from its own Shopify Plus storefronts (UK, Ireland, EU, US), the rest from pop-ups and a small marketplace presence. Fulfilment is outsourced to a third-party logistics warehouse in Leicestershire.",
+    "founded": 2016,
+    "hq": {
+      "address": "Unit 4, Hatch Works, 21 Cotton Street, Ancoats",
+      "city": "Manchester",
+      "country": "United Kingdom"
+    },
+    "locations": [
+      "Manchester (HQ, Ancoats: design, trading, planning, customer service)",
+      "Third-party logistics warehouse near Lutterworth, Leicestershire (outsourced)",
+      "Occasional pop-ups in Manchester and London"
+    ],
+    "employees": 180,
+    "employeeGrowthYoY": 9,
+    "revenue": {
+      "amount": 42000000,
+      "currency": "GBP",
+      "year": 2025
+    },
+    "ownership": "Founder-led and VC-backed. Series B in 2024 led by Harbourline Capital, which holds a board seat; Isla McLeod remains the largest individual shareholder.",
+    "fiscalYearEnd": "31 January (FY2027 starts 1 February 2027)",
+    "customers": "About 310,000 active customers, mainly UK women aged 25-45; around 18% of revenue from Ireland, the EU and the US",
+    "salesChannels": [
+      "Own webshops on Shopify Plus (UK, IE, EU, US)",
+      "Social commerce (Instagram, TikTok)",
+      "Pop-up shops",
+      "Small marketplace presence"
+    ],
+    "skuCount": 6500,
+    "warehouses": 1,
+    "techStack": {
+      "erp": "Oracle NetSuite",
+      "wms": "3PL's own warehouse system (outsourced, Leicestershire)",
+      "ecommerce": "Shopify Plus",
+      "bi": "Shopify and NetSuite reports exported to Excel; Google Analytics 4",
+      "planning": "Excel: Nisha Patel's WSSI (weekly sales, stock and intake) workbook and per-drop size-curve sheets. Forecastly trialled for core replenishment in summer 2026.",
+      "other": [
+        "Returns management portal",
+        "Email and SMS marketing platform"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 9800000,
+        "currency": "GBP"
+      },
+      "turnsPerYear": 2.4,
+      "serviceLevel": "Not measured formally. Core sizes (10, 12, 14) sell out in the first week on many new styles while 6, 8 and 18 are left over; full-price sell-through at eight weeks about 58%.",
+      "wasteOrObsolescence": "About a third of units sold at a markdown last season; aged stock is cleared through the January and July sales and an outlet partner."
+    },
+    "painPoints": [
+      "Gross margin down 6 points in a year (61% to 55%), mostly markdowns",
+      "About a third of units sold at a markdown last season",
+      "Size-curve mismatches: 10-14 sell out in week one while 6, 8 and 18 go to 50% off",
+      "End sizes: sizes 6 and 18 are about 14% of unit sales but about 40% of units sold at 50% off or deeper (spring-summer 2026)",
+      "Supplier ratio packs (Turkey, China) and a 300-unit minimum per colour (Portugal) force extra units into the end sizes; this never shows in the margin bridge",
+      "3PL storage bill up about a third year on year (charged per pallet per week), partly from holding aged stock",
+      "Returns around 28%; customers ordering two sizes distort size demand data",
+      "Two drops a month with 10-14 week supplier lead times (Portugal, Turkey; some China at 16 weeks): buy depth and size splits set by hand",
+      "Investor pressure (Harbourline Capital) to show a path to profitability",
+      "Full-price sell-through at eight weeks about 58%, down from the mid-60s",
+      "Size-curve and returns-bracketing logic lives in Nisha's head and one Excel macro (key-person risk)"
+    ],
+    "strategicInitiatives": [
+      "Path to EBITDA break-even in FY2027 (from February 2027)",
+      "Fewer, deeper styles per drop",
+      "Promotions planned with finance; no blanket Black Friday discounting",
+      "US expansion paused until margins recover"
+    ],
+    "recentNews": [
+      {
+        "date": "2024-05-21",
+        "headline": "Thistle & Thread raises GBP 18M Series B led by Harbourline Capital",
+        "summary": "The Manchester womenswear brand will use the funding for international growth and its own design studio. Harbourline Capital takes a board seat.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-06-18",
+        "headline": "Thistle & Thread pauses US push to focus on profitability",
+        "summary": "Founder Isla McLeod says the brand will prioritise margin and full-price sell-through over new markets in the coming year.",
+        "source": "Trade press"
+      },
+      {
+        "date": "2026-07-14",
+        "headline": "Thistle & Thread revenue up 17% to GBP 42M, but margins squeezed",
+        "summary": "Annual accounts show strong top-line growth but a gross margin six points lower than the previous year, which the company attributes to markdowns and higher fulfilment costs.",
+        "source": "Regional business press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/thistle-and-thread",
+      "followers": 48200,
+      "employeesOnLinkedIn": 151,
+      "tagline": "Clothes you'll keep. Designed in Manchester."
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Annual accounts FY2025/26 (year to 31 January 2026)",
+      "Trade press",
+      "Discovery meeting 2026-11-10",
+      "Call with Nisha Patel 2026-11-25"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-04-1",
+      "fullName": "Isla McLeod",
+      "pronouns": "she/her",
+      "title": "Founder & CEO",
+      "email": "isla.mcleod@thistleandthread.example",
+      "buyingRole": "influencer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "Not met. Founded the brand in 2016. Per Charlotte, Isla will 'want a view' on anything that changes how the business buys, and she has the final word on strategic projects. Charlotte reports to her."
+    },
+    {
+      "id": "s-04-2",
+      "fullName": "Tom Barrett",
+      "pronouns": "he/him",
+      "title": "CFO",
+      "email": "tom.barrett@thistleandthread.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "Not met yet. Signs off any new tool above about GBP 25k a year. Ex-Big Four; Charlotte says he 'will want a model, not a deck' and a payback. Nisha says he will ask her, not Charlotte, whether it works. First meeting set for 2026-12-11."
+    },
+    {
+      "id": "s-04-3",
+      "fullName": "Nisha Patel",
+      "pronouns": "she/her",
+      "title": "Head of Merchandise Planning",
+      "email": "nisha.patel@thistleandthread.example",
+      "buyingRole": "user",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "The real user: owns the WSSI and size-curve spreadsheets with two planners (Jess, Callum) and a shared allocator. Guarded in the discovery meeting (\"we do have a process\"), opened up in the 25 November call: calls herself 'the brake', fears being replaced (\"what am I for?\"), gets blamed every season for sale rails of 18s, wants size curves per style. Agreed to a Health Check in the second week of January ('not promising') on condition she sees everything before Tom does. Still uses Forecastly for core jersey basics. Champion-in-waiting or blocker."
+    }
+  ],
+  "deal": {
+    "id": "deal-04",
+    "name": "Thistle & Thread: Growth (Forecast + Replenish)",
+    "ownerId": "tm-daniel",
+    "supportingTeam": [],
+    "stage": "discovery",
+    "probability": 10,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-10-14",
+    "expectedCloseDate": "2027-03-31",
+    "source": "event",
+    "sourceDetail": "Charlotte stopped at the Tideline stand at Retail Futures Summit, London, on 2026-10-14 and photographed the QR code.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 72000,
+      "implementation": 20000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 92000
+    },
+    "budget": {
+      "status": "unknown",
+      "statedAmount": "\"If the case is there, we'll find the money.\"",
+      "maxAnnualEur": null,
+      "statedBy": "Charlotte Hughes",
+      "fiscalTiming": "Fiscal year starts 1 February. FY2027 budgets are being argued over in December and January.",
+      "notes": "No budget line exists. Tom Barrett (CFO) signs anything above about GBP 25k a year; Charlotte cannot. Indicative Growth pricing (EUR 72k a year plus about EUR 20k implementation, roughly GBP 60k+) was shared in discovery and Charlotte called it 'a conversation with Tom'."
+    },
+    "meddic": {
+      "metrics": [
+        "Gross margin 61% to 55% in a year, about 4 of the 6 points from markdowns",
+        "Full-price sell-through at eight weeks about 58% (was mid-60s)",
+        "About a third of units sold at a markdown last season",
+        "Sizes 6 and 18: about 14% of sales, about 40% of units at 50% off or deeper",
+        "3PL storage cost up about a third year on year",
+        "Returns around 28%"
+      ],
+      "economicBuyer": "Tom Barrett, CFO (not met; first meeting 2026-12-11). Isla McLeod (Founder & CEO) has the final word on strategic projects.",
+      "decisionCriteria": [
+        "A payback model Tom believes",
+        "Nisha's test: \"show me the eighteens\" (predict which styles will leave end-size overstock, before the buy)",
+        "Separate the size-curve effect from supplier pack and minimum rounding",
+        "Size curves per style for new drops with no sales history",
+        "Nisha's team keeps control of the buy",
+        "Works with Shopify Plus and NetSuite without a big IT project",
+        "No disruption during peak"
+      ],
+      "decisionProcess": "Charlotte is driving the conversation. Tom must sign off spend above about GBP 25k a year; Isla wants a view on anything that changes buying. Nisha's opinion will carry weight with Tom. Likely sequence: Tom meeting in December, Health Check or backtest on their data in January after peak, decision for the FY2027 budget (from 1 February).",
+      "paperProcess": "Unknown. Probably a CFO sign-off and a standard MSA; no procurement team mentioned.",
+      "identifiedPain": [
+        "Markdowns eroding gross margin",
+        "Wrong size splits on new styles",
+        "Rising 3PL storage from aged stock",
+        "Investor pressure for profitability"
+      ],
+      "champion": "None yet. Charlotte is an enthusiastic sponsor but holds no budget; Nisha could become the champion if a backtest convinces her.",
+      "competition": [
+        "Status quo: Nisha's spreadsheets",
+        "Forecastly (trialled by Nisha in summer 2026)"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (spreadsheets)",
+        "status": "status_quo",
+        "notes": "Nisha's WSSI and size-curve workbooks. Familiar, owned by the person whose buy-in we need most."
+      },
+      {
+        "name": "Forecastly",
+        "status": "active",
+        "notes": "Nisha trialled it in summer 2026 for core basics. Cheap; she found it fine for replenishing core lines but not for new styles in a drop. Could become the 'good enough' answer if Tom thinks Growth is too expensive."
+      }
+    ],
+    "risks": [
+      "Charlotte is enthusiastic but not the budget holder; Tom (CFO) not yet met",
+      "Nisha, the real user, is guarded and could block adoption if this feels like Charlotte's project",
+      "Two reschedules before the first proper meeting: low priority during peak",
+      "Q4 peak (Black Friday, Christmas, January sale) means nothing moves before January",
+      "Budget unknown; FY2027 budget is being set now and margin pressure may cut new spend",
+      "Forecastly as a cheap 'good enough' alternative",
+      "Nisha's job-security fear (\"if your tool does the curves, what am I for?\"), and Tom asks Nisha, not Charlotte, whether things work",
+      "Nisha warned not to promise Tom four points of margin; overselling would cost credibility with the CFO"
+    ],
+    "nextStep": {
+      "date": "2026-12-11",
+      "description": "Zoom with Charlotte and Tom Barrett (CFO) on scope and business case; Nisha invited.",
+      "ownerId": "tm-daniel"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-10-14",
+      "exitedAt": "2026-11-10",
+      "triggerActivityId": "a-04-001",
+      "changedBy": "tm-daniel",
+      "note": "Lead created after Charlotte stopped at the stand at Retail Futures Summit."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-11-10",
+      "exitedAt": null,
+      "triggerActivityId": "a-04-005",
+      "changedBy": "tm-daniel",
+      "note": "Discovery meeting held with Charlotte; Nisha joined halfway. Pain confirmed; budget and EB not yet."
+    }
+  ]
+}

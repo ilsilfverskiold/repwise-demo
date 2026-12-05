@@ -1,0 +1,25 @@
+{
+  "id": "a-03-006",
+  "leadId": "lead-03",
+  "type": "email",
+  "date": "2026-10-27T09:05:00+01:00",
+  "title": "Hannah arranges a reference call with Patrik Sandell (Ekberg Industri)",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah introduces Jonas to Patrik Sandell, Supply Chain Director at Ekberg Industri, proposes two slots for a reference call, suggests topics, and attaches the Ekberg case study. She adds that she still owes Jonas an answer on Günter's question about per-planner override reporting, with a view to the works council.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": ["mat-case-ekberg"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-03-reference",
+  "direction": "outbound",
+  "from": { "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" },
+  "to": [
+    { "name": "Jonas Weber", "email": "jonas.weber@bergmann-werkzeuge.example" },
+    { "name": "Patrik Sandell", "email": "patrik.sandell@ekbergindustri.example" }
+  ],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Reference call: Patrik Sandell (Ekberg Industri) <> Jonas Weber (Bergmann)",
+  "body": "Dear Jonas, dear Patrik,\n\nThank you both for agreeing to this call. A short introduction in both directions:\n\nPatrik: Jonas Weber is Director of Operations at Bergmann Präzisionswerkzeuge in Esslingen near Stuttgart, a family-owned manufacturer of drills and milling cutters with a large spare-parts and components business (about 14,000 spare parts, many with very irregular demand). Bergmann runs SAP ECC 6.0 and plans to migrate to S/4HANA in 2028, so the situation is very close to Ekberg's in 2023.\n\nJonas: Patrik Sandell is Supply Chain Director at Ekberg Industri in Jönköping, Sweden (industrial components and spare parts, about 24,000 SKUs, SAP ECC 6.0). Ekberg has used Tideline since September 2023. The case study is attached, but Patrik will tell you more than any PDF.\n\nProposed times (CET), 45 minutes, Teams:\n1. Tuesday 3 November, 15:00-15:45\n2. Wednesday 4 November, 10:00-10:45\n\nPatrik, if neither works for you, please suggest another time and I will send the invitation.\n\nI will not join the call. Reference calls are more useful without the vendor in the room, and you should be able to ask anything.\n\nTopics Jonas mentioned that he would like to cover (Jonas, please add or remove):\n1. The SAP ECC integration: effort for your IT team, any problems, and the plan for S/4HANA.\n2. How the planners accepted it, especially the experienced ones, and how you handled overrides.\n3. How you measured the results (service level, inventory), and who measured them.\n4. What did not go well, and what you would do differently.\n5. Working with Tideline as a company: support, responsiveness, and what happens when something breaks.\n\nOne more point, Jonas, separate from the reference: I still owe you a proper answer to Günter's question from the demo, who looks at the override report per planner. I should have raised this earlier, also in view of your works council. I am clarifying the details with our product team and would like to discuss it with you on our next call, before the proposal.\n\nThe technical session with Herr Demir, Florian and Priya: I have written to Herr Demir and will follow up this week.\n\nViele Grüße / Best regards\nHannah\n\nHannah Fischer\nAccount Executive DACH, Tideline\nTideline Technologies AB, Berlin office\n+49 151 0000 4471\nhannah.fischer@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Case_Ekberg_Industri.pdf", "materialId": "mat-case-ekberg" }
+  ]
+}

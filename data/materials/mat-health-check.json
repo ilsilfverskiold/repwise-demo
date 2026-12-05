@@ -1,0 +1,47 @@
+{
+  "id": "mat-health-check",
+  "title": "Forecast Health Check: What You Get",
+  "type": "product_sheet",
+  "format": "pdf",
+  "fileName": "Tideline_Forecast_Health_Check.pdf",
+  "version": "1.4",
+  "lastUpdated": "2026-04-02",
+  "ownerTeam": "Sales Engineering",
+  "audience": "Prospects considering a free Forecast Health Check: planning, purchasing and supply-chain leads, and the data or IT contacts who prepare the extract.",
+  "description": "What the free two-week Forecast Health Check involves: who it is for, the data to send and how, how the backtest compares Tideline with the current method, what the report contains, the timeline, data handling, and how it differs from a Proof of Value.",
+  "whenToUse": "Send when a prospect signs up for or shows interest in the Health Check, and as a low-commitment next step after first meetings, webinars and content downloads. Pair with the data specification when the contact is ready to prepare the extract.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "body": "The Forecast Health Check is a free, two-week assessment of how well your current forecasting works and what better forecasts would be worth. You send us 24 months of sales history; we backtest Tideline's forecasts against your current method on your own data and return a report on forecast accuracy, excess stock and stockout risk. There is no obligation and no software to install."
+    },
+    {
+      "heading": "Who it is for",
+      "body": "Retailers, wholesalers, distributors and manufacturers with roughly 1,000 to 100,000 SKUs who want an objective view of their forecasting before deciding whether to change anything. It is particularly useful when stakeholders disagree about how good today's forecasts really are, or when finance asks for evidence before a business case."
+    },
+    {
+      "heading": "What you send",
+      "body": "Required:\n- Sales or shipment history for 24 months, per item, location and day (weekly is acceptable), with quantities\n- Item master: item number, description, category, status\n\nRecommended:\n- Your current forecasts or reorder points for the same period, so we can compare with your actual method rather than a simple baseline\n- A current stock snapshot per item and location\n- Supplier lead times and promotion history\n\nFiles are uploaded as CSV or Excel to a dedicated, encrypted upload area hosted in the EU. A Solutions Engineer checks the files with you on a short call, so problems are caught on day one."
+    },
+    {
+      "heading": "How we test",
+      "body": "We run a rolling-origin backtest on the last 12 months: for each week, we forecast the following weeks using only the data that would have been available at the time, then compare with what actually sold. Your current method is tested in exactly the same way. If you cannot provide it, we compare with a seasonal naive forecast and say so in the report.\n\nAccuracy is measured as 1 − WMAPE (the sum of absolute errors divided by the sum of actual sales) at the level you order, typically item-location-week. Bias is reported separately, because a forecast that is consistently high is a different problem from one that is noisy."
+    },
+    {
+      "heading": "What you get",
+      "body": "A written report and a 60-minute results meeting with a Solutions Engineer, covering:\n- Forecast accuracy and bias, Tideline versus your current method, overall and by category\n- Results for your top 500 items by volume and for the long tail separately\n- Accuracy in promotional and seasonal periods\n- An estimate of excess stock in value, based on your stock snapshot and the safety stock needed for your service-level target\n- A list of items at risk of stockout in the coming weeks\n- The 50 items with the largest improvement potential, with the drivers behind them\n- An indication of the benefit range, using the same method as our ROI calculator"
+    },
+    {
+      "heading": "Timeline",
+      "body": "- Day 1: 30-minute kickoff call to agree scope and the data extract\n- Days 1-3: you upload the data; we check it with you\n- Days 4-10: backtest and analysis\n- Days 10-14: results meeting and report\n\nMost Health Checks are delivered within two weeks of receiving complete data."
+    },
+    {
+      "heading": "Your data",
+      "body": "We sign your NDA or ours before any data is shared. Data is processed in the EU only, under the same ISO/IEC 27001:2022 controls as the Tideline Platform, and is used only for your Health Check. It is deleted within 30 days of the results meeting unless you ask us to keep it for a follow-up evaluation."
+    },
+    {
+      "heading": "Health Check or Proof of Value?",
+      "body": "The Health Check is a quick, standardised answer to 'how good are our forecasts and what could we gain?'. A Proof of Value is a deeper 3-4 week evaluation for qualified opportunities at demo stage or later. It is run by a Solutions Engineer on a scope agreed with you, includes a replenishment simulation of inventory, service level and, where relevant, waste, and ends with a dedicated results presentation for your stakeholders. Many customers start with a Health Check and move to a Proof of Value when they build the business case."
+    }
+  ]
+}

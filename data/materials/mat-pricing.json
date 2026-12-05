@@ -1,0 +1,55 @@
+{
+  "id": "mat-pricing",
+  "title": "Pricing & Packaging 2026",
+  "type": "pricing_sheet",
+  "format": "pdf",
+  "fileName": "Tideline_Pricing_2026.pdf",
+  "version": "2026.1",
+  "lastUpdated": "2026-01-08",
+  "ownerTeam": "Revenue Operations",
+  "audience": "Prospects who have seen the product and asked for prices: economic buyers, finance and procurement.",
+  "description": "The 2026 price list: the Starter, Growth and Enterprise tiers with limits and what each includes, the Fresh, Scenario, Supplier Portal and extra-capacity add-ons, implementation fees, payment and contract terms, and the free evaluation options. Prices in EUR, valid from 1 January 2026.",
+  "whenToUse": "Send after a demo or when a qualified prospect asks for list prices, ideally with a short note on which tier fits them. Do not send before budget and scope have been discussed in discovery. Negotiated terms belong in the proposal, not in this sheet.",
+  "sections": [
+    {
+      "heading": "How Tideline is priced",
+      "body": "Tideline is priced per tier, as an annual subscription. Each tier has a limit on active SKUs and locations; within it, you pay the same price however many people use the platform. There are no per-user fees. Add-ons are priced per year, and implementation is a one-off fee.\n\nAll prices are in EUR, exclude VAT, and are valid from 1 January 2026. An active SKU is an item with sales or stock in the last 12 months, counted once however many locations carry it. A location is a warehouse, distribution centre, store or branch that Tideline plans for."
+    },
+    {
+      "heading": "Starter: EUR 30,000 per year",
+      "body": "For smaller ranges and single-site operations.\n\nLimits: up to 5,000 active SKUs and 2 locations.\n\nIncludes:\n- Forecast\n- Replenish (basic: reorder proposals, no multi-echelon planning)\n- Standard connectors\n- Email support\n- Onboarding webinars\n\nImplementation: EUR 8,000, fixed.\nTypical time to value: 4-6 weeks.\n\nStandard connectors cover flat files over SFTP, the REST API, Shopify and Shopify Plus, WooCommerce, Microsoft Dynamics 365 Business Central, SAP Business One, Oracle NetSuite, Exact Online and Visma. Add-ons are not available on Starter."
+    },
+    {
+      "heading": "Growth: EUR 72,000 per year",
+      "body": "For multi-site retailers, wholesalers and distributors. Our most common tier.\n\nLimits: up to 25,000 active SKUs and 10 locations. Extra capacity is EUR 6,000 per year for each additional 5,000 SKUs or 5 locations.\n\nIncludes:\n- Forecast\n- Replenish (full, including store and branch transfers and multi-echelon planning)\n- All connectors\n- A named Customer Success Manager\n- Business-hours support with a 4-hour response time\n- Quarterly business reviews\n\nImplementation: EUR 20,000-35,000 depending on integrations.\nTypical time to value: 8-12 weeks.\n\nAvailable add-ons: Fresh, Scenario, Supplier Portal and extra capacity."
+    },
+    {
+      "heading": "Enterprise: from EUR 140,000 per year",
+      "body": "For larger and more complex organisations, multi-country operations and full S&OP.\n\nLimits: unlimited SKUs and locations.\n\nIncludes:\n- All core modules (Forecast, Replenish, Connect)\n- Scenario and Fresh included\n- SSO and SCIM user provisioning\n- Premium SLA: 99.9% availability and 1-hour response for priority 1 incidents\n- A dedicated Customer Success Manager and Solutions Architect\n- A sandbox environment\n- Custom data retention\n\nImplementation: EUR 45,000-90,000.\nTypical time to value: 12-20 weeks.\n\nThe annual price depends on scope (SKUs, locations, countries and legal entities). Available add-on: Supplier Portal."
+    },
+    {
+      "heading": "Add-ons",
+      "body": "- Fresh: EUR 12,000 per year. Shelf-life aware planning: ordering that accounts for remaining shelf life and FEFO, near-expiry markdown suggestions, waste tracking and reporting, daily ordering cycles. Available on Growth; included in Enterprise.\n- Scenario (S&OP): EUR 18,000 per year. Monthly S&OP workspace with sign-off steps, what-if scenarios, volume-to-value projections and pre-season buy planning. Available on Growth; included in Enterprise.\n- Supplier Portal: EUR 9,000 per year. Forecast sharing per supplier, PO confirmations and lead-time updates, supplier scorecards. Available on Growth and Enterprise.\n- Extra capacity (Growth): EUR 6,000 per year for each additional 5,000 SKUs or 5 locations."
+    },
+    {
+      "heading": "Example configurations (annual subscription, list price)",
+      "body": "- Growth with Fresh: EUR 72,000 + 12,000 = EUR 84,000\n- Growth with Scenario: EUR 72,000 + 18,000 = EUR 90,000\n- Growth with Supplier Portal: EUR 72,000 + 9,000 = EUR 81,000\n- Growth with Fresh and Scenario: EUR 72,000 + 12,000 + 18,000 = EUR 102,000\n- Growth for 28,000 SKUs and 12 locations: EUR 72,000 + 6,000 (SKUs) + 6,000 (locations) = EUR 84,000\n- Enterprise with Supplier Portal: from EUR 140,000 + 9,000 = from EUR 149,000"
+    },
+    {
+      "heading": "Implementation",
+      "body": "Implementation is a one-off fee covering project management, connector set-up and data loading, data validation, a baseline backtest, configuration of replenishment rules and service-level targets, user training, a parallel run and hypercare after go-live.\n\n- Starter: EUR 8,000 fixed, delivered largely through onboarding webinars.\n- Growth: EUR 20,000-35,000. The range depends on the number of source systems and connectors, whether a file-based connector is needed for an older or customised ERP, the number of locations and add-ons, and data quality.\n- Enterprise: EUR 45,000-90,000, including a dedicated Solutions Architect, SSO and SCIM set-up, a sandbox and, where relevant, a first S&OP cycle in Scenario.\n\nThe fee is fixed in the proposal once scope is agreed. Work by an implementation partner chosen by the customer is quoted separately by that partner."
+    },
+    {
+      "heading": "Payment and contract terms",
+      "body": "- The subscription is billed annually in advance, net 30 days.\n- Quarterly billing is available for Enterprise and, on approval, for other tiers, with a 3% uplift.\n- Implementation is invoiced 50% at kickoff and 50% at go-live.\n- The annual price is adjusted in line with CPI, capped at 5% a year in the standard contract.\n- Contracts run for 12 or 36 months; ask your account executive about multi-year terms.\n- All prices exclude VAT."
+    },
+    {
+      "heading": "Included in every tier",
+      "body": "- Unlimited users and no per-user fees\n- EU-only hosting (primary region Sweden, disaster recovery in the Netherlands)\n- ISO/IEC 27001:2022 and SOC 2 Type II controls, and a GDPR-compliant DPA\n- Continuous product updates at no extra cost\n- Full export of your data, forecasts and settings at any time"
+    },
+    {
+      "heading": "Try before you buy",
+      "body": "- Forecast Health Check (free): a two-week assessment. You upload 24 months of sales history; we backtest our forecasts against your current method and return a report on accuracy, excess stock and stockout risk.\n- Proof of Value (free, for qualified evaluations): a 3-4 week backtest on your own data run by a Solutions Engineer, with results presented in a dedicated meeting.\n\nPaid pilots are not part of the standard offer."
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "id": "lead-14",
+  "slug": "14-maison-lefevre",
+  "person": {
+    "id": "p-14",
+    "firstName": "Gabriela",
+    "lastName": "Rossi",
+    "fullName": "Gabriela Rossi",
+    "pronouns": "she/her",
+    "title": "Operations Director",
+    "department": "Operations",
+    "seniority": "Director",
+    "email": "gabriela.rossi@maisonlefevre.example",
+    "phone": "+32 470 000 318",
+    "location": "Uccle (Brussels), Belgium",
+    "timezone": "Europe/Brussels",
+    "languages": [
+      "Italian (native)",
+      "French (fluent)",
+      "English (fluent)",
+      "Dutch (intermediate)"
+    ],
+    "ageRange": "41-45",
+    "buyingRole": "champion",
+    "budgetAuthority": "Owns the approved 2027 operations budget line for planning software ('We have 110,000 a year for this'). The implementation fee comes from the 2027 project budget held by Vincent Dubois (Finance Director). Laurent Lefèvre (CEO) signs contracts, co-signed by Vincent; every supplier contract above EUR 50,000 goes through Sophie Claes (procurement).",
+    "reportsTo": "Laurent Lefèvre, CEO",
+    "communicationStyle": "Warm, quick and exact. Sends a written agenda before every meeting, runs it to the minute and closes by reading back the actions with owners and dates. Switches between Italian, French and English mid-sentence when she is thinking. Knows the procurement playbook from her earlier career and will say privately which parts are theatre, but never overrules Sophie in front of a supplier.",
+    "preferredChannel": "video",
+    "motivations": [
+      "Cut seasonal write-offs (EUR 2.3M in 2025) before cocoa costs make every leftover egg three times as expensive to throw away",
+      "Be live for Easter 2027 (28 March, eight days earlier than 2026) so the second and third production waves are planned on forecasts, not on last year plus feeling",
+      "Get Ines Peeters out of the 41-tab seasonal workbook and remove the single point of failure",
+      "Give Laurent a plan he trusts without killing the creative launches he loves",
+      "Show Montclair Partners, the private-equity minority shareholder, an operations function that runs on numbers"
+    ],
+    "concerns": [
+      "Time: every week of negotiation comes out of the Easter window",
+      "Over-engineering: Kinetiq in 2025 was 'a cathedral to store chocolates'",
+      "Adoption by the planners and by Bart Willems, the production manager in Ghent, who plans on a whiteboard",
+      "Boutique till data arrives in SAP Business One overnight with gaps; travel-retail sell-out comes as a weekly PDF",
+      "Procurement and legal dragging the signature past 17 December"
+    ],
+    "rapportNotes": [
+      "Grew up in Bergamo; Atalanta supporter and will talk football if allowed",
+      "Moved to Belgium in 2015 for a job at a confectionery group and stayed for her partner Pieter, who is from Ghent (hence the Dutch, which she calls 'functional and slightly rude')",
+      "Daughter Giulia, 9, plays football on Saturday mornings in Uccle",
+      "Keeps a moka pot in her office in Wavre; calls Belgian office coffee 'a misunderstanding'",
+      "Ran the Brussels 20 km in May 2026 in 1:52 and wants to go under 1:50 next year",
+      "Spends the first three weeks of August in Liguria every year, which is why the deep-dive was on 26 August",
+      "Teased Daniel in the discovery call about London treating 26 degrees as 'a national emergency'"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/gabriela-rossi",
+      "headline": "Operations Director at Maison Lefèvre Chocolatier | Supply chain for products with a season and a shelf life",
+      "about": "I run operations for a Belgian chocolate house: sourcing, production planning in our Ghent atelier, logistics and the supply side of 40 boutiques. Before that I planned and bought for confectionery companies in Italy and Belgium. Our products have two clocks: the calendar (Easter, Christmas, Valentine's) and the best-before date. My job is to make sure both are on our side. I believe in written agendas, honest numbers and good coffee, in that order.",
+      "location": "Brussels, Belgium",
+      "connections": 1180,
+      "followers": 1640,
+      "experience": [
+        {
+          "title": "Operations Director",
+          "company": "Maison Lefèvre Chocolatier SA",
+          "location": "Wavre, Belgium",
+          "start": "2021-02",
+          "end": null,
+          "description": "Responsible for procurement of cocoa and packaging, production planning for the Ghent atelier, warehousing, distribution to 40 boutiques in Belgium, the Netherlands, France and the UK, and supply to department stores and travel retail. Leading the programme to cut seasonal write-offs by a third by 2028."
+        },
+        {
+          "title": "Supply Chain Manager Benelux",
+          "company": "Confiserie Verhaegen Group",
+          "location": "Brussels, Belgium",
+          "start": "2015-04",
+          "end": "2021-01",
+          "description": "Demand and supply planning for biscuits and confectionery across three Benelux plants. Introduced a monthly S&OP meeting and cut finished-goods stock by 18%. Ran supplier negotiations for packaging."
+        },
+        {
+          "title": "Demand Planning Manager",
+          "company": "Dolciaria Venturi S.p.A.",
+          "location": "Alba, Italy",
+          "start": "2010-09",
+          "end": "2015-03",
+          "description": "Seasonal planning for Christmas and Easter ranges (panettone, colomba, chocolate eggs) for Italian retail. Built the company's first statistical forecast in a spreadsheet, which I still apologise for."
+        },
+        {
+          "title": "Category Buyer, Packaging and Ingredients",
+          "company": "Valcamonica Alimentari S.p.A.",
+          "location": "Bergamo, Italy",
+          "start": "2006-09",
+          "end": "2009-08",
+          "description": "Bought packaging, sugar and dairy ingredients for a regional food manufacturer. Learned that every supplier has a 'final offer' and that it is rarely final."
+        }
+      ],
+      "education": [
+        {
+          "school": "SDA Bocconi School of Management",
+          "degree": "MBA",
+          "field": "Business Administration",
+          "startYear": 2009,
+          "endYear": 2010
+        },
+        {
+          "school": "Università degli Studi di Bergamo",
+          "degree": "Laurea",
+          "field": "Economics and Management",
+          "startYear": 2002,
+          "endYear": 2006
+        }
+      ],
+      "skills": [
+        "Operations Management",
+        "Demand Planning",
+        "Sales and Operations Planning (S&OP)",
+        "Production Planning",
+        "Procurement",
+        "Negotiation",
+        "Food Manufacturing",
+        "Seasonal Planning",
+        "SAP Business One",
+        "Inventory Optimization",
+        "Lean Manufacturing",
+        "Team Leadership"
+      ],
+      "certifications": [
+        "ASCM CPIM"
+      ],
+      "languages": [
+        "Italian",
+        "French",
+        "English",
+        "Dutch"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-25",
+          "type": "post",
+          "text": "Brussels 20 km done: 1:52. The hill on Avenue de Tervueren is still personally offensive. Next year under 1:50.",
+          "reactions": 164,
+          "comments": 31
+        },
+        {
+          "date": "2026-06-17",
+          "type": "post",
+          "text": "Our couverture costs roughly three times what it cost in 2023. That changes a lot of things, but mostly this: every chocolate egg we don't sell after Easter now costs three times as much to throw away. Seasonal planning used to be an art. Now it's also a cash decision.",
+          "reactions": 388,
+          "comments": 57
+        },
+        {
+          "date": "2026-07-03",
+          "type": "comment",
+          "text": "Spreadsheets don't fail on normal days. They fail the year Easter moves.",
+          "reactions": 92,
+          "comments": 9
+        },
+        {
+          "date": "2026-09-28",
+          "type": "post",
+          "text": "Proud of our Ghent atelier team, who hosted visitors on Friday and still moulded 18,000 Christmas figures. Rule for visitors: the pralines on the tasting table are not a test, but we do count.",
+          "reactions": 211,
+          "comments": 24
+        },
+        {
+          "date": "2026-10-21",
+          "type": "repost",
+          "text": "Our Christmas collection 'Nuit d'Hiver' is in the boutiques from today. Eleven new pralines and a lot of very tired people in Ghent. Grazie, merci, dank je.",
+          "reactions": 146,
+          "comments": 12
+        },
+        {
+          "date": "2026-11-26",
+          "type": "post",
+          "text": "Easter is on 28 March next year, eight days earlier than this year. If you plan seasonal products you know exactly what that means for January. If you don't, be kind to someone who does.",
+          "reactions": 254,
+          "comments": 38
+        },
+        {
+          "date": "2026-12-02",
+          "type": "comment",
+          "text": "Best negotiation advice I ever got, from an old packaging supplier in Bergamo: know which one of your demands you would really walk away over. Usually it's one. The rest is theatre, and theatre is fine, as long as everybody knows when it ends.",
+          "reactions": 131,
+          "comments": 19
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Website form 2026-07-07",
+      "Discovery meeting 2026-07-15",
+      "Deep-dive with Ines Peeters 2026-08-26",
+      "Ghent visit 2026-09-25",
+      "Voice memo 2026-09-25",
+      "Negotiation meeting with Johan Berg 2026-11-20"
+    ]
+  },
+  "company": {
+    "id": "c-14",
+    "name": "Maison Lefèvre",
+    "legalName": "Maison Lefèvre Chocolatier SA",
+    "domain": "maisonlefevre.example",
+    "website": "https://www.maisonlefevre.example",
+    "industry": "Food manufacturing and retail",
+    "subIndustry": "Premium chocolate, pralines and seasonal confectionery",
+    "description": "Premium Belgian chocolate house founded in Brussels in 1952 by Henri Lefèvre and run today by his grandson Laurent. Head office and boutique distribution hub in Wavre, production in its own atelier in Ghent. Sells through 40 own boutiques in Belgium, the Netherlands, France and the UK, department stores, airport retail and a webshop. About 60% of revenue falls in three seasonal peaks: Easter, Christmas and Valentine's Day.",
+    "founded": 1952,
+    "hq": {
+      "address": "Avenue Pasteur 14",
+      "city": "Wavre",
+      "country": "Belgium"
+    },
+    "locations": [
+      "Wavre (head office and boutique distribution hub)",
+      "Ghent, Kennedylaan 41 (production atelier with three moulding lines and the finished-goods warehouse)",
+      "Dartford, UK (third-party logistics warehouse for the UK boutiques and department stores)",
+      "40 boutiques: 22 in Belgium, 8 in the Netherlands, 6 in France, 4 in the UK"
+    ],
+    "employees": 230,
+    "employeeGrowthYoY": 4,
+    "revenue": {
+      "amount": 75000000,
+      "currency": "EUR",
+      "year": 2025
+    },
+    "ownership": "Family-owned (Lefèvre family, 70%); Montclair Partners, a Brussels private-equity firm, has held a 30% minority stake since 2023",
+    "fiscalYearEnd": "31 December",
+    "customers": "Consumers through 40 own boutiques and the webshop; about 25 department-store accounts in Belgium, the Netherlands, France and the UK; airport shops in Brussels, Amsterdam and Paris through a travel-retail operator; corporate gifting",
+    "salesChannels": [
+      "Own boutiques (about 45% of revenue)",
+      "Department stores and wholesale (about 30%)",
+      "Airport and travel retail (about 12%)",
+      "Webshop and corporate gifting (about 13%)"
+    ],
+    "skuCount": 1200,
+    "warehouses": 3,
+    "stores": 40,
+    "techStack": {
+      "erp": "SAP Business One (HANA version), since 2017",
+      "wms": "SAP Business One inventory with batch and best-before management; the Dartford 3PL runs its own WMS",
+      "ecommerce": "Webshop on Shopify",
+      "bi": "Power BI (finance team)",
+      "planning": "Ines Peeters' seasonal Excel workbook (41 tabs) plus SAP Business One MRP for raw materials; production scheduling in Ghent on a whiteboard and a shared spreadsheet",
+      "other": [
+        "Cloud POS in the boutiques, posting daily sales to SAP Business One overnight",
+        "Department-store orders by EDI",
+        "Travel-retail operator sends a weekly sell-out report as PDF"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 11000000,
+        "currency": "EUR"
+      },
+      "turnsPerYear": 3.2,
+      "serviceLevel": "Core praline availability in the boutiques 92% in peak weeks (target 97%); department-store fill rate 94% (target 98%)",
+      "wasteOrObsolescence": "EUR 2.3M of seasonal leftovers written off or sold below cost through the staff shop and the Wavre outlet in 2025 (Easter EUR 0.9M, Christmas EUR 1.0M, Valentine's EUR 0.4M)"
+    },
+    "painPoints": [
+      "EUR 2.3M of seasonal write-offs in 2025; with cocoa prices tripled since 2023, each leftover costs far more",
+      "About 350 seasonal one-off SKUs a year (Easter about 140, Christmas about 160, Valentine's about 50) with no sales history",
+      "Easter production in three waves; the third wave in early March is planned 'blind' and is where most leftovers come from",
+      "Shelf life of 6-9 months, and boutiques pull products 8 weeks before best-before",
+      "Printed packaging and foil from suppliers with 10-14 week lead times must be ordered before demand is clear",
+      "Core pralines out of stock in boutiques in peak weeks (92% availability) while seasonal items pile up elsewhere",
+      "All seasonal planning depends on Ines Peeters' 41-tab workbook, including a 'Laurent factor' uplift on new launches"
+    ],
+    "strategicInitiatives": [
+      "Cut seasonal write-offs by a third by 2028 (plan agreed with Montclair Partners)",
+      "Protect gross margin under cocoa costs roughly three times the 2023 level",
+      "UK boutique expansion from 4 to 8 by 2028",
+      "Monthly S&OP linking boutique demand to the Ghent production plan"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-09",
+        "headline": "Maison Lefèvre raises prices 9% as cocoa costs bite",
+        "summary": "The Wavre chocolatier raises boutique prices for the second time in eighteen months, citing cocoa costs about three times the 2023 level, and says it will trim its seasonal ranges.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-06-03",
+        "headline": "Maison Lefèvre opens its fourth London boutique",
+        "summary": "The Belgian chocolate house opens a fourth UK boutique in central London and plans eight UK boutiques by 2028, supplied from a third-party warehouse in Dartford.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-10-21",
+        "headline": "Maison Lefèvre presents its Christmas collection 'Nuit d'Hiver'",
+        "summary": "Eleven new pralines and a limited gift tin, produced in the Ghent atelier and sold in the boutiques, department stores and online.",
+        "source": "Company LinkedIn page"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/maison-lefevre",
+      "followers": 21400,
+      "employeesOnLinkedIn": 164,
+      "tagline": "Belgian chocolate since 1952. Made in Ghent."
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Website form 2026-07-07",
+      "Discovery meeting 2026-07-15",
+      "Deep-dive with Ines Peeters 2026-08-26",
+      "Ghent visit 2026-09-25",
+      "Regional business press"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-14-1",
+      "fullName": "Laurent Lefèvre",
+      "pronouns": "he/him",
+      "title": "CEO",
+      "email": "laurent.lefevre@maisonlefevre.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "supportive",
+      "influence": "high",
+      "notes": "Third generation of the family; signs the contract, co-signed by Vincent. Charming and theatrical. Brought pralines to the Ghent meeting and asked whether the AI understands 'the magic of Valentine's'. Won over by Priya's look-alike forecast of the 2026 Valentine's launch on Maison Lefèvre's own data. Told Gabriela to 'buy the machine' and Sophie to 'make it cheaper', then stepped back."
+    },
+    {
+      "id": "s-14-2",
+      "fullName": "Sophie Claes",
+      "pronouns": "she/her",
+      "title": "Procurement Manager",
+      "email": "sophie.claes@maisonlefevre.example",
+      "buyingRole": "procurement",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Runs the negotiation. Sat silently taking notes in Ghent and did not touch a praline. Opened at 18% off, CPI cap 3%, SLA credits, a liability cap of 3x fees and quarterly billing in arrears. Her savings are reported against the first written offer. Uses Kinetiq as leverage although Kinetiq was dropped in 2025. Knows Tideline's quarter ends in December. Tough but straight; agreed 12% with Johan on 20 November."
+    },
+    {
+      "id": "s-14-3",
+      "fullName": "Vincent Dubois",
+      "pronouns": "he/him",
+      "title": "Finance Director",
+      "email": "vincent.dubois@maisonlefevre.example",
+      "buyingRole": "influencer",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Holds the implementation budget and co-signs. Cocoa ties up cash, so he asked for phased payments ('paying 3% to pay you later is a loan, and I can borrow cheaper'). Got semi-annual billing in year one without the uplift. Reports to Laurent and to a board on which Montclair Partners sits."
+    },
+    {
+      "id": "s-14-4",
+      "fullName": "Ines Peeters",
+      "pronouns": "she/her",
+      "title": "Supply Planner",
+      "email": "ines.peeters@maisonlefevre.example",
+      "buyingRole": "user",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Owns the 41-tab seasonal workbook and plans 1,200 SKUs with one colleague. Quiet, precise, from Ghent. Feared a black box; won over by the 'Why this number?' view and the supplier lead-time histogram for the foil supplier. Holds the knowledge the Easter fast lane depends on."
+    }
+  ],
+  "deal": {
+    "id": "deal-14",
+    "name": "Maison Lefèvre: Growth + Fresh + Scenario",
+    "ownerId": "tm-daniel",
+    "supportingTeam": [
+      "tm-priya",
+      "tm-johan"
+    ],
+    "stage": "negotiation",
+    "probability": 70,
+    "forecastCategory": "commit",
+    "createdAt": "2026-07-07",
+    "expectedCloseDate": "2026-12-17",
+    "source": "inbound_website",
+    "sourceDetail": "Gabriela Rossi found the Tideline Fresh product page through a search on shelf-life and seasonal forecasting and filled in the website form on 2026-07-07, asking specifically about Fresh and about being live before Easter 2027.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "fresh",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 102000,
+      "implementation": 32000,
+      "termYears": 3,
+      "discountPercent": 12,
+      "tcv": 301280
+    },
+    "budget": {
+      "status": "approved",
+      "statedAmount": "We have 110,000 a year for this",
+      "maxAnnualEur": 110000,
+      "statedBy": "Gabriela Rossi (deep-dive 2026-08-26)",
+      "fiscalTiming": "Calendar year. The 2027 operations budget line for the subscription is approved; the implementation fee comes from Vincent Dubois's 2027 project budget.",
+      "notes": "The agreed EUR 89,760 a year (list EUR 102,000 less 12%) sits well inside the EUR 110,000. Affordability was never the issue: Sophie's savings are measured against the first written offer (proposal v1, 8% for three years). Year-one cash: EUR 44,880 in January and July (semi-annual, no uplift), implementation EUR 16,000 at kickoff and EUR 16,000 at full go-live."
+    },
+    "meddic": {
+      "metrics": [
+        "Seasonal write-offs EUR 2.3M in 2025; base case in the proposal is 20-25% lower in year one (EUR 460-575k)",
+        "Core praline availability in boutiques in peak weeks from 92% towards 97%",
+        "Department-store fill rate from 94% towards 98%",
+        "Ines spends about three days a week in the seasonal workbook during pre-season"
+      ],
+      "economicBuyer": "Laurent Lefèvre (CEO) signs, co-signed by Vincent Dubois (Finance Director). Gabriela owns the budget line; Vincent controls payment terms and the implementation budget.",
+      "decisionCriteria": [
+        "Easter 2027 forecasts in the planners' hands before production wave 2 (from 15 February)",
+        "Shelf-life aware planning: 6-9 month best-before, boutiques pull 8 weeks before best-before",
+        "Forecasts for seasonal launches with no history (look-alike items)",
+        "S&OP connecting boutique and channel demand to Ghent production capacity and packaging lead times",
+        "SAP Business One and Shopify connectors; travel-retail sell-out by file",
+        "Inside EUR 110,000 a year, with phased payments for Finance",
+        "Contract terms procurement can sign: CPI cap, SLA service credits, liability"
+      ],
+      "decisionProcess": "Gabriela chose Tideline after the Ghent visit (25 September); proposal v1 on 9 October; review with Vincent and Sophie on 23 October; Sophie's redlines on 6 November opened the procurement negotiation; commercial terms agreed with Johan Berg on 20 November; proposal v2 on 24 November; final contract with Maison Lefèvre's external counsel; legal call on the liability clause 10 December; Laurent and Vincent sign by 17 December; kickoff 5 January 2027.",
+      "paperProcess": "Tideline MSA with Maison Lefèvre's redlines, SLA schedule and DPA. Sophie Claes runs procurement; external counsel (Charlotte Wauters) reviews liability and the DPA; Vincent approves payment terms; Laurent and Vincent sign electronically. Tideline must complete Maison Lefèvre's supplier registration before the first invoice.",
+      "identifiedPain": [
+        "Seasonal leftovers written off after each peak",
+        "Cocoa costs tripled, so excess stock is expensive",
+        "No history for new seasonal launches; the 'Laurent factor'",
+        "Third Easter production wave planned blind",
+        "Single point of failure in Ines's workbook",
+        "Stockouts of core pralines in peak weeks"
+      ],
+      "champion": "Gabriela Rossi (Operations Director): strong champion with budget, wants kickoff on 5 January.",
+      "competition": [
+        "Status quo: Excel workbook and SAP Business One MRP",
+        "Kinetiq SCM: looked at in 2025 and dropped as far too big; Sophie still invokes it as an 'alternative offer'"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Kinetiq SCM",
+        "status": "eliminated",
+        "notes": "Gabriela looked at Kinetiq in spring 2025 and dropped it: 'a cathedral to store chocolates', nine months of implementation and a team of consultants. No live evaluation this year, but Sophie refers to 'an alternative offer we hold' as negotiation leverage."
+      },
+      {
+        "name": "Status quo (Excel workbook and SAP Business One MRP)",
+        "status": "status_quo",
+        "notes": "Ines's 41-tab seasonal workbook plus a whiteboard in Ghent. Nobody inside wants to keep it after the 2025 write-offs."
+      }
+    ],
+    "risks": [
+      "Liability for data-protection breaches still open (Maison Lefèvre wants it uncapped, Tideline offers 2x annual fees); legal call 10 December.",
+      "A signature after 17 December pushes the 5 January kickoff and squeezes the Easter fast lane (forecasts needed by 12 February).",
+      "Sophie may reopen something at signature; her savings figure is reported against the first written offer.",
+      "Easter fast lane is six weeks for about 140 Easter SKUs; it depends on Ines's availability in January and on clean boutique till data.",
+      "Production manager Bart Willems in Ghent has not been in any meeting yet; adoption on the production side is untested.",
+      "Laurent travels before Christmas; signature logistics need to be agreed early."
+    ],
+    "nextStep": {
+      "date": "2026-12-10",
+      "description": "Legal call to finalise the liability clause (cap for data-protection breaches) with Sophie Claes and Maison Lefèvre's external counsel; Tideline's legal counsel joins. Then issue the final contract for signature by 17 December.",
+      "ownerId": "tm-daniel"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-07-07",
+      "exitedAt": "2026-07-15",
+      "triggerActivityId": null,
+      "changedBy": "tm-daniel",
+      "note": "Website form from Gabriela Rossi (Operations Director) about Tideline Fresh and being live before Easter 2027."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-07-15",
+      "exitedAt": "2026-08-26",
+      "triggerActivityId": "a-14-002",
+      "changedBy": "tm-daniel",
+      "note": "Discovery with Gabriela: 1,200 SKUs, three peaks, EUR 2.3M seasonal write-offs in 2025, cocoa costs tripled, Easter 2027 on 28 March. Laurent signs, Vincent holds the money, Sophie runs procurement."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-08-26",
+      "exitedAt": "2026-09-09",
+      "triggerActivityId": "a-14-003",
+      "changedBy": "tm-daniel",
+      "note": "Deep-dive with Ines Peeters on the seasonal workbook. Gabriela confirms an approved budget: 'We have 110,000 a year for this.' Tailored demo booked for 9 September."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-09-09",
+      "exitedAt": "2026-10-09",
+      "triggerActivityId": "a-14-004",
+      "changedBy": "tm-daniel",
+      "note": "Tailored seasonal-planning demo with Priya for Gabriela, Ines and Vincent. Ghent visit with Laurent set for 25 September."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-10-09",
+      "exitedAt": "2026-11-06",
+      "triggerActivityId": "a-14-006",
+      "changedBy": "tm-daniel",
+      "note": "Proposal v1 sent: Growth + Fresh + Scenario, one-year at list or three-year at 8%."
+    },
+    {
+      "stage": "negotiation",
+      "enteredAt": "2026-11-06",
+      "exitedAt": null,
+      "triggerActivityId": "a-14-008",
+      "changedBy": "tm-daniel",
+      "note": "Sophie Claes sends redlines and demands: 18% off, CPI cap 3%, SLA credits, liability cap, quarterly billing in arrears."
+    }
+  ]
+}

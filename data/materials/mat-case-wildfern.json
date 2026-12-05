@@ -1,0 +1,47 @@
+{
+  "id": "mat-case-wildfern",
+  "title": "Case Study: Wild Fern Apparel, markdowns down 24%",
+  "type": "case_study",
+  "format": "pdf",
+  "fileName": "Tideline_Case_Wild_Fern_Apparel.pdf",
+  "version": "1.1",
+  "lastUpdated": "2026-05-12",
+  "ownerTeam": "Marketing (Customer Marketing)",
+  "audience": "Fashion, apparel and lifestyle brands, D2C and e-commerce retailers and other seasonal or size-based ranges; heads of planning, merchandising, e-commerce and finance.",
+  "description": "How Wild Fern Apparel, a UK direct-to-consumer womenswear brand on Shopify Plus and NetSuite, cut markdown spend by 24%, lifted full-price sell-through by 11 percentage points and improved size-curve accuracy for 80% of styles with Tideline Forecast, Replenish and Scenario.",
+  "whenToUse": "Fashion, apparel and other seasonal or size-run businesses, especially D2C brands on Shopify Plus, and any prospect whose pain is markdowns or end-of-season leftovers. Hollie Marsh is referenceable; arrange calls through Customer Success.",
+  "sections": [
+    {
+      "heading": "At a glance",
+      "body": "Customer: Wild Fern Apparel Ltd, Bristol, United Kingdom\nIndustry: fashion e-commerce (womenswear), direct to consumer\nSize: 210 employees, revenue GBP 64M, 7,800 active SKUs (style-colour-size) across about 650 styles a year, one fulfilment centre in Avonmouth\nSystems: Shopify Plus, Oracle NetSuite\nTideline: Growth tier with Forecast, Replenish and the Scenario add-on; customer since August 2024, live in 9 weeks\nResults over the first two full seasons: markdown spend down 24%, full-price sell-through up 11 percentage points, size-curve accuracy improved for 80% of styles"
+    },
+    {
+      "heading": "Situation",
+      "body": "Wild Fern sells its own womenswear online in the UK and EU: two main seasons a year, new drops every fortnight and a core collection of continuity styles that stays in the range for several seasons. Most styles are bought once, six to nine months before they go live, from manufacturers in Portugal, Turkey and India. If the buy is wrong, the only way out is a markdown.\n\nPlanning lived in a large spreadsheet maintained by a planning team of six. Each new style was forecast by hand from a similar style the year before, and the buy was split into sizes using one size curve per product category, taken from last year's sales."
+    },
+    {
+      "heading": "Challenge",
+      "body": "By the end of 2024 markdown spend had reached GBP 9.2M a year, and full-price sell-through was 52%. Customers regularly found that sizes 10 to 14 had sold out within weeks, while sizes 6 and 18 sat in the warehouse until the sale. Investors wanted a clear path to higher gross margin.\n\nThe team saw three root causes. The size curves were wrong for many styles, because last year's sales only showed what had been in stock, not what customers had wanted. New styles had no history, so their forecasts depended on who did the planning. And there was no quick way to see what a buy meant in money before it was committed: open-to-buy was reconciled after the fact.\n\n'We were very good at explaining afterwards why a style hadn't sold,' says Hollie Marsh, Head of Planning. 'We needed to be better before we placed the order.'"
+    },
+    {
+      "heading": "Solution",
+      "body": "Wild Fern chose Tideline's Growth tier with the Scenario add-on.\n\nForecast works at style-colour-size level for both channels Wild Fern sells through, its website and its app. New styles are forecast from look-alike items selected on attributes such as category, fabric, fit, price band and colour family, so a new linen midi dress learns from the linen dresses and midi lengths of previous seasons. Planners can see which look-alikes were used and swap them if they know better.\n\nSize curves are learned per style family rather than per category, and the model accounts for stockouts: when a size sold out, the sales it would have made are estimated, so the curve reflects demand instead of what happened to be in stock. In season, forecasts update weekly from the latest sell-through, and Replenish proposes repeat orders for continuity styles and the strongest new lines.\n\nScenario gives the merchandising team a pre-season workspace: buy plans by drop, category and size, shown in units, cost, expected full-price revenue and open-to-buy. Planners and finance review the same numbers before anything is committed."
+    },
+    {
+      "heading": "Implementation",
+      "body": "The project started in August 2024 and went live in 9 weeks, in time for planning the spring/summer 2025 buy. Tideline's Shopify Plus connector brought in order and return history at line level; product attributes, purchase orders and supplier data came from NetSuite through the NetSuite connector. Customer personal data is not needed for forecasting and was excluded at source.\n\nMuch of the effort went into attributes. Wild Fern's product data was inconsistent across seasons (three spellings of 'midi', fabrics recorded in free text), and two weeks of the project were spent cleaning it with the merchandising team. The baseline backtest replayed the autumn/winter 2023 and spring/summer 2024 buys and compared Tideline's size splits with the ones the team had used. The planning team was trained in three sessions, and the first buy plan was built jointly with Tideline's Customer Success Manager."
+    },
+    {
+      "heading": "Results",
+      "body": "Comparing spring/summer 2025 and autumn/winter 2025 with the same seasons a year earlier:\n\n- Markdown spend down 24%, from GBP 9.2M to GBP 7.0M a year on a comparable basis.\n- Full-price sell-through up 11 percentage points, from 52% to 63%.\n- Size-curve accuracy improved for 80% of styles, measured as the difference between the planned size split and actual demand per style, with stockouts adjusted for.\n\nThe gains came less from buying less and more from buying differently: more 10s, 12s and 14s, fewer extreme sizes, and smaller first buys on unproven styles with faster repeat orders for the ones that worked."
+    },
+    {
+      "heading": "In her words",
+      "body": "“We used to buy the size curve we had last year and mark down the difference. Now we buy the curve our customers actually wear. Tideline didn't replace the planners' judgement; it gave them a better starting point and showed them why. And for the first time, finance and merchandising look at the same buy plan, in money, before we place the order.”\n\nHollie Marsh, Head of Planning, Wild Fern Apparel Ltd"
+    },
+    {
+      "heading": "What's next",
+      "body": "Wild Fern is extending Scenario to its monthly trading review, so in-season decisions about repeat orders, drop timing and promotions are made against the same plan used for the pre-season buy."
+    }
+  ]
+}

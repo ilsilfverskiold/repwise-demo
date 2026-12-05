@@ -1,0 +1,237 @@
+{
+  "id": "a-11-002",
+  "leadId": "lead-11",
+  "type": "call",
+  "date": "2026-10-05T08:10:00+02:00",
+  "title": "Ole Martin Strand calls Sofia directly",
+  "ownerId": "tm-sofia",
+  "summary": "Ole Martin calls Sofia on the Monday after Henrik's introduction. He describes Havbris (salmon and cod, fresh and frozen, air freight to Asia and trucks to the EU), the empty air-freight capacity and frozen-stock costs, and tells the story of the 1996 storm. Sofia is upfront that Tideline forecasts demand, not catches or harvests. Budget: 'if it works we'll find the money'; Silje Havbris decides. A Teams session with Kjetil Brekke is agreed for 20 October.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "inbound",
+  "durationMinutes": 31,
+  "participants": [
+    {
+      "name": "Ole Martin Strand",
+      "title": "Logistics Director",
+      "side": "prospect",
+      "personId": "p-11"
+    },
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    }
+  ],
+  "outcome": "First discovery conversation. Pains: about 11% empty air-freight capacity, frozen stock around NOK 380M, importer orders confirmed only 2-3 days ahead. Fit caveat on supply-side uncertainty stated by Sofia. Decision-maker: Silje Havbris (CEO). Teams discovery with Ole Martin and Kjetil booked for 2026-10-20.",
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:02",
+      "text": "Sofia Lindgren, Tideline."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:00:07",
+      "text": "Ja, hei, good morning. This is Ole Martin Strand, from Havbris, in Ålesund. Henrik Dahl gave me your number. He said you would not mind a telephone call. I don't do the email so well."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:46",
+      "text": "Good morning, Ole Martin! Not at all, Henrik warned me you'd call, and I was going to email you today, so you beat me to it. Do you have time now?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:01:22",
+      "text": "I have time. I'm in the office early, the trucks for Poland left at six, so now it's quiet for a little while. Henrik said you are, how did he say it, you don't talk nonsense. That's the best thing Henrik says about anybody. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:12",
+      "text": "I'll try to live up to it. Henrik said you sat next to each other at their supplier dinner."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:02:34",
+      "text": "Ja, in Gothenburg, on Friday last week. Very good dinner. They served our salmon, so I was happy. [laughter] And Henrik told me about the yoghurt, how you will help them throw away less. And I said, Henrik, my problem is not yoghurt, my problem is aeroplanes. And he said, Ole Martin, it is the same problem. You don't know what the customer will order, so you guess, and the guess costs money. And I thought, hm. Maybe he is right."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:04",
+      "text": "He may well be. Can you tell me a bit about Havbris, and about the aeroplanes?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:04:23",
+      "text": "Ja. So, Havbris. We are a family company, Silje Havbris is the CEO, her father started it in '79. We buy salmon from the fish farms here on the coast, and cod from the boats, and we process it. Whole fish, fillets, loins, portions. Some goes out fresh, some we freeze. Three hundred people. Fresh salmon to Asia goes by air. Korea, Japan, China, Singapore. Trucks to Gardermoen, then the plane. Fresh to Europe goes by truck, Poland, France, Spain, Denmark, and to Sweden, to Henrik. And frozen goes everywhere, by truck and by ship."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:07",
+      "text": "And roughly how many products are we talking about?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:06:19",
+      "text": "In the system, six hundred. Product numbers. But it's really, uh, forty fish in fifteen ways. [laughter] Salmon three to four kilo, four to five, five to six, superior, ordinary, gutted, fillet, trim C, trim D, and so on. Then the packing, the box, the customer's label. That's how you get six hundred."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:18",
+      "text": "Okay. So where does it hurt? You said aeroplanes."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:07:29",
+      "text": "So. I book space on the planes with the forwarders about one week ahead. Every Tuesday I sit with my Excel and I say, next week, Seoul so many tonnes, Tokyo so many, Shanghai so many. But the customer in Seoul, he tells us what he wants on Wednesday for Friday. Two, three days before. So I am always guessing. If I book too much, I pay for space that flies empty. If I book too little, I pay the spot price, or the fish doesn't fly, and then it's frozen and sold for less. Last year, we flew about eleven percent of the booked kilos empty. That's, uh, Kjetil calculated it, something like twenty-two million kroner. For air."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:40",
+      "text": "Twenty-two million kroner for empty space. That's a very concrete number. And when you book too little?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:10:00",
+      "text": "Then it's the spot price, which is much more expensive, or we downgrade. Fresh fish that doesn't fly goes into the freezer, and frozen is worth less. And then the freezer is full. We have, uh, around three hundred and eighty million kroner of frozen fish on average in the cold store. That costs money also, the storage, the capital. Silje talks about that a lot."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:13",
+      "text": "How do you decide today how much to book? Is it last year, is it the sales team, is it your experience?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:11:39",
+      "text": "All of it. [laughter] I look at last year, same week. I ask Ingrid, she is the export sales director, what the customers say. The customers always say they want more than they buy. And then I use my, uh, my nose. I have done this eleven years. My nose is not bad. But my nose is going to retire in a few years, and then what? Kjetil, our production planner, he's young and clever, but he doesn't have the nose. You can't put the nose in Excel."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:16",
+      "text": "That's almost exactly what Henrik said about his dairy buyer. The knowledge lives in a few people."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:13:36",
+      "text": "Ja. It's the same everywhere, I think. Let me tell you a story, then you understand how I think about this. You have time for a story?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:07",
+      "text": "I always have time for a story."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:14:16",
+      "text": "Before Havbris I was in the navy, eleven years, I was an officer. And in '96, in the winter, we were out in a patrol vessel off Stad. You know Stad? The worst piece of sea in Norway. And the storm came, much bigger than the forecast said, and we lay there for three days, hove-to, bow into the waves. Everybody was sick, except the cook. [laughter] And the captain, an old man from Vesterålen, he said something I never forgot. He said, Strand, we cannot plan the weather. But we can plan what we do when it comes. Who does what, where the fuel is, when we turn. We were not surprised by the storm, only by the size of it. And that's what I want. I don't need somebody to tell me the future. Nobody can. I want to be less surprised."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:54",
+      "text": "That's a really good way to put it. Less surprised. Honestly, that's a better description of what forecasting does than most of our marketing."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:17:22",
+      "text": "[laughter] You can use it. Free of charge."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:32",
+      "text": "Thank you. Can I be honest with you about something early, so we don't waste each other's time?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:17:53",
+      "text": "Please."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:56",
+      "text": "What we do at Tideline is forecast demand. What customers will order, per product, per week or per day, and then turn that into decisions, orders, bookings, stock. We're good at that. What we don't do is forecast supply. How much the farms will harvest, what the boats will land, the biology, the weather at sea. A lot of your uncertainty sounds like it's on that side too. So I don't want to sell you something that solves half the problem and pretend it's the whole thing."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:19:32",
+      "text": "Ja. Henrik said you would say that. That's why I called you and not the other ones. [laughter] But listen. The supply, it's not so bad for salmon. The farms give us a harvest plan, four, six weeks ahead. It changes, but it's a plan. The cod, that's the wild one, the skrei season, January to April, then it's the boats and the weather and the quota. But the planes, the planes are about the customers. If I knew better what Seoul and Tokyo will want next week, I would book better. That's demand, no?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:21:17",
+      "text": "That's demand. And the frozen stock is partly demand as well, what to keep, what to sell, when. So there's a real overlap. I just want to be clear where the edges are."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:21:54",
+      "text": "Good. Clear edges. I like that. In the navy we called it the area of operations. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:14",
+      "text": "I'm stealing that too. Can I ask about the data side? What system do you use, and how far back does the order history go?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:22:43",
+      "text": "It's Navision. NAV. Very old, very, uh, changed. A company here in Ålesund has been changing it for us for ten years. Every order is in there, customer, product, kilos, price, date. Many years back. The bookings for the planes, that's my Excel. The harvest plans, that's Kjetil's Excel. Kjetil can tell you better, he's the one who gets the numbers out. I just ask him."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:23:56",
+      "text": "Then I'd love to talk to Kjetil. And can I ask the money question? If this turned out to be useful, is there budget for something like it, and who decides?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:24:31",
+      "text": "Silje decides. Silje Havbris. She decides everything that matters, and she's very sharp, you will see. Budget, uh, there is nothing in a budget for this, it's not like that with us. If it works, we'll find the money. Silje is like that. If she believes in something, the money comes. If she doesn't believe, there is no money even if there is money. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:25:43",
+      "text": "That's very clear. What would make her believe?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:25:54",
+      "text": "Our own numbers. Not a supermarket in Sweden, not a, a power point. Our fish. And don't say AI to her. Everybody comes to her now with AI. A consultancy in Bergen came with AI last month. She threw them out, nicely, but she threw them out."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:26:46",
+      "text": "Noted. No AI. Our own numbers. That's actually how we prefer to work anyway. Then here's what I'd suggest. A first proper session on Teams with you and Kjetil, where Kjetil and I go through how the planning works week by week and what data exists. Then, if it makes sense, I come to Ålesund to see it for real."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:27:53",
+      "text": "Ja, you must come to Ålesund. You cannot understand fish from Stockholm. [laughter] The Teams, uh, I am not so good with the Teams. The machine talks back to me. But Kjetil can fix it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:28:32",
+      "text": "Then Kjetil is in charge of the machine. How about the twentieth of October, a Tuesday, ten o'clock? Fifty minutes?"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:28:56",
+      "text": "The twentieth. [pause] Ja, the twentieth is fine. Tuesday is my booking day, but ten o'clock is after. Send me an invitation, and send one to Kjetil. Kjetil Brekke. With a K."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:32",
+      "text": "With a K. I'll send both today, and a short email with what we'd like to cover so Kjetil can prepare. Thank you for calling, Ole Martin, really. And for the story."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:30:08",
+      "text": "Thank you, Sofia. Henrik was right. You don't talk nonsense. Ha det bra."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:30:24",
+      "text": "Ha det bra!"
+    }
+  ],
+  "repNotes": "Ole Martin called himself, 08:10 on a Monday. Storyteller. Navy, storm off Stad '96: 'I want to be less surprised.' Use (with credit).\n11% of booked air kilos empty ≈ NOK 22M. Frozen stock ~NOK 380M. Importers confirm 2-3 days ahead, bookings a week ahead.\nFIT: supply side (harvest, catch) is half their uncertainty. Told him upfront. Air freight = demand, OK. Cod = wild.\nSilje decides. 'If it works we'll find the money.' Allergic to AI pitches; threw out a Bergen consultancy.\nNAV, heavily customised. Kjetil Brekke = data person. Teams 20 Oct 10:00."
+}

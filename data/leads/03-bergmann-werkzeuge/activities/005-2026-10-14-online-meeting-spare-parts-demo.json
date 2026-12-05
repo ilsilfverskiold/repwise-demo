@@ -1,0 +1,535 @@
+{
+  "id": "a-03-005",
+  "leadId": "lead-03",
+  "type": "online_meeting",
+  "date": "2026-10-14T10:00:00+02:00",
+  "title": "Tailored demo: spare parts with intermittent demand on Bergmann data",
+  "ownerId": "tm-hannah",
+  "summary": "Priya demos Tideline on 5,200 Bergmann spare parts (36 months, two Esslingen locations). A 12-month backtest reproduces the actual 89% service level for SAP reorder points, shows Günter Maier's own orders at 93.4% and Tideline at 95.6%, with about 11% less average stock in the first year and a steady-state target about 22% lower. She shows intermittent forecasts, the 'Why this number?' breakdown, override logging, the approval queue, and Scenario projections including an S/4HANA cutover stock build-up. Günter asks who looks at the per-planner override report. Yusuf repeats that write-back waits for S/4. Next: Ekberg reference call and a proposal by mid-November.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 90,
+  "durationMinutes": 86,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Jonas Weber",
+      "title": "Director of Operations",
+      "side": "prospect",
+      "personId": "p-03"
+    },
+    {
+      "name": "Günter Maier",
+      "title": "Senior Materials Planner (spare parts)",
+      "side": "prospect",
+      "personId": "s-03-5"
+    },
+    {
+      "name": "Yusuf Demir",
+      "title": "Head of IT and SAP",
+      "side": "prospect",
+      "personId": "s-03-3",
+      "leftEarly": true
+    },
+    {
+      "name": "Dr. Sabine Krämer",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-03-2",
+      "joinedLateMinutes": 55
+    }
+  ],
+  "agenda": [
+    "What we loaded: 5,200 spare parts, 36 months, purchase-order history, Günter's criticality classes",
+    "Backtest: SAP reorder points vs Günter's actual orders vs Tideline",
+    "Intermittent forecasts and 'Why this number?'",
+    "Overrides and the approval queue",
+    "Service centre and consignment stocks",
+    "Scenario: inventory in euros by month, and the S/4HANA cutover",
+    "Questions and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:00:03",
+      "text": "Hallo Hannah, hallo Priya. Ten o'clock. Herr Maier is here with me in the meeting room, Herr Demir is in his office."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:41",
+      "text": "Hallo Jonas, guten Morgen. Guten Morgen, Herr Maier! Herr Demir, can you hear us?"
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "00:01:07",
+      "text": "Yes, I hear you. Do you hear me? I hear myself twice."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:30",
+      "text": "There's an echo, I think it's the meeting room. Jonas, could you mute the room when Herr Demir speaks? Or, yes, that's better."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "00:02:10",
+      "text": "Okay, now it's fine. I have to leave at quarter to eleven, the S/4 migration steering."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:39",
+      "text": "Noted, we'll do your questions in the first hour. Okay, very short from me, then Priya. Since the plant visit, you sent us all spare parts from the central warehouse and the service centre, and Herr Maier sent his criticality list, thank you, Herr Maier, vielen Dank für die Liste. Today Priya shows what she found, and as promised, she compares with Herr Maier's actual orders, not only with SAP. Priya?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:28",
+      "text": "Thank you. I'll share my screen. You should see a tenant called Bergmann spare parts. Not our demo company, your data. What's in here: five thousand two hundred and six spare parts and components from the two Esslingen locations, thirty-six months of goods issues, the full purchase-order history with goods-receipt dates, and Herr Maier's classes. He gave us A for 'a customer's line stops', B for standard, C for catalogue items nobody misses. Two thousand nine hundred and fifty parts have a class. The rest I've treated as C for now."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:06:47",
+      "text": "Die ohne Klasse sind fast alle C. Das stimmt schon."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:07:07",
+      "text": "He says the ones without a class are almost all C anyway."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:31",
+      "text": "Good, thank you. So, first the backtest, because I know Jonas wants the method before the pictures. Same method I described in Esslingen. We pretend it's a Monday a year ago. The model only knows what you knew that Monday. It proposes orders for each part, we replay those orders against what really happened, with the real supplier lead times from your history, then we move one week forward and repeat, fifty-two times, from October last year to September this year. And we do exactly the same with two other policies. One, the SAP reorder points as they were in the material master. Two, what Herr Maier and the planners actually ordered."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:10:20",
+      "text": "And the measure is our service level? Lines complete from stock within twenty-four hours?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:46",
+      "text": "Your definition exactly. Order lines delivered complete from stock within twenty-four hours. And before I show Tideline, one sanity check. When I simulate the SAP reorder-point policy, I get eighty-eight point nine percent. Your real reported number for the same twelve months is eighty-nine point zero. So the simulation reproduces reality within a tenth of a point. That's the most important number on this page, honestly, because it tells you the simulation isn't flattering anyone."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:12:41",
+      "text": "This is good. This is a good check."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:59",
+      "text": "Then the three columns. SAP reorder points, eighty-eight point nine. Herr Maier's actual orders, on all parts, ninety-three point four. And Tideline, ninety-five point six."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:41",
+      "text": "Herr Maier, Ihre Bestellungen: dreiundneunzig Komma vier. SAP: achtundachtzig Komma neun. Tideline: fünfundneunzig Komma sechs."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:14:09",
+      "text": "Na also. Viereinhalb Punkte besser als SAP."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:14:25",
+      "text": "[laughter] He says: there you go, four and a half points better than SAP."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:51",
+      "text": "And that's true, and I want to say it clearly. Herr Maier beats the reorder points by a lot. Where Tideline gains the rest is mostly on the parts he doesn't have time to look at, the two thousand C parts. On his A parts, he and the model are almost the same."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:16:14",
+      "text": "And the stock? A higher service level with more stock is easy."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:37",
+      "text": "Exactly the right question. Two numbers, and please keep both. The average stock you would have held during the twelve months: eleven percent lower than what you actually held. That's year one, because the old excess only goes away as it's used, the system just stops reordering it. And the target stock once the old excess is used up: about twenty-two percent lower than today for these parts. Today these parts are fifteen point eight million euros in stock. So in steady state, roughly three and a half million less."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:18:54",
+      "text": "Three and a half million from spare parts. My target was six for everything."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:21",
+      "text": "I haven't looked at the catalogue tools, so I won't guess the rest. And I'd still call this a backtest, not a Proof of Value. I haven't done the write-up and all the checks I'd do for a formal one. But the method is the same, and you get the part-level file so Herr Maier can check my homework."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:20:52",
+      "text": "Herr Maier, Sie bekommen die Datei pro Teil. Sie können Priyas Hausaufgaben kontrollieren."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:21:17",
+      "text": "Das mache ich. Gründlich."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:21:29",
+      "text": "[laughter] He will. Thoroughly."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:41",
+      "text": "I'm counting on it. Okay, now the forecast itself. Let me open one part. This is a clamping screw set for the modular drill bodies, class A. It sells, look, two, zero, zero, four, zero, one, zero, zero. For a part like this the line in the middle isn't the point. What you see here is the band, P10 to P90. The model forecasts how often it's needed, here about once every two and a half weeks, and how much when it is. And the safety stock comes from that band and from the supplier's real lead-time spread. Because it's class A, ninety-eight percent target, it holds nine. SAP held four, Herr Maier held eight."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:24:34",
+      "text": "Acht reicht. Neun ist sicherer."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:24:47",
+      "text": "He says eight is enough, nine is safer."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:05",
+      "text": "Which is exactly the trade-off. If I click 'Why this number?', here's the breakdown. Base demand, the August dip when your automotive customers close, and a step up since March. Herr Maier, I think that's a customer?"
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:26:04",
+      "text": "Ja, ein Kunde in Sindelfingen hat eine neue Linie, seit März."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:26:26",
+      "text": "Yes, a customer in Sindelfingen has a new line since March."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:48",
+      "text": "And the model saw the step, but it took about six weeks to be sure. Herr Maier knew in February, because he knew about the line. So in the backtest his orders were better than the model on this part for those weeks. That's exactly what overrides are for. Let me show how that works. He can override the forecast, here, give a reason code, 'customer project', and a comment. And then the system keeps track, over time, whether the override made the forecast better or worse."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:29:01",
+      "text": "Per planner?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:10",
+      "text": "Per override, and you can roll it up per reason code, per category, or per planner. It's called forecast value added. Most customers use it to learn where human knowledge adds value, customer projects, for example, and where it doesn't."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:30:14",
+      "text": "Und wer schaut sich das an? Pro Disponent?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:30:31",
+      "text": "He asks, and who looks at that? Per planner?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:30:50",
+      "text": "That is a good question, Herr Maier. Let us come back to it. Priya, please continue."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:31:19",
+      "text": "Of course. The approval queue. This is what a planner sees on a Monday. Across the five thousand parts, the system has a hundred and forty proposals this week, but the planner sees twenty-three first. These are the exceptions, sorted by value at risk. This one, a class-A part where the supplier's last two deliveries were late, so the system ordered earlier. This one, unusual demand, three customers ordered the same part in one week. The rest are within tolerance and can be approved in one go."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:33:32",
+      "text": "And then? Where does the order go? Herr Demir?"
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "00:33:51",
+      "text": "I read the technical note, thank you, Frau Fischer, it was clear. My position is the same. Until the S/4 migration, nothing writes into ECC. The planners can approve in this screen and then create the purchase requisition in SAP by hand, or with a file upload. After the S/4 migration, we can talk about automatic write-back."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:35:20",
+      "text": "That works. It's a normal start, and the file upload is standard. Herr Demir, did you have other questions on the note?"
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "00:35:58",
+      "text": "Volumes. How much do you extract every night? I don't want a job that runs four hours on the production system."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:34",
+      "text": "For your size, delta only, a few thousand goods-movement lines a night, some hundred stock changes, the purchasing changes. On similar ECC systems the nightly extract runs in under fifteen minutes. The initial load of thirty-six months is the bigger one, we'd schedule that on a weekend, with your team."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "00:37:53",
+      "text": "On a weekend with my team. During the S/4 preparation. Okay. I will discuss it with Florian. I have to say, I still think it's simpler after the migration. But I have read the note."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:38:50",
+      "text": "Understood. And thank you for reading it so carefully. If it helps, Florian and Priya could do a short technical session with you, an hour, on exactly the extract and the cutover."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "00:39:42",
+      "text": "Maybe. In November or December. I will see what the S/4 plan allows."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:40:07",
+      "text": "...so that's the service centre. It's a second location with its own stock, and the system plans it as one network with the central warehouse, so a part can be held centrally and moved to Zell, instead of both holding it. And the six consignment stocks, I haven't got data for those, they're planned outside SAP, but in a project they'd be four more locations, still inside the ten in the Growth tier."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:41:59",
+      "text": "The consignment stocks are in Excel at the sales colleagues. Yes. This would be a second step."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "00:42:30",
+      "text": "Sorry, I have to leave now for the steering. Thank you. Frau Fischer, the technical session, write me an email, I'll see."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:43:18",
+      "text": "I will. Thank you, Herr Demir, and good luck with the steering."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:47",
+      "text": "While we wait for Sabine, can I show the supplier view? Because this is where Herr Maier's fourteen weeks come from. This is the coolant-tube supplier. Planned lead time in SAP, ten weeks. Actual, from your goods receipts over thirty-six months: this histogram. Seven to seventeen weeks, median eleven and a half, and a long tail since the summer of last year. The system uses this whole distribution, so for an A part it orders as if the supplier is late, for a C part it accepts the risk."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:46:39",
+      "text": "Seit letztem Sommer ist es schlimmer. Die haben den Spediteur gewechselt."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:47:06",
+      "text": "He says it got worse since last summer, they changed their freight forwarder."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:38",
+      "text": "That fits exactly, you can see the tail starting in July. And there's a setting for that: you can tell the model to weight the last twelve months more, so it doesn't average the good old times into the safety stock. And here, the scorecard for all suppliers. The clamping-screw supplier near Pforzheim: two weeks, almost no spread. That one gets a small buffer."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:49:43",
+      "text": "Can we show this to the suppliers? The coolant-tube supplier should see this histogram."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:16",
+      "text": "You can export it today. And there's a Supplier Portal add-on for sharing forecasts and confirmations with suppliers, but I wouldn't start there. Start with your own planning, then talk to suppliers with the data in your hand."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:51:33",
+      "text": "Agreed. One problem at a time. What about new parts? We introduce perhaps two hundred new components per year for the new tool systems."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:52:25",
+      "text": "New parts are forecast from look-alikes. If a new exchangeable head replaces an old one, or is the same family in a new diameter, the model starts with the history of the similar parts and then learns from the real demand as it comes in. The planner can choose the look-alike, or override it. Herr Maier probably knows better than the model which old part a new one replaces."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:54:39",
+      "text": "Meistens ja. Nicht immer."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:54:54",
+      "text": "Mostly yes, he says. Not always. [laughter] Which is honest."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:55:20",
+      "text": "Hallo, sorry, the auditors. Sabine here. What did I miss?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:55:56",
+      "text": "Ninety-five point six percent against eighty-nine, and three and a half million less stock in spare parts at steady state. In a backtest. And Herr Maier at ninety-three point four, which he wants you to know."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:57:39",
+      "text": "[laughter] Congratulations, Herr Maier. Priya, can you show me the money part? Not the percentages. Euros, by month."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:58:35",
+      "text": "Yes, that's the Scenario module, and it's exactly for this. I've copied the current plan into a scenario with Herr Maier's classes: ninety-eight for A, ninety-five for B, ninety for C. And this is the inventory value of the spare parts in scope, month by month, if you went live in May next year. You see it doesn't drop like a stone. It goes down slowly, because the excess has to be used up. After twelve months about one point seven million lower, after twenty-four about three million, and then it flattens towards three and a half."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "01:02:55",
+      "text": "That's a believable curve. I dislike curves that drop like a stone. Can you change the targets live? What if we say ninety-five for everything?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:04:09",
+      "text": "Sure, let me duplicate the scenario. Ninety-five flat. It's recalculating, give it a minute. [pause] So: the total stock is almost the same, a bit lower actually, but the service level on the A parts drops, because they lose their extra buffer, and the C parts hold more than they need. Same money, worse for the customer whose line stops."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "01:06:53",
+      "text": "So the classes matter more than the level. Interesting. Günter's classes."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "01:07:32",
+      "text": "Günter's brain, as Hannah calls it."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:07:58",
+      "text": "[laughter] Sorry, Herr Maier. Ich habe einmal gesagt, Ihr Kopf ist eine Anforderung."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "01:08:41",
+      "text": "Solange er bezahlt wird."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:09:02",
+      "text": "He says, as long as it gets paid. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:09:35",
+      "text": "One more scenario, because Hannah promised it to Jonas. The S/4 cutover. Let's assume a ten-day system freeze in April 2028, no goods receipts posted, no orders. This scenario builds stock for the A and B parts ahead of the freeze, so you don't run out while SAP is down. Here: about four hundred thousand euros of extra stock for six weeks, then it runs down again."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "01:12:38",
+      "text": "This I will show Herr Demir. He will not like that we plan his cutover. But he will like that somebody does."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "01:13:44",
+      "text": "Can I get the curve as a file? The first one, by month. I want to put it next to our budget."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:14:51",
+      "text": "Yes, I'll send the scenario export today, and the part-level backtest file for Herr Maier."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:15:40",
+      "text": "Okay, I see we have ten minutes, so let me do next steps, I have a list. One, Priya sends Sabine the scenario export and Herr Maier the part-level backtest file, today. Two, the technical session with Herr Demir, Florian and Priya, I'll write to Herr Demir. Three, the reference call with Patrik Sandell at Ekberg. I'll arrange it in the next two weeks. Four, a proposal. Jonas, when would you need it?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "01:18:00",
+      "text": "The management meeting is on the twentieth of January. Before that, Matthias and Sabine must have seen it, and procurement will want their questionnaire answered. I would like the proposal in the middle of November. The eighteenth at the latest."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:19:20",
+      "text": "Eighteenth of November. And I'd suggest we send a mutual action plan with it, so everyone sees the steps until the twentieth of January and who does what. Including procurement and anything else formal."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "01:20:30",
+      "text": "Good. A plan is always good. And then a meeting with Matthias and Sabine to go through the proposal. End of November."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "01:21:17",
+      "text": "Fine with me. Week forty-eight."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:21:33",
+      "text": "Perfect. Is there anything that worries you, honestly, after today? I'd rather hear it now."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "01:22:08",
+      "text": "Honestly. Two things. Herr Demir, you have heard him. And the reference. Matthias will ask who else in Germany does this. I will need a good answer."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "01:23:04",
+      "text": "And the size of the company. I said it in Esslingen. Prepare it."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:23:35",
+      "text": "All three noted. I'll come back on each one before the proposal. Vielen Dank, Herr Maier, for the list and for your patience with my translations."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "01:24:30",
+      "text": "Gern. Die Datei will ich heute noch."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:24:50",
+      "text": "He wants the file today. [laughter] Priya?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:25:10",
+      "text": "Today, promised. Thank you all."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send Sabine Krämer the Scenario export (inventory value by month) and Günter Maier the part-level backtest file",
+      "due": "2026-10-14"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Propose a technical session on the extract and S/4HANA cutover with Yusuf Demir, Florian Kessler and Priya",
+      "due": "2026-10-16"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Arrange a reference call with Patrik Sandell (Ekberg Industri)",
+      "due": "2026-10-28"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the proposal and a mutual action plan",
+      "due": "2026-11-18"
+    },
+    {
+      "owner": "Jonas Weber",
+      "description": "Schedule the proposal review with Matthias Bergmann and Sabine Krämer in week 48",
+      "due": "2026-11-06"
+    }
+  ],
+  "repNotes": "Strong demo. Sim reproduced their real 89% (88.9) -> credibility. Günter 93.4, us 95.6, stock -11% yr1 / -22% steady (EUR 3.5M on spare parts). Günter proud, fine. Sabine loved the euro curve. BUT: Günter asked 'who looks at this per planner?' on override tracking -> Jonas parked it. Betriebsrat!! Must raise before proposal. Yusuf: 'still simpler after migration', no date for tech session. Proposal due 18 Nov, review wk 48."
+}

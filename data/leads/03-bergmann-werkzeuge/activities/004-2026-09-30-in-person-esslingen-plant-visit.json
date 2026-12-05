@@ -1,0 +1,612 @@
+{
+  "id": "a-03-004",
+  "leadId": "lead-03",
+  "type": "in_person_meeting",
+  "date": "2026-09-30T09:00:00+02:00",
+  "title": "Plant visit and working session in Esslingen",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah and Priya visit Bergmann in Esslingen. Priya presents a first look at a 2,000-part sample (most spare parts sell in fewer than six of 36 months; supplier lead times vary widely) and explains intermittent-demand forecasting and backtesting; senior planner Günter Maier engages. Yusuf Demir (IT/SAP) asks detailed integration questions and repeatedly ties timing to the 2028 S/4HANA migration. After lunch, where Jonas switched to first names, CFO Sabine Krämer asks how inventory would come down, how results would be measured and whether write-downs would follow. A tailored spare-parts demo is agreed for 14 October.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-case-ekberg",
+    "mat-integrations"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Bergmann Präzisionswerkzeuge, HQ and plant",
+    "address": "Fabrikstraße 14",
+    "city": "Esslingen am Neckar",
+    "country": "Germany"
+  },
+  "durationMinutes": 330,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Jonas Weber",
+      "title": "Director of Operations",
+      "side": "prospect",
+      "personId": "p-03"
+    },
+    {
+      "name": "Günter Maier",
+      "title": "Senior Materials Planner (spare parts)",
+      "side": "prospect",
+      "personId": "s-03-5",
+      "leftEarly": true
+    },
+    {
+      "name": "Yusuf Demir",
+      "title": "Head of IT and SAP",
+      "side": "prospect",
+      "personId": "s-03-3",
+      "joinedLateMinutes": 85
+    },
+    {
+      "name": "Dr. Sabine Krämer",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-03-2",
+      "joinedLateMinutes": 120
+    }
+  ],
+  "agenda": [
+    "09:00 Bergmann today and the goals of the project (Jonas Weber)",
+    "09:30 First look at the spare-parts sample: what the data says (Priya Raman, with Günter Maier)",
+    "10:30 IT and integration: SAP ECC today, S/4HANA in 2028 (Yusuf Demir)",
+    "11:30 Tour: central warehouse and service centre",
+    "12:30 Lunch in the canteen",
+    "13:30 Finance: how a business case would be built and measured (Dr. Sabine Krämer)",
+    "14:15 Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Hannah's phone with everyone's consent. The warehouse tour and lunch (about 11:30-13:30) were not recorded. Günter Maier spoke German; Hannah translated."
+  },
+  "transcript": [
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:00:04",
+      "text": "Frau Fischer, Frau Raman. Good morning. It is nine o'clock. Welcome to Esslingen. Please, take a seat. Coffee is there, the water is from the region."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:01:42",
+      "text": "Guten Morgen, Herr Weber, thank you. And thank you for having us. This is Priya Raman, our solutions engineer, she came from Stockholm last night."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:17",
+      "text": "Good morning, thank you. It's a beautiful drive in, all the vineyards on the hills, I didn't expect that."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:04:33",
+      "text": "The Neckar valley. People think Stuttgart is only cars. It is also wine. Herr Maier is with us for the first part. Herr Demir will come at half past ten, Dr. Krämer joins us for the tour. Shall I begin?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:06:57",
+      "text": "Please. And I'm recording, as agreed, only for our notes, it doesn't leave Tideline. Is that still okay for everyone? Herr Maier, ist das in Ordnung, wenn wir aufnehmen?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:08:45",
+      "text": "Good. I will be short, because Frau Fischer knows the numbers already. Three points. First, what we make and how the plant is organised. Second, the spare-parts business. Third, what I expect from today. To the first point. We have two shifts, three hundred and eighty people in production, grinding, coating, measuring. The new grinding hall, you saw the construction site at the entrance, comes next year. ...and so the spare parts are a small part of revenue, about eighteen percent, but a large part of the customer's memory. Third point, what I expect today. I do not expect a sale. I expect that Frau Raman shows us whether our data says what we think it says. And I expect that Herr Demir's questions are answered concretely. That is all."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:16:04",
+      "text": "That's very clear, thank you. Priya, shall we go straight into the data?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:59",
+      "text": "Yes. Thank you for the sample, it was very clean, honestly cleaner than most. So, you sent two thousand and twelve spare parts from the central warehouse, thirty-six months of goods issues, the purchase-order history and the material master. I'll show you four things I found, and then I'd love Herr Maier to tell me where I'm wrong."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:20:22",
+      "text": "Herr Maier, Frau Raman zeigt jetzt vier Dinge aus den Daten, und dann möchte sie gern von Ihnen hören, wo sie falsch liegt."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:21:51",
+      "text": "[laughter] Das mach ich gern."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:20",
+      "text": "First. How often things sell. Of the two thousand parts, sixty-one percent sold in fewer than six of the thirty-six months. Twenty-three percent had no sale at all in the last twelve months. And about four hundred parts sold in almost every month. So this is a classic intermittent picture: a small group of regular parts, and a very long tail of parts that sell a few times a year. It usually is. Second. What the reorder points do with that. This is one example, a coolant tube for one of your modular holders. It sold three units in March last year, then nothing for five months, then two. And you can see the reorder point here. After the three in March, SAP ordered twenty, because the lot size is twenty. So now there are, let me see, thirty-one in stock, for a part that sells about six a year."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:30:45",
+      "text": "Ja, die Kühlmittelrohre. Die hab ich nicht in meiner Liste, die macht SAP alleine. Und das sieht man."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:31:57",
+      "text": "He says, yes, the coolant tubes. Those aren't in his list, SAP plans them alone. And you can see it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:15",
+      "text": "[laughter] Yes. And this is the point, it's not that anyone did anything wrong. A reorder point is the wrong tool for a part like this. It either reorders a big lot after every sale, or, if you set it low, it never reorders, and then the customer calls. Third. Lead times. Herr Weber mentioned the coolant-tube supplier, ten weeks planned. From your purchase-order history, the actual lead time over thirty-six months was between seven and seventeen weeks. The median is eleven and a half. So SAP plans with ten, which is shorter than reality more than half the time."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:38:56",
+      "text": "Der Lieferant ist nie pünktlich. Nie. Ich rechne mit vierzehn Wochen."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:39:45",
+      "text": "He says the supplier is never on time. Never. He calculates with fourteen weeks."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:40:44",
+      "text": "And he's right, roughly. Fourteen weeks would cover you about eighty-five percent of the time. What the system does is use the whole distribution, not one number, so for a critical part it plans as if the supplier is late, and for an unimportant part it accepts the risk. Which, Herr Weber told Hannah, is exactly what Herr Maier does in his head."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "00:44:23",
+      "text": "Hm. Na ja. Wenn es das wirklich so macht. Dann ist es nicht dumm."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:45:22",
+      "text": "[laughter] He says: well, if it really does that, then it isn't stupid. From Herr Maier I think that's a compliment."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:46:44",
+      "text": "From Herr Maier this is a very high compliment."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:27",
+      "text": "I'll take it. Fourth, and then the method. If I simulate the sample with differentiated service levels, ninety-eight percent for the parts Herr Maier marked as critical in his list, ninety-five for standard and ninety for the slow catalogue parts, the stock for these two thousand parts would be about twenty percent lower and the service level higher. But I want to be careful. This is a first look on a sample. It is not a Proof of Value, and I don't want you to carry that twenty percent into a meeting with Herr Bergmann."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:52:51",
+      "text": "I will not carry it. But I have heard it. Please explain the method. How do you forecast a part that sells four times a year? I asked this question at the fair last week to three companies. One gave an honest answer."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:55:25",
+      "text": "Okay. The honest answer is that nobody can forecast which week those four sales happen. So we don't try. For intermittent parts the model forecasts two things separately: how often the part is needed, so the probability that it's needed in a given week, and how much is needed when it is. Put together, that's not one number, it's a distribution. And the safety stock comes from the distribution and the lead-time distribution together, against the service level you choose for that part."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "01:00:10",
+      "text": "And how do you measure if it is correct? For such a part, every forecast is wrong."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:01:19",
+      "text": "Exactly, and I love that you ask. For regular parts we measure accuracy as one minus weighted MAPE, at the level you order, so part and location and week, weighted by volume, and we show bias separately. For intermittent parts, MAPE breaks. When the actual is zero you divide by zero. So for those I don't use it. I do a backtest: we pretend it's a Monday a year ago, the model only knows what you knew that Monday, it proposes orders, we replay those orders against what really happened, then we move one week forward and repeat, fifty-two times. And then I tell you the stock you would have held and the service level you would have had. Your current reorder points get exactly the same treatment. That's the honest test."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "01:08:44",
+      "text": "This is a method. Good. Frau Fischer, please translate this for Herr Maier, it is important for him."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:09:56",
+      "text": "Genau. Herr Maier, kurz gesagt: Für seltene Teile sagt das System nicht voraus, in welcher Woche verkauft wird. Es rechnet, wie oft und wie viel, und dann wird simuliert: welcher Bestand und welcher Servicegrad wäre im letzten Jahr herausgekommen. Mit dem System und mit den jetzigen Meldebeständen, gleiche Regeln."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "01:12:50",
+      "text": "Und mit meiner Liste? Kann man das auch mit meiner Liste vergleichen?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:13:42",
+      "text": "He asks, can you also compare it with his list? With what he actually ordered?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:14:44",
+      "text": "Yes, if we have what he actually ordered, and we do, it's in the purchase-order history. That would be the fairest baseline, actually. Not SAP's proposal, but what Herr Maier really did."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "01:16:42",
+      "text": "Das will ich sehen."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:17:09",
+      "text": "Then that's the plan for the demo. Can I show the why, quickly? Because this is what planners usually care about. If I click 'Why this number?' on this part, it shows what drives it. For this clamping screw: base demand, a seasonal dip in August when your customers' plants close, and a step up since March. And Herr Maier can override any number and write why. And the system remembers whether the override made it better or worse."
+    },
+    {
+      "speaker": "Günter Maier",
+      "timestamp": "01:21:40",
+      "text": "Werkschließung im August, ja. Das stimmt. Die Automobilzulieferer machen alle zu. Ich muss jetzt leider runter, die Disposition wartet. Danke schön. War interessant."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:23:09",
+      "text": "Vielen Dank, Herr Maier! He has to go back to planning. He says it was interesting."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "01:24:14",
+      "text": "He stayed forty minutes longer than he planned. This is also a compliment."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:25:10",
+      "text": "Good morning, sorry, the S/4 workshop with Kessler ran over. Yusuf Demir. Hello."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:26:10",
+      "text": "Guten Morgen, Herr Demir, Hannah Fischer, and this is Priya Raman. Thank you for coming, I know the S/4 preparation keeps you busy."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:27:45",
+      "text": "It does. So, I have a list. Herr Weber said it should be concrete. First question. How do you get the data out of ECC? Which user, which interface, what authorisations."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:29:49",
+      "text": "A technical user, system type, no dialogue. The connector calls standard RFC-enabled function modules and reads the tables Hannah listed: goods movements, material master with MRP views, stock per storage location, purchasing documents and history. No modifications in your system, no custom ABAP on your side. Nightly delta after an initial full load. I'll send you the exact list of function modules and authorisation objects."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:33:53",
+      "text": "And back? Do you write into SAP?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:34:31",
+      "text": "Only if you want to. Most customers start read-only and approve proposals in our screen. Later, approved proposals can be written back as purchase requisitions, and your buyers convert them to purchase orders in SAP as today."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:36:56",
+      "text": "Before the S/4 migration, nothing writes into ECC. That I can tell you now."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:38:00",
+      "text": "That's completely fine. Read-only works. Ekberg did write-back with BAPI_PR_CREATE, but that's, sorry, that's a detail, read-only is a normal start."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:39:28",
+      "text": "You know the BAPIs."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:39:56",
+      "text": "I was an MM consultant for eight years, I'm afraid I know too many BAPIs."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:41:03",
+      "text": "[laughter] Okay. Second question. The S/4 migration. Every interface we add now is in the scope of the migration. Custom code analysis, testing, cutover. Why should I add one now, and not after the S/4 migration?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:43:25",
+      "text": "That's the real question, I know. Can I answer as a former consultant first and then Priya technically? From my experience, the risk in a migration is custom code inside SAP. This is not inside SAP. It's an external read-only user calling standard function modules, which exist in S/4 as well, or have documented successors. So it adds one line to the interface list, not to the custom code analysis. And when you migrate, the history and the models stay in Tideline. Only the connector changes from ECC to S/4."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:48:57",
+      "text": "And on our side the S/4 connector is a standard product, we have customers on both. The switch is a configuration and a test, not a rebuild. I'd estimate a few days on your side, mainly testing."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:51:21",
+      "text": "Ekberg, your reference. Florian mentioned it. Have they done their S/4 migration already?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:52:21",
+      "text": "No. It's planned for 2027."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:52:53",
+      "text": "So the switch is not proven. With them."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:53:36",
+      "text": "Not with them, no. We have customers who moved to S/4 with us running, but not that one. I can give you names of customers who have, outside spare parts."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "01:55:36",
+      "text": "Please. Third question. My team has four people. Four. And the S/4 migration has priority over everything, Herr Bergmann has said so himself. How many days do you need from my team?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:57:43",
+      "text": "Ekberg's SAP team spent about six days in total, mostly authorisations and testing. With Kessler Digital doing the SAP side, Florian offered that, I would expect less from your team. Maybe three or four days, spread over the first month."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "02:00:18",
+      "text": "Florian offers many things. Florian is also my S/4 partner, so his people are also busy with the S/4 migration."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "02:01:43",
+      "text": "Herr Demir, Herr Kessler said in the steering meeting that he has capacity for this in the first quarter."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "02:03:04",
+      "text": "In the first quarter. Yes. Before the realisation phase of the S/4 migration. I'm not against it, Herr Weber. I'm only saying, after the S/4 migration it would be cleaner. One system, one project, one cutover."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "02:05:25",
+      "text": "After the S/4 migration is the third quarter of 2028. Herr Maier retires in June 2027."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "02:06:36",
+      "text": "I know. I know. I'm only telling you the risk from IT."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:07:33",
+      "text": "And that's important, honestly. I'd rather hear it now. Herr Demir, would it help if we wrote down a short technical note, interface list, authorisations, data volumes, what happens at the S/4 cutover, so you can look at it with Florian's team and judge it yourself?"
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "02:10:29",
+      "text": "Yes. In writing. And the security documents. ISO, where is the data hosted, the AVV, the data processing agreement."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:11:50",
+      "text": "Of course. Hosting is EU only, primary Sweden, disaster recovery in the Netherlands. ISO 27001, SOC 2 Type II under NDA. I'll send the full package."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "02:13:36",
+      "text": "Last question. The forecasts, the data, the models. If we stop one day, what do we get back? In which format?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "02:15:05",
+      "text": "Your data and all forecast history, in a standard export, CSV or a database share. You can export at any time, not only at the end. That's in the contract."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "02:17:05",
+      "text": "Okay. Good. That's my list. For now."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:17:43",
+      "text": "Dr. Krämer, guten Morgen, Hannah Fischer. We're just finishing the IT part."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "02:18:40",
+      "text": "Guten Morgen. Don't let me interrupt. I'll join you for the tour, and then I'm all yours after lunch."
+    },
+    {
+      "speaker": "Yusuf Demir",
+      "timestamp": "02:22:30",
+      "text": "...so you'll send me the technical note and the security package. And please, include the S/4 migration scenario explicitly. What happens on the day of the cutover."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "02:26:30",
+      "text": "Good. Then the warehouse. Please take a safety vest from the box. The forklifts do not stop for visitors."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "04:31:05",
+      "text": "So. Hannah, Priya, as agreed over lunch. Dr. Krämer, you have the floor."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "04:31:54",
+      "text": "Ah, you are on first names already? Then I'm Sabine, please. The Maultaschen work every time."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "04:32:51",
+      "text": "[laughter] They were very good Maultaschen. Thank you, Sabine. Shall I summarise the morning in two minutes for you?"
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "04:33:56",
+      "text": "Jonas summarised it during the tour. Sixty-one percent, the coolant tubes, the twenty percent that I'm not allowed to remember. I have three questions. May I go straight to them? First. Thirty-eight million inventory. If this works, how does it come down? Concretely. Which part of it is safety stock, which is lot sizes, which is simply old? Because I don't believe a system sells the old stock."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "04:37:22",
+      "text": "You're right, it doesn't. Roughly, it comes down three ways. First, the system stops buying more of what's already overstocked, so the coolant tubes just stop being reordered until they're used up. That's slow but it's most of the effect over two years. Second, safety stock moves from slow, unimportant parts to critical ones. Total safety stock usually goes down, but critical parts can actually go up. Third, lot sizes. Some of the lot sizes in your master data create years of stock for slow parts. That's a decision with purchasing, the system just shows you where. What it doesn't do is the eleven million that hasn't moved in a year. That's a separate decision, sell, scrap or keep."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "04:43:13",
+      "text": "Good. That's my second question, actually. If we reduce, do I have to write down first? I don't want a project that starts with a one-time hit in 2027 that I then have to explain to Matthias."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "04:45:10",
+      "text": "No. The reduction comes from buying less in future, not from scrapping. Whether you want to clean up the old stock at the same time is your decision, but the project doesn't require it. At Ekberg the inventory came down nineteen percent in twelve months, mostly from slow movers that weren't reordered, and they didn't do a big write-off to get there."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "04:48:18",
+      "text": "Good. Third. How do we measure it afterwards? Not with your numbers. With ours. I don't want a dashboard from a vendor telling me the vendor was successful."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "04:49:49",
+      "text": "Completely fair. I'd suggest we agree the measures now, with your definitions. Service level as Jonas measures it, order lines complete from stock within twenty-four hours. Inventory value from your balance sheet, monthly, for the parts in scope. Write-downs from your books. We baseline the twelve months before go-live, and you measure. We can show our view next to it, but yours is the one that counts."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "04:53:12",
+      "text": "That I like. And the cost? Jonas told me ninety thousand per year plus implementation. Is that subscription operating cost and the implementation capitalisable?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "04:54:32",
+      "text": "The subscription is operating cost, billed annually. The implementation is a one-time fee, around thirty to thirty-five thousand with Kessler doing the SAP side. Whether you capitalise it is a question for your auditors, I don't want to give tax advice, I was an SAP consultant, not an accountant."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "04:57:03",
+      "text": "[laughter] Wise. I can put the implementation into the project budget for Bestandsoptimierung, I think. Then the annual line stays clean. One more thing, and you'll hear this from Matthias anyway. How big are you? Tideline. Customers, people, money."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "04:59:06",
+      "text": "A hundred and forty people, two hundred and twelve customers, founded 2019. Series B last year, thirty-two million euros, forty-one million raised in total. Offices in Stockholm, London and Berlin."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "05:00:43",
+      "text": "Hm. Matthias will find that small. Not wrong, just small. He'll ask what happens if you're bought or you disappear. Prepare for that."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "05:02:00",
+      "text": "He will. He asks this of every supplier who is younger than our oldest machine."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "05:02:54",
+      "text": "[laughter] Okay. Noted, and thank you for the warning. I'll prepare a proper answer, not a slide."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "05:03:54",
+      "text": "And timing. If Matthias decides on the twentieth of January, when would this be live?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "05:04:48",
+      "text": "Implementations on our Growth tier typically take eight to twelve weeks. With a kickoff in early February, go-live would be around the beginning of May. And that matters because of Herr Maier. We would want at least six weeks of parallel running with him before he leaves in June, so that his knowledge ends up in the configuration and not only in his file."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "05:08:02",
+      "text": "This is the most important argument for Matthias, I think. Not the inventory. Günter. If we decide in January, Günter can check the system before he goes. If we wait for S/4, he is gone, and his file is a file that nobody can read."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "05:10:22",
+      "text": "Put that on page one, Jonas."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "05:10:51",
+      "text": "And concretely: the service-level classes, the criticality per customer, the suppliers he doesn't trust. We would sit with him for two or three sessions and set those up together. He would be the one who signs off the settings. Then it is his logic in the system, not ours."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "05:13:22",
+      "text": "And if it does not work? What is the minimum term?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "05:14:05",
+      "text": "One year is our standard. Many customers choose three years for the discount; on a three-year term it is usually around eight to ten percent. But I would rather you choose the term after you have seen the proposal and spoken to the reference."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "05:16:22",
+      "text": "Matthias does not like long contracts with companies he does not know. But he likes discounts. [laughter] We will see."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "05:17:30",
+      "text": "Matthias likes discounts and exit doors. Both. Please think about the exit door, Hannah, before he asks. Then next steps. Hannah, please."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "05:17:52",
+      "text": "So, my list, and please correct me. One, Priya does a tailored demo on a larger set of your spare parts, with Herr Maier's actual orders as the baseline, as he asked. Two weeks from now, so mid-October, on Teams. Two, I send Herr Demir the technical note with the S/4 cutover scenario and the security package by the ninth of October. Three, Sabine, we'd propose the measures and baseline in writing, so you can check them. Four, I prepare an answer for Herr Bergmann on company stability. And five, Jonas, a reference. You said Herr Bergmann wants a German one. I don't have a German one in manufacturing. I'd like to arrange a call with Patrik Sandell at Ekberg, if that's acceptable as a start."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "05:19:43",
+      "text": "A Swedish reference is better than no reference. Yes. After the demo. The demo, I propose the fourteenth of October, ten o'clock. I will invite Herr Maier and Herr Demir, and Sabine if she can. And Hannah. Honestly. I need good arguments for Matthias. Not enthusiasm. Arguments. He will decide in January, and he will decide on what he can defend to his family."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "05:20:40",
+      "text": "Understood. Arguments, not enthusiasm. That's, I'll write that on my wall."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "05:20:53",
+      "text": "Thank you all. And thank Herr Maier again for me, please. And for the coolant tubes."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "05:21:10",
+      "text": "I will tell him. He will pretend not to be pleased. Gute Heimreise."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-09-30T15:05:00+02:00",
+    "recordedBy": "tm-hannah",
+    "durationSeconds": 262,
+    "transcript": "Okay. Voice memo, Bergmann, plant visit Esslingen, thirtieth of September. I'm in the S-Bahn to Stuttgart Hauptbahnhof, ICE at 15:51, Priya is answering emails next to me. So. Before I forget anything. Jonas was in reception at nine o'clock, and I mean exactly nine, he actually looked at his watch when we walked in, I think he was pleased we were early. Very formal all morning, Frau Fischer, Frau Raman, Sie, everything. And then at lunch, Maultaschen in the canteen, very good actually, he just put down his fork and said Hannah, if I may, I am Jonas. And after that he was a different person. Relaxed. Okay. Who said what. Günter Maier came for half an hour and stayed more than an hour, spoke only German, I translated, which, na ja, it worked, but I was translating and selling at the same time and that's tiring. He warmed up when Priya showed the coolant-tube supplier, seven to seventeen weeks, he said 'never on time' and then 'if it really does that it isn't stupid', which Jonas said is a very high compliment. Yusuf. Hmm. This is the one. He said S/4 migration, I counted, I think eleven times in one hour. Not against us, he said so himself, 'I'm not against it', but against now. He wants nothing writing into ECC, he caught us that Ekberg hasn't migrated yet, which is true, and he said Florian is also his S/4 partner so Florian's capacity is not really free. I think Yusuf is the real blocker and he will never say no in an email, he will just be slow. Risk number one. Sabine, very good questions, the write-down question was excellent, she doesn't want a one-time hit in 2027. She's on our side if the numbers hold, I'm fairly sure. And she warned us Matthias will find us small. Risk number two, vendor stability, I need a proper answer, not the funding slide. Risk number three, no German reference, Ekberg only. And, ach, I just realised, I didn't ask about the Betriebsrat at all. Six hundred and fifty people, IG Metall probably, and we log overrides per planner. I should have asked. Note for next call. Jonas likes us, he really does, but he said it himself, he needs arguments for Matthias, not enthusiasm. He needs ammunition. Follow-ups: technical note and security pack to Yusuf by the ninth, with the cutover scenario explicitly. Measures and baseline to Sabine. Demo fourteenth of October with Günter's actual orders as baseline. Reference call with Patrik Sandell. And, honestly, I think I talked too much in the IT part. I went into BAPIs with the head of IT of a company with his own SAP team, that was consultant mode, maybe it came across like I was explaining his own system to him. I need to let Priya answer the technical things and stop showing off. Okay. Qualified, I'll put it at twenty-five percent. Maybe thirty. Ende."
+  },
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Prepare the tailored spare-parts demo on a larger data set, with Günter Maier's actual orders as baseline",
+      "due": "2026-10-14"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send Yusuf Demir a technical note (interfaces, authorisations, data volumes, S/4HANA cutover scenario) and the security package",
+      "due": "2026-10-09"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send Sabine Krämer proposed success measures and baseline using Bergmann's own definitions",
+      "due": "2026-10-09"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Prepare an answer on Tideline's stability for Matthias Bergmann (ownership, funding, continuity, data export)",
+      "due": "2026-10-30"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Arrange a reference call with Patrik Sandell (Ekberg Industri) after the demo",
+      "due": "2026-10-30"
+    },
+    {
+      "owner": "Jonas Weber",
+      "description": "Invite Günter Maier, Yusuf Demir and Sabine Krämer to the demo on 14 October",
+      "due": "2026-10-05"
+    }
+  ]
+}

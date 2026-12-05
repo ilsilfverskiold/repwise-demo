@@ -1,0 +1,22 @@
+{
+  "id": "a-12-005",
+  "leadId": "lead-12",
+  "type": "email",
+  "date": "2026-12-01T09:40:00+01:00",
+  "title": "Marcus sends a recap, the one-pager and a proposed January discovery",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus recaps the intro call (size runs, Christmas toys, store transfers, Petri as decision-maker), attaches the one-page overview for Sanna to forward to Petri, and proposes a one-hour Teams discovery on Friday 8 January at 10:00 Finnish time, invite via Sanna.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-12-recap",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Sanna Virtanen", "email": "sanna.virtanen@lumokids.example" }],
+  "cc": [],
+  "subject": "Lumo Kids x Tideline: one page for Petri + 8 January",
+  "body": "Hi Sanna,\n\nI hope you survived Black Friday, and that the person at the till got their return sorted!\n\nThanks again for squeezing me in. Here's what I took away, so it's all in one place:\n\n- Sizes: about 15% of clothing units go into the end-of-season sale at 50% or more, mostly the smallest and biggest sizes. Your goal is 10%.\n- Toys: almost half of toy sales land in November-December. Last year the building sets sold out on 10 December while around EUR 300k of plush and games went to the January sale.\n- Stores: 14 stores plus the webshop, around 600 transfers a month by email and phone (the size 92 overalls in Oulu!).\n- Your great question: children's size curves move as the kids grow. I've asked Priya, our solutions engineer, to prepare a proper answer for January.\n- Petri decides, cares about margin and working capital, and is not keen on another big IT project.\n\nAs promised, I've attached a one-page overview that's easy to print (pen-friendly!). Feel free to forward it to Petri.\n\nFor January: how about Friday 8 January, 10:00-11:00 Finnish time on Teams, with you and Petri? I'll send the invite to you only, so you can forward it when the timing feels right.\n\nGood luck with the rest of December, and thanks for the mustamakkara tip. It's officially on my list for the next Finland trip.\n\nHyvää joulua (still not too early)!\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" }
+  ]
+}

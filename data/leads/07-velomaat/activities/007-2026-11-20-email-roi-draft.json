@@ -1,0 +1,28 @@
+{
+  "id": "a-07-007",
+  "leadId": "lead-07",
+  "type": "email",
+  "date": "2026-11-20T16:38:00+00:00",
+  "title": "Daniel sends the draft ROI and six-month cash estimate",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel sends the draft ROI (v0.9) to Marloes and Pieter: base case EUR 2.3M cash released six months after go-live and EUR 5.76M at twelve months; low case EUR 1.28M and EUR 3.2M. The EUR 9M obsolete stock is excluded and all assumptions are listed for Velomaat to correct.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-07-roi-draft"],
+  "threadId": "thr-07-roi",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [
+    { "name": "Marloes de Vries", "email": "marloes.devries@velomaat.example" },
+    { "name": "Pieter Janssen", "email": "pieter.janssen@velomaat.example" }
+  ],
+  "cc": [
+    { "name": "Bram Visser", "email": "bram.visser@velomaat.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Velomaat: draft ROI and the six-month number",
+  "body": "Hi Marloes, hi Pieter,\n\nAs promised, the draft ROI is attached. The short version, since I know which page you'll read first:\n\nCash release on the healthy stock (EUR 32M, excluding the EUR 9M of e-bike components):\n- Base case, 18% reduction within 12 months of go-live: EUR 2.3M in the first six months, EUR 5.76M at twelve months.\n- Low case, 10% reduction: EUR 1.28M in six months, EUR 3.2M at twelve months.\n\nSo the range I gave you yesterday (EUR 2-2.5M) is the base case, not the floor. I'd rather say that plainly now than have the board find it.\n\nWhy six months is the smaller number: with 90-120 day lead times, most of what arrives in the first three to four months after go-live was ordered before go-live. Early release comes from not re-buying overstocked items and from moving open orders that haven't shipped (Bram's rough estimate: up to 20% of the EUR 6-7M open at any time). The bigger effect arrives with the first containers planned in Tideline, from about August if we go live mid-April.\n\nCost: EUR 111,000 in year one (EUR 81,000 subscription for Growth and the Supplier Portal, EUR 30,000 implementation), EUR 81,000 a year after that. Payback on P&L benefits (carrying cost and recovered margin, not the cash release itself) is around month 4 in the base case and month 7 in the low case.\n\nAll assumptions are in one table in section 4, so they're easy to cut. The ones I'm least sure of and would like you to replace:\n1. Carrying-cost rate: 20% as a placeholder. If Lindenhoeve uses another figure, I'll use theirs.\n2. Lost margin from unfilled order lines: Pieter's estimate of about EUR 0.9M a year, of which we count a quarter as recoverable. Happy to remove the line if the board hasn't seen that figure before.\n3. Timeline: contract in January, kickoff 18 January, go-live 12 April, with Kees's team only doing the agent install before the webshop goes live on 8 February.\n\nThe Supplier Portal isn't in the cash number. It's upside, and depends on how many suppliers use it.\n\nCould we take 30 minutes before the 17th to go through it? I'm free most of the week of 7 December. Bram, Priya will send you the item-level backtest on Monday so you can check the 18% before anyone else does.\n\nHave a good weekend,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Velomaat_Tideline_ROI_draft_v0.9.pdf", "documentId": "doc-07-roi-draft" }
+  ]
+}

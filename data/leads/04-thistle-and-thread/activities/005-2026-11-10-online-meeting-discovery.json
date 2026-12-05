@@ -1,0 +1,522 @@
+{
+  "id": "a-04-005",
+  "leadId": "lead-04",
+  "type": "online_meeting",
+  "date": "2026-11-10T11:00:00+00:00",
+  "title": "Discovery with Charlotte Hughes; Nisha Patel joins halfway",
+  "ownerId": "tm-daniel",
+  "summary": "Charlotte joined ten minutes late and confirmed the pain: gross margin from 61% to 55%, about four of the six points from markdowns, full-price sell-through at eight weeks down to 58%. Tom Barrett (CFO) signs anything above GBP 25k a year and will want a payback model; there is no budget line but 'if the case is there, we'll find the money'. Nisha Patel joined at 24 minutes, was guarded about her size-curve process, showed how supplier ratio packs and MOQs distort the size split, and agreed to a 30-minute call on 25 November; any backtest waits until January.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-case-wildfern"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Zoom",
+  "scheduledMinutes": 45,
+  "durationMinutes": 46,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Charlotte Hughes",
+      "title": "VP E-commerce",
+      "side": "prospect",
+      "personId": "p-04",
+      "joinedLateMinutes": 10,
+      "leftEarly": true
+    },
+    {
+      "name": "Nisha Patel",
+      "title": "Head of Merchandise Planning",
+      "side": "prospect",
+      "personId": "s-04-3",
+      "joinedLateMinutes": 24
+    }
+  ],
+  "agenda": [
+    "Recap of the Retail Futures conversation",
+    "How drops, buys and size splits are planned today",
+    "Markdowns, margin and 3PL storage costs",
+    "Systems: Shopify Plus, NetSuite, 3PL",
+    "Who decides and how",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:05",
+      "text": "Right. Recording's on. Just me so far, which is... fine. I'll give it a few minutes."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:10:08",
+      "text": "Daniel! Hi! I'm so sorry. Trading meeting that would not end. Can you hear me? I'm in one of those little phone booth pods, it's like sitting in a fridge. Seventeen days to Black Friday. Not that anyone's counting. [laughter] Everyone is counting. There's a countdown on the wall in the trading room, somebody thought that would be motivating. It's terrifying. Right. Go. I've got until quarter to, then it's nursery pick-up on Tuesdays so it's a, yeah, a hard stop. Sorry, I've already eaten ten minutes of your time."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:51",
+      "text": "I can hear you fine. Slight echo, very fridge-like. No apology needed, you've got peak coming. Let's use what we've got. I wrote down what you told me at the stand: two drops a month, the tens and twelves sell out in week one, sixes and eighteens end up in the sale, about a third of units discounted last season, six points of gross margin gone. Is that still the picture, or has it moved since October?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:11:14",
+      "text": "Worse, if anything, because now I've seen the margin bridge for the board. So it's sixty-one to fifty-five. And when Tom broke it down, markdowns are, um, I think he said four of the six points. The rest is freight and fulfilment. And returns."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:35",
+      "text": "Four of the six on markdowns. Okay. And returns, what's the rate? And do you know whether they get netted out at size level when Nisha builds her curves, or is it gross sales?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:11:40",
+      "text": "Twenty-eight percent, give or take. Which for womenswear online is honestly not terrible, but the problem is customers order a ten and a twelve because they're not sure, and send one back. So when Nisha looks at what sold, she's looking at, it's sort of, polluted? Is that the word? The data's polluted. Net, I think? You'd have to ask her. She'll be on at half past. She's... I'll be honest, she's a bit protective. Of the process. Which is fair, she built it. So be nice."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:26",
+      "text": "I'm always nice. Walk me through a drop end to end. When do you decide what to buy and how deep?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:12:34",
+      "text": "So design and buying pick the styles. We're buying the March drops now, this month and next, because lead times are ten to fourteen weeks, Portugal and Turkey mostly, some China which is sixteen. Each drop is forty, fifty styles, then colours, then sizes six to eighteen. So at any one time it's about six and a half thousand live SKUs. Buying says what they love, Nisha says how deep and how it splits by size, the 3PL gets a delivery and we pray."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:13",
+      "text": "And reorders? Can you chase a winner?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:13:17",
+      "text": "Sometimes. Portugal, six, seven weeks if we're lucky. But by the time a reorder lands it's two drops later and she's moved on, the customer. So mostly no. We buy once and live with it. Get the split wrong and you can't fix it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:36",
+      "text": "Buy once, live with it. So the size split at the initial buy is basically the whole game. And then the 3PL, you said the storage bill was up?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:13:46",
+      "text": "It's the whole game. Sorry, my phone. [pause] No. Ignore it. Storage, yeah, up about a third on last year. They charge per pallet per week. And it's not because we're selling more, it's because we're holding more aged stock waiting for the sale. Tom calls it paying rent on our mistakes. Which, yeah."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:13",
+      "text": "That's a good line, I may steal it. Systems. Shopify Plus, NetSuite. Where does the planning actually happen? Anything in NetSuite, or is it all spreadsheets?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:14:24",
+      "text": "Steal it, he'll be flattered. [laughter] NetSuite is purchase orders and finance. Shopify is the site and the sales. And planning is Nisha's spreadsheets. There's a big one, she calls it the WSSI, weekly sales, stock and, um, something."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:41",
+      "text": "Intake. Weekly sales, stock and intake."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:14:44",
+      "text": "Intake! You know your stuff. And then each drop has its own size sheet. I don't touch them. Nobody touches them except Nisha and her two planners."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:55",
+      "text": "Understood. And at the stand you mentioned Nisha tried Forecastly in the summer. What happened there?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:15:01",
+      "text": "She'll tell you better, but I think it was fine for core. We have maybe two hundred core lines that never change, the black trousers, the jersey tees. It did those okay. But core isn't where we lose money. We lose money on the drops. And it couldn't really do a style that's never sold. So she stopped using it in September? Or she still uses it for core? Honestly, not sure."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:27",
+      "text": "I'll ask her. How does a decision like this get made at Thistle and Thread? At the stand you said Tom signs, Isla wants a view, and Nisha has to love it."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:15:39",
+      "text": "Yeah. So anything over twenty-five K a year, Tom has to sign. That's been the rule since the Series B, Harbourline put it in. Under that I could probably, you know. But this isn't under that, I'm guessing?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:53",
+      "text": "It isn't. I'll come to price in a second, I'd rather be straight with you now than surprise you later. What would Tom need to see?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:16:01",
+      "text": "A payback. Tom's ex-Big Four, he'll want a model, not a deck. If you show him a slide with a hockey stick he'll be very polite and then he'll never reply to you. And Isla cares about the product and the customer. If it means we stop running out of twelves on her best dresses, she's in. If it sounds like an algorithm deciding what we design, she's out. It doesn't, does it? Decide what we design?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:27",
+      "text": "No. It decides nothing on its own. It proposes depth and size split, it shows why, and the planner approves or changes it. Design stays design. Okay, price. For your size, six and a half thousand SKUs, one warehouse, you're above our Starter tier, which stops at five thousand SKUs. So you'd be on Growth. That's seventy-two thousand euros a year: forecasting and replenishment, the connectors, a named customer success manager, no per-user fees. Implementation is one-off, from twenty thousand euros, and with Shopify Plus and NetSuite both being standard connectors I'd expect you at the bottom of that range."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:17:11",
+      "text": "Good. Say the design bit exactly like that to Isla. And okay. So call it, sixty-odd thousand pounds a year plus the setup. Okay. That's, that's not nothing. That's a conversation with Tom."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:17:21",
+      "text": "It is, and it should be. Is there budget for this kind of thing next year?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:17:26",
+      "text": "Honestly? There's no line that says forecasting tool, no. But if the case is there, we'll find the money. Our year starts on the first of February and budgets are being argued about right now, literally, that's what Friday's board was about. Margin is the number one thing Harbourline want to see move. If you can show Tom four points of markdown coming back, even two, he'll find it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:17:51",
+      "text": "And if you did nothing? Carried on with the spreadsheets for another year?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:17:58",
+      "text": "[laughter] Run more promotions and hate ourselves. No, honestly, we'd cut the number of styles, which we're already doing, fewer, deeper. Maybe Nisha gets another planner. But the size thing doesn't get fixed by another person, does it? It's a maths problem."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:16",
+      "text": "Partly maths, partly confidence. Your planners know things the maths doesn't. The trick is giving them a better starting point and showing them why it says what it says. What would success look like a year from now? How would you measure it?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:18:37",
+      "text": "See, say that to Nisha. Slowly. [laughter] Success? Margin back towards sixty. Fewer units in the sale. The storage bill going down, not up. Nisha's team not living in Excel. And me not having to explain the margin bridge to Harbourline every single quarter. The metric we live by is full-price sell-through at eight weeks. We're at about fifty-eight percent now. It used to be mid-sixties."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:05",
+      "text": "That's the same metric Wild Fern used. Theirs went up eleven points and markdown spend came down twenty-four percent. Same caveat as at the stand: one customer, different range, different buyers. I'll send it with the recap. Timing: when would you want something working by?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:19:28",
+      "text": "Please, I want to wave it at Tom. Timing, the autumn-winter buy for next year happens, sort of, May, June. If something was working by then, that's the dream. Before that, spring-summer is mostly bought already."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:40",
+      "text": "A typical Growth implementation is eight to twelve weeks. Working back from May, you'd want to kick off in early March, which means a decision in February. Possible. Not relaxed. And one more before Nisha joins: what else are you looking at? Other vendors, consultants, building something yourselves?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:20:01",
+      "text": "Nothing here is relaxed. [laughter] Nothing formal. I picked up a couple of decks at the summit. Nisha's Forecastly thing. That's it. You're the first one I've actually had a proper meeting with. Well. Nearly had, twice. [laughter] Sorry again."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:18",
+      "text": "It's peak, I get it. How's Black Friday looking this year, are you going big?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:20:24",
+      "text": "Twenty percent for forty-eight hours and not a pound more. Isla wanted to skip it completely, Tom wanted forty off to clear the aged stock, we landed in the middle. Nobody's happy, which apparently means it's the right answer. The problem is the aged stock is still there on the Monday, so January does the clearing, and that's where we find out what we really bought. Every year. Oh, hang on, Slack. [pause] Sorry, the homepage banner's broken on the Irish site. One second. [pause] Okay, someone's on it. Where were we?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:20",
+      "text": "January. Last question from me for now: on your side, who would run a project like this day to day? You, Nisha, someone in IT?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:23:31",
+      "text": "We don't really have IT, we have two developers on the site and an agency. NetSuite's run by finance. So it would be Nisha, really. Which is why she has to want it. I can sponsor it, I can bang the drum with Tom, but I can't make her use it. Oh, she's here. Nisha, hi, can you hear us?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:24:08",
+      "text": "Hi, yes. Sorry. I was in the Black Friday allocation. Hi, Daniel."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:24:15",
+      "text": "Hi Nisha, thanks for squeezing this in. I know this week is the worst possible week."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:24:21",
+      "text": "It is. Charlotte's told me a bit. Just so you know, we do have a process. It's not like we're guessing."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:24:30",
+      "text": "I didn't assume you were. Honestly, I'd like to understand it before I say anything about what we do. How do you build the size split for a new style today?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:24:41",
+      "text": "Category-level curves. So dresses, knitwear, tailoring, and within dresses I split by price band and sometimes by fit, if it's a, um, a bodycon versus a wrap. I take the last two like-for-like seasons, net of returns at size level, and then I adjust by hand for fit feedback. If customer service says a style's coming up small, I shift it up."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:28",
+      "text": "Net of returns at size level. That's more than most people do. Is that per category, or could you do it per style?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:25:37",
+      "text": "Per category. Per style is impossible in Excel for fifty new styles a drop. I do the hero styles by hand. Maybe ten per drop. The rest get the category curve."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:26:02",
+      "text": "And how long does a drop take you, the depth and size sheet, end to end?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:26:09",
+      "text": "Two days per drop, me and one of the planners. So four days a month, more when buying changes their mind, which is, um, often."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:26:28",
+      "text": "Would you be willing to show me the sheet? Only if you're comfortable. I'm not going to screenshot it."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:26:36",
+      "text": "Hang on. [pause] Can you see it? This is the March drop. Each row's a style-colour, these columns are the category curve, this one's my override, and this column, the pack, is the thing nobody outside planning understands. Turkey and China ship in ratio packs. One, two, three, three, two, one, one, so six to eighteen. I can't buy the split I want, I buy whole packs. And Portugal have a three-hundred-unit minimum per colour. So a style that should be a hundred and eighty units in the third colour becomes three hundred, and the extra hundred and twenty are, guess which sizes."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:29:52",
+      "text": "The ends."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:29:54",
+      "text": "The ends. Every time. That's half my eighteens problem right there and nobody ever puts it in the margin bridge."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:30:05",
+      "text": "That's really useful, thank you. Pack ratios and minimums are constraints we model on the replenishment side. The proposal rounds to what the supplier will actually ship, and it flags when a minimum is forcing you into stock you don't want, so you can push back on the supplier or drop the colour before the buy, not after."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:30:41",
+      "text": "Hm. That would actually help with buying. They pick four colours and I'm the one explaining why the fourth colour is three hundred units of mostly eighteens."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:30:55",
+      "text": "I didn't know that. About the fourth colour. Nisha, why didn't I know that?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:31:01",
+      "text": "Because it's in row four hundred of the WSSI. [laughter] I'll stop sharing."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:31:20",
+      "text": "Charlotte mentioned you trialled Forecastly over the summer. What did you make of it?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:31:27",
+      "text": "It was fine. June to August. It's fine for core replenishment, I still look at it for the jersey basics actually. But two thirds of what we sell every month is new. It's got nothing to go on for a style that's never been sold. So it didn't help with the thing that actually costs us money."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:32:05",
+      "text": "That's the gap we'd be looking at. For a new style we look at items that behave like it, same category, price band, fabric, fit, the attributes you already have in Shopify, and build the curve per style from those. The planner sees why it's proposing what it's proposing and can override it."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:32:38",
+      "text": "Everyone says that. 'Attribute-based.' I've had three vendors say attribute-based to me this year."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:32:47",
+      "text": "Fair. Which is why I wouldn't ask you to believe me. We'd do a backtest: you give us twenty-four months of sales, we forecast your past drops as if we didn't know what happened, and compare against what actually sold and against your curves. It's called a Health Check, it's free, it's about two weeks of our time and maybe half a day of yours to get the data out."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:33:24",
+      "text": "Not before January. Genuinely. I've got the Black Friday allocation, then Christmas, then the January sale. And getting two years of size-level sales out of Shopify net of returns is not a button. It's a me-on-a-Sunday job."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:33:49",
+      "text": "January is fine. Nobody sensible starts a data project in November. What would you need to see in a backtest to take it seriously?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:34:01",
+      "text": "[pause] Show me the eighteens. If you can tell me, before the buy, which styles are going to leave me sitting on eighteens, I'll listen. And the sixes. The middle sizes I can do. It's the ends."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:34:31",
+      "text": "That's a good test. Clear and measurable. I'll remember it."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:34:37",
+      "text": "She's the one who gets blamed when there's a rail of eighteens in the sale. Which isn't fair either."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:34:44",
+      "text": "It isn't. Anyway. What would it mean for my team, practically? Because if this means rebuilding everything in a new system during the spring-summer buy, the answer's no."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:35:00",
+      "text": "It wouldn't start during the buy. Practically: the data comes in from Shopify and NetSuite automatically, and the 3PL stock as a nightly file. Your team gets a proposed depth and size split per style, with the pack and minimum rounding, and you approve or change it. Your WSSI can carry on alongside it until you trust it. We also track overrides, so after a season you can see where your judgement beat the model and where it didn't."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:35:52",
+      "text": "Hm. Tracking overrides. That could go either way for me. [laughter]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:35:59",
+      "text": "In my experience it proves the planners right more often than people expect. Not always. Can I suggest something smaller than a Health Check for now? Half an hour, just you and me, before the Black Friday lockdown. You walk me through how a drop gets planned and where it goes wrong. No slides. Then we decide together whether a backtest in January is worth your Sunday."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:36:44",
+      "text": "The week of the twenty-third is mad. But Wednesday the twenty-fifth, afternoon, half an hour, fine. After that I'm unreachable until December."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:36:56",
+      "text": "Wednesday the twenty-fifth at two. I'll call you."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:38:10",
+      "text": "Amazing. Daniel, can Wild Fern talk to us at some point? I know Hollie, I could just text her, but I'd rather it was, you know, proper."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:38:24",
+      "text": "Possibly, later. Hollie's been generous with her time, so I'd rather use it when you're deciding, not exploring. After a backtest, if the numbers are interesting, I'll ask her."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:38:50",
+      "text": "If anyone talks to Hollie it should be me. She runs planning. I don't want an e-commerce chat about a planning tool."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:39:01",
+      "text": "Rude. [laughter] Fair, but rude."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:39:08",
+      "text": "Noted. Planner to planner. Before we wrap, Charlotte, anything you'd want me not to do? Anything that's gone badly with vendors before?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:39:20",
+      "text": "Don't send Tom a forty-page deck. Don't call Isla directly, she hates that, go through me. And don't ring anyone in Black Friday week. That's it. Oh, and the March drop is the one everyone's nervous about, it's the first one after the margin conversation, so if something could, I don't know, shadow that, even on paper, that'd be a story."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:40:31",
+      "text": "That's a good idea, actually. If Nisha's data is out in January, we could backtest last March's drops and then put our proposal next to her sheet for this March, side by side. No commitment, just a comparison."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:41:05",
+      "text": "This March is bought by the middle of December, so it would be after the fact. But as a comparison... maybe. Let's talk on the twenty-fifth."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:41:40",
+      "text": "Let's. So, three things from me. I'll send a recap and the Wild Fern case today or tomorrow, copying Nisha. I'll talk to Nisha on the twenty-fifth. And when you're ready, Charlotte, I'd like thirty minutes with Tom, after Black Friday, with whatever numbers we have, so he hears it from us and not second-hand."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:42:22",
+      "text": "Tom, yes. Not this week, he'll bite my head off. After Black Friday. I'll set it up. And I'll send you the margin bridge slide, the board version, not the real one. [laughter] Kidding. Sort of."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:42:48",
+      "text": "Whatever version you're allowed to send. Even the four of six on markdowns gives me something to build from. Does Tom know this conversation is happening?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:43:10",
+      "text": "He knows I met someone at the summit. He knows I'm keen. He's, um, he's heard me be keen about things before. So, no, not really. That's why you need the numbers. [pause] Okay, I've genuinely got to go, nursery charges by the minute. Thank you, Daniel. Nisha, thank you, sorry for stealing you."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:44:02",
+      "text": "Thanks, Charlotte. Good luck with the seventeen days. [pause] Nisha, are you still there?"
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:44:15",
+      "text": "I'm here. She's gone. Can I say one thing, off the, well, it's recorded. Whatever. I'm not against this. I'm against things that land on my team without anyone asking us first. Charlotte gets excited. I'm the one who has to make it work on a Monday morning."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:44:48",
+      "text": "That's fair. It's also why I asked to talk to you on your own. If it doesn't work for your team, it doesn't work, whatever anyone else thinks."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:45:05",
+      "text": "Okay. Good. And, for the record, Tom will ask me, not Charlotte, whether it works. He always does. So."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:45:20",
+      "text": "Understood. Then I'll make sure you've got the evidence before he asks. Wednesday at two."
+    },
+    {
+      "speaker": "Nisha Patel",
+      "timestamp": "00:45:28",
+      "text": "Wednesday at two. Bye."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send a recap and the Wild Fern Apparel case study to Charlotte, copying Nisha",
+      "due": "2026-11-11"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "30-minute call with Nisha Patel on how drops and size curves are planned today, including ratio packs and supplier minimums",
+      "due": "2026-11-25"
+    },
+    {
+      "owner": "Charlotte Hughes",
+      "description": "Set up a meeting with Tom Barrett (CFO) after Black Friday; share the margin bridge if allowed",
+      "due": "2026-12-04"
+    },
+    {
+      "owner": "Nisha Patel",
+      "description": "Check what size-level sales history (24 months, net of returns) can be exported from Shopify, for a possible Health Check in January",
+      "due": "2027-01-08"
+    }
+  ],
+  "repNotes": "C. 10 min late, after two moves. Hard stop for nursery.\nPain real: GM 61 to 55, 4 of 6 pts markdowns. FPST@8wks 58%, was mid-60s.\nTom = EB. >GBP 25k rule. 'A model, not a deck.' No budget line; 'if the case is there'. Tom has 'heard her be keen before'.\nNisha joined at 24 min, guarded. Ratio packs + Portugal 300-unit MOQ = half her eighteens. 'Show me the eighteens.'\nNisha is the deal, and Tom asks her. Nothing before January. 10% stays."
+}

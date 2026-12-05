@@ -1,0 +1,23 @@
+{
+  "id": "a-06-012",
+  "leadId": "lead-06",
+  "type": "email",
+  "date": "2026-11-13T11:08:00+01:00",
+  "title": "Marcus's gracious reply; deal closed lost",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus thanks Freja for telling him personally, wishes them luck with the planner and Germany, and offers a free Forecast Health Check whenever they want one. The deal is closed lost (budget / ICP mismatch).",
+  "stageAtTime": "closed_lost",
+  "relatedMaterialIds": ["mat-health-check"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-06-proposal",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Freja Kjær", "email": "freja@kjaerbotanicals.example" }],
+  "cc": [
+    { "name": "Mads Kjær", "email": "mads@kjaerbotanicals.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Re: Your Tideline proposal: startup pricing",
+  "body": "Hej Freja (and Mads),\n\nThank you for telling me yourself, and so kindly. Honestly, that's rare, and it means a lot.\n\nI think it's the right call for where you are. A person who sits next to the packing room and talks to Kolding every week is worth a lot, and two smaller batches this autumn already sounds like progress. I've copied Priya so she can read the bit about the balm herself (she'll pretend not to be pleased).\n\nIf you ever want a second opinion on the forecast, our Forecast Health Check is free: you send two years of sales and Priya's team sends back a report on accuracy and stock risk. No strings, no proposal attached, I promise.\n\nGood luck with the new planner, the Christmas gift sets and Germany. I'll be following along on LinkedIn, and if I'm in Copenhagen I'll bring the cardamom buns this time.\n\nGive Pebber a scratch behind the ears from me.\n\nAll the best,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": []
+}

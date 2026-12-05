@@ -1,0 +1,264 @@
+{
+  "id": "a-07-008",
+  "leadId": "lead-07",
+  "type": "call",
+  "date": "2026-12-03T09:10:00+01:00",
+  "title": "Pieter: Marloes wants the ROI on conservative assumptions before the board",
+  "ownerId": "tm-daniel",
+  "summary": "Pieter calls to relay Marloes's feedback on the draft ROI: the conservative case must be the base case, with the six-month cash figure on page one, Lindenhoeve's 15% carrying-cost rate and no lost-margin line, before the PE board on 17 December. Bram has rebuilt the ROI in his own spreadsheet. Kinetiq gave an indicative price for the board paper. ROI review set for 10 December.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-07-roi-draft"
+  ],
+  "direction": "inbound",
+  "durationMinutes": 18,
+  "participants": [
+    {
+      "name": "Pieter Janssen",
+      "title": "Supply Chain Manager",
+      "side": "prospect",
+      "personId": "p-07"
+    },
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    }
+  ],
+  "outcome": "Conservative version requested as the base case (10% reduction, 15% carrying cost, no lost-margin line, six-month cash on page one). ROI review with Marloes and Pieter on Teams, 10 December 15:00 CET. Daniel to come with an answer on year-one cost versus the EUR 100k earmark.",
+  "transcript": [
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:00:02",
+      "text": "Daniel, goedemorgen! Is it too early in London? It's nine here, so it's, uh, eight for you. You're awake?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:17",
+      "text": "Morning, Pieter. Awake and on my second coffee. You're not on the bike, are you? It sounds quiet."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:00:31",
+      "text": "Glass box. [laughs] Too early for reach trucks. Listen, I talked to Marloes yesterday evening about your document. I want to tell you before she tells you, because she will tell you more, uh, directly."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:59",
+      "text": "I appreciate that. Go on."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:01:05",
+      "text": "So. First, she liked it. She said it's the first vendor ROI she's read where the assumptions are on one page and you didn't claim the nine million. That's a compliment, from Marloes that's like a medal."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:33",
+      "text": "I'll frame it next to Bram's twelve minutes. And second?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:01:43",
+      "text": "Second, she wants it conservative. She said, and I quote, 'the board will cut whatever he says in half, so he should cut it himself first'. She wants your low case to be the base case. The ten percent. And the six-month number on the first page, big. Not the twelve months, the six."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:27",
+      "text": "So one point three million in six months, three point two at twelve, as the headline."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:02:38",
+      "text": "Ja. She said one point three is enough for a tool of a hundred thousand. And she'd rather say one point three and deliver two, than say two point three and deliver two. Because then she's the one who missed."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:03:09",
+      "text": "That's completely fair, and honestly it's what I'd do in her seat. What else did she want changed?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:03:22",
+      "text": "Uh, I wrote it down. The carrying cost. Finance says Lindenhoeve uses fifteen percent in all the board models, not twenty. So use fifteen. And the lost sales, the nine hundred thousand, take it out. The board never saw that number and she doesn't want to explain it in the meeting. She says if it's real, it will show in the fill rate anyway."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:10",
+      "text": "Fifteen percent and no lost-margin line. That moves payback in the low case to about month eight, which is still well inside year one. I had that sensitivity in section seven, so it's not a surprise to anyone. Anything on the timeline?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:04:44",
+      "text": "The timeline she accepts, mid-April. But she wants a line that says what happens if it's May. Because Kees, you know, the webshop. If the webshop is late, everything is late."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:05:10",
+      "text": "Easy. Every month of slip costs roughly a purchase cycle, so I'll show the six-month figure for a mid-May go-live as well. Anything else?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:05:31",
+      "text": "Two more things. One is funny, one is not so funny. Which first?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:05:41",
+      "text": "Funny first. I'm British, we need to be eased into bad news."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:05:50",
+      "text": "[laughs] Okay. Bram. Bram took your document and rebuilt the whole thing in his own spreadsheet. He used the item-level file from Priya, he did his own reduction per supplier, with his own lead times. He gets one point six million in six months. And he's very proud of it. He showed it to Marloes before he showed it to me."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:38",
+      "text": "[laughs] That's the best news I've had all week. Bram building our business case. Six weeks ago his spreadsheet knew things our algorithm didn't."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:07:01",
+      "text": "It still knows things. Now it knows your things also. [laughs] He says your ten percent is too careful on the tyres and too optimistic on the e-bike components. He'll send it to you. Be nice about it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:28",
+      "text": "I'll be very nice about it. Actually, if Marloes is comfortable, I'd like to use Bram's number in the paper. One point three from us, one point six from Velomaat's own buyer. Two methods, same direction. That's a stronger page than anything I could write."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:08:04",
+      "text": "Ooh. That's smart. Ask her on the tenth. She'll like that Bram is in the paper. It shows the buyers are on board."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:23",
+      "text": "The tenth? Is the review in the diary?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:08:30",
+      "text": "Ja, she put it in yesterday. Thursday the tenth, three o'clock our time, thirty minutes, Teams. Me and Marloes. You got the invite?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:48",
+      "text": "Let me look. Yes, it's there, from her assistant. Two o'clock my time. Good. Now the not-so-funny one."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:09:05",
+      "text": "Ja. So. Kinetiq. Marloes asked them for a number. Just for the board paper, so she can write 'alternatives considered'. They came back last week. Something like three hundred thousand a year and a nine-month implementation. She laughed, actually. But it's in the paper now, a small table, Tideline versus Kinetiq versus do nothing."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:09:52",
+      "text": "Okay. That's not a surprise, she told us she'd do it. Did she say anything about how she'll present it?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:10:08",
+      "text": "She said Kinetiq is there so the board doesn't ask 'did you compare'. But, you know, there's one guy on the board from Lindenhoeve, the operating partner. He likes big names. If he says 'why not the big one, let's do a proper tender', then it's March. Or later."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:46",
+      "text": "That's useful. What would make the operating partner comfortable with the smaller vendor? References in distribution? Implementation risk?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:11:05",
+      "text": "Speed, I think. And that it's not a nine-month project. And money. He's PE, he likes when the payback is before the next board. [laughs] Everything is before the next board for them."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:33",
+      "text": "Then I'll make sure page one has the go-live date, the payback month and the cost next to Kinetiq's in one line, without saying anything about Kinetiq. Their numbers are their numbers. I'll also offer Marloes a reference call with Ekberg before the seventeenth, in case the operating partner wants to hear it from a customer."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:12:11",
+      "text": "Good. And, uh, one more thing she asked me to ask you. Which is strange, because she could ask you herself."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:30",
+      "text": "Let me guess. The hundred and eleven versus the hundred."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:12:38",
+      "text": "[laughs] Ja. She said, 'ask him if year one can be a hundred'. I'm just the messenger. Don't shoot me."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:55",
+      "text": "Nobody's shooting anyone. A negotiation through a messenger is a classic, and she knows it. Tell her I've heard it and I'll come to the tenth with an answer on year one. I'd rather give her one considered answer than three quick ones over the phone."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:13:27",
+      "text": "Okay, I'll tell her exactly like that. She'll like that you didn't say yes immediately, I think. She doesn't trust people who say yes immediately."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:47",
+      "text": "Neither do I. Pieter, can I ask you something straight? On the seventeenth, who's in the room, and who speaks for the tool?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:14:06",
+      "text": "Marloes presents the whole reset. The CEO, the CFO, two from Lindenhoeve, one from the Van Dam family. Me? No. [laughs] I'll be in the warehouse, praying. Bram too. We'll pray together. Bram doesn't pray, but he'll check his spreadsheet, which is the same thing for him."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:44",
+      "text": "[laughs] That's the most Dutch form of prayer I've heard. And the CFO, where's he on this?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:14:57",
+      "text": "Hans? He thinks every tool is a consultant in disguise. He will ask about the costs after year one, and if there are hidden costs. Users, extra SKUs, that kind of thing."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:22",
+      "text": "Good, then I'll put a line on that too. No per-user fees. The only thing that changes the price is if active SKUs go above twenty-five thousand, which is six thousand a year per extra five thousand. You're at about twenty-three eight. And the yearly increase is capped at CPI, maximum five percent."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:16:00",
+      "text": "Twenty-three eight. Okay, so if we buy a new brand with, like, three thousand SKUs, we pay more."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:13",
+      "text": "If they push you over twenty-five thousand active, yes, six thousand a year. I'd rather Hans reads that in the paper than finds it in year two."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:16:32",
+      "text": "Ja, ja. Okay. I think that's everything. Oh, and Bram says hello. He didn't say hello, actually. He said 'tell him the tyres are wrong'. That's hello for Bram."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:57",
+      "text": "I'll take it as a warm embrace. Thanks for the heads-up, Pieter, really. It makes the tenth much easier. I'll send the revised version to you and Marloes on Tuesday the eighth, so she has two days with it."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:17:25",
+      "text": "Perfect. Doei, Daniel. Enjoy your rain."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:17:35",
+      "text": "Enjoy yours. Speak on the tenth."
+    }
+  ],
+  "repNotes": "Marloes: conservative = new base. 10%, Lindenhoeve's 15% carrying cost, lost-margin line out. 6-month cash on page 1: EUR 1.28M ('say 1.3, deliver 2').\nBram rebuilt the ROI in his own spreadsheet: 1.6M in 6m. He's in. Ask Marloes to put Bram's number next to ours.\nKinetiq indicative ~300k/yr + 9 months now in board paper as 'alternative considered'. Risk = Lindenhoeve operating partner likes big names -> 'proper tender' -> March.\nYear one 111 vs 100 asked via Pieter. Talk to Johan before 10 Dec re implementation fee.\nRevised ROI to Marloes Tue 8 Dec. Review Thu 10 Dec 15:00 CET."
+}

@@ -1,0 +1,432 @@
+{
+  "id": "a-13-010",
+  "leadId": "lead-13",
+  "type": "online_meeting",
+  "date": "2026-11-17T09:00:00+01:00",
+  "title": "Implementation kickoff with Nora Lind",
+  "ownerId": "tm-nora",
+  "summary": "Nora Lind takes over as Customer Success Manager and runs the kickoff. Erik opens for fifteen minutes: the branch managers have been told nobody loses their job, and they are to be asked before anything goes live. The parties record the success baseline (inventory SEK 165M across six branches, 94.1% service on the top-500 items, about 1,410 transfers a month, SEK 28.3M with no sale in 12 months) and agree the plan: BYGGA export now, Mälarsoft import in early January, data validation workshop in Västerås on 15 December, parallel run in Västerås and Eskilstuna in January, go-live in all six branches on 15 February 2027.",
+  "stageAtTime": "closed_won",
+  "relatedMaterialIds": [
+    "mat-implementation",
+    "mat-map-template"
+  ],
+  "relatedDocumentIds": [
+    "doc-13-order-form"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 90,
+  "durationMinutes": 82,
+  "participants": [
+    {
+      "name": "Nora Lind",
+      "title": "Customer Success Manager",
+      "side": "seller",
+      "personId": "tm-nora"
+    },
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Erik Nyström",
+      "title": "CEO and co-owner",
+      "side": "prospect",
+      "personId": "p-13",
+      "leftEarly": true
+    },
+    {
+      "name": "Fredrik Åberg",
+      "title": "Logistics Manager",
+      "side": "prospect",
+      "personId": "s-13-2"
+    },
+    {
+      "name": "Camilla Nyström",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-13-1"
+    }
+  ],
+  "agenda": [
+    "Introductions and roles",
+    "Erik: why we are doing this",
+    "Success baseline (order form section 8.1)",
+    "Plan to go-live on 15 February 2027",
+    "Integration: BYGGA export and Mälarsoft import",
+    "Data validation workshop on 15 December",
+    "Invoicing and governance"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams"
+  },
+  "transcript": [
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:00:05",
+      "text": "Good morning, everyone, and welcome. I've started the recording so Fredrik doesn't have to take notes, if that's okay with all of you. I'm Nora Lind, I'm your Customer Success Manager from today, which means I'm the person you call when something's wrong, and also when something's right, which people forget. I'm based in Stockholm, and I'll be in Västerås a lot this winter, so somebody please tell me where to park."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:02:13",
+      "text": "Park in the yard. Nobody will give you a ticket, I promise. Good morning. I have fifteen minutes, then a customer, so I'll say my part first if that's okay."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:03:08",
+      "text": "Please. That's exactly what I was going to ask you for."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:03:29",
+      "text": "Okay. Three things. One. I told the branch managers at our branch meeting on the sixth of October, all six of them, nobody loses their job because of this. Nobody. The time they save goes to the builders at the counter. Camilla was there, she heard me say it, so it's true. [laughter]"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:05:04",
+      "text": "It's true. I wrote it in the minutes."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:05:19",
+      "text": "Two. My father had a computer project in 2004 that nobody used, because nobody asked the branch managers. Sofia knows the story. So rule number one: before anything goes live in a branch, the branch manager has seen it with his own data and said what's wrong with it. Lotta in Eskilstuna wants to be first. Anders in Köping wants to be last. Let them."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:07:15",
+      "text": "That's already in the plan, and I'll show you where. And Anders being last is, honestly, the best way to do it. The last branch gets the version where all the mistakes have been fixed."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:08:18",
+      "text": "Good. Three. Fredrik is the project lead. When Fredrik says something, it's me saying it. If Fredrik needs something and doesn't get it, call me. My phone is always on, Sofia can tell you, I answer it in the yard."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:30",
+      "text": "I can confirm. He answered Elin on her fourth attempt, in the rain, with a forklift in the background."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:10:05",
+      "text": "[laughter] That's how you get a meeting with me. Okay. Nora, anything you need from me before I go?"
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:10:40",
+      "text": "Two things, quickly. First, the go-live date. The order form says the fifteenth of February. Is that still the date that matters to you, or is there a reason to move it?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:11:38",
+      "text": "The fifteenth of February. Not later. After that the season starts and everyone works Saturdays. If it slips, I'd rather have Västerås and Eskilstuna live on the fifteenth and the rest after Easter than all six in March."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:12:47",
+      "text": "Understood, and that's a good fallback to have agreed now rather than in February. Second, steering. I'd suggest a thirty-minute check-in every second week with Fredrik and me, and a monthly one with you and Camilla. Fifteen minutes, on the phone if you prefer."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:14:06",
+      "text": "On the phone. Fifteen minutes. First Monday of the month, at seven. Before the customers come."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:14:35",
+      "text": "Seven in the morning. [pause] Fine. I'll bring coffee to my own kitchen."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:15:00",
+      "text": "[laughter] You'll get used to it. Thank you all. Sofia, thank you. Fredrik, don't work weekends. I mean it this time. Hej."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:15:40",
+      "text": "Thank you, Erik. [pause] Okay. Before we go into the plan, I'd like to do the baseline, because it's in the order form, section 8.1, and because everything I report to you every quarter will be measured against it. Fredrik sent me his numbers on Friday. Fredrik, would you walk us through them? You know where they come from."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:17:41",
+      "text": "Yes. All numbers are from BYGGA, per the thirty-first of October, and I took the average of the last three months where it says monthly. Inventory value at cost, total one hundred and sixty-five million kronor. Per branch: Västerås fifty point five, including the timber yard. Eskilstuna seventeen and a half. Enköping twenty-six. Köping twenty-four. Sala twenty-one. Strängnäs twenty-six."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:19:43",
+      "text": "That adds up. I checked it against the balance sheet. The difference is under two hundred thousand, which is goods in transit."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:20:29",
+      "text": "Service level on the top five hundred trade items, which I measure as the share of order lines delivered complete on the day: ninety-four point one percent, August to October. Lowest in Köping, ninety-two point six. Highest in Västerås, ninety-five point three."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:21:55",
+      "text": "And you're measuring at order line level, not item level. Good, I'll use exactly the same definition, so we never argue about the method later."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:22:48",
+      "text": "Transfers between branches: on average one thousand four hundred and ten a month, August to October. About eighteen percent of those are what I call return trips, the same item going back within thirty days. And stock with no sale in twelve months: twenty-eight point three million kronor. Bengt is included."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:24:33",
+      "text": "Sofia told me about Bengt. [laughter] I'd like to propose that we also track one more number, which isn't in the order form: how often the branch managers change the proposals, and the reason they give. Not to judge anyone. To see where the system is learning and where it isn't."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:26:18",
+      "text": "Track it, but don't show it per person to the whole company. Anders will take it personally."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:26:54",
+      "text": "Per branch for Fredrik and the branch manager themselves, and only totals for the board. Agreed. I'll write the baseline up as a one-page document this week and send it to you, Camilla, to sign off, and that's what I'll report against at the first quarterly business review, which I'd suggest in May, after the first spring weeks."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:28:53",
+      "text": "May is good. Before the board meeting in June."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:29:13",
+      "text": "Then the plan. I'll share my screen. This is our twelve-week playbook adapted to your calendar. Twelve weeks from today would be early February, but we lose most of the two weeks around Christmas and New Year, so the fifteenth of February is right, with a little room. Weeks one and two, now until the end of November: the nightly export from BYGGA to us. Fredrik, you said you'd build that yourself?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:31:40",
+      "text": "It's built. [laughter] I tested it on Friday. I'm sorry. I didn't work on the weekend, I worked on Thursday evening."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:25",
+      "text": "I can confirm the test file arrived on our SFTP on Friday at one in the morning, and it was nearly perfect. All six branches, about sixteen thousand two hundred active items, stock, sales lines for twenty-four months, open purchase orders and transfers. Two small things: the supplier lead times are missing for about three hundred items, and the timber units are still mixed, metres in Västerås and pieces in Eskilstuna and Sala for some items, which we knew from the demo."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:35:13",
+      "text": "Sala too? I thought it was only Eskilstuna."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:35:30",
+      "text": "Sala too, for about forty items, mostly the planed timber. It's not a big problem technically, we can convert, but the conversion has to be right per item, because a pack of forty-five by ninety-five isn't always the same number of metres. That's something the branch people know better than any of us, which is why I'd like it on the agenda of the workshop on the fifteenth of December."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:37:54",
+      "text": "Which brings us to weeks three to five. The data validation workshop, in Västerås, on Tuesday the fifteenth of December. A full day. Priya and I will be there in person. We'd like one person from each branch, ideally the branch manager or the person who actually orders. The agenda: units of measure, especially timber, then duplicated items, then lead times and order days per supplier, then transfer lanes and what a transfer costs on each route. Fredrik, can you get all six branches into a room on that day? I know it's December."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:41:06",
+      "text": "The fifteenth is fine. December is quiet for us, nobody builds in December except the crazy ones. I'll book the big room upstairs. And Anders comes. If Erik says he comes, he comes."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:42:15",
+      "text": "And lunch. If you want Anders to stay all day, there has to be a proper lunch."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:42:51",
+      "text": "Noted, and I mean that seriously. The workshops with a good lunch always go better. [laughter] Then weeks six to eight, that's January, the system runs every night in Västerås and Eskilstuna alongside the current ordering. Lotta and the Västerås branch manager see the proposals every morning and compare them with what they would have ordered. They don't have to use them. They just have to tell us where they disagree."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:45:16",
+      "text": "Västerås is Per. He's careful. He'll compare every line for the first week."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:45:44",
+      "text": "That's exactly the kind of person you want in a parallel run. Weeks nine to eleven, late January to mid-February, we add Enköping, Köping, Sala and Strängnäs, with training for each branch manager and two buyers per branch, on site. Then go-live on the fifteenth of February in all six, and two weeks of hypercare, where Priya's team and I are on call every morning at half past five when the lists come out."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:48:16",
+      "text": "Not me personally at half past five. My team. [laughter] But yes, someone."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:48:44",
+      "text": "When can I connect Power BI? For the parallel run I'd like a page with Tideline's proposal next to what Per and Lotta actually ordered, every day. Otherwise we'll be comparing in Excel, and that's how we got here."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:05",
+      "text": "The data share can be switched on as soon as the first forecasts run, so the first week of January. It's a read-only connection to a dataset with forecasts, proposals, what was approved and changed with the reasons, and projected stock per item and branch. I'll send you the data model before Christmas so you can sketch the pages in advance. On a weekday."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:52:16",
+      "text": "On a weekday. [laughter] Erik will check."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:52:32",
+      "text": "One more thing for the workshop, while we're on the details: transfer costs per route. In the demo Priya used your two hundred kronor for a small transfer on an existing truck. Is that the same on every route?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:53:52",
+      "text": "No. Västerås to Sala and Köping is the six-fifteen truck, and Enköping and Strängnäs the six-thirty, so those are cheap. Eskilstuna to Strängnäs has no regular truck, it's a van when someone has time, so more like six or seven hundred. And anything special, a pallet out to a building site, is fourteen hundred."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:55:44",
+      "text": "Then we set the cost per lane, and the system will prefer moving stock on the routes where a truck already goes, and suggest buying instead when the van would cost more than the margin. Bring those numbers on the fifteenth and let the branch people tell us if they're right. They'll know which van never has time."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:57:43",
+      "text": "What's the biggest risk to the fifteenth? Honestly."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "00:58:01",
+      "text": "Honestly, the import file from Mälarsoft. Everything on our side and Fredrik's side is either done or in our hands. The import, the file that takes the approved orders and transfers back into BYGGA, depends on Mälarsoft. Fredrik, what's the latest from Rasmus?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:59:29",
+      "text": "Rasmus has Priya's specification since September. He says he starts on the first of December and is ready for test in the first week of January. Mälarsoft is always a bit late. I'd plan for the middle of January."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:00:50",
+      "text": "Then we plan for the middle of January and we're not exposed in the parallel run, because Lotta and Per don't need the import for that. They compare, they don't order from us yet. The import has to work by the end of January, when Enköping and the others start. If it's late, the fallback is that the branch managers approve in Tideline and Fredrik exports a list they enter in BYGGA by hand for a couple of weeks. Not nice, but it doesn't stop the go-live."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:03:48",
+      "text": "Who calls Mälarsoft when Rasmus is late?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "01:04:04",
+      "text": "Me first. Then Camilla. Mälarsoft is afraid of Camilla. [laughter]"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:04:26",
+      "text": "They should be. They invoiced us fifteen hundred kronor for a phone call in March."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "01:04:58",
+      "text": "Then that's our escalation path. I'll put Rasmus's test date in the plan as a milestone, the eleventh of January, so we see early if it slips. The plan, the milestones and who does what are in a mutual action plan I'll send today. Same template we use for every customer, filled in for you. Camilla, the commercial side. Is there anything you need from me today?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:07:15",
+      "text": "The invoices. The first subscription invoice came on the second of November. The first half of the implementation, eleven thousand euros, is at kickoff, which is today. I'd like it with Fredrik's project number on it, P-2611, otherwise it goes into the wrong cost centre and I'll spend an afternoon moving it."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "01:09:02",
+      "text": "P-2611. I'll make sure finance puts it on the invoice before it goes out. Anything else?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:09:36",
+      "text": "The reference clause. I know what it says. I'm only reminding you, because Sofia isn't the one who'll be asked. If someone from marketing calls Fredrik in March about a case study, the answer is no until I've said yes."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:10:59",
+      "text": "It's in Nora's handover notes, in bold. And Johan's betting you'll say yes by the summer, so we'll ask nicely after go-live, as agreed."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:11:49",
+      "text": "Johan can bet. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:11:59",
+      "text": "Can I say one thing before I hand you over completely to Nora? Thank you. From the cold call in August to signature was seventy-nine days, and it was this quick because Erik decided on the spot, Camilla made sure the numbers were right before anyone signed, and Fredrik had the data ready at seven-fifteen the morning after our first meeting. I'm still your account executive, so I'll be at the quarterly reviews, and if there's ever anything commercial, I'm the one to call. But Nora runs this now, and she's very good."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "01:15:09",
+      "text": "Thank you, Sofia. And thank you for the umbrella in your proposal. Erik laughed for a long time."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "01:15:47",
+      "text": "Then let me go through the action items, and then you can all get back to work. Fredrik: fix the missing lead times for the three hundred items, and send the list of branch representatives for the fifteenth. Priya: send the timber unit report per branch before the workshop, so the branch people come prepared. Fredrik and Priya together: weekly check of the nightly export until it's stable. Me: the baseline document to Camilla this week, the mutual action plan today, invoice with P-2611, and the agenda for the fifteenth of December. And the steering: Fredrik and me every second Tuesday, and Erik, Camilla and me on the first Monday of the month at seven."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "01:19:42",
+      "text": "Seven. He really meant it. I'll be on that call too, with my own coffee."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "01:20:14",
+      "text": "The list of branch people, I'll send it by Friday. Lotta has already said yes. She asked if she can bring the Monday plasterboard numbers."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:21:06",
+      "text": "Tell her yes, please. That's going to be the first slide."
+    },
+    {
+      "speaker": "Nora Lind",
+      "timestamp": "01:21:30",
+      "text": "Then thank you, everyone. See you in Västerås on the fifteenth. Fredrik, I'll call you on Thursday about the lead times. Have a good day."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Nora Lind",
+      "description": "Send baseline document (inventory per branch, top-500 service, transfers, no-sale stock) to Camilla for sign-off",
+      "due": "2026-11-20"
+    },
+    {
+      "owner": "Nora Lind",
+      "description": "Send mutual action plan with milestones, including Mälarsoft import test on 11 January",
+      "due": "2026-11-17"
+    },
+    {
+      "owner": "Nora Lind",
+      "description": "Make sure the kickoff implementation invoice (EUR 11,000) carries project number P-2611",
+      "due": "2026-11-18"
+    },
+    {
+      "owner": "Fredrik Åberg",
+      "description": "Add missing supplier lead times for about 300 items in the BYGGA export",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Fredrik Åberg",
+      "description": "Send the list of branch representatives for the 15 December workshop",
+      "due": "2026-11-20"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send timber unit-of-measure report per branch ahead of the workshop",
+      "due": "2026-12-08"
+    },
+    {
+      "owner": "Nora Lind",
+      "description": "Send agenda for the data validation workshop in Västerås on 15 December",
+      "due": "2026-12-04"
+    }
+  ],
+  "repNotes": "Erik stayed 15 min and set the tone: nobody loses their job, ask the branch managers first, Fredrik's word is his. Fallback agreed if needed: Västerås + Eskilstuna live 15 Feb, the other four after Easter.\nBaseline (31 Oct, BYGGA): inventory SEK 165M (Västerås 50.5 incl. yard, Eskilstuna 17.5, Enköping 26, Köping 24, Sala 21, Strängnäs 26); top-500 service 94.1% at order line level (Köping 92.6, Västerås 95.3); ~1,410 transfers/month, 18% return trips; SEK 28.3M no sale in 12 months. Also tracking override rate (totals only for the board).\nExport already built and tested by Fredrik. Main risk: Mälarsoft import (Rasmus), planned test 11 Jan; manual fallback exists. Timber units mixed in Eskilstuna AND Sala.\nCamilla: invoice with P-2611; no case study until she says yes. Steering: Fredrik biweekly Tue; Erik + Camilla first Monday of the month 07:00 (!)."
+}

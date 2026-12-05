@@ -1,0 +1,23 @@
+{
+  "id": "a-15-004",
+  "leadId": "lead-15",
+  "type": "email",
+  "date": "2026-11-13T10:26:00+01:00",
+  "title": "Marcus sends the Health Check recap and confirms Malmö on 20 November",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus recaps the Health Check results (top-500 accuracy 61% to 80%, auto-ship 74% to 93%, SEK 6.8M excess stock, stockouts on 7.2% of top-500 SKU-weeks, supplier lead-time variability), attaches the report and Priya's raw backtest CSV, and confirms the Malmö meeting with Ahmed and Jakob on Friday 20 November at 10:00.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-15-recap",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Ahmed Yusuf", "email": "ahmed.yusuf@pawtrail.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Pawtrail Health Check: recap, report and raw data",
+  "body": "Hej Ahmed,\n\nThanks for yesterday! Honestly one of the most fun Health Check sessions we've had, mostly because of your questions.\n\nThe headlines, so you have them in one place:\n1. Top 500 SKUs (about 64% of revenue), 4-week horizon, accuracy as 1 - weighted MAPE: your SQL 61%, Tideline 80%. By revenue weighting: 62% vs 81%.\n2. All ~7,500 SKUs: 52% vs 66%.\n3. Auto-ship: using the forward schedule as known demand takes subscription accuracy from 74% to 93%.\n4. Stockout days (4.6% of SKU-days) excluded for both methods, using the rule on page 3 of the report.\n5. About SEK 6.8M of current stock above what a 97% service-level policy would hold, mostly 12 kg dry food and slow accessories.\n6. Stockouts on 7.2% of top-500 SKU-weeks, roughly SEK 8M of lost or delayed sales over 12 months.\n7. Supplier lead times: Brandt promised 10 days, actual 6-21 (median 13). Top-20 supplier OTIF about 78%.\n\nAttached are the report and Priya's raw output (per SKU per week, both forecasts plus actuals). As Priya said, you'll find SKUs where your SQL wins (about 14% of the top 500), so happy hunting! Priya will add the Malmö/Svedala page as soon as you send the location split.\n\nFriday 20 November, 10:00 at your office with you and Jakob is in my calendar. I'll bring some material on our API in case Jakob wants to go there, and I promise to be nice to Kanelbulle.\n\nHave a great weekend when it comes, and good luck with the Black Friday prep!\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23",
+  "attachments": [
+    { "fileName": "Pawtrail_Forecast_Health_Check_Report_2026-11.pdf" },
+    { "fileName": "Pawtrail_Health_Check_backtest_by_SKU_week.csv" }
+  ]
+}

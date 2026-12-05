@@ -1,0 +1,385 @@
+{
+  "id": "a-17-004",
+  "leadId": "lead-17",
+  "type": "in_person_meeting",
+  "date": "2026-06-04T10:00:00+02:00",
+  "title": "Visit and demo at the Enköping garden centre",
+  "ownerId": "tm-marcus",
+  "summary": "After a walk through the plant area, Priya demos Tideline on Grönskog's own data: the Uppsala Nord strawberry-plant stockout against stock left in Strängnäs, transfer proposals, the Fresh view of plants by days on the bench, and a backtest on spring 2025 (accuracy 52% to 70% on the top 300 plant items, write-offs about SEK 1.3M lower). Marcus gives the price (EUR 84,000 a year plus about EUR 25,000), which Annelie says fits. At the end Annelie asks him to send the proposal and says they will look at it after midsummer; no follow-up meeting is booked.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck",
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Grönskog Trädgård Enköping (head office and garden centre)",
+    "address": "Västra Ringvägen 21",
+    "city": "Enköping",
+    "country": "Sweden"
+  },
+  "durationMinutes": 110,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Annelie Forsberg",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-17"
+    },
+    {
+      "name": "Tobias Lund",
+      "title": "Purchasing Manager",
+      "side": "prospect",
+      "personId": "s-17-1"
+    }
+  ],
+  "agenda": [
+    "Walk through the plant area",
+    "Tideline on Grönskog's data: strawberry plants, transfers, bedding plants",
+    "Fresh: days on the bench and markdown suggestions",
+    "Backtest on spring 2025",
+    "Business Central and the centre managers",
+    "Price, timing and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Marcus's phone in the meeting room above the café, with everyone's consent. The 20-minute walk through the plant area at the start was not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:05",
+      "text": "Okay, it's recording. Just so everyone knows, it's only for our notes. That's okay?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:00:50",
+      "text": "Yes, yes. Tobias, pass the strawberries. [laughter] These are from a grower in Fjärdhundra, the first Swedish ones. Greenhouse, but still."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:58",
+      "text": "They smell amazing, thank you. Okay. After that walk I have about a hundred questions, but let me show you first. Can everyone see the screen?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:03:20",
+      "text": "Yes. Oh, that's our logo."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:46",
+      "text": "This is a separate workspace with your data, not our demo tenant, Nordic Grocers. Tobias sent twenty-four months of sales per item, per centre, per day from Business Central, plus the write-offs. Seven thousand four hundred and sixty items, nine centres and the central warehouse. About two thousand nine hundred of them are live plants, and for those I've set a sellable window, how many days a plant looks good on the bench. Tobias gave me the numbers, bedding plants fourteen to twenty days, perennials longer, shrubs months."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:07:49",
+      "text": "Tobias's numbers are optimistic. Petunias in a heat wave, ten days. [laughter]"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:08:32",
+      "text": "In a heat wave. In a normal May, fourteen."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:08",
+      "text": "That's exactly the kind of thing you can set per category and per month. Okay, let's start with the Saturday story. I'm clicking into strawberry plant, nine-centimetre pot, at Uppsala Nord, last May. The blue line is what you sold, the orange is what the model would have forecast at the time, and the shaded band is the uncertainty. And this grey bit is where you ran out, on Saturday the twenty-fourth of May, a bit before eleven."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:12:51",
+      "text": "There it is. I knew it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:14",
+      "text": "And here's Strängnäs, same item, same weekend. Two hundred and forty left on Sunday evening, and on the Thursday after they're marked down. So the model would have done two things. On the Monday order, more to Uppsala Nord and less to Strängnäs, because it sees Uppsala's sell-through speeding up after Ascension. And on the Thursday, a transfer proposal: eighty from Strängnäs to Uppsala Nord, if there's a truck."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:16:33",
+      "text": "There's always a truck. The trucks go out from the warehouse every day, and they come back empty."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:32",
+      "text": "Then the transfer is basically free. That's part of Replenish on the Growth tier, transfers between locations, so the centre managers would see it as a proposal next to their normal order."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:19:05",
+      "text": "Honestly, that's like, that's the whole Saturday story right there."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:19:45",
+      "text": "How does it know Uppsala is speeding up? The weather?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:20:22",
+      "text": "Partly. Every forecast shows its drivers. Here, for this week: the weather forecast for the region is the biggest, temperature and rain. Then the holiday, Ascension and then Mother's Day. Then the trend in the last few days' sales at that centre. And the season, of course. So when Sunday's forecast says twenty-two degrees in Uppsala, the Monday order goes up."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:23:16",
+      "text": "Good. Because today the centre managers look at the weather app on Sunday night and they panic. And then they all order the same thing. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:40",
+      "text": "[laughter] Now the Fresh view, which I think is the one for the petunias. Per centre, per plant, how many trays are on the bench and how many days they've been there. Green, yellow, and red means past the sellable window. And this list on the right is the near-expiry suggestions: move it to the front, three for two, or transfer it to a centre that sells it faster."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:27:51",
+      "text": "That we do on paper today. Every Thursday the centre managers walk around with a clipboard. Some of them. [laughter]"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:28:54",
+      "text": "[crosstalk] Some of them. And the ones who do it, do it on Friday afternoon, when it's already too late for the weekend."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:30:12",
+      "text": "And Fresh also stops the ordering from piling on. If Västerås still has forty trays of petunias at day twelve, the next proposal goes down, even if last year same week was higher."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:31:48",
+      "text": "That is the compost. That right there is the compost. Okay. And does it work for the shrubs, the roses? They last longer but they're expensive."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:08",
+      "text": "Yes, with a longer window, and for those it's more about not having forty of one rose at one centre and none at another. Can I show you the backtest? That's the part I'd want to see if I were you."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:35:09",
+      "text": "Show me."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:35:25",
+      "text": "I took spring 2025 and the top three hundred plant items, which is about seventy percent of plant revenue. I hid the season from the model and let it forecast week by week, as if we were standing there every Monday. Then I compared it with what the centres do today, which is roughly last year same week plus a feeling. We measure accuracy as one minus MAPE, the average percentage error, weighted by volume, so a big item counts more than a small one. Last year same week gets fifty-two percent. The model gets seventy."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:39:57",
+      "text": "Fifty-two to seventy. Tobias?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:40:14",
+      "text": "That's a lot. Fifty-two sounds right, honestly. Some centres are better than others. Köping is better than you'd think."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:16",
+      "text": "And on write-offs: if the orders had followed the model's proposals on those three hundred items, write-offs would have been about a quarter lower. In money, roughly one point three million kronor, on those items alone. But to be clear: it's a backtest, it assumes the centres follow the proposals, and the weather forecast is never perfect. So I'd call it an indication, not a promise."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:44:26",
+      "text": "One point three million. On three hundred items. And we have, what, Tobias, two thousand nine hundred plants?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:45:24",
+      "text": "But the rest are small. Most of the money is in the top three hundred. Priya, does it put the orders into Business Central? Or do the centres type it in again?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:03",
+      "text": "No typing. There's a standard Business Central connector. The centre managers approve or change the proposals in Tideline, exceptions first, and the approved orders go back to Business Central as purchase orders or transfer orders. The till sales come in every night, or intraday if you want."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:49:20",
+      "text": "Intraday on Saturdays. That would be a dream."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:49:49",
+      "text": "And the centre managers? Some of them have ordered for twenty years. Gunnar in Köping, he'll say the computer doesn't know Köping."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:58",
+      "text": "He's probably right about some things. That's why every proposal shows why, and he can override it. And we track the overrides, so after a season you can see whether Gunnar's overrides were better than the model. Often they are, on some items."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:53:07",
+      "text": "[laughter] Gunnar will love that. Or hate it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:53:41",
+      "text": "We see that a lot, honestly. It usually turns into a competition. A friendly one."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:54:26",
+      "text": "And the pre-season booking? In October I book sixty percent of the spring. Can it help with that, or only in season?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:55:40",
+      "text": "It gives you a spring forecast per item and centre to book from, with the band around it, so you can decide how much to book firmly and how much to leave for top-ups. It won't know next spring's weather, nobody does, but it knows the pattern, and it knows Bålsta now exists, which your Excel has to guess."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:58:29",
+      "text": "And who else uses this? Other garden centres?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:59:00",
+      "text": "Not garden centres yet, honestly, you'd be our first. The closest is Norrlands Dagligvaror, a food wholesaler up north, lots of fresh. They cut fresh waste by thirty-one percent in the first year. Their COO, Maria, is really happy to talk to people. And we have retailers with lots of stores in Norway and Finland."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "01:01:36",
+      "text": "Groceries are not plants. But fresh is fresh. Okay. I'd like to talk to her. Maybe after the summer."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:02:41",
+      "text": "Can I say one thing honestly? The hardest part won't be the model, it'll be the centre managers' routine. The customers who do best start with two or three locations for the first season, show the results, and then roll out. For you I'd start with Uppsala Nord, Strängnäs and Köping."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "01:05:08",
+      "text": "Köping? Gunnar's centre? [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:05:26",
+      "text": "Exactly because of Gunnar. If he's convinced, everyone is."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "01:06:04",
+      "text": "[laughter] She's right. Tobias, she's right. If Gunnar likes it, I don't have to say anything at the managers' meeting."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "01:07:06",
+      "text": "And Bålsta? It's only been open since September, we have no spring history there at all."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:07:58",
+      "text": "For a new location we use a look-alike. You'd say Bålsta looks like Sigtuna at, say, seventy percent of the volume, it starts from Sigtuna's pattern, and then it learns from Bålsta's own sales within a few weeks. It's never as good as real history, but it's better than a guess in a cell."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "01:10:36",
+      "text": "Sigtuna is a good match. Same kind of customers, villas, new houses. Okay. That I like."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "01:11:29",
+      "text": "Marcus, roughly, what are we talking about? I need to know it fits in the million."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:12:23",
+      "text": "So, with nine centres and the warehouse you'd be on our Growth tier, that's seventy-two thousand euros a year, and then Fresh on top for the plants, twelve thousand. So eighty-four thousand euros a year, that's about, um, nine hundred and sixty thousand kronor. And then implementation, one-off, around twenty-five thousand euros with the Business Central connector."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "01:15:08",
+      "text": "Nine hundred and sixty. Okay. That's inside. Tight, but inside. And the implementation from the IT pot."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "01:16:06",
+      "text": "And timing? If we want it before I book in October?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:16:47",
+      "text": "Eight to twelve weeks. If you kick off in mid-August after the holidays, you'd be live late October, early November. Deciding before midsummer would make it a lot safer."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:18:15",
+      "text": "So, um, what's the best next step? I can send you a proposal next week. Should we, like, put something in the calendar to go through it, maybe the week of the fifteenth?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "01:19:55",
+      "text": "[phone ringing] Oh, sorry, that's Bålsta, the delivery from Holland. Marcus, honestly, send it over and we'll look at it after midsummer. Until midsummer everything's on fire here. After midsummer it's calmer, then we look at it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:21:43",
+      "text": "Perfect, totally. I'll send it next week, and then we talk after midsummer."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "01:22:26",
+      "text": "Just so you know, I'm on holiday from the sixth of July. Four weeks."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "01:23:14",
+      "text": "Everybody is on holiday from the sixth of July. [laughter] I have to take this. Priya, thank you, that was really, that was very good. Take some strawberries with you!"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:24:47",
+      "text": "Thank you so much, Annelie. Good luck with the Holland delivery."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "01:25:27",
+      "text": "I'll walk you out. Do you want to see the new perennial display on the way? We built it on Monday."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:26:34",
+      "text": "Yes! And the café, I need to buy that strawberry cake for the office, they'll never forgive me otherwise."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-06-04T12:24:00+02:00",
+    "recordedBy": "tm-marcus",
+    "durationSeconds": 204,
+    "transcript": "Okay, um, voice memo, Grönskog, Enköping, fourth of June. I'm in the car in their car park with a box of strawberries on the passenger seat and a strawberry cake in the back, Priya took the train back, and it's like twenty-four degrees and sunny, honestly the most beautiful day of the year so far. So. That went really, really well. Like, really well. We started with the walk through the plant area, the whole place is insane in June, trolleys everywhere, Annelie knows every centre manager by name, she was on the phone with Bålsta like four times. Then upstairs above the café, fika, they did this sponge cake with strawberries and cream, I had two pieces, no regrets. Priya was amazing as always, when she showed the Uppsala strawberry plants running out on the Saturday and Strängnäs with two hundred and forty left, Annelie literally pointed at the screen and said there it is. The backtest, fifty-two to seventy, and one point three million less in write-offs on three hundred items, Tobias went quiet, in a good way. Budget is there, the million, I said nine sixty and she said inside, tight but inside. She's the boss, she signs, nobody else needed. So. Next step, I send the proposal next week and, um, she said they'll look at it after midsummer. I didn't actually get a date in the calendar, she had the truck from Holland on the phone and it felt weird to push, but it's fine, everybody's off after midsummer anyway and Tobias will chase it internally. So, um, honestly this is basically done, I'd say eighty percent. I'm going to tell Johan eighty and put it in for end of June, maybe early July. Oh, and Priya said on the way out, like, you didn't book the follow-up, and, um, yeah, fair, I'll put a calendar thing in with the proposal. Proposal by Friday next week. Also, note to self, Annelie grows like a hundred dahlias at home, ask about the dahlias. And buy strawberry plants for the balcony. Okay. Driving back. E18. Bye."
+  },
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Send the proposal to Annelie and Tobias",
+      "due": "2026-06-12"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send a short backtest summary (strawberry plants, write-offs, accuracy) with caveats",
+      "due": "2026-06-09"
+    },
+    {
+      "owner": "Annelie Forsberg",
+      "description": "Look at the proposal with Tobias after midsummer"
+    }
+  ]
+}

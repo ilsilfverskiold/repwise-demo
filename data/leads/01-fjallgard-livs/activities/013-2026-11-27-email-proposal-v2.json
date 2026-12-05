@@ -1,0 +1,28 @@
+{
+  "id": "a-01-013",
+  "leadId": "lead-01",
+  "type": "email",
+  "date": "2026-11-27T11:05:00+01:00",
+  "title": "Proposal v2 sent: 3-year term, 10% off, quarterly billing",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia sends the revised proposal reflecting the lunch: 3-year term, 10% off the subscription (EUR 75,600 a year), quarterly billing at EUR 18,900 with the uplift waived, implementation EUR 28,000 split 50/50, total EUR 254,800. The subscription agreement (with the fixed fee written in) and the DPA are attached for Fjällgård's lawyer.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": ["mat-security"],
+  "relatedDocumentIds": ["doc-01-proposal-v2"],
+  "threadId": "thr-01-proposal-v2",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [
+    { "name": "Henrik Dahl", "email": "henrik.dahl@fjallgardlivs.example" },
+    { "name": "Peter Svensson", "email": "peter.svensson@fjallgardlivs.example" }
+  ],
+  "cc": [{ "name": "Johan Berg", "email": "johan.berg@tideline.example" }],
+  "subject": "Updated proposal: Fjällgård Livs × Tideline (v2, three-year term)",
+  "body": "Hej Henrik and Peter,\n\nThank you both for lunch last week, and for the fish soup recommendation.\n\nAttached is version 2 of the proposal, reflecting what we agreed at the table:\n\n1. Term: three years from 1 January 2027.\n2. Subscription: EUR 84,000 list, less 10% for the three-year commitment = EUR 75,600 a year.\n3. Billing: quarterly in advance, EUR 18,900 per quarter, net 30. The 3% uplift for quarterly billing is waived.\n4. Implementation: EUR 28,000, fixed, invoiced EUR 14,000 at kickoff and EUR 14,000 at go-live. The fixed fee is now written into the subscription agreement itself (clause 6.2), not only the proposal, as Peter asked.\n5. CPI adjustment capped at 5%, first applied in January 2028.\n6. Total contract value over three years: EUR 254,800.\n\nScope and plan are unchanged: kickoff 11 January, go-live in both warehouses 5 April 2027.\n\nAlso attached are the subscription agreement, our Data Processing Agreement and the security overview. Henrik, thank you for Karolina Wester's details; would you forward these to her, or would you prefer that I send them directly? I am happy to set up a call with her and our legal counsel whenever suits her.\n\nTo keep the 11 January kickoff, we would need signature by 18 December. If anything in the attached does not match your understanding of the lunch, tell me and I will fix it the same day.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Fjallgard_Livs_v2.pdf", "documentId": "doc-01-proposal-v2" },
+    { "fileName": "Tideline_Subscription_Agreement_Fjallgard_Livs_2026-11-27.pdf" },
+    { "fileName": "Tideline_Data_Processing_Agreement_2026.pdf" },
+    { "fileName": "Tideline_Security_Compliance_Overview.pdf", "materialId": "mat-security" }
+  ]
+}

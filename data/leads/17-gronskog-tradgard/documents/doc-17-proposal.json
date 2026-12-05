@@ -1,0 +1,49 @@
+{
+  "id": "doc-17-proposal",
+  "leadId": "lead-17",
+  "type": "proposal",
+  "title": "Proposal: Tideline Growth with Fresh for Grönskog Trädgård",
+  "version": "1.0",
+  "date": "2026-06-12",
+  "authorId": "tm-marcus",
+  "status": "sent",
+  "summary": "One-year Growth subscription with the Fresh add-on for Grönskog's nine garden centres and central warehouse: EUR 72,000 plus EUR 12,000, EUR 84,000 a year (about SEK 960,000), plus EUR 25,000 implementation including the Business Central connector. Kickoff in week 34 for go-live in late October, before the pre-season booking. Emailed on 2026-06-12 without a walkthrough booked; valid until 31 August 2026. Not answered; the deal was closed lost on 2026-09-07.",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "body": "Grönskog Trädgård runs nine garden centres around Lake Mälaren and Uppsala and a central warehouse in Enköping, with about 7,500 active items and 45% of annual revenue in April-June. Plants are perishable: in 2025 plant write-offs were SEK 5.4 million, about 8% of plant purchases, while on peak weekends some centres sell out of the most popular plants that other centres still have on the bench (on Mother's Day weekend 2025, about 1 in 9 of the top-200 plant items was sold out at some centre by Saturday lunch). Today the pre-season booking is planned in Excel and the in-season top-ups are ordered by each centre manager on Mondays and Thursdays, based on last year and experience.\n\nTideline proposes its Growth tier with the Fresh add-on: daily forecasts per item and centre that take weather, holidays and the sellable window of each plant into account, order and transfer proposals that centre managers approve in a queue, and a direct connection to Business Central. Total subscription EUR 84,000 a year, inside the SEK 1 million a year in Grönskog's 2026 investment plan, with the implementation funded from the IT project budget."
+    },
+    {
+      "heading": "Your objectives",
+      "body": "1. Reduce plant write-offs by a third from SEK 5.4 million.\n2. Have the top plants on the bench at every centre on peak Saturdays, using the daily trucks from Enköping for transfers between centres.\n3. Give centre managers a weather-aware proposal on Monday and Thursday instead of the Sunday-night weather app, with the reasons visible and the right to override.\n4. Be live before the pre-season booking with growers in October 2026, so the spring 2027 booking starts from a forecast per item and centre."
+    },
+    {
+      "heading": "What the backtest showed",
+      "body": "Priya Raman ran a backtest on spring 2025 for the top 300 plant items (about 70% of plant revenue), forecasting week by week as if each Monday, and compared it with last year same week, which is close to how the centres order today. Accuracy, measured as 1-MAPE weighted by volume: last year same week 52%, Tideline 70%. Had orders followed the proposals, write-offs on those 300 items would have been about a quarter lower, roughly SEK 1.3 million. On the Uppsala Nord strawberry plants, the model would have raised the Monday order before the 24 May stockout and proposed a transfer of 80 pots from Strängnäs. These results are indicative: they assume the proposals are followed and the weather forecast is imperfect."
+    },
+    {
+      "heading": "Proposed solution",
+      "body": "Forecast: machine-learning forecasts per item, centre and day, with seasonality, Swedish holidays (Easter, Ascension, Mother's Day, National Day, Midsummer), regional weather forecasts and recent sell-through. Each forecast shows its drivers. New centres and new items start from look-alikes (for example Bålsta from Sigtuna).\n\nReplenish: purchase proposals to growers and transfer proposals between centres, with lead times, pack sizes and trolley quantities, in an approval queue with exceptions first. Centre managers can override any proposal, and override accuracy is tracked.\n\nFresh: a sellable window per plant category and month, days on the bench per centre, ordering that slows down when a centre already has ageing stock, and near-expiry suggestions (move to the front, multi-buy, transfer).\n\nConnect: standard Microsoft Dynamics 365 Business Central connector; till sales nightly, intraday on peak days; approved orders written back as purchase or transfer orders."
+    },
+    {
+      "heading": "Scope and modules",
+      "body": "Included: Forecast, Replenish (full, including transfers between locations), Fresh, Connect. Up to 25,000 active items and 10 locations: the nine garden centres and the Enköping warehouse. Named Customer Success Manager, business-hours support with a 4-hour response, 99.5% monthly availability and quarterly business reviews. No per-user fees: centre managers, buyers and head office can all log in.\n\nNot included: the Scenario (S&OP) add-on, the Supplier Portal, integration with growers' ordering portals (approved orders to growers are sent from Business Central as today), and the café and Christmas assortment in the first phase."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "Growth subscription: EUR 72,000 per year.\nFresh add-on: EUR 12,000 per year.\nTotal subscription: EUR 84,000 per year (about SEK 960,000), 1-year term.\nImplementation: EUR 25,000 one-off, including the Business Central connector, intraday sales on peak days, the sellable-window setup per plant category and training for the nine centre managers.\nBilling: subscription annually in advance, net 30. Implementation 50% at kickoff and 50% at go-live. Prices exclude VAT. Annual price adjustment linked to CPI, capped at 5%."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "Week 34 (from 17 August): kickoff in Enköping, Business Central connector, data validation.\nWeeks 35-37: model training on 2024-2026 history; sellable windows and transfer rules agreed with Tobias Lund.\nWeeks 38-40: pilot with three centres (Uppsala Nord, Strängnäs, Köping) on the autumn assortment; centre-manager training.\nWeeks 41-44: all nine centres live; spring 2027 forecast per item and centre ready for the pre-season booking.\nGo-live: late October 2026. This plan requires a signed order form by 10 July 2026, before the July holidays."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "Business Central is the single source of sales, stock, purchase and transfer data. Grönskog provides lead times and pack sizes per grower and agrees sellable windows per plant category with Tideline. Weather forecasts are included in the subscription. Centre managers approve proposals twice a week as today. Grönskog's IT (two people) provides access to Business Central within two weeks of kickoff. The implementation is funded from Grönskog's IT project budget, as discussed on 20 May."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "1. Annelie Forsberg and Tobias Lund review the proposal after midsummer.\n2. Walkthrough of the proposal with Marcus Ek and Priya Raman (date to be agreed).\n3. Order form signed by 10 July 2026 to secure the week 34 kickoff.\n\nQuestions to Marcus Ek, +46 70 174 06 23, marcus.ek@tideline.example. This proposal is valid until 31 August 2026."
+    }
+  ]
+}

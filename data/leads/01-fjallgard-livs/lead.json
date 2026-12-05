@@ -1,0 +1,493 @@
+{
+  "id": "lead-01",
+  "slug": "01-fjallgard-livs",
+  "person": {
+    "id": "p-01",
+    "firstName": "Henrik",
+    "lastName": "Dahl",
+    "fullName": "Henrik Dahl",
+    "pronouns": "he/him",
+    "title": "COO",
+    "department": "Operations (purchasing, warehouses, transport)",
+    "seniority": "C-level",
+    "email": "henrik.dahl@fjallgardlivs.example",
+    "phone": "+46 70 174 06 14",
+    "location": "Gothenburg, Sweden",
+    "timezone": "Europe/Stockholm",
+    "languages": [
+      "Swedish (native)",
+      "English (fluent)",
+      "Norwegian (understands well)"
+    ],
+    "ageRange": "50-55",
+    "buyingRole": "champion",
+    "budgetAuthority": "Owns the operations budget and can sign up to SEK 1M a year on his own. Anything above that, including this deal in year one, is signed by the CEO, Annika Fjällgård. The CFO, Peter Svensson, has to sign off on terms.",
+    "reportsTo": "Annika Fjällgård, CEO",
+    "communicationStyle": "Direct, punctual and numbers-driven. Short emails, often signed '/Henrik'. Prefers a phone call to a long thread. Dislikes buzzwords: 'AI-powered' makes him visibly tired. Asks for the number first and the story afterwards.",
+    "preferredChannel": "phone",
+    "motivations": [
+      "Bring fresh waste down from 6.8% of fresh purchases to under 5% within a year of go-live",
+      "Capture the knowledge of two senior buyers who retire in 2027 before it walks out of the door",
+      "Have hard waste numbers ready for CSRD and food-waste reporting",
+      "Be live and stable before the 2027 summer season (June to August peak for hotels and restaurants on the west coast)",
+      "Fewer stockouts towards restaurants and school kitchens (about 4% of order lines today)"
+    ],
+    "concerns": [
+      "Another IT project running over time and budget after the Business Central migration in 2024",
+      "That buyers will not trust or use the proposals and go back to Excel",
+      "Ali's IT team is three people and still cleaning up after the ERP migration",
+      "Winning over the CFO, who needs payback in black and white"
+    ],
+    "rapportNotes": [
+      "Sails a 34-foot sailboat, 'Kajsa', out of Saltholmen in the southern Gothenburg archipelago; spent three weeks around Vrångö and up to Marstrand in July 2026.",
+      "Two teenagers: a daughter (16) who plays handball and a son (14) who has 'discovered computer games and lost all interest in boats'. Spends a lot of weekends in cold sports halls.",
+      "Chalmers engineer (Industrial Engineering and Management). Likes a backtest more than a slide.",
+      "Always early: was waiting in the lobby at 09:55 for a 10:00 visit.",
+      "Drinks his coffee black and apologised himself for the office coffee machine.",
+      "Not a member of the owner family; joined Fjällgård in 2019 from Västkust Mejerilogistik.",
+      "Knows Maria Öhman (Norrlands Dagligvaror) from the logistics committee of the wholesalers' trade association.",
+      "Referred Ole Martin Strand of Havbris Seafood (one of Fjällgård's seafood suppliers) after sitting next to him at Fjällgård's supplier dinner on 2026-09-25.",
+      "Asked Sofia how the Ålesund visit went before she could tell him; Ole Martin had already called him."
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/henrik-dahl",
+      "headline": "COO at Fjällgård Livs | Food logistics in western Sweden | Fewer pallets in the waste container",
+      "about": "I have spent almost thirty years moving food from producers to kitchens: first in cold storage, then transport planning, then dairy logistics, and since 2019 as COO of Fjällgård Livs, a family-owned food wholesaler in Gothenburg. I care about three things: the order arrives complete, it arrives on time, and we throw away as little as possible on the way. I trust numbers more than slides and people who say 'I don't know yet' more than people who always know. Engineer from Chalmers. Usually somewhere in the archipelago when I am not in the warehouse.",
+      "location": "Gothenburg, Västra Götaland, Sweden",
+      "connections": 1240,
+      "followers": 1610,
+      "experience": [
+        {
+          "title": "Chief Operating Officer",
+          "company": "Fjällgård Livs AB",
+          "location": "Gothenburg, Sweden",
+          "start": "2019-04",
+          "end": null,
+          "description": "Responsible for purchasing, the two warehouses in Hisings Backa and Borås, and transport (about 300 of the company's 420 employees). Led the operations side of the move to Microsoft Dynamics 365 Business Central in 2024. Current focus: fresh waste, service level towards restaurants and school kitchens, and buyer succession."
+        },
+        {
+          "title": "Head of Logistics",
+          "company": "Västkust Mejerilogistik AB",
+          "location": "Gothenburg, Sweden",
+          "start": "2011-02",
+          "end": "2019-03",
+          "description": "Ran distribution of chilled dairy products to 1,900 stores and foodservice customers in western Sweden. Introduced daily route optimisation and cut transport cost per delivered pallet by 14%."
+        },
+        {
+          "title": "Transport Planning Manager",
+          "company": "Kylfrakt Norden AB",
+          "location": "Gothenburg, Sweden",
+          "start": "2005-08",
+          "end": "2011-01",
+          "description": "Temperature-controlled road freight between Sweden and Norway. Planning team of six, 85 trucks."
+        },
+        {
+          "title": "Warehouse Manager",
+          "company": "Göta Storkök Grossist AB",
+          "location": "Mölndal, Sweden",
+          "start": "2001-03",
+          "end": "2005-07",
+          "description": "Foodservice warehouse with chilled, frozen and ambient zones. Moved picking from paper lists to handheld scanners."
+        },
+        {
+          "title": "Logistics Engineer",
+          "company": "Svenska Kylhallar AB",
+          "location": "Gothenburg, Sweden",
+          "start": "1998-06",
+          "end": "2001-02",
+          "description": "Graduate role in cold-storage operations: layout, energy use and inventory accuracy."
+        }
+      ],
+      "education": [
+        {
+          "school": "Chalmers University of Technology",
+          "degree": "MSc",
+          "field": "Industrial Engineering and Management",
+          "startYear": 1993,
+          "endYear": 1998
+        }
+      ],
+      "skills": [
+        "Supply Chain Management",
+        "Cold Chain Logistics",
+        "Warehouse Operations",
+        "Food Distribution",
+        "Transport Planning",
+        "Inventory Management",
+        "Lean",
+        "Purchasing",
+        "Change Management",
+        "Microsoft Dynamics 365 Business Central",
+        "Food Waste Reduction"
+      ],
+      "certifications": [
+        "Lean Six Sigma Green Belt (2012)"
+      ],
+      "languages": [
+        "Swedish",
+        "English",
+        "Norwegian"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-28",
+          "type": "post",
+          "text": "Strawberry week. Order lines from restaurants up 22% on last year and the first Swedish strawberries arrived four days late. Our buyers juggled it beautifully. They also worked until 21:00 three nights in a row. That is not a planning method, that is heroism, and heroism does not scale.",
+          "reactions": 214,
+          "comments": 31
+        },
+        {
+          "date": "2026-06-17",
+          "type": "comment",
+          "text": "Reporting food waste is the easy part. Throwing less of it away is the hard part. We will have the CSRD numbers, I would rather they were smaller.",
+          "reactions": 48,
+          "comments": 5
+        },
+        {
+          "date": "2026-08-10",
+          "type": "post",
+          "text": "Back after three weeks between Vrångö and Marstrand. The boat needs a new genoa and I need to learn to read email again. Good to be back in Hisings Backa.",
+          "reactions": 187,
+          "comments": 22
+        },
+        {
+          "date": "2026-09-08",
+          "type": "post",
+          "text": "Two of our buyers have more than sixty years of experience between them, and both retire in 2027. One of them can tell you how much cream a hotel in Lysekil will order the week before a wedding fair. None of that is written down anywhere. How do others handle knowledge transfer in purchasing? Real answers please, not 'digital transformation'.",
+          "reactions": 356,
+          "comments": 74
+        },
+        {
+          "date": "2026-10-12",
+          "type": "comment",
+          "text": "Good session on fresh waste at the trade association breakfast. Maria Öhman's numbers from Norrlands are the kind I like: before, after, and what did not work.",
+          "reactions": 39,
+          "comments": 3
+        },
+        {
+          "date": "2026-11-02",
+          "type": "post",
+          "text": "Autumn school break: school-kitchen orders down 91% for a week, hotel conference orders up. Every year we know it is coming and every year someone forgets to adjust an order. Working on that.",
+          "reactions": 142,
+          "comments": 17
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Referral email from Maria Öhman 2026-08-19",
+      "Discovery call 2026-08-26",
+      "Discovery deep-dive (Teams) 2026-09-04",
+      "Warehouse visit and demo 2026-09-23 (transcript and voice memo)",
+      "Lunch in Gothenburg 2026-11-19 (voice memo)"
+    ]
+  },
+  "company": {
+    "id": "c-01",
+    "name": "Fjällgård Livs AB",
+    "legalName": "Fjällgård Livs AB",
+    "domain": "fjallgardlivs.example",
+    "website": "https://www.fjallgardlivs.example",
+    "industry": "Food wholesale",
+    "subIndustry": "Foodservice and grocery wholesale (fresh, chilled, frozen and ambient)",
+    "description": "Third-generation family-owned food wholesaler serving restaurants, hotels, school and municipal kitchens and independent grocers in western Sweden. Two warehouses (Hisings Backa in Gothenburg and Borås) with chilled, frozen and ambient zones, own truck fleet and daily deliveries. Known locally for fresh produce, dairy and seafood.",
+    "founded": 1958,
+    "hq": {
+      "address": "Exportgatan 61, 422 46 Hisings Backa",
+      "city": "Gothenburg",
+      "country": "Sweden"
+    },
+    "locations": [
+      "Gothenburg (Hisings Backa): HQ and main warehouse",
+      "Borås: second warehouse serving Sjuhärad"
+    ],
+    "employees": 420,
+    "employeeGrowthYoY": 3,
+    "revenue": {
+      "amount": 2300000000,
+      "currency": "SEK",
+      "year": 2025
+    },
+    "ownership": "Family-owned, third generation (the Fjällgård family). CEO Annika Fjällgård is the founder's granddaughter.",
+    "fiscalYearEnd": "December 31",
+    "customers": "About 2,600 active customers: restaurants and hotels (about 55% of revenue), school and municipal kitchens under public contracts (about 25%), independent grocers (about 20%).",
+    "salesChannels": [
+      "Field sales",
+      "Order desk (phone)",
+      "B2B webshop",
+      "EDI with municipal kitchens"
+    ],
+    "skuCount": 11000,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "Microsoft Dynamics 365 Business Central (migrated in 2024; item master rebuilt in January 2025)",
+      "wms": "WMS from a local Gothenburg vendor (batch and best-before tracking)",
+      "ecommerce": "B2B webshop connected to Business Central",
+      "bi": "Power BI (finance reporting only)",
+      "planning": "Excel workbooks per buyer plus buyer experience; Business Central reorder points on parts of ambient",
+      "other": [
+        "EDI for municipal customers",
+        "Route-planning tool for the truck fleet"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 128000000,
+        "currency": "SEK"
+      },
+      "turnsPerYear": 14,
+      "serviceLevel": "About 96% of order lines delivered complete; stockouts on about 4% of order lines",
+      "wasteOrObsolescence": "Fresh waste 6.8% of fresh purchases (about SEK 41M in 2025 on fresh purchases of about SEK 604M)"
+    },
+    "painPoints": [
+      "Fresh waste at 6.8% of fresh purchases, about SEK 41M in 2025; dairy and ready meals are the worst categories",
+      "Stockouts on about 4% of order lines, mostly basics towards restaurants on Fridays and before holidays",
+      "3,800 fresh and chilled SKUs ordered daily in Excel by eight buyers; ordering takes most of every morning",
+      "Two senior buyers (dairy and fruit & veg) retire in 2027 with decades of undocumented knowledge",
+      "Seasonal swings: summer tourist season on the west coast, school holidays that cut municipal orders by about 90% for a week",
+      "CSRD and food-waste reporting coming, waste reason codes are inconsistent today",
+      "Business Central migration in 2024 went about 40% over budget, which left management wary of new IT projects"
+    ],
+    "strategicInitiatives": [
+      "Cut fresh waste and report it credibly (CSRD)",
+      "Buyer succession plan for 2027",
+      "Expand cold storage in Borås (SEK 40M investment, 2026-2027)",
+      "Grow the school and municipal segment through public tenders"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-17",
+        "headline": "Fjällgård Livs wins five-year school-meals contract with three Sjuhärad municipalities",
+        "summary": "The contract covers daily deliveries to about 140 school and preschool kitchens from the Borås warehouse, starting August 2026.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-05-06",
+        "headline": "Fjällgård invests SEK 40 million in new cold storage in Borås",
+        "summary": "The extension adds 2,400 pallet places of chilled and frozen storage and is due to open in autumn 2027.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-09-01",
+        "headline": "Fjällgård appoints its first sustainability manager ahead of CSRD reporting",
+        "summary": "The new role will lead food-waste measurement and reporting across both warehouses.",
+        "source": "Company LinkedIn page"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/fjallgard-livs",
+      "followers": 3870,
+      "employeesOnLinkedIn": 162,
+      "tagline": "Fresh food for western Sweden's kitchens since 1958"
+    },
+    "dataSources": [
+      "Company website",
+      "Company annual report 2025",
+      "Regional business press",
+      "Discovery call 2026-08-26",
+      "Discovery deep-dive 2026-09-04",
+      "Backtest data extract (March 2025 to August 2026)"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-01-1",
+      "fullName": "Annika Fjällgård",
+      "pronouns": "she/her",
+      "title": "CEO",
+      "email": "annika.fjallgard@fjallgardlivs.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "supportive",
+      "influence": "high",
+      "notes": "Third generation of the owner family; signs anything above SEK 1M a year. Met once (proposal walkthrough 2026-10-29) and was positive from the first minute; trusts Henrik. Henrik hinted at the 2026-11-19 lunch that she has already decided."
+    },
+    {
+      "id": "s-01-2",
+      "fullName": "Peter Svensson",
+      "pronouns": "he/him",
+      "title": "CFO",
+      "email": "peter.svensson@fjallgardlivs.example",
+      "buyingRole": "influencer",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Must sign off on terms. Often late. Asks only about payback, payment terms and exit clauses. Burned by the Business Central migration going about 40% over budget; that, not the price, is the real objection. Brought an Averly quote (about 40% cheaper) as leverage. Visibly relaxed at the 2026-11-19 lunch after the 3-year, 10% and quarterly billing offer."
+    },
+    {
+      "id": "s-01-3",
+      "fullName": "Lina Karlsson",
+      "pronouns": "she/her",
+      "title": "Head of Purchasing",
+      "email": "lina.karlsson@fjallgardlivs.example",
+      "buyingRole": "user",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Leads eight buyers, two of whom retire in 2027. Worried that buyers lose control and, underneath, about their jobs. Warmed up when overrides and override-accuracy tracking were shown. Adoption depends on her."
+    },
+    {
+      "id": "s-01-4",
+      "fullName": "Ali Rezaei",
+      "pronouns": "he/him",
+      "title": "IT Manager",
+      "email": "ali.rezaei@fjallgardlivs.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "neutral",
+      "influence": "medium",
+      "notes": "Team of three. Owns Business Central and the WMS integration. Practical; delivered the 18-month data extract on time. Wants a fixed scope and as little custom work as possible."
+    },
+    {
+      "id": "s-01-5",
+      "fullName": "Karolina Wester",
+      "pronouns": "she/her",
+      "title": "Lawyer (external counsel), Wester Advokatbyrå",
+      "email": "karolina.wester@westeradvokat.example",
+      "buyingRole": "legal",
+      "attitude": "unknown",
+      "influence": "medium",
+      "notes": "Fjällgård's outside counsel. Reviewing the DPA and the subscription agreement as of 2026-12-03. Call booked for 2026-12-10."
+    }
+  ],
+  "deal": {
+    "id": "deal-01",
+    "name": "Fjällgård Livs: Growth + Fresh",
+    "ownerId": "tm-sofia",
+    "supportingTeam": [
+      "tm-priya",
+      "tm-johan"
+    ],
+    "stage": "negotiation",
+    "probability": 75,
+    "forecastCategory": "commit",
+    "createdAt": "2026-08-19",
+    "expectedCloseDate": "2026-12-18",
+    "source": "referral",
+    "sourceDetail": "Introduction email from Maria Öhman (COO, Norrlands Dagligvaror, a Tideline reference customer) on 2026-08-19. Henrik and Maria sit on the same trade-association logistics committee.",
+    "referredBy": "Maria Öhman, COO, Norrlands Dagligvaror AB",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "fresh"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 84000,
+      "implementation": 28000,
+      "termYears": 3,
+      "discountPercent": 10,
+      "tcv": 254800
+    },
+    "budget": {
+      "status": "approved",
+      "statedAmount": "about 1.0 to 1.2 million kronor a year",
+      "maxAnnualEur": 105000,
+      "statedBy": "Henrik Dahl",
+      "fiscalTiming": "Calendar-year budget. Henrik put the line into his 2027 budget proposal in September; the 2027 budget was approved in November 2026.",
+      "notes": "Year one on current terms is EUR 75,600 subscription plus EUR 28,000 implementation, about SEK 1.14M at 11.0 SEK/EUR, so Annika signs. Quarterly billing (EUR 18,900 per quarter) with the 3% uplift waived was approved by Johan Berg at the 2026-11-19 lunch."
+    },
+    "meddic": {
+      "metrics": [
+        "Fresh waste from 6.8% of fresh purchases (about SEK 41M a year) towards under 5%",
+        "Backtest on 18 months: fresh forecast accuracy (1-MAPE) 61% to 78%, simulated fresh waste down 28%",
+        "Stockouts on about 4% of order lines",
+        "ROI (doc-01-roi): conservative payback about 9 months from kickoff, break-even at a 2.3% relative waste reduction"
+      ],
+      "economicBuyer": "Annika Fjällgård (CEO) for anything above SEK 1M a year; Peter Svensson (CFO) signs off on terms",
+      "decisionCriteria": [
+        "Shelf-life aware ordering for fresh (rules out Averly)",
+        "Buyers keep control through overrides",
+        "Fixed implementation fee and a credible 12-week plan on Business Central",
+        "Payback the CFO can defend",
+        "Waste reporting usable for CSRD"
+      ],
+      "decisionProcess": "Henrik recommends, Peter signs off on terms and payment, Annika signs. Commercial terms accepted 2026-12-03; DPA review by external counsel Karolina Wester; signature expected mid-December so kickoff can be in January 2027.",
+      "paperProcess": "Tideline subscription agreement and DPA reviewed by Karolina Wester (Wester Advokatbyrå). E-signature by Annika Fjällgård. Purchase order raised by Peter Svensson's team after signature.",
+      "identifiedPain": [
+        "Fresh waste of about SEK 41M a year",
+        "Buyer knowledge leaving with two retirements in 2027",
+        "Mornings lost to Excel ordering for 3,800 fresh SKUs",
+        "Stockouts towards restaurants and school kitchens",
+        "CSRD waste reporting"
+      ],
+      "champion": "Henrik Dahl (COO). Strong: pushed the backtest, referred Havbris Seafood, says off the record he does not want Averly.",
+      "competition": [
+        "Averly Planning (quote about 40% cheaper, no shelf-life planning)",
+        "Status quo (Excel and buyer experience)"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Averly Planning",
+        "status": "active",
+        "notes": "Peter Svensson obtained a quote of roughly SEK 550,000 a year with almost no implementation fee, about 40% below Tideline. No shelf-life or FEFO planning and weak multi-warehouse support. Henrik does not want it; used mainly as price leverage."
+      },
+      {
+        "name": "Status quo (Excel and buyer experience)",
+        "status": "status_quo",
+        "notes": "Works today because of two very experienced buyers who retire in 2027."
+      }
+    ],
+    "risks": [
+      "CFO skepticism rooted in the Business Central overrun; any slip in the implementation plan will reopen it",
+      "Adoption: Lina and her buyers fear losing control (and, unspoken, their jobs); needs a deliberate change plan and override tracking framed as learning, not policing",
+      "DPA review by external counsel could push signature past 18 December and the January kickoff",
+      "Ali's IT team of three has limited capacity in January",
+      "Margin: quarterly billing and the waived 3% uplift were given away without a reciprocal commitment"
+    ],
+    "nextStep": {
+      "date": "2026-12-10",
+      "description": "Call with Karolina Wester (Fjällgård's lawyer) to go through her DPA comments; bring Tideline's DPA and security answers.",
+      "ownerId": "tm-sofia"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-08-19",
+      "exitedAt": "2026-08-26",
+      "triggerActivityId": "a-01-001",
+      "changedBy": "tm-sofia",
+      "note": "Warm referral from Maria Öhman (Norrlands Dagligvaror)."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-08-26",
+      "exitedAt": "2026-09-04",
+      "triggerActivityId": "a-01-003",
+      "changedBy": "tm-sofia",
+      "note": "Discovery call with Henrik held. Fresh waste 6.8%, buyer retirements, Excel ordering."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-09-04",
+      "exitedAt": "2026-09-23",
+      "triggerActivityId": "a-01-004",
+      "changedBy": "tm-sofia",
+      "note": "Budget range stated (SEK 1.0-1.2M a year in the 2027 budget), Annika identified as economic buyer, Henrik as champion. Warehouse demo booked."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-09-23",
+      "exitedAt": "2026-10-15",
+      "triggerActivityId": "a-01-006",
+      "changedBy": "tm-sofia",
+      "note": "Warehouse visit and demo in Gothenburg; backtest data received."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-10-15",
+      "exitedAt": "2026-11-12",
+      "triggerActivityId": "a-01-009",
+      "changedBy": "tm-sofia",
+      "note": "Proposal v1 sent: Growth + Fresh, 1 year, EUR 84,000 + EUR 28,000."
+    },
+    {
+      "stage": "negotiation",
+      "enteredAt": "2026-11-12",
+      "exitedAt": null,
+      "triggerActivityId": "a-01-011",
+      "changedBy": "tm-sofia",
+      "note": "Henrik relays Peter's demands: 15% off, quarterly billing, Averly quote as leverage."
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "id": "a-02-005",
+  "leadId": "lead-02",
+  "type": "in_person_meeting",
+  "date": "2026-10-21T09:30:00+02:00",
+  "title": "Store replenishment workshop at Linnea HQ, Oslo",
+  "ownerId": "tm-sofia",
+  "summary": "Two-hour working session in Oslo with Amira, Kristin Aas and Jørgen Moe, held in the staff cafeteria because the meeting room was double-booked. Amira challenged a summary accuracy slide; Priya explained how Tideline backtests and measures accuracy at store-item-week level. Kristin raised data residency (Norway is not in the EU) and asked for written answers. Sofia gave an indicative Enterprise price of about EUR 165,000 a year plus about EUR 60,000 implementation. A tailored demo on Linnea sample data was agreed for 6 November.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-pitch-deck"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Linnea Apotek HQ (staff cafeteria, 4th floor)",
+    "address": "Karenslyst allé 18",
+    "city": "Oslo",
+    "country": "Norway"
+  },
+  "durationMinutes": 120,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Amira Haddad",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-02"
+    },
+    {
+      "name": "Kristin Aas",
+      "title": "IT Architect, SAP",
+      "side": "prospect",
+      "personId": "s-02-2",
+      "joinedLateMinutes": 12
+    },
+    {
+      "name": "Jørgen Moe",
+      "title": "Category Manager, Cosmetics and Skincare",
+      "side": "prospect",
+      "personId": "s-02-3"
+    }
+  ],
+  "agenda": [
+    "What we want out of today (Amira)",
+    "How a Linnea pharmacy orders today (Amira, Jørgen)",
+    "Forecasting at pharmacy-item level for seasonal and slow items, and how accuracy is measured (Priya)",
+    "From forecast to order proposal: pack sizes, expiry, overrides (Priya, Sofia)",
+    "SAP S/4HANA integration, data and hosting (Kristin, Priya)",
+    "Scope, rough sizing, price and next steps (Sofia)"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Sofia's phone with everyone's consent. The booked meeting room was double-booked, so the session moved to the staff cafeteria; coffee-machine and lunch-prep noise cause some gaps."
+  },
+  "transcript": [
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:00:04",
+      "text": "Okay, I'm really sorry about this. Somebody from finance booked the same room for a budget meeting and, well. Finance wins in this company. So. Welcome to our cafeteria."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:47",
+      "text": "Honestly, this is nicer than most meeting rooms. There's daylight. And there's coffee."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:01:09",
+      "text": "And there's boller. I brought cinnamon buns, I thought, if we're working in the canteen we should at least, you know, use it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:44",
+      "text": "Oh, that's very kind. I'll put the laptop here so everyone can see. There's no screen, so we'll have to huddle a bit. Is that okay?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:02:23",
+      "text": "Huddling is fine. Kristin went to the other room, she'll find us. I texted her. Okay. Let me say what I want out of today, and then we go. Three things, in this order. One, I want to understand how you'd forecast at pharmacy and item level for the slow and seasonal stuff, properly, the long version. Two, what that does to an order proposal in SAP, what the pharmacy manager actually sees. Three, what it costs. If we don't get to three, I'll be annoyed."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:20",
+      "text": "We'll get to three. I put it on the agenda for quarter past eleven and I'm not moving it."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:04:50",
+      "text": "Good. Jørgen, do you want to start with how you plan sun care? That's the clearest example of the mess."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:05:21",
+      "text": "Sure. So, I'm category manager for cosmetics and skincare, which includes sun care, and sun care is, it's about, eh, sixty-five percent of the year's volume comes in May, June, July. And I plan it in this file. [laughter] Sorry, it's a big file. One sheet per supplier, and then I have the pharmacies in clusters, A, B, C, by size, and I take last year's sales per cluster and adjust for, like, my feeling about the weather and if there's a campaign."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:14",
+      "text": "Can I ask how you adjust for the weather? Is it a number or a feeling?"
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:07:40",
+      "text": "It's a feeling. Honestly. If last year was rainy I add maybe ten, fifteen percent. If it was a great summer I keep it flat. And then the pre-season order goes to the supplier in February, and then the pharmacies order from the hub during the season, but they order whatever they want, so some of them run out in the first warm week and some are sitting on it in September."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:09:18",
+      "text": "And then in September it's expiring stock and markdown. Same story with the gift sets at Christmas, except there the order is in June, so it's even worse."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:10:00",
+      "text": "In June I have to decide how many gift boxes Oslo will want on the twentieth of December. [laughter] It's a nice job but it's a bit of a, a guessing game."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:47",
+      "text": "And the cold and flu side, Amira, that's not in a file like this, that's all SAP min-max?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:11:15",
+      "text": "Mostly SAP min-max, plus the pharmacy manager. We set a seasonal uplift on the min values for some items at the start of October. Manually. Last year we did it a week late. This year we did it on time and the season came early anyway."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:12:20",
+      "text": "Hi, sorry, sorry. I was sitting in the right room with the wrong people for ten minutes. [laughter] Hi, Kristin."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:16",
+      "text": "Hi Kristin, Sofia. And this is Priya. You haven't missed much, Jørgen showed us the sun-care file."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:14:06",
+      "text": "Ah, the famous file. Jørgen, you need to stop showing that to people, it's a governance risk."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:14:55",
+      "text": "It's a business-critical asset, Kristin."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:17",
+      "text": "It's actually a very good file. Truly. It has the two things most planning files miss, clusters and a pre-season decision. We'll come back to it. Shall I do the forecasting part now?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:16:44",
+      "text": "Yes. The long version."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:02",
+      "text": "Let me just put up the one slide I promised, so we have the context, and then Priya takes over. This is from our company deck, it's what our customers typically see, accuracy up, inventory down, waste down. So, forecast accuracy, typically eighty-five percent and up, and, er, twelve to twenty-five points better than the..."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:19:21",
+      "text": "Sorry. Hold on. Eighty-five percent at what level? No, really, at what level. Chain-month? Store-item-day? Is it one minus MAPE, is it weighted? Because at store-item-day in a pharmacy, eighty-five percent would be a miracle. And at chain-month it means nothing, I can get eighty-five at chain-month with a ruler. I'm sorry, I don't mean to, but this is exactly the slide I've seen from every vendor and none of them could answer."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:20",
+      "text": "No, that's, you're right to ask. Priya, can you..."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:51",
+      "text": "Yes. Amira, you're completely right, and honestly I love this question. That number on the slide is a summary across customers at roughly chain-week level. It's not wrong, but it's not the number you should care about, and if someone shows you an accuracy number without the level you should do exactly what you just did. Here's how I'd do it for you. I'd measure at item, pharmacy, week. And I'd report one minus weighted MAPE, where weighted means the errors are weighted by volume, so a slow item that sells two a month can't make the number look terrible or brilliant on its own."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:27:07",
+      "text": "Okay. And for the slow ones? Because at pharmacy level, half my range sells zero most weeks."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:27:57",
+      "text": "For those, MAPE simply breaks. When the actual is zero you're dividing by zero, and when it's one, being off by one is a hundred percent error. So for intermittent items I don't lean on MAPE at all. I simulate. I take the order proposals the system would have made, replay them against what actually sold, and I tell you the stock you would have held and the availability you would have had. Item by item. That's the honest test, because that's what you actually care about. Not whether I guessed Tuesday."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:31:43",
+      "text": "That's, yes. That's the answer I wanted. Why is that not on the slide?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:32:25",
+      "text": "Because the slide was made by marketing and I've been lazy about it. Fair enough. The slide was sloppy. I'll take it out of anything I show you, and I'll get it fixed."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:33:52",
+      "text": "[laughter] Thank you. You'd be surprised how many people defend that slide."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:30",
+      "text": "Let me explain how we'd test it, because it's the same logic. We call it a backtest. We pretend it's a Monday a year ago. The model only gets what we would have known that Monday, no peeking. It forecasts the coming weeks, we check against what really happened, then we move one week forward and do it again, fifty-two times. And I show bias separately, because a forecast can look accurate on average and still be consistently high, and that's what fills the shelves. Your current method gets exactly the same treatment, the SAP min-max as it was, so it's apples to apples. And then you get the file, item by item, so you can check my homework."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:38:47",
+      "text": "I will check your homework."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:39:08",
+      "text": "I'm counting on it. Okay, let me show you what it looks like. This is our demo tenant, Nordic Grocers. It's made up, a grocery wholesaler with forty-eight stores, synthetic data, but it behaves like a real retailer, including a cold season. So if I click into this SKU, a throat lozenge, in one store, you see the forecast per day, the actuals, and here, this is the bit Amira liked in the webinar, the 'Why this number?' button. Every forecast has a why. So for the week of the twentieth of October it says: baseline, plus seasonality starting, plus a temperature drop, minus a school holiday because the kids are away."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "00:43:34",
+      "text": "Høstferie. Autumn break. Yes, we see that too, the Oslo pharmacies drop and the mountain ones go up."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:44:26",
+      "text": "Exactly that. And the model learns it per store, so the mountain store and the city store get different patterns. That's the 'first two weeks of the season' problem Amira described. The chain knows the season is coming. The store-level model sees it start in one store before another."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:46:30",
+      "text": "What about pollen? For allergy. Can you use a pollen forecast?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:06",
+      "text": "We can bring in external drivers, and pollen is a good candidate. But I'd test it, not assume it. If adding pollen improves the backtest, we keep it. If it doesn't, we don't, even if it sounds clever. I've had drivers that sounded brilliant and did nothing."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "00:49:06",
+      "text": "Where does the weather data come from? Is that you or us?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:49:43",
+      "text": "Us. We buy it from a weather data provider, per postcode area, you don't need to send anything for that."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:50:40",
+      "text": "Can I steer us to the order proposal? Because I think that's where Amira's money is."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:51:27",
+      "text": "Yes. So the forecast is only half of it. The order is forecast plus a decision about how much stock you want to hold. In the system you set a target availability per item group, say ninety-seven percent for the top cold-and-flu items and lower for the long tail, and it calculates the safety stock per item per store. And then it respects the constraints. Pack sizes, which for you is huge. If a pharmacy sells one bottle of a vitamin every three months and the pack is six..."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:55:06",
+      "text": "Then the pack size is the forecast. Sofia told me you said that."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:55:46",
+      "text": "[laughter] She's been quoting me. Yes. And then the question is not how many to order, it's whether that pharmacy should carry it at all, or carry one bottle that came from somewhere else. The system flags those: items where the pack size is more than, say, a year of sales, with the expiry date in mind."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "00:58:10",
+      "text": "And expiry. Can it see expiry?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:58:33",
+      "text": "If we get the remaining shelf life, yes. That's our Fresh module, it was built for groceries, but it works the same way for a vitamin with eighteen months. It orders with the remaining shelf life in mind, first-expiry-first-out, and it can suggest markdowns or moving stock before it expires. The question is whether you have expiry dates per pharmacy in SAP. Kristin?"
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:01:11",
+      "text": "Not per pharmacy. We have batch and expiry at goods receipt for some suppliers, not all. The pharmacies do an expiry check every month on paper, sort of, and it goes into a spreadsheet. [inaudible] ...not in SAP."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:02:50",
+      "text": "That's common. We can start with shelf life per item from the master data and the goods-receipt date, which gets you most of the way, and add real expiry dates where you have them. I'd rather tell you that now than pretend."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:04:38",
+      "text": "And then what the pharmacy manager sees. Priya, show the approval queue?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:05:16",
+      "text": "Yes. So this is the store view. The manager opens it in the morning and the proposal is sorted exceptions first. Not three hundred lines, but the twelve that need a human: something unusual, a big jump, a new item, an expiry risk. The rest can go through automatically if you allow it. And if she changes a number, we keep track of whether her change made it better or worse."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:08:12",
+      "text": "Per pharmacy?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:08:26",
+      "text": "Per pharmacy, per item group. Not to punish anyone. It's usually the opposite, you find the pharmacists who are really good at it, and you learn from them."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "01:09:42",
+      "text": "That's, okay, that would be interesting. Because I think some of the managers are better than any system and some are, eh..."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:10:43",
+      "text": "Diplomatic, Jørgen."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "01:10:57",
+      "text": "I'm a category manager, I'm always diplomatic."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:11:23",
+      "text": "...so that's the seasonal view. Jørgen, this is for you. Same thing as your file, clusters, but the system builds the clusters from the sales pattern, not from size. And instead of one pre-season number per cluster you get a range: here's what I expect, here's the low case, here's the high case. So for gift sets in June you're not choosing a number, you're choosing how much risk you want."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "01:14:19",
+      "text": "Can I, sorry, can I click? [pause] So this one is the pre-season buy, and then during the season it, it reallocates?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:15:21",
+      "text": "It proposes the allocation from the hub to the stores based on how each store is selling in the first weeks. So the first warm week in Bergen, Bergen gets more. That's the Scenario part for the pre-season and Replenish for the in-season."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "01:17:11",
+      "text": "Okay, this is, honestly, this is what I've been trying to do in Excel for three years."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:18:01",
+      "text": "Don't get attached, Jørgen. We haven't seen it on our data."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:18:36",
+      "text": "Kristin, I think it's time for your part. Data, SAP, and where it all lives. I suspect you have questions."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:19:33",
+      "text": "I have a list. [laughter] I'll start with the one that matters most to me. Where does our data physically go? Which country, which data centre, who can access it?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:20:53",
+      "text": "EU only. Primary hosting in Sweden, disaster recovery in the Netherlands. Customer data is never used to train models for other customers. We're ISO 27001 certified and we have a SOC 2 Type II report we can share under NDA."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:22:36",
+      "text": "Okay. But we're in Norway. Norway is not in the EU."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:23:11",
+      "text": "Right, Norway is in the EEA, so GDPR applies in Norway the same way, and a transfer from Norway to Sweden is within the EEA, it's not a third-country transfer. We have Norwegian customers on exactly that basis."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:24:50",
+      "text": "Legally, yes. I know. But I'm asking because our board, our owners, ask about Norwegian data leaving Norway. It's not always a legal question. It's sometimes a, a feeling question. And we're a pharmacy. People hear pharmacy and they think health data."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:26:39",
+      "text": "Which is a fair worry, so let me be concrete about what we need. Sales per item, per pharmacy, per day. Stock per item per pharmacy. Open orders, pack sizes, prices, the master data. No customers. No prescriptions, those aren't in scope at all. No loyalty data. We don't need any of it, and I'd actually prefer not to have it."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:29:12",
+      "text": "We had a vendor two years ago who said exactly that, no personal data, and the extract they asked for had loyalty IDs on every receipt line. Because it was easier for them."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:30:39",
+      "text": "That's, yeah. That's a bad experience. What I'd suggest: we give you a data specification, field by field, before anything moves. You build the extract, not us. If a field isn't on the spec, it doesn't leave your system. And if one turns up anyway, we delete it and tell you."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:32:48",
+      "text": "Okay. That's better. I'll need it in writing, all of it. Hosting, sub-processors, who in your company can see the data, from which countries. And the DPA. Our legal will want to read the DPA before any data goes anywhere, even sample data."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:34:39",
+      "text": "Understood. I'll send you our security overview and written answers to exactly those questions, and the DPA template."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:35:31",
+      "text": "And integration. How do you get data out of S/4? I don't want custom ABAP. We have two and a half people on SAP."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:36:37",
+      "text": "We have a standard S/4HANA connector. Read-only, it pulls via the standard interfaces on a schedule, nightly is typical. No custom code in your system. For the POS data, if it already lands in S/4 every night, we take it from there. Then the order proposals come back either as a file or through the API, and your team decides if they go into SAP as purchase requisitions or stay in our screen for approval first."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:39:45",
+      "text": "And who builds that? Us or you?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:40:11",
+      "text": "Mostly us. Your team sets up the access and reviews what we pull. I'd estimate a few days of your time in the first month, not a project. But I'd want to see your landscape properly before I promise that."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:41:54",
+      "text": "Okay. I'm not, I'm not against it. I just, I want it in writing, the residency part. I've had too many verbal promises."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:42:58",
+      "text": "Kristin has a folder of verbal promises."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:43:24",
+      "text": "It's a big folder."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:43:43",
+      "text": "...and that's why I'd do it on your data, not ours. Nordic Grocers is nice, but nobody in this room cares about Nordic Grocers."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:44:44",
+      "text": "Correct. Nobody cares about Nordic Grocers."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:45:05",
+      "text": "Okay, it's quarter past eleven and I promised Amira we'd get to price, so let's do price. Can I give you an indicative number, with the caveat that it's indicative? So, two options in theory, one in practice. Our Growth tier is seventy-two thousand euros a year and includes up to ten locations. With seventy-four pharmacies you'd buy capacity on top, six thousand a year per five locations, that's thirteen packs, plus Fresh as an add-on for the expiry part. You'd end up around a hundred and sixty thousand and you still wouldn't have single sign-on or a sandbox. So realistically it's Enterprise, which includes Fresh and the seasonal planning Jørgen just fell in love with, SSO for Kristin, a sandbox and a premium SLA. For your scope I'd expect around a hundred and sixty-five thousand euros a year. Implementation around sixty thousand, one-off, depending on what Priya finds in the SAP landscape."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:47:36",
+      "text": "A hundred and sixty-five. That's, wait, about one point nine million kroner. Top of my range. Plus implementation, which is, what, seven hundred thousand."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:48:02",
+      "text": "Roughly. I'd rather tell you now than in meeting five."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:48:16",
+      "text": "Yes. I appreciate it. Okay. Hmm. On fourteen million in write-offs and the working capital, it can pay. But I have to show it. And I'll be honest with you, because you've been honest with me. I'll need to show Torbjørn that we looked at alternatives. He's already asked why we don't use what's in SAP. And we had Kinetiq in the spring. I'm not going to go to him with one option."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:49:30",
+      "text": "That's completely fair. What would Torbjørn need to see from us, specifically?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:49:45",
+      "text": "Numbers on our data. Not Nordic Grocers'. And probably a comparison. He likes tables."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:50:01",
+      "text": "Then I'd suggest two steps. First, a tailored demo on a sample of your data, maybe twelve pharmacies, eighteen months, so you and Jørgen see your own items in it. Then, if that holds up, a Proof of Value. Priya runs a proper backtest on all seventy-four pharmacies, three to four weeks, free, the method agreed up front. That's what you'd take to Torbjørn."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:51:06",
+      "text": "And it comes down to three numbers. Accuracy against your current method, the stock you would have held, and the availability, or for you also the expiry, you would have had. Same data, same rules. And the item-level file."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:51:48",
+      "text": "So I can check your homework."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:51:57",
+      "text": "So you can check my homework."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:52:07",
+      "text": "Sample data only after the DPA, please. Even for twelve pharmacies."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:52:21",
+      "text": "Agreed. Could we do the sample without anything sensitive, sales and stock only, under our standard NDA terms, and do the DPA in parallel for the full extract? I want to respect your process but not lose a month."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:53:02",
+      "text": "Sales and stock for twelve pharmacies, no customer fields, I can live with that. The full extract needs the DPA and the NDA signed. That's not negotiable."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:53:32",
+      "text": "Understood. Amira, date for the demo? Early November?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:53:44",
+      "text": "Friday the sixth. Afternoon. Teams. Jørgen, you're coming."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:53:55",
+      "text": "And Torbjørn, would it be worth having him there for even twenty minutes?"
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:54:11",
+      "text": "Not yet. I said that last time. When there's something to decide. Not before."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:54:29",
+      "text": "...so I'll send the data spec for the sample by Friday, twelve pharmacies of your choice, ideally a mix, a big Oslo one, a couple in Viken, a couple in Bergen, and one small one, the smallest you have."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:55:10",
+      "text": "Odda. The smallest is Odda. Everything there sells one a month."
+    },
+    {
+      "speaker": "Kristin Aas",
+      "timestamp": "01:55:24",
+      "text": "I need to run, I have the change board at twelve. Thanks. Good session, actually. Send me the written stuff."
+    },
+    {
+      "speaker": "Amira Haddad",
+      "timestamp": "01:55:47",
+      "text": "And if you're in Oslo again and you want real food, not cinnamon buns, sorry Jørgen, there's a Lebanese place on Thorvald Meyers gate in Grünerløkka. Tell them I sent you. Order the fattoush and the lamb."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:56:27",
+      "text": "Thank you all. And thank you for the boller, Jørgen."
+    },
+    {
+      "speaker": "Jørgen Moe",
+      "timestamp": "01:56:40",
+      "text": "Takk for i dag! See you on the sixth."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-10-21T12:12:00+02:00",
+    "recordedBy": "tm-sofia",
+    "durationSeconds": 236,
+    "transcript": "Okay, notes on Linnea Apotek, the Oslo workshop, twenty-first of October. I'm on the airport train, Priya is next to me eating Jørgen's last cinnamon bun, so if this sounds smug it's because the meeting went better than the start suggested. One. The room. They'd double-booked it with finance so we did the whole thing in the staff cafeteria on Priya's laptop, no screen, coffee machine going off every five minutes. Honestly it worked, people leaned in, it felt like a working session and not a pitch. Kristin went to the original room and sat with the finance people for ten minutes before she found us, which she took well. Two. My mistake. I put up the typical-results slide from the company deck, eighty-five percent accuracy, and Amira stopped me cold, at what level, weighted or not, chain-month or store-day. And she was right. Fair enough, the slide was sloppy, I've been using it for a year and nobody's ever asked, which says more about my other prospects than about the slide. Priya saved it with the proper explanation, weighted MAPE, and simulating stock for the slow items, and Amira visibly relaxed. Action for me: kill that slide, write to marketing today, and never show a number to this woman without the level. Three. Kristin. Worried about data leaving Norway. Said it twice. I gave her the EEA answer and she knows it's legally fine, but she said it's a feeling question for their board and owners, and that's not a question I can answer with a certificate. Written answers to her by early November at the latest, and I think this comes back in the DPA. Four. Jørgen, fan. He basically wants the seasonal view tomorrow. No budget influence though, so nice but not decisive. Five. Price. I gave them a hundred and sixty-five plus sixty. Amira did the kroner in her head in two seconds, one point nine, top of her range. She didn't flinch, which I read as good. Six, and this is the honest bit. I think they're partly shopping for a benchmark. Within an hour she'd mentioned SAP and Kinetiq and said she needs to show Torbjørn they looked at alternatives. It's possible we're the stick to beat SAP with. But. She asks hard questions the way people do when they want the answer to be yes. I think she could be a real champion if the numbers hold. Seven. Torbjørn. Still not met, she said not yet, twice now. That's the thing that worries me. Moving it to qualified, CRM says twenty-five, my gut says somewhere around there, maybe a bit better if the demo goes well. Oh and, Lebanese place in Grünerløkka, Thorvald Meyers gate, fattoush and lamb. End of notes."
+  },
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the sample-data specification (12 pharmacies including Odda, 18 months, sales and stock only, no customer fields)",
+      "due": "2026-10-23"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send Kristin the security overview, written data-residency answers, sub-processor list and DPA template",
+      "due": "2026-11-09"
+    },
+    {
+      "owner": "Kristin Aas",
+      "description": "Build the sample extract from S/4HANA according to the spec",
+      "due": "2026-10-30"
+    },
+    {
+      "owner": "Amira Haddad",
+      "description": "Book the tailored demo for Friday 6 November afternoon with Jørgen and Kristin",
+      "due": "2026-10-23"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Get the 'typical results' accuracy slide fixed: state level and weighting",
+      "due": "2026-10-30"
+    }
+  ]
+}

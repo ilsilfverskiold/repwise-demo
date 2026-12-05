@@ -1,0 +1,418 @@
+{
+  "id": "lead-16",
+  "slug": "16-lindvig-living",
+  "person": {
+    "id": "p-16",
+    "firstName": "Mette",
+    "lastName": "Kragh",
+    "fullName": "Mette Kragh",
+    "pronouns": "she/her",
+    "title": "E-commerce & Operations Manager",
+    "department": "E-commerce & Operations",
+    "seniority": "Manager",
+    "email": "mette.kragh@lindvigliving.example",
+    "phone": "+45 2000 0163",
+    "location": "Aarhus, Denmark",
+    "timezone": "Europe/Copenhagen",
+    "languages": [
+      "Danish",
+      "English",
+      "German (basic)"
+    ],
+    "ageRange": "35-40",
+    "buyingRole": "influencer",
+    "budgetAuthority": "None for recurring software. She can approve operating spend up to DKK 25,000; founder and CEO Anders Lindvig signs everything above DKK 50,000.",
+    "reportsTo": "Anders Lindvig, Founder & CEO",
+    "communicationStyle": "Friendly, practical and quick. Says what she thinks, laughs at her own spreadsheet, answers emails within a day. Took both video calls from the showroom or the meeting room in Aarhus. Prefers to evaluate things herself before bringing in Anders, who 'asks the price first'.",
+    "preferredChannel": "video",
+    "motivations": [
+      "Never have the Bølge sofa sold out through Black Friday again",
+      "Stop renting extra warehouse space every autumn",
+      "Get purchasing out of her and the purchaser Kasper's heads so they can both go on holiday",
+      "Show Anders that operations can be run on data, not gut feeling"
+    ],
+    "concerns": [
+      "Price: she and Anders planned for about EUR 10,000-15,000 a year",
+      "A team of two (Mette and Kasper) running an implementation next to the daily work",
+      "Anders's scepticism about software spend: 'he started in a garage'",
+      "No IT department, only a freelancer for the Shopify theme"
+    ],
+    "rapportNotes": [
+      "Two kids, a daughter of six and a son of three; spent Easter 2026 at her parents' in Skanderborg, where the kids found 'about forty eggs'",
+      "Restored a 1960s teak sideboard herself and loves Danish mid-century design",
+      "Runs in Marselisborg forest before work most mornings",
+      "Took the discovery call from the showroom with the Bølge sofa behind her: 'our bestseller, when we have it'",
+      "Marcus told her about his own sofa that took fourteen weeks to arrive; she guessed it came from Vietnam"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/mette-kragh",
+      "headline": "E-commerce & Operations Manager at Lindvig Living | Making Scandinavian furniture arrive on time (mostly)",
+      "about": "I make things arrive. At Lindvig Living I run the web shop, customer service, the warehouse in Hasselager and purchasing together with our purchaser, which means I spend my days somewhere between a Shopify dashboard, a container from Vietnam and a customer who wants to know where her sofa is. Before that I did e-commerce and freight in Aarhus for ten years. I like practical solutions, good design and spreadsheets that someone other than me can understand.",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "connections": 640,
+      "followers": 702,
+      "experience": [
+        {
+          "title": "E-commerce & Operations Manager",
+          "company": "Lindvig Living ApS",
+          "location": "Aarhus, Denmark",
+          "start": "2021-04",
+          "end": null,
+          "description": "Web shop for Denmark, Sweden and Norway, customer service, the Hasselager warehouse and purchasing with our purchaser. About 2,400 products from factories in Poland and Vietnam and Danish and Dutch wholesalers."
+        },
+        {
+          "title": "E-commerce Coordinator",
+          "company": "Nordhavn Interiør A/S",
+          "location": "Aarhus, Denmark",
+          "start": "2016-08",
+          "end": "2021-03",
+          "description": "Ran the web shop and marketplace listings for a home-textiles brand; moved the shop to Shopify in 2019 and set up the returns flow."
+        },
+        {
+          "title": "Logistics Coordinator",
+          "company": "Kattegat Fragt ApS",
+          "location": "Aarhus, Denmark",
+          "start": "2012-09",
+          "end": "2016-07",
+          "description": "Booked sea and road freight for furniture and home-goods importers. Learned what a container from Ho Chi Minh City really costs."
+        },
+        {
+          "title": "Student Assistant, Customer Service",
+          "company": "Aros Boligtekstil ApS",
+          "location": "Aarhus, Denmark",
+          "start": "2009-09",
+          "end": "2012-06",
+          "description": "Customer service and order handling during my studies."
+        }
+      ],
+      "education": [
+        {
+          "school": "Aarhus University",
+          "degree": "MSc",
+          "field": "Logistics and Supply Chain Management",
+          "startYear": 2010,
+          "endYear": 2012
+        },
+        {
+          "school": "Aarhus University",
+          "degree": "BSc",
+          "field": "Economics and Business Administration",
+          "startYear": 2007,
+          "endYear": 2010
+        }
+      ],
+      "skills": [
+        "E-commerce",
+        "Shopify",
+        "Purchasing",
+        "Supply Chain Management",
+        "Import Logistics",
+        "Inventory Management",
+        "Customer Service",
+        "Microsoft Excel",
+        "Team Leadership",
+        "Furniture Retail"
+      ],
+      "certifications": [],
+      "languages": [
+        "Danish (native)",
+        "English (full professional)",
+        "German (elementary)"
+      ],
+      "recentActivity": [
+        {
+          "date": "2025-09-18",
+          "type": "post",
+          "text": "Seventeen weeks after it left Ho Chi Minh City, our container finally docked in Aarhus. 1,100 chairs, tables and sideboards, and one very relieved operations team. If you ordered a Tove dining table in June: it's coming!",
+          "reactions": 84,
+          "comments": 9
+        },
+        {
+          "date": "2025-11-27",
+          "type": "post",
+          "text": "To everyone waiting for a Bølge sofa: we're so sorry. It's been sold out since September and the new batch from Poland lands in week 49. Thank you for your patience (and for the very honest emails to customer service).",
+          "reactions": 61,
+          "comments": 14
+        },
+        {
+          "date": "2026-01-14",
+          "type": "comment",
+          "text": "We plan 2,400 products in one Excel with a tab per supplier. Works fine until someone goes on paternity leave. Curious what other webshops our size use that doesn't cost a fortune?",
+          "reactions": 23,
+          "comments": 11
+        },
+        {
+          "date": "2026-02-19",
+          "type": "post",
+          "text": "Spring collection shoot done! Two days, one very patient photographer, 46 products and a lot of coffee. New rattan pieces from Vietnam and the Bølge in two new colours. Live in the shop in April.",
+          "reactions": 112,
+          "comments": 7
+        }
+      ]
+    },
+    "dataSources": [
+      "Website contact form 2026-03-03",
+      "LinkedIn profile",
+      "Discovery meeting 2026-03-10",
+      "Demo 2026-03-24",
+      "Call 2026-04-08",
+      "Email 2026-04-20"
+    ]
+  },
+  "company": {
+    "id": "c-16",
+    "name": "Lindvig Living",
+    "legalName": "Lindvig Living ApS",
+    "domain": "lindvigliving.example",
+    "website": "https://www.lindvigliving.example",
+    "industry": "Retail",
+    "subIndustry": "Furniture and home goods (web shop and showroom)",
+    "description": "Aarhus-based web shop for Scandinavian furniture and home goods, founded in 2012 by Anders Lindvig, who started by importing teak furniture from a friend in Vietnam. Sells sofas, beds, dining furniture, rugs, lamps and textiles through its own Shopify shop in Denmark, Sweden and Norway and one showroom in Aarhus. Upholstered furniture comes by truck from two factories near Poznań in Poland (6-8 weeks); wood and rattan furniture from three suppliers in Vietnam by 40-foot container (14-16 weeks door to door).",
+    "founded": 2012,
+    "hq": {
+      "address": "Sønder Allé 18",
+      "city": "Aarhus",
+      "country": "Denmark"
+    },
+    "locations": [
+      "Head office and showroom, Aarhus C",
+      "Warehouse, Hasselager (south of Aarhus)"
+    ],
+    "employees": 58,
+    "employeeGrowthYoY": 5,
+    "revenue": {
+      "amount": 95000000,
+      "currency": "DKK",
+      "year": 2025
+    },
+    "ownership": "Founder-owned (Anders Lindvig)",
+    "fiscalYearEnd": "31 December",
+    "customers": "Consumers in Denmark (about 75% of revenue), Sweden and Norway through the web shop; the Aarhus showroom (about 15% of revenue); a few holiday-home rental companies and offices",
+    "salesChannels": [
+      "Shopify web shop (DK, SE, NO)",
+      "Showroom in Aarhus",
+      "Small B2B: holiday-home rental companies and offices"
+    ],
+    "skuCount": 2400,
+    "warehouses": 1,
+    "stores": 1,
+    "techStack": {
+      "erp": "None; a small Danish cloud accounting system for finance",
+      "ecommerce": "Shopify",
+      "planning": "One Excel workbook with a tab per supplier, maintained by Mette and the purchaser Kasper; Shopify sales pasted in every Monday, Vietnam planned once a month per container",
+      "other": [
+        "Freight forwarder's booking portal",
+        "Shipping app",
+        "Customer service helpdesk"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 21000000,
+        "currency": "DKK"
+      },
+      "turnsPerYear": 2.3,
+      "serviceLevel": "Not measured. The Bølge three-seater sofa was out of stock for 11 weeks from September to late November 2025.",
+      "wasteOrObsolescence": "About DKK 3.5M at cost of stock older than 12 months (discontinued colours, dining chairs used to fill containers), sold off at 40-60% discount in outlet weekends."
+    },
+    "painPoints": [
+      "The Bølge three-seater (about 12% of sofa sales) was sold out for 11 weeks in September-November 2025, through Black Friday; Anders estimates DKK 1.5-2M in lost revenue",
+      "About DKK 3.5M at cost of stock older than 12 months, sold at 40-60% off in outlet weekends",
+      "Vietnam lead times of 14-16 weeks by 40-foot container; containers are filled up with chairs and benches that then do not sell",
+      "Extra warehouse space rented every autumn before Black Friday",
+      "Planning sits in one Excel and two heads; it fell apart when the purchaser was on paternity leave in spring 2025"
+    ],
+    "strategicInitiatives": [
+      "Renovated Aarhus showroom with an outdoor-living section (reopened April 2026)",
+      "Grow Sweden and Norway to 35% of web-shop revenue by 2028",
+      "Halve the stock older than 12 months"
+    ],
+    "recentNews": [
+      {
+        "date": "2025-11-28",
+        "headline": "Black Friday: Danish furniture webshops report record traffic and long delivery times",
+        "summary": "Several webshops, among them Lindvig Living in Aarhus, warned customers of sold-out bestsellers and delivery times of up to 12 weeks on upholstered furniture.",
+        "source": "Trade press"
+      },
+      {
+        "date": "2026-02-26",
+        "headline": "Lindvig Living grows 9% in a weak furniture market",
+        "summary": "The Aarhus web shop reports 2025 revenue of DKK 95 million and plans further growth in Sweden and Norway. Founder Anders Lindvig: 'We keep costs tight and grow on our own money.'",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-04-24",
+        "headline": "Lindvig Living reopens its Aarhus showroom with an outdoor-living section",
+        "summary": "The renovated showroom adds rattan and teak outdoor furniture from Vietnam and a small café corner.",
+        "source": "Company LinkedIn page"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/lindvig-living",
+      "followers": 4800,
+      "employeesOnLinkedIn": 37,
+      "tagline": "Scandinavian living, delivered from Aarhus"
+    },
+    "dataSources": [
+      "Company website",
+      "Website contact form 2026-03-03",
+      "Discovery meeting 2026-03-10",
+      "Regional business press",
+      "Trade press",
+      "Company LinkedIn page"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-16-1",
+      "fullName": "Anders Lindvig",
+      "pronouns": "he/him",
+      "title": "Founder & CEO",
+      "email": "anders.lindvig@lindvigliving.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Founded the company in his garage in 2012 and still owns it. Signs everything above DKK 50,000 and is 'very hands-on with money'. Never met by Tideline: Mette wanted to see the product first, and he only saw the proposal on paper. According to Mette (call 2026-04-08) he liked the Bølge example but called the price 'double what we planned'. Signed with Averly Planning on 2026-04-17."
+    }
+  ],
+  "deal": {
+    "id": "deal-16",
+    "name": "Lindvig Living: Starter",
+    "ownerId": "tm-marcus",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "closed_lost",
+    "probability": 0,
+    "forecastCategory": "omitted",
+    "createdAt": "2026-03-03",
+    "expectedCloseDate": "2026-04-30",
+    "closedAt": "2026-04-20",
+    "source": "inbound_website",
+    "sourceDetail": "Contact form on the website on 2026-03-03. Mette described the sold-out Bølge sofa, long lead times from Poland and Vietnam and planning in Excel, and asked what it would cost 'for a company our size'.",
+    "tier": "starter",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 30000,
+      "implementation": 8000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 38000
+    },
+    "budget": {
+      "status": "insufficient",
+      "statedAmount": "\"We were thinking something like ten to fifteen thousand euros a year\"",
+      "maxAnnualEur": 15000,
+      "statedBy": "Mette Kragh (discovery meeting 2026-03-10), the figure she and Anders Lindvig set in the January 2026 budget",
+      "fiscalTiming": "Calendar year; the 2026 budget was set in January 2026.",
+      "notes": "Starter list price is EUR 30,000 a year plus EUR 8,000 implementation, EUR 38,000 (about DKK 283,000) in year one: two to three times the planned amount. The budget was stated in the first meeting and parked with 'let's look at the value first and talk numbers after'; Anders called the proposal 'double what we planned'."
+    },
+    "meddic": {
+      "metrics": [
+        "Bølge sofa out of stock for 11 weeks in autumn 2025; Anders's estimate DKK 1.5-2M lost revenue",
+        "About DKK 3.5M at cost of stock older than 12 months",
+        "Quick backtest 2026-03-24: accuracy (1-MAPE) 55% to 69% on the top 200 products"
+      ],
+      "economicBuyer": "Anders Lindvig (Founder & CEO), signs everything above DKK 50,000; never met",
+      "decisionCriteria": [
+        "Price within the EUR 10,000-15,000 a year planned in January",
+        "Simple enough for a team of two",
+        "Works with Shopify",
+        "Handles long lead times from Poland and Vietnam"
+      ],
+      "decisionProcess": "Mette evaluates and presents on paper; Anders decides alone. Mette wanted to 'see it first' and bring Anders in later. Never tested before the demo.",
+      "paperProcess": "Not discussed; Anders signs.",
+      "identifiedPain": [
+        "Bestselling sofa sold out through Black Friday",
+        "Slow-moving stock filling the warehouse",
+        "Container planning with 14-16 week lead times",
+        "Planning depends on two people and one Excel"
+      ],
+      "champion": "Mette Kragh (enthusiastic, but an influencer without budget authority)",
+      "competition": [
+        "Averly Planning (chosen)",
+        "Status quo: Excel per supplier"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Averly Planning",
+        "status": "chosen",
+        "notes": "Found by the purchaser Kasper. Quoted about EUR 14,000 a year with a start in May; spreadsheet-like, which Kasper liked. Fits the budget Mette stated in the first meeting. Anders signed on 2026-04-17."
+      },
+      {
+        "name": "Status quo (Excel per supplier)",
+        "status": "eliminated",
+        "notes": "Replaced by Averly Planning."
+      }
+    ],
+    "risks": [
+      "Stated budget of EUR 10,000-15,000 a year against Starter at EUR 30,000 plus EUR 8,000 implementation",
+      "Economic buyer Anders Lindvig never met; he signs above DKK 50,000",
+      "Qualified stage skipped: demo given before budget and authority were confirmed",
+      "Averly Planning fits the stated budget",
+      "A team of two would run the implementation"
+    ],
+    "nextStep": null,
+    "outcome": {
+      "result": "lost",
+      "date": "2026-04-20",
+      "reason": "Budget not qualified before the demo",
+      "details": "In the discovery meeting on 10 March Mette said 'we were thinking something like ten to fifteen thousand euros a year'; Marcus answered 'let's look at the value first and talk numbers after' and booked a demo with Priya on their Shopify data. Mette loved the demo, the Starter proposal at EUR 30,000 a year plus EUR 8,000 went out the next day, and Anders, who was never met, called it 'double what we planned'. Averly Planning quoted about EUR 14,000 a year and Anders signed with them on 17 April.",
+      "lessons": [
+        "Price to the budget or exit before the demo: a stated EUR 10,000-15,000 a year against a EUR 30,000 entry tier needs an honest answer in the first meeting",
+        "Do not skip the qualified stage: the demo was given before budget and authority were confirmed",
+        "Meet the economic buyer before the proposal: Anders signs above DKK 50,000 and only saw a proposal on paper",
+        "When the budget is below the smallest tier, offer the free Forecast Health Check and part ways kindly instead of investing a Solutions Engineer",
+        "Know the cheaper alternatives: Averly at about EUR 14,000 fitted the number Mette gave on day one"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-03-03",
+      "exitedAt": "2026-03-10",
+      "triggerActivityId": "a-16-001",
+      "changedBy": "tm-marcus",
+      "note": "Inbound contact form through the website."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-03-10",
+      "exitedAt": "2026-03-24",
+      "triggerActivityId": "a-16-003",
+      "changedBy": "tm-marcus",
+      "note": "Discovery on Google Meet. Pain is clear (Bølge sold out 11 weeks, old stock). Mette: 'ten to fifteen thousand euros a year'. Anders signs; not met yet."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-03-24",
+      "exitedAt": "2026-03-25",
+      "triggerActivityId": "a-16-004",
+      "changedBy": "tm-marcus",
+      "note": "Demo with Priya on their Shopify data. Mette: 'I want this. Like, tomorrow.' Qualified was skipped."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-03-25",
+      "exitedAt": "2026-04-20",
+      "triggerActivityId": "a-16-005",
+      "changedBy": "tm-marcus",
+      "note": "Pricing and proposal sent by email: Starter EUR 30,000 a year plus EUR 8,000 implementation, 1-year term."
+    },
+    {
+      "stage": "closed_lost",
+      "enteredAt": "2026-04-20",
+      "exitedAt": null,
+      "triggerActivityId": "a-16-007",
+      "changedBy": "tm-marcus",
+      "note": "Mette: they chose Averly Planning (about EUR 14,000 a year). Reason: budget not qualified before the demo."
+    }
+  ]
+}

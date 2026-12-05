@@ -1,0 +1,589 @@
+{
+  "id": "a-15-005",
+  "leadId": "lead-15",
+  "type": "in_person_meeting",
+  "date": "2026-11-20T10:00:00+01:00",
+  "title": "Malmö office meeting with Ahmed Yusuf and CTO Jakob Persson",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus met Ahmed and CTO Jakob Persson at Pawtrail's Malmö office. Jakob argued his data team could build forecasting in three months with open-source libraries on BigQuery and named Forecastly as a cheap fallback; Ahmed pushed back on the ordering logic, maintenance and the team's 2027 backlog, and referred to the coming Series C. Jakob liked the BigQuery data share and asked for API docs and a real TCO with real salaries. Marcus said a sandbox should be possible. Next steps: TCO to Ahmed, API docs to Jakob, and a meeting with CEO Sara Lindqvist before Q1 planning in mid-December.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-integrations"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Pawtrail Nordic HQ and warehouse",
+    "address": "Norra Grängesbergsgatan 26",
+    "city": "Malmö",
+    "country": "Sweden"
+  },
+  "durationMinutes": 78,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Ahmed Yusuf",
+      "title": "Head of Inventory & Fulfilment",
+      "side": "prospect",
+      "personId": "p-15"
+    },
+    {
+      "name": "Jakob Persson",
+      "title": "CTO",
+      "side": "prospect",
+      "personId": "s-15-2"
+    }
+  ],
+  "agenda": [
+    "Health Check results for Jakob",
+    "How Pawtrail plans and orders today",
+    "Build versus buy: scope, team and timing",
+    "API, data ownership and integration",
+    "Warehouse walk",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Marcus's phone with Ahmed's and Jakob's consent. Paused during the warehouse walk (about 15 minutes)."
+  },
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:04",
+      "text": "...okay, it's recording now. Is that okay with you both? It's just for my notes, honestly, I can't write and talk at the same time."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:00:37",
+      "text": "Sure. As long as it's not training a model. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:52",
+      "text": "Ha! No, no, just transcription. And, uh, hello again, Kanelbulle. She's literally sitting on my foot."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:01:15",
+      "text": "That means she likes you. She's Sara's. Corgi. The real Head of Fulfilment. Coffee? We have oat milk or oat milk."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:43",
+      "text": "Oat milk, please. [laughter] Wow, is that SQL on your whiteboard?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:01:59",
+      "text": "That's the auto-ship join. Priya's idea. I tried it on Sunday, like I said I would. It takes the subscription part from seventy-four to about eighty-five. Not ninety-three. But eighty-five."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:02:39",
+      "text": "See, that's what I mean. One Sunday and he's most of the way there."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:02:59",
+      "text": "That's the subscription part only, Jakob. The rest isn't on the whiteboard."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:16",
+      "text": "Ha, okay, I love that you're already competing with us. So, Jakob, thanks so much for making time, I know you're super busy. Did you get a chance to look at the Health Check?"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:04:01",
+      "text": "Ahmed showed me. I skimmed it. Sixty-one to eighty. Against his SQL, which, no offence, Ahmed, is a moving average."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:04:28",
+      "text": "With a seasonal index."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:04:35",
+      "text": "A moving average with a hat on. [laughter] Any gradient-boosted model beats that. We'd beat that. That's not really the question for me. The question is whether we buy a tool or build a capability. We have three people in data. Two data engineers, and Leo, our data scientist. Everything's already in BigQuery: orders, stock, the subscription engine, Shopify. We'd use LightGBM for the big sellers, something like statsforecast for the long tail. It's all open source, well known, plenty of examples. Two people, three months. Last year we built the subscription engine, the year before the warehouse system. We're not a team that's afraid of building things. And then it's ours. We understand it, we can change it, and nobody sends us an invoice every year."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:48",
+      "text": "Totally. And honestly that's a really common thought, and your team obviously knows what they're doing. Can I ask what the three months would cover?"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:07:21",
+      "text": "Forecasts per SKU per week, in BigQuery. Retrained weekly. Then Ahmed's ordering uses them instead of the moving average."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:07:47",
+      "text": "And the ordering itself? Safety stock, the minimum order quantities, the pallet rules, the lead-time mess with Brandt?"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:08:12",
+      "text": "That's your SQL. It already exists."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:08:22",
+      "text": "It exists in the sense that I run it on Monday mornings. And that I ran it from bed with a fever in March."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:08:54",
+      "text": "[laughter] That's a documentation problem, not a software problem."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:09:08",
+      "text": "It is not documented."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:09:15",
+      "text": "Okay, so, can I share what we see at other companies? Not as a pitch, I promise. The forecast is maybe a third of it, Priya always says that. Then there's the bit that turns a forecast into an order: safety stock per item, the spread on supplier lead times, pallet and MOQ rounding, best-before. Then the screen where a planner says yes or no. And then the year after, keeping it all running, retraining, fixing the pipelines when something upstream changes, the, um, the stuff nobody puts in the first estimate."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:11:12",
+      "text": "With respect, I've heard the 'you're underestimating maintenance' pitch from every SaaS vendor I've ever met. We maintain a warehouse system. We built it in four months."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:11:48",
+      "text": "Five. And I still have the post-it list."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:12:00",
+      "text": "Five. Fine. And it works. You ship ninety-eight percent within twenty-four hours on it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:20",
+      "text": "No, totally, and honestly nobody's saying your team can't do it. I think the question is more, like, what does your team do next year? Is forecasting the most important thing for them?"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:13:01",
+      "text": "[pause] That's a fair question. Next year is the recommendation engine, the churn model for auto-ship, and Finland. Forecasting is on the list."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:13:32",
+      "text": "It's been on the list since twenty-twenty-four."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:13:43",
+      "text": "Because it's important."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:13:49",
+      "text": "Because nobody's done it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:57",
+      "text": "[laughter] Okay, I feel like I've walked into a family discussion."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:14:13",
+      "text": "You have. [laughter] It's fine. We argue, then we agree. Ahmed, show him the Monday thing."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:14:35",
+      "text": "Okay. Every Monday at seven I run the view in BigQuery. It takes the forecast, the stock in Malmö and Svedala, what's on order, and the lead time per supplier, which is a fixed number I update when I'm angry. It spits out a suggested quantity per SKU. I export it to Excel, the two planners go through it supplier by supplier, round to pallets and cartons, and then they key the purchase orders into Business Central. Sixty, seventy POs a week. A hundred and forty active suppliers, the big ones weekly, the small ones every other week."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:16:39",
+      "text": "Wow. And how long does Monday take?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:16:50",
+      "text": "Me, three hours. The planners, the rest of the day. In November, the rest of the week."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:17:13",
+      "text": "Which is the part I'd automate. Yes, I know, Ahmed, since twenty-twenty-four, don't say it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:17:35",
+      "text": "And the pallet rounding, how does that work with the dry food? Like the big bags?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:17:57",
+      "text": "A pallet of the twelve-kilo grain-free salmon is forty-eight bags. We sell maybe three hundred a week of that one. Brandt only delivers full pallets per variant, and they have eleven variants we buy. So every time Brandt is late, the planners order an extra pallet of everything to be safe, and then Brandt arrives on day six instead of day twenty-one, and I'm renting Svedala. That's the whole story of my autumn."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:19:30",
+      "text": "Svedala is the overflow? The hundred and forty thousand a month?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:19:46",
+      "text": "Since September. Felicia mentions it every month. Our Head of Finance. She sends me the invoice with a smiley. It's not a happy smiley."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:20:18",
+      "text": "Ha! And expiry, Ahmed, you mentioned two point one million last year?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:20:35",
+      "text": "Two point one. Treats mostly, some wet food, and supplements, the joint ones for old dogs. They have twelve months when they arrive and nine when they reach us, because the importer sits on them. If we over-order a flavour, it dies on the shelf. The supplements are the worst, a jar is about three hundred kronor at cost, and in August we threw away four hundred jars of one joint supplement because a vet on Instagram said something about the flavour and it just stopped selling. And Jakob, you were at the all-hands. Sara said every krona in the warehouse is a krona we have to raise. The Series C people are going to look at gross margin and working capital. Not at how cool our models are."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:22:26",
+      "text": "Sara also said she wants us to own our data and our core capabilities. She said that too."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:22:50",
+      "text": "We would own the data."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:22:59",
+      "text": "Can I jump in on that? Because it's a really good point. Your data is yours, and the forecasts are yours too. We're EU-hosted, Sweden is the primary region, and customer data is never used to train models for anyone else. And there's a data share to BigQuery, so the forecasts and the drivers, like the why behind every number, land in your own BigQuery. Jakob, your team could use them for anything, the recommendations, the churn model, whatever."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:24:39",
+      "text": "[pause] That's actually the first thing you've said that I like. [laughter] The drivers too? Not just the number?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:25:05",
+      "text": "The drivers too. That's kind of our whole thing, explainable forecasts. I'll get Priya to confirm the exact fields, but yes."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:25:34",
+      "text": "And the API? Can my team push features in? Our own. A campaign calendar, if marketing ever gives us one. The subscription schedule."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:26:05",
+      "text": "So, there's a REST API and webhooks, for example when proposals are ready, and Priya already used your subscription schedule in the Health Check, so that one definitely works. For your own custom features I'm pretty sure yes, but the details I want Priya to confirm properly rather than me guessing. I brought the integration guide, actually, I can send it over today."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:27:25",
+      "text": "Send it to me directly. And can we test it before we sign anything? I don't buy APIs from PDFs."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:27:53",
+      "text": "Oh, totally. I'm pretty sure we can set you up with a sandbox so your team can play with the API properly before you decide. That's, yeah, that should be fine. Like, a proper environment where Leo can break things without anyone getting upset."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:28:34",
+      "text": "A sandbox would help. Docs first, though. Next question, and don't take it personally. If you go bust, what happens to us? You're, what, a hundred people?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:29:10",
+      "text": "Hundred and forty, actually. We raised a Series B last year, thirty-two million euros, and we have two hundred and twelve customers. But honestly the bigger answer is your data is exportable at any time, and with the BigQuery share you'd always have the forecast history yourselves. So you're never stuck."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:30:15",
+      "text": "Okay. And price. Ahmed told me seventy-two thousand euros a year, plus implementation. That's about eight hundred thousand kronor. That's Leo, fully loaded. For that money I get a person who can do anything, not a tool that does one thing."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:31:08",
+      "text": "Totally fair. But, sorry, can I ask, if you build this, would Leo do this or the churn model?"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:31:34",
+      "text": "[pause] Leo would do the churn model. Fine. Fair point. But maybe we hire someone."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:31:56",
+      "text": "We're not hiring before the Series C. Felicia said that at the same all-hands."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:32:15",
+      "text": "Felicia says a lot of things at all-hands. [laughter] Okay. And honestly, Marcus, if we don't build, I'd rather switch on something like Forecastly on the Shopify side for, what, seven, eight thousand euros a year, and be done. Why would I pay ten times that?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:33:15",
+      "text": "We had Forecastly in twenty-twenty-four, Jakob. It didn't know about auto-ship, it couldn't handle Brandt's lead times, and it ordered like we were one Shopify store."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:33:50",
+      "text": "We were one Shopify store in twenty-twenty-four."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:34:01",
+      "text": "Exactly. That's my point. We're not anymore."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:34:12",
+      "text": "I mean, I won't say anything bad about Forecastly, honestly, for a small Shopify brand it's a good fit. I just think with the auto-ship and two sites and a hundred and forty suppliers you're a bit past that. But you know your business better than me."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:35:13",
+      "text": "Diplomatic. [laughter] Okay. Two more things, then Ahmed can show you the warehouse. First: black boxes. What I don't like about vendors is when the model says order six hundred bags and nobody can tell me why. If my team builds it, at least we can read the code. If your thing says six hundred, who explains it to Ahmed's planners at seven on a Monday?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:36:37",
+      "text": "That's honestly the thing we're proudest of. Every forecast shows its drivers. So for a bag of the grain-free salmon it would say something like, base demand this much, plus the auto-ship schedule, plus the campaign, minus the price change last week, and the planner can click into it. And if they override it, we track whether the override was right. Priya showed Ahmed some of that. I'm not the right person to go deep on the model, but Priya would love to do a session with you and Leo, like a proper technical one, no sales people. Including me. [laughter]"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:38:44",
+      "text": "I'd take that. With Leo. Second thing: implementation. What does it need from my team? Because whatever Ahmed says, my team is the one that gets the tickets."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:39:22",
+      "text": "So, Priya would scope it properly, but typically Business Central and Shopify are standard connectors, that's on us. Your warehouse system would be a file feed or the API, and the BigQuery share is set up from our side. So roughly a data engineer for a few weeks, mostly the warehouse feed and checking the data. Growth customers are usually live in eight to twelve weeks."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:40:46",
+      "text": "A few weeks of a data engineer I can live with. If it's really a few weeks. Ahmed, what's the Black Friday campaign this year? Since we're talking about spikes."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:41:25",
+      "text": "Thirty percent off a second twelve-kilo bag for subscribers who add one to their next delivery. Marketing told me on Tuesday. Tuesday, Jakob. A campaign on the heaviest thing we sell, a week before Black Friday, with Brandt at six to twenty-one days. So I ordered four extra pallets on guesswork and asked for more space in Svedala for December. That's the campaign calendar problem. And it's not a model problem, it's a nobody-tells-inventory-anything problem."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:43:01",
+      "text": "We could expose a campaign table in BigQuery tomorrow if marketing filled it in."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:43:21",
+      "text": "Which they won't. So then no model helps, ours or theirs. [pause] Okay. Show him the warehouse? Jakob, are you coming?"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "00:43:49",
+      "text": "I need to take a call. I'll meet you back up here."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:44:06",
+      "text": "Come, it's downstairs. Bring the coffee. It's loud down there, you can stop the recording."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:44:28",
+      "text": "Okay, I'll pause it. Come on, Kanelbulle. Oh, she's coming. Okay."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:01:10",
+      "text": "...okay, recording again. Wow. That was a lot of dog food. The pallets in the corridor, by the loading bay, are those...?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:01:38",
+      "text": "Brandt delivered early. Six days. The one week we didn't need it. [laughter] And the racking at the back is what I meant about the long tail. Two thousand locations for things that sell twice a month. The packing line does about four thousand orders on a normal day. Next Friday it'll be twelve thousand, and every one of those bags has to come out of a rack I don't have."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:02:23",
+      "text": "Honestly, seeing it makes the six point eight million feel very real. The salmon pallets floor to ceiling, and the guys building towers of bags in the aisle because there's nowhere else to put them. And the packing line is so fast! Okay. Can I ask about how a decision like this would actually be made? Like, who decides what?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:03:01",
+      "text": "Sara decides. Felicia does the numbers. And Jakob has to be okay with it or it won't happen, because it touches his stack."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "01:03:30",
+      "text": "I'm not a blocker. I just want the right answer. A real comparison. Not a sales TCO where you make up our salaries and make our team look slow. Real numbers. Our scope, your scope, side by side. And if you lose, you lose."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:04:24",
+      "text": "Deal. Honestly. And if we lose, I'll buy the fika. Ahmed, could you get us a fully loaded salary figure from Felicia? So it's your number, not ours."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:04:59",
+      "text": "I'll ask her. She'll want to know why. I'll tell her it's about Svedala, then she'll answer in five minutes."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "01:05:24",
+      "text": "And timing. Sara does Q1 planning with Felicia in the middle of December. If it's not in the plan by then, it's Q2 at the earliest. Just so you know."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:06:02",
+      "text": "Okay, that's really helpful. So if we wanted to get in front of Sara before that, it would have to be, like, early to mid December?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:06:34",
+      "text": "Before the seventeenth. I'll see what she has. She's travelling a lot right now. Investor meetings."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:06:55",
+      "text": "For the Series C?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:07:02",
+      "text": "[pause] I didn't say that. [laughter] But margins matter right now. Let's say that."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "01:07:21",
+      "text": "You did say that. Twice."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:07:29",
+      "text": "I didn't hear anything, honestly, Kanelbulle was barking. [laughter] Okay, so if we do get thirty minutes with Sara, what does she care about most? What do we lead with?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:08:06",
+      "text": "Cash. Then focus. She hates it when the company does ten things badly. If you show her Svedala going away and six point eight million coming out of the warehouse, she listens. If you show her a model, she'll ask Jakob what he thinks, and then it's this meeting again. [laughter] And she always asks the same question at the end: what happens if we don't do it? So have an answer."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "01:09:33",
+      "text": "And her other question will be what my team stops doing if we build it ourselves. Put that in your TCO too. I'd rather she sees it from you than thinks I'm hiding it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:10:15",
+      "text": "Okay, that's really fair, thank you. So, let me just recap what I've got. One, I do a build versus buy TCO, with your salary number from Felicia, your scope and our scope side by side, and what the team would stop doing. Two, the API docs go to Jakob directly. Three, I'll check the sandbox setup with Priya, and the technical session with Leo. Four, we try to get thirty minutes with Sara before the seventeenth of December. Does that sound right?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:11:54",
+      "text": "And send the TCO to me first. Not to Jakob, not to Sara. Me first. I'll check the numbers before anybody else sees them."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "01:12:24",
+      "text": "He doesn't trust your numbers either. Don't take it personally."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:12:38",
+      "text": "I don't trust anybody's numbers. That's my job."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:12:50",
+      "text": "Ha! Okay, TCO to Ahmed first. Got it. Jakob, can I ask one more thing, just so I understand? If you did build it, who would own it day to day? Like, if it broke on a Monday at seven?"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "01:13:39",
+      "text": "The data team. Leo, probably, or one of the engineers. We'd set up monitoring."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:13:57",
+      "text": "And when Leo is on holiday in July?"
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "01:14:09",
+      "text": "Then the other engineer. [pause] Okay, yes, I hear what you're both doing. Put it in the TCO, the on-call part. If it's real, it's real."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:14:42",
+      "text": "Will do. And honestly, thank you, Jakob. I really appreciate you being so direct, it makes my job much easier."
+    },
+    {
+      "speaker": "Jakob Persson",
+      "timestamp": "01:15:07",
+      "text": "I'm Swedish, not Danish, I'm not that direct. [laughter] Okay, I have to go. Good to meet you, Marcus. Send the docs."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:15:35",
+      "text": "She's finally moved! My foot is completely asleep. [laughter] Ahmed, any tips for lunch before my train?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "01:15:57",
+      "text": "Falafel at Möllan. Everyone says the same one, and everyone is right. Ten minutes walk. Don't get the large, you'll sleep on the train."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "01:16:28",
+      "text": "I'm absolutely getting the large. Thanks so much, Ahmed. Talk next week!"
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-11-20T12:40:00+01:00",
+    "recordedBy": "tm-marcus",
+    "durationSeconds": 236,
+    "transcript": "Okay, uh, notes on Pawtrail, Malmö. I'm at Malmö Central, the train's at quarter past one, and I just had the falafel at Möllan that Ahmed told me about and, honestly, I got the large, and he was right, I'm going to sleep the whole way to Stockholm. Anyway. So. Ahmed is great. Like, genuinely great, all energy, sneakers, the whole corner of the office is a whiteboard full of SQL, and he'd already tried Priya's auto-ship idea on Sunday, which, who does that? He's our champion, a hundred percent, he basically argued our side for us half the meeting. Jakob, the CTO, is the one. Super smart, really nice actually, but he thinks his data team can build the whole thing in three months with some open-source library, LightGBM and something, and, ha, they all think that, right? Three months for the forecast, sure, and then the ordering and the pallets and Brandt and the Monday Excel and someone being on call in July. He even said if they don't build they'd just switch on Forecastly, which, um, Ahmed shut down pretty fast, they had it in twenty-twenty-four. Oh, and the office dog, Kanelbulle, it's Sara's corgi, sat on my foot literally the entire meeting, like an hour, my foot fell asleep, I think that's a good sign? If the CEO's dog likes me, maybe the CEO will, ha. Okay, important stuff. One, we need a build versus buy TCO, like a proper one, Jakob said real numbers, our scope versus his scope, and if we lose, we lose, and Ahmed wants it sent to him first, not Jakob. Ahmed's getting the salary number from Felicia, the finance person. Two, Jakob loved the BigQuery data share thing, that was the first time he smiled, so lean into that. Three, and this is the big one, Ahmed kind of let slip that Sara is out doing investor meetings, raising a Series C, and then said I didn't say that, and Jakob said you said it twice, ha. So margins and working capital matter right now, the Svedala warehouse is a hundred and forty k a month, and the Health Check said six point eight million of extra stock, so that's the story for Sara. Q1 planning is mid-December so we have to get to Sara before the seventeenth. Um, and. Okay, honestly, I said to Jakob we could set him up with a sandbox to test the API, and I'm now like ninety percent sure the sandbox is an Enterprise thing, not Growth. Oops. Need to check with Priya, and maybe Johan, before Jakob asks for it, because he will. Weather was awful, rain going sideways off the sea. Gut feeling, honestly, I think this is like forty percent, Ahmed really wants it and Sara's under pressure on cash, but I'll keep it at twenty-five in the CRM because Johan will laugh at me otherwise. Okay. Train's here. Done."
+  },
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Build-versus-buy TCO with Pawtrail's own salary figure, both scopes side by side, including on-call and maintenance; send to Ahmed first",
+      "due": "2026-12-04"
+    },
+    {
+      "owner": "Marcus Ek",
+      "description": "Send the API and integration documentation to Jakob",
+      "due": "2026-11-23"
+    },
+    {
+      "owner": "Marcus Ek",
+      "description": "Check with Priya what API test access can be offered to Jakob's team (sandbox)",
+      "due": "2026-11-24"
+    },
+    {
+      "owner": "Ahmed Yusuf",
+      "description": "Get the fully loaded cost per data FTE from Felicia Holm",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Ahmed Yusuf",
+      "description": "Find 30 minutes with Sara Lindqvist before the Q1 planning on 17 December",
+      "due": "2026-12-04"
+    }
+  ]
+}

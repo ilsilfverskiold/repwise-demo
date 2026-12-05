@@ -1,0 +1,23 @@
+{
+  "id": "a-03-001",
+  "leadId": "lead-03",
+  "type": "email",
+  "date": "2026-08-28T11:20:00+02:00",
+  "title": "Florian Kessler introduces Jonas Weber and Hannah",
+  "ownerId": "tm-hannah",
+  "summary": "Florian Kessler of Kessler Digital, Bergmann's SAP partner, introduces Jonas Weber to Hannah. He describes the spare-parts service-level problem, the retiring planner's Excel macros and the 2028 S/4HANA plan, and recommends not waiting for S/4HANA to fix planning.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-03-intro",
+  "direction": "inbound",
+  "from": { "name": "Florian Kessler", "email": "florian.kessler@kessler-digital.example" },
+  "to": [
+    { "name": "Jonas Weber", "email": "jonas.weber@bergmann-werkzeuge.example" },
+    { "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" }
+  ],
+  "cc": [],
+  "subject": "Introduction: Jonas Weber (Bergmann) <> Hannah Fischer (Tideline)",
+  "body": "Dear Herr Weber, dear Hannah,\n\nAs promised after our steering meeting last Tuesday, here is the introduction.\n\nHerr Weber: Hannah Fischer is Account Executive for the DACH region at Tideline, a planning software company from Stockholm. Before she moved into sales, Hannah was an SAP logistics consultant for many years; we worked together on an MM/WM rollout for a machine builder near Heilbronn in 2019, so she knows what an MD04 looks like on a Monday morning. Tideline does demand forecasting and replenishment for companies of your size, including spare parts with irregular demand, and it connects to SAP ECC today and to S/4HANA later.\n\nHannah: Jonas Weber is Director of Operations at Bergmann Präzisionswerkzeuge in Esslingen (drills and milling cutters, 650 people, family-owned for four generations, 100 years old this summer). Kessler Digital has looked after Bergmann's SAP ECC system since 2014 and is preparing the S/4HANA migration with Bergmann for 2028. In short, the situation:\n\n1. About 22,000 materials, of which roughly 14,000 are spare parts and components that sell a few times a year.\n2. Spare-parts service level around 89% against a target of 95%, while inventory keeps growing.\n3. Planning runs on SAP reorder points plus a very clever but very personal Excel macro system that belongs to one senior planner, who retires next year.\n4. There is a question internally whether to fix this now or wait for S/4HANA.\n\nMy honest view as your SAP partner, Herr Weber, and I said it in the steering meeting as well: please do not wait until 2028 to fix planning. The migration will move your reorder points to a new system; it will not make them better. If Tideline is a fit, Kessler Digital is happy to do the SAP side of an integration so that it is clean for the migration later.\n\nI suggest a first call of 45 to 60 minutes in the next two weeks. I am happy to join if that helps.\n\nViele Grüße / best regards\nFlorian\n\nFlorian Kessler\nManaging Partner\nKessler Digital Consulting GmbH\nKönigstraße 51, 70173 Stuttgart\n+49 160 0000 2214\nflorian.kessler@kessler-digital.example",
+  "attachments": []
+}

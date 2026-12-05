@@ -1,0 +1,514 @@
+{
+  "id": "a-01-007",
+  "leadId": "lead-01",
+  "type": "online_meeting",
+  "date": "2026-10-01T13:00:00+02:00",
+  "title": "Backtest results on 18 months of Fjällgård data",
+  "ownerId": "tm-sofia",
+  "summary": "Priya presents the backtest: fresh forecast accuracy (1-MAPE, SKU-warehouse-week, volume-weighted) 61% with the current method versus 78% with Tideline; simulated fresh waste down 28%. Dairy improves most, seafood least. Gunnel, the senior dairy buyer, tests the model on specific weeks and finds one event it missed. Henrik mentions he told a seafood supplier, Havbris, about Tideline at Fjällgård's supplier dinner.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 58,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Henrik Dahl",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-01"
+    },
+    {
+      "name": "Lina Karlsson",
+      "title": "Head of Purchasing",
+      "side": "prospect",
+      "personId": "s-01-3"
+    },
+    {
+      "name": "Gunnel Persson",
+      "title": "Senior Buyer, Dairy",
+      "side": "prospect"
+    },
+    {
+      "name": "Ali Rezaei",
+      "title": "IT Manager",
+      "side": "prospect",
+      "personId": "s-01-4",
+      "joinedLateMinutes": 3
+    }
+  ],
+  "agenda": [
+    "Method recap: how the backtest was run",
+    "Results: forecast accuracy, fresh category by category",
+    "Simulated waste and stockouts",
+    "Caveats and what the backtest cannot show",
+    "Next steps: ROI analysis and proposal"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:05",
+      "text": "Hello. Henrik here."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:12",
+      "text": "Hi Henrik. Priya's here too. Lina, I can see you've joined, but we can't hear you yet."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:00:45",
+      "text": "Now? Now? Sorry, we're two on one laptop, I have Gunnel with me. There's an echo, is there an echo?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:23",
+      "text": "A small one. It's fine. Hi Gunnel, I'm Priya. I'm really glad you came."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:01:51",
+      "text": "Hello. Lina said I had to. [laughter] No, no. I'm curious. I want to see what the computer thinks about my dairy."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:33",
+      "text": "Then you're the most important person in this meeting, because you'll know where it's wrong."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:03:02",
+      "text": "Sorry, sorry, I was on another call. Ali here."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:16",
+      "text": "Perfect timing, Ali, we haven't started the numbers. Okay. I'll keep this short and give it to Priya. The question for today is simple: on your own data, would Tideline have forecast your fresh range better than you did, and what would that have meant for waste. Priya will show you the good parts and the bad parts. Priya."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:41",
+      "text": "Thanks. I'm sharing my screen, tell me when you see a slide that says Fjällgård backtest. [pause] Yes? Good. So first, how we did it, because the method matters more than the number. We had eighteen months from Ali, March 2025 to August 2026. We froze the clock at a date in the past. The model only sees data up to that day, it forecasts the next weeks, and we compare with what actually happened. Then we move the clock forward one week and do it again. No peeking. We did that every week for the last twelve months of the data."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:07:06",
+      "text": "So the model has seen six months the first time and seventeen the last time."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:28",
+      "text": "Exactly, which is a little unfair to the model at the start, but it's honest. Second, what we compare against. We can't see inside Gunnel's head, so we reconstruct what the buyers expected to sell from what they ordered, what they had in stock and the lead time. That's your current method, as it shows up in the data. It's not perfect, because sometimes you order extra on purpose, but it's the fairest comparison we have."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:09:17",
+      "text": "We order extra on purpose quite a lot."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:30",
+      "text": "I saw that. [laughter] We'll come to it. And third, the measure. Accuracy is one minus MAPE, so how wrong we are on average, in percent, turned around so that higher is better. At SKU, warehouse and week, weighted by volume. Okay. The headline. On the fresh range, thirty-eight hundred SKUs, both warehouses, the current method comes out at sixty-one percent accuracy. Tideline at seventy-eight."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:11:03",
+      "text": "Seventeen points."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:11:07",
+      "text": "Seventeen points. That's in the normal range for us, we usually see twelve to twenty-five against spreadsheet methods. Let me show it per category, because the average hides things. Dairy, sixty-four to eighty-three. Ready meals, fifty-five to seventy-six. Bread, sixty-six to seventy-nine. Meat, sixty-three to seventy-seven. Fruit and veg, fifty-seven to seventy-four. And seafood, fifty-eight to sixty-six, the smallest improvement."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:12:33",
+      "text": "Dairy is the best one? I don't believe it. [laughter] Sorry. Show me a week."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:56",
+      "text": "Please, pick one."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:13:01",
+      "text": "Midsummer. This year. Cream and crème fraîche. Hisings Backa."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:16",
+      "text": "Okay, give me a second. [pause] Here. Midsummer week 2026, crème fraîche, thirty-four percent, half litre, Hisings Backa. The model forecast was six percent above what you actually sold. The order, as we read it from the data, was twenty-two percent above what you sold. And then in the waste data, the week after, about one and a half pallets written off."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:14:44",
+      "text": "That was the rain. It rained the whole of Midsummer, nobody grilled, nobody made sauces."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:07",
+      "text": "The model saw the rain forecast on the Monday and took it down. That's the weather driver. It's not magic, it just doesn't forget to look."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:15:45",
+      "text": "Hm. [pause] I looked at the forecast. I didn't believe it. They always say rain."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:16:08",
+      "text": "[laughter] That's honest, Gunnel."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:16:15",
+      "text": "What about the Lysekil hotel? The second week of February. Double cream."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:33",
+      "text": "[pause] That one it missed. Completely. You ordered almost three times the normal amount and you were right, it all sold. The model had no idea. There's nothing in the data that says wedding fair."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:17:24",
+      "text": "Good. Then I'm still needed. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:34",
+      "text": "You are, and that's exactly the kind of thing an override is for. You'd put it in once, as an event, and next February the model would know."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:18:15",
+      "text": "And if Gunnel isn't here next February?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:26",
+      "text": "Then the event is still in the calendar with her note on it. That's the knowledge transfer part. It's not automatic, someone has to put the events in, but once they're in, they stay."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:19:16",
+      "text": "Hm. Okay. That's, okay."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:19:23",
+      "text": "Before waste. Is the model over or under on average? And the buyers?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:42",
+      "text": "Good question, that's the bias, and it's actually the most interesting slide for the buyers. On fresh, the current method is over by about nine percent on average. Systematically. Week after week, more in than out. The model is over by about one percent. So most of the gap in accuracy isn't that the buyers are bad at reading demand, it's that they add a safety margin on everything, the same margin on yoghurt with five days of shelf life as on cheese with sixty."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:21:44",
+      "text": "Nobody gets shouted at for too much yoghurt."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:56",
+      "text": "Exactly what you said on the call, Sofia told me. [laughter] And the data agrees with you. The margin is highest on Fridays and before holidays, which is understandable, that's when the restaurants are angry if something's missing. The model does the same thing, by the way, it just does it per item and per day based on the actual risk. So it keeps a bigger buffer on cream on a Friday and almost none on the flavoured yoghurt that nobody misses."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:23:53",
+      "text": "People miss the flavoured yoghurt. The schools miss it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:07",
+      "text": "Then that's exactly the kind of thing we'd set as a service-level target per customer group. Schools get a higher target on what they need for their menus. You decide the targets, the model works out the buffer."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:25:02",
+      "text": "Hm. Okay."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:25:07",
+      "text": "Waste. What does it mean for waste?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:18",
+      "text": "Yes. So this is a simulation, and I want to be careful with it. We took the model's purchase proposals, with your real lead times, order days, pack sizes and shelf lives, and replayed the twelve months as if you had ordered exactly what the system proposed, no changes. Then we count what would have expired. Result: fresh waste twenty-eight percent lower. From six point eight percent of fresh purchases to about four point nine."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:27:05",
+      "text": "Under five."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:27:10",
+      "text": "Just under five, in the simulation. And stockouts, the short order lines, roughly from four percent to three. But I trust the stockout number less, because substitutions aren't in the data. When you're out of one cream and send another, that looks like a sale of the other cream."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:28:20",
+      "text": "We don't record substitutions as substitutions. That's true."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:33",
+      "text": "It's very common. Now the caveats, and please write these down, because they matter for the business case. One, promotions. For the first five months there's no promotions data at all, so the model was flying blind on campaigns then. That probably hurt us more than you. Two, the shelf life was missing for about two hundred items, mostly bakery. Thanks to Lina and Ali we got most of them, the last forty we set to the category default. Three, the simulation assumes nobody overrides anything. In real life, Gunnel would have changed some lines, and some of those would have been better, like Lysekil, and some worse, like Midsummer."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:31:09",
+      "text": "Some worse. Yes. Fine."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:31:16",
+      "text": "And four, the school menus. We don't have them as data, so the model learned the school pattern from the orders themselves. With the menus it would do better on Borås. So I'd call twenty-eight percent an upper estimate for the first year. Not a promise."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:32:23",
+      "text": "Borås is worse than Hisings Backa, then? Because of the schools?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:40",
+      "text": "A little. Borås fresh goes from fifty-nine to seventy-five, Hisings Backa from sixty-two to seventy-nine. And Borås got harder in August when the new school contract started, the model only had three weeks of that pattern at the end. The holiday weeks it handles well, autumn break, sports break, because those come from the official school calendars per municipality, that's in the model already. What it can't know is that a school changes Thursday from fish to lasagne."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:34:31",
+      "text": "They do that all the time."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:41",
+      "text": "Then the menus as data would be worth a lot. Even a simple file per week. That's something we could look at in the implementation, not something you need on day one."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:35:27",
+      "text": "Which is how we'll write the business case for Peter. We'll build it on half of that, fourteen percent, and show the break-even. If it only pays off at twenty-eight, it's not a business case, it's a hope."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:36:22",
+      "text": "Good. Peter will like that sentence. Can I steal it?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:36:38",
+      "text": "It's yours."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:36:42",
+      "text": "And what would it take to get to Norrlands' thirty-one? Honestly."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:59",
+      "text": "Honestly, three things. Promotions data from the start, the grocers' campaign plans and your own. Overrides that are mostly good, which takes a few months of the buyers learning the system and the system learning the buyers. And getting the supplier master right, lead times and order days, because when those are wrong the best forecast in the world still orders on the wrong day. Norrlands spent their first two months mostly on the supplier master. It was boring and it was the thing that worked."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:39:02",
+      "text": "Maria still complains about those two months. [laughter] But that's why I'd rather show Peter fourteen and be pleasantly surprised."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:39:31",
+      "text": "Why is seafood so bad? Fifty-eight to sixty-six."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:39:44",
+      "text": "Two reasons I can see in the data. Supply is lumpy, some deliveries come short or late, especially fresh fish, so you sell what arrives rather than what customers want. That looks like demand to the model, but it's actually supply. And prices move a lot, week to week, and the restaurants react to price. We don't have the purchase prices per week in the extract. With prices it would get better, but I'd be honest that fish is the hardest category."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:41:41",
+      "text": "Funny you say fish. Last Friday we had our supplier dinner, and I sat next to Ole Martin Strand from Havbris, our salmon and cod supplier in Ålesund. He has the opposite problem. He can't forecast what we and his other customers will order, so he books air freight to Asia and half of it flies empty, or he doesn't book and then he can't get space. I told him about you. I hope that's okay."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:43:30",
+      "text": "Of course it's okay, thank you. I'll be honest though, a seafood processor is a different animal from a wholesaler. Their supply side, the harvest and the catch, is really hard and that's not what we model."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:44:23",
+      "text": "I told him that too. More or less. He's a talker, Ole Martin. Former navy. He'll call you, not email. Can I give him your number?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:45:01",
+      "text": "Please do. Or introduce us by email and I'll take it from there."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:45:21",
+      "text": "And for the record, I'd love to look at a salmon exporter's data. Selfishly. [laughter]"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:45:44",
+      "text": "Can I ask something about the buyers? If, let's say we go ahead. What would Gunnel's morning look like? Concretely."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:46:13",
+      "text": "Concretely: she opens her queue at half past six, the dairy proposals are there, made overnight with yesterday's sales and this morning's stock file. Maybe twenty or thirty exceptions at the top, with the reason highlighted. Weather change, a batch about to expire, a supplier that's been late. She goes through those, changes what she wants, approves the rest in bulk. My guess is she's done with dairy by eight instead of ten."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:47:58",
+      "text": "And then what do I do until lunch? [laughter]"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:48:12",
+      "text": "You teach Jonna. That's what you do."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:48:23",
+      "text": "Hm. That's actually, okay. That I can do."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:48:36",
+      "text": "And talk to suppliers, and put the Lysekil hotels into the calendar. Gunnel, would you be willing to be one of the first users? Not to test whether you like it, to tell us where it's wrong."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:49:30",
+      "text": "If Lina says so. I'll tell you where it's wrong. I'm good at that."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:49:51",
+      "text": "She is. [laughter]"
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:49:57",
+      "text": "One practical thing. I asked the WMS vendor about the batch file. They want thirty-five thousand kronor to build it and a small monthly fee. Is that in your implementation or ours?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:50:43",
+      "text": "That's your vendor's fee, so it's on your side, I'm afraid, but I'll put it in the business case as a cost so Peter sees the full picture. Our side, the import of that file, is in our fixed fee."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:51:41",
+      "text": "Okay. Good. I'd rather know now."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:51:51",
+      "text": "Two more, then I'm quiet. How often does the model retrain? And what happens if the WMS file doesn't arrive one night?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:52:23",
+      "text": "The forecasts are recalculated every night with the new data. The models themselves retrain weekly, on Sunday nights. If a file doesn't arrive, the system uses the last stock it has, flags it at the top of every buyer's queue in red, and sends an alert to whoever you choose. So the buyer knows the stock might be a day old. It never silently pretends."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:53:56",
+      "text": "Good. Alert to me and to the warehouse shift lead. Not to the buyers at six in the morning, they'll call me at home."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:54:32",
+      "text": "We would. [laughter]"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:54:37",
+      "text": "Next steps."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:54:42",
+      "text": "Yes. One, Priya sends the backtest report with the per-category tables and the caveats, today or tomorrow. Two, I send the ROI analysis to Henrik and Peter by Thursday next week, the eighth, built on half the backtest result, with the WMS file in the costs. Three, a written proposal by the fifteenth. Four, walkthrough with Annika and Peter at the end of October, Henrik, you're arranging that."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:56:19",
+      "text": "Twenty-ninth of October. Morning. I've already asked Annika's assistant, it's held."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:56:36",
+      "text": "Of course it is. [laughter] Thank you. Gunnel, thank you especially. You asked exactly the right questions."
+    },
+    {
+      "speaker": "Gunnel Persson",
+      "timestamp": "00:57:01",
+      "text": "It got Midsummer right. I'll give it that. Not Lysekil."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:57:17",
+      "text": "Not Lysekil. That's yours."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:57:24",
+      "text": "Thanks, both. Hej då."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the backtest report with per-category results and caveats",
+      "due": "2026-10-02"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send the ROI analysis to Henrik and Peter, based on half the backtest result, including the WMS vendor's file cost",
+      "due": "2026-10-08"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send a written proposal",
+      "due": "2026-10-15"
+    },
+    {
+      "owner": "Henrik Dahl",
+      "description": "Confirm the proposal walkthrough with Annika and Peter on 29 October",
+      "due": "2026-10-09"
+    },
+    {
+      "owner": "Henrik Dahl",
+      "description": "Introduce Ole Martin Strand (Havbris Seafood) to Sofia",
+      "due": "2026-10-02"
+    }
+  ],
+  "repNotes": "Backtest: 61 → 78 fresh, waste −28% simulated. Dairy best (64 → 83), seafood worst (58 → 66).\nGunnel came. Tested Midsummer (we won) and Lysekil (we lost, badly). 'Then I'm still needed.' Joke, not only a joke.\nLina asked what Gunnel's morning would look like. That's the right question. 'You teach Jonna.' Good moment.\nHenrik referring Havbris (Ole Martin Strand, Ålesund). Seafood = our weakest category. Be honest about fit from day one.\nWMS vendor wants SEK 35k for the batch file. Put it in the ROI so Peter doesn't find it later."
+}

@@ -1,0 +1,453 @@
+{
+  "company": {
+    "name": "Tideline",
+    "legalName": "Tideline Technologies AB",
+    "tagline": "Demand forecasting and inventory planning your buyers actually trust.",
+    "description": "Tideline is a Stockholm-based SaaS company that helps mid-market retailers, wholesalers, distributors and manufacturers forecast demand and plan inventory. Machine-learning forecasts at SKU-location level feed automated purchase and transfer proposals that planners review, adjust and approve. Every forecast shows its drivers, so buyers keep control and trust the numbers.",
+    "founded": 2019,
+    "hq": "Götgatan 48, 118 26 Stockholm, Sweden",
+    "offices": ["Stockholm (HQ)", "London", "Berlin"],
+    "employees": 140,
+    "funding": "Series B, EUR 32M (February 2025), led by Kvarnberg Ventures with Atlas Peak Capital. Total raised EUR 41M.",
+    "customers": 212,
+    "countries": ["Sweden", "Norway", "Denmark", "Finland", "United Kingdom", "Germany", "Switzerland", "Netherlands", "Belgium"],
+    "certifications": ["ISO/IEC 27001:2022", "SOC 2 Type II (report under NDA)", "GDPR-compliant DPA, EU-only processing"],
+    "dataHosting": "EU only. Primary region Sweden, disaster-recovery region in the Netherlands. Customer data is never used to train models for other customers.",
+    "website": "https://tideline.example"
+  },
+  "product": {
+    "name": "Tideline Platform",
+    "summary": "One platform for demand forecasting, replenishment and S&OP. Built for companies with 1,000 to 100,000 SKUs that have outgrown spreadsheets and ERP reorder points but do not want a 12-month enterprise planning project.",
+    "modules": [
+      {
+        "id": "forecast",
+        "name": "Forecast",
+        "type": "core",
+        "description": "Machine-learning demand forecasts at SKU-location-day level, with promotions, seasonality, holidays, weather and price effects.",
+        "keyCapabilities": [
+          "Forecasts per SKU, location and day, rolled up to any level",
+          "Explainable drivers on every forecast ('why is this number what it is')",
+          "Planner overrides with tracking of override accuracy",
+          "Promotion uplift and cannibalisation modelling",
+          "Intermittent-demand models for spare parts and long-tail items",
+          "New-product forecasting from look-alike items"
+        ]
+      },
+      {
+        "id": "replenish",
+        "name": "Replenish",
+        "type": "core",
+        "description": "Automated purchase-order and transfer proposals based on the forecast, lead times, MOQs and service-level targets.",
+        "keyCapabilities": [
+          "Safety-stock optimisation per SKU against a target service level",
+          "Lead-time variability modelling per supplier",
+          "MOQ, pack-size, pallet and container constraints",
+          "Store/branch transfers and multi-echelon (DC to store) planning",
+          "Planner approval queue with exceptions first"
+        ]
+      },
+      {
+        "id": "fresh",
+        "name": "Fresh",
+        "type": "add_on",
+        "description": "Shelf-life aware planning for perishable and date-sensitive goods.",
+        "keyCapabilities": [
+          "Ordering that accounts for remaining shelf life and FEFO",
+          "Near-expiry markdown suggestions",
+          "Waste tracking and waste-reduction reporting (supports CSRD reporting)",
+          "Daily ordering cycles for fresh categories"
+        ]
+      },
+      {
+        "id": "scenario",
+        "name": "Scenario",
+        "type": "add_on",
+        "description": "S&OP workspace and what-if scenario planning that connects demand, supply and finance.",
+        "keyCapabilities": [
+          "Monthly S&OP cycle workspace with sign-off steps",
+          "What-if scenarios on demand, price, supply disruptions and capacity",
+          "Volume-to-value: projections in money, working capital and margin",
+          "Pre-season and seasonal buy planning"
+        ]
+      },
+      {
+        "id": "supplier_portal",
+        "name": "Supplier Portal",
+        "type": "add_on",
+        "description": "Share forecasts with suppliers and collaborate on purchase orders.",
+        "keyCapabilities": [
+          "Forecast sharing per supplier",
+          "PO confirmation and lead-time updates from the supplier",
+          "Supplier performance scorecards"
+        ]
+      },
+      {
+        "id": "connect",
+        "name": "Connect",
+        "type": "core",
+        "description": "The integration layer: prebuilt connectors, file/SFTP import, REST API and data-warehouse sharing.",
+        "keyCapabilities": [
+          "Prebuilt ERP and e-commerce connectors",
+          "Nightly or intraday sync",
+          "REST API and webhooks",
+          "Data share to Snowflake, Databricks, BigQuery and Power BI"
+        ]
+      }
+    ],
+    "integrations": [
+      "SAP S/4HANA",
+      "SAP ECC 6.0",
+      "SAP Business One",
+      "Microsoft Dynamics 365 Finance & Operations",
+      "Microsoft Dynamics 365 Business Central",
+      "Microsoft Dynamics AX 2012 / NAV (file-based connector)",
+      "Oracle NetSuite",
+      "Exact Globe / Exact Online",
+      "Visma",
+      "Shopify / Shopify Plus",
+      "Adobe Commerce (Magento)",
+      "WooCommerce",
+      "Flat files over SFTP",
+      "REST API",
+      "Snowflake, Databricks, BigQuery data share",
+      "Power BI"
+    ],
+    "differentiators": [
+      "Explainable forecasts: planners see why, which builds trust and adoption",
+      "Live in 8-12 weeks for most mid-market customers, not 9-12 months",
+      "Built for planners and buyers, not data scientists",
+      "Transparent per-tier pricing with no per-user fees",
+      "EU-only data hosting, ISO 27001 and SOC 2 Type II"
+    ],
+    "typicalResults": [
+      "Forecast accuracy up 12-25 percentage points versus spreadsheet or ERP baselines",
+      "Inventory value down 15-30% at the same or better service level",
+      "Fresh and perishable waste down 20-35%",
+      "Service level up 3-8 percentage points",
+      "Around 40% less planner time on routine ordering"
+    ],
+    "freeOffers": [
+      {
+        "name": "Forecast Health Check",
+        "description": "Free two-week assessment. The prospect uploads 24 months of sales history; Tideline backtests its forecasts against their current method and returns a report on accuracy, excess stock and stockout risk."
+      },
+      {
+        "name": "Proof of Value (PoV)",
+        "description": "Free 3-4 week backtest on the prospect's own data, run by a Solutions Engineer for qualified opportunities at demo stage or later. Results are presented in a dedicated meeting."
+      }
+    ]
+  },
+  "pricing": {
+    "currency": "EUR",
+    "validFrom": "2026-01-01",
+    "tiers": [
+      {
+        "id": "starter",
+        "name": "Starter",
+        "annualPrice": 30000,
+        "limits": "Up to 5,000 active SKUs and 2 locations",
+        "includes": ["Forecast", "Replenish (basic: reorder proposals, no multi-echelon)", "Standard connectors", "Email support", "Onboarding webinars"],
+        "implementationFee": "EUR 8,000 fixed",
+        "typicalTimeToValue": "4-6 weeks"
+      },
+      {
+        "id": "growth",
+        "name": "Growth",
+        "annualPrice": 72000,
+        "limits": "Up to 25,000 active SKUs and 10 locations (EUR 6,000/yr per additional 5,000 SKUs or 5 locations)",
+        "includes": ["Forecast", "Replenish (full)", "All connectors", "Named Customer Success Manager", "99.5% monthly availability", "Business-hours support with 4-hour response", "Quarterly business reviews"],
+        "implementationFee": "EUR 20,000-35,000 depending on integrations",
+        "typicalTimeToValue": "8-12 weeks"
+      },
+      {
+        "id": "enterprise",
+        "name": "Enterprise",
+        "annualPrice": null,
+        "annualPriceFrom": 140000,
+        "limits": "Unlimited SKUs and locations",
+        "includes": ["All core modules", "Scenario and Fresh included", "SSO/SCIM", "Premium SLA (99.9%, 1-hour P1 response)", "Dedicated CSM and Solutions Architect", "Sandbox environment", "Custom data retention"],
+        "implementationFee": "EUR 45,000-90,000",
+        "typicalTimeToValue": "12-20 weeks"
+      }
+    ],
+    "addOns": [
+      { "id": "fresh", "name": "Fresh", "annualPrice": 12000, "availableOn": ["growth"], "description": "Shelf-life aware planning; included in Enterprise." },
+      { "id": "scenario", "name": "Scenario (S&OP)", "annualPrice": 18000, "availableOn": ["growth"], "description": "S&OP workspace and what-if scenarios; included in Enterprise." },
+      { "id": "supplier_portal", "name": "Supplier Portal", "annualPrice": 9000, "availableOn": ["growth", "enterprise"], "description": "Forecast sharing and PO collaboration with suppliers." },
+      { "id": "extra_capacity", "name": "Extra capacity (Growth)", "annualPrice": 6000, "availableOn": ["growth"], "description": "Per additional 5,000 SKUs or 5 locations." }
+    ],
+    "discountPolicy": [
+      "Account Executives may discount up to 10% on annual subscription.",
+      "VP Sales (Johan Berg) approves 10-20%.",
+      "Above 20% requires CEO and CFO approval and is rare.",
+      "3-year commitments typically get 8-12%, inside the limits above.",
+      "Implementation fees are discounted only with VP Sales approval.",
+      "There is no official startup or small-business discount programme."
+    ],
+    "paymentTerms": [
+      "Subscription billed annually in advance, net 30.",
+      "Quarterly billing possible for Enterprise or with VP Sales approval, with a 3% uplift.",
+      "Implementation: 50% at kickoff, 50% at go-live.",
+      "Annual price increase linked to CPI, capped at 5% in the standard contract."
+    ],
+    "pilots": "No paid pilots by default. A paid pilot (EUR 15,000-25,000 for 8 weeks, credited against year one if the customer signs) needs VP Sales approval."
+  },
+  "stages": [
+    {
+      "id": "new",
+      "name": "Warm lead",
+      "order": 1,
+      "description": "A warm lead with a named contact (referral, inbound, event or engaged outbound) that has not yet had a real discovery conversation.",
+      "exitCriteria": ["Discovery meeting booked and held with the contact"],
+      "defaultProbability": 5
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery",
+      "order": 2,
+      "description": "Understanding the prospect's situation, pains and goals.",
+      "exitCriteria": ["Pain confirmed and quantified roughly", "Rough budget range known", "Economic buyer identified", "Decision process outlined"],
+      "defaultProbability": 10
+    },
+    {
+      "id": "qualified",
+      "name": "Qualified",
+      "order": 3,
+      "description": "Need, budget, authority and timeline are confirmed well enough to invest a tailored demo.",
+      "exitCriteria": ["Tailored demo scheduled with the key stakeholders", "Champion identified"],
+      "defaultProbability": 25
+    },
+    {
+      "id": "demo",
+      "name": "Demo / evaluation",
+      "order": 4,
+      "description": "Tailored demo, technical evaluation and often a Proof of Value on the prospect's data.",
+      "exitCriteria": ["Stakeholders agree the solution fits", "Business case or ROI agreed in principle", "Proposal requested"],
+      "defaultProbability": 40
+    },
+    {
+      "id": "proposal",
+      "name": "Proposal",
+      "order": 5,
+      "description": "A written proposal with scope, price and timeline has been sent.",
+      "exitCriteria": ["Prospect gives verbal intent to buy", "Commercial or legal negotiation starts"],
+      "defaultProbability": 60
+    },
+    {
+      "id": "negotiation",
+      "name": "Negotiation",
+      "order": 6,
+      "description": "Commercial terms, procurement and legal review.",
+      "exitCriteria": ["Contract signed"],
+      "defaultProbability": 80
+    },
+    {
+      "id": "closed_won",
+      "name": "Closed won",
+      "order": 7,
+      "description": "Contract signed; handed over to Customer Success.",
+      "exitCriteria": [],
+      "defaultProbability": 100
+    },
+    {
+      "id": "closed_lost",
+      "name": "Closed lost",
+      "order": 8,
+      "description": "The prospect chose another option or not to buy.",
+      "exitCriteria": [],
+      "defaultProbability": 0
+    }
+  ],
+  "team": [
+    {
+      "id": "tm-sofia",
+      "name": "Sofia Lindgren",
+      "pronouns": "she/her",
+      "role": "Senior Account Executive",
+      "territory": "Nordics mid-market (Sweden, Norway)",
+      "email": "sofia.lindgren@tideline.example",
+      "phone": "+46 70 174 06 11",
+      "location": "Stockholm, Sweden",
+      "bio": "Eight years in B2B SaaS sales, the last three at Tideline. Previously sold warehouse software. Consistently top of the leaderboard.",
+      "personality": "Organised, direct, calm under pressure. Prepares thoroughly and is not afraid to tell a prospect a hard truth.",
+      "voiceMemoStyle": "Structured and candid. Often starts with 'Okay, notes on...' and numbers her points. Dry wit, clear verdicts, honest about her own mistakes. Usually records in taxis, at airports or walking to the station."
+    },
+    {
+      "id": "tm-marcus",
+      "name": "Marcus Ek",
+      "pronouns": "he/him",
+      "role": "Account Executive",
+      "territory": "Nordics SMB and Finland, Denmark",
+      "email": "marcus.ek@tideline.example",
+      "phone": "+46 70 174 06 23",
+      "location": "Stockholm, Sweden",
+      "bio": "Three years in sales, two at Tideline. Came from hospitality management. Great at building rapport.",
+      "personality": "Warm, chatty, energetic, optimistic. Builds relationships fast, sometimes over-invests in deals that will not close.",
+      "voiceMemoStyle": "Rambling and informal, lots of 'um', 'like', 'honestly'. Mentions food, the office, the weather and small talk. Goes on gut feeling and tends to be more optimistic than the facts. Sometimes admits he promised something he should not have."
+    },
+    {
+      "id": "tm-daniel",
+      "name": "Daniel Okafor",
+      "pronouns": "he/him",
+      "role": "Senior Account Executive",
+      "territory": "UK and Benelux",
+      "email": "daniel.okafor@tideline.example",
+      "phone": "+44 7700 900 412",
+      "location": "London, United Kingdom",
+      "bio": "Former management consultant (supply-chain practice), five years in enterprise SaaS sales. Joined Tideline to open the UK market in 2023.",
+      "personality": "Analytical, calm, quietly funny. Reads power dynamics in a room well. Skeptical of happy ears.",
+      "voiceMemoStyle": "Dry British humour, analytical. Separates 'on paper' from 'in reality', comments on who really holds power, scores the deal in his head. Short sentences."
+    },
+    {
+      "id": "tm-hannah",
+      "name": "Hannah Fischer",
+      "pronouns": "she/her",
+      "role": "Account Executive",
+      "territory": "DACH (Germany, Austria, Switzerland)",
+      "email": "hannah.fischer@tideline.example",
+      "phone": "+49 151 0000 4471",
+      "location": "Berlin, Germany",
+      "bio": "Former ERP consultant who moved into sales in 2022. Joined Tideline in January 2026 to build the DACH territory.",
+      "personality": "Thorough, careful, process-minded. Prepares long agendas. Worries about risks and formality, very reliable.",
+      "voiceMemoStyle": "Thorough and a bit anxious. Lists risks, follow-ups and who said what. Uses occasional German words ('genau', 'na ja', 'Mittelstand', 'Betriebsrat'). Sometimes second-guesses how she came across."
+    },
+    {
+      "id": "tm-priya",
+      "name": "Priya Raman",
+      "pronouns": "she/her",
+      "role": "Senior Solutions Engineer",
+      "email": "priya.raman@tideline.example",
+      "phone": "+46 70 174 06 37",
+      "location": "Stockholm, Sweden",
+      "bio": "Data scientist turned solutions engineer. Runs tailored demos, Forecast Health Checks and Proofs of Value across all territories.",
+      "personality": "Precise, patient, good at explaining models in plain language. Loves a hard data question."
+    },
+    {
+      "id": "tm-johan",
+      "name": "Johan Berg",
+      "pronouns": "he/him",
+      "role": "VP Sales",
+      "email": "johan.berg@tideline.example",
+      "phone": "+46 70 174 06 02",
+      "location": "Stockholm, Sweden",
+      "bio": "Leads the sales team of 14. Joins late-stage negotiations and approves discounts between 10% and 20%.",
+      "personality": "Charming, decisive, protective of price. Likes to close before quarter end."
+    },
+    {
+      "id": "tm-elin",
+      "name": "Elin Sjöberg",
+      "pronouns": "she/her",
+      "role": "Sales Development Representative",
+      "email": "elin.sjoberg@tideline.example",
+      "phone": "+46 70 174 06 48",
+      "location": "Stockholm, Sweden",
+      "bio": "SDR for the Nordics. Handles webinar follow-ups and outbound, books first meetings for the AEs.",
+      "personality": "Persistent, upbeat, concise."
+    },
+    {
+      "id": "tm-nora",
+      "name": "Nora Lind",
+      "pronouns": "she/her",
+      "role": "Customer Success Manager",
+      "email": "nora.lind@tideline.example",
+      "phone": "+46 70 174 06 55",
+      "location": "Stockholm, Sweden",
+      "bio": "Onboards new Nordic customers and runs quarterly business reviews.",
+      "personality": "Structured, friendly, practical."
+    }
+  ],
+  "competitors": [
+    {
+      "id": "kinetiq",
+      "name": "Kinetiq SCM",
+      "type": "Enterprise supply-chain planning suite",
+      "positioning": "Full end-to-end planning suite for large enterprises, often sold through ERP implementation partners and cloud marketplaces.",
+      "typicalPrice": "EUR 200,000-500,000 per year plus 6-12 month implementations",
+      "strengths": ["Very broad functionality", "Strong in manufacturing and production planning", "Big-brand safety for IT and boards", "Available on major cloud marketplaces"],
+      "weaknesses": ["Long and expensive implementations", "Complex for planners", "Expensive for mid-market"]
+    },
+    {
+      "id": "averly",
+      "name": "Averly Planning",
+      "type": "SMB forecasting tool",
+      "positioning": "Swedish, simple, spreadsheet-like forecasting and ordering tool for small and mid-sized companies.",
+      "typicalPrice": "EUR 15,000-40,000 per year",
+      "strengths": ["Cheap", "Familiar spreadsheet-like interface", "Quick to start"],
+      "weaknesses": ["Limited machine learning", "No shelf-life planning", "Weak multi-location support", "Small team"]
+    },
+    {
+      "id": "forecastly",
+      "name": "Forecastly",
+      "type": "Self-serve e-commerce app",
+      "positioning": "Self-serve inventory forecasting app for Shopify brands.",
+      "typicalPrice": "EUR 3,000-8,000 per year",
+      "strengths": ["Very cheap", "Self-serve setup in a day", "Native Shopify app"],
+      "weaknesses": ["Single-channel", "No B2B or wholesale", "Basic models", "No support for complex supply chains"]
+    },
+    {
+      "id": "erp_native",
+      "name": "ERP vendor's own planning module",
+      "type": "ERP-native planning",
+      "positioning": "The planning module or add-on from the prospect's existing ERP vendor.",
+      "typicalPrice": "Varies; often bundled into large ERP deals",
+      "strengths": ["One vendor", "Native data model", "IT departments like it"],
+      "weaknesses": ["Long projects", "Often requires the ERP upgrade first", "Planner usability"]
+    },
+    {
+      "id": "status_quo",
+      "name": "Status quo (spreadsheets, ERP reorder points)",
+      "type": "Do nothing",
+      "positioning": "Keep planning in Excel and the ERP's min/max or reorder-point logic.",
+      "typicalPrice": "No license cost; hidden cost in waste, stockouts and planner time",
+      "strengths": ["No change", "Planners are comfortable", "No budget needed"],
+      "weaknesses": ["Does not scale", "Depends on a few key people", "No transparency"]
+    },
+    {
+      "id": "in_house",
+      "name": "In-house build",
+      "type": "Build it yourself",
+      "positioning": "The prospect's own data team builds forecasting with open-source libraries.",
+      "typicalPrice": "Salaries of 2-4 data engineers/scientists, ongoing maintenance",
+      "strengths": ["Full control", "Fits their data exactly"],
+      "weaknesses": ["Takes 6-18 months to reach production quality", "Key-person risk", "Replenishment logic and planner UI are usually underestimated"]
+    }
+  ],
+  "referenceCustomers": [
+    {
+      "name": "Norrlands Dagligvaror AB",
+      "industry": "Grocery and food wholesale",
+      "country": "Sweden",
+      "customerSince": "2024-03",
+      "contact": "Maria Öhman, COO",
+      "results": ["Fresh waste down 31% in the first 12 months", "Forecast accuracy (1-MAPE) from 63% to 81%", "Buyers spend about 2 hours less per day on ordering"],
+      "referenceable": true
+    },
+    {
+      "name": "Ekberg Industri AB",
+      "industry": "Industrial components and spare parts",
+      "country": "Sweden",
+      "customerSince": "2023-09",
+      "contact": "Patrik Sandell, Supply Chain Director",
+      "results": ["Spare-parts service level from 88% to 96%", "Inventory value down 19% (SEK 34M)", "Live in 10 weeks on SAP ECC"],
+      "referenceable": true
+    },
+    {
+      "name": "Wild Fern Apparel Ltd",
+      "industry": "Fashion e-commerce (womenswear)",
+      "country": "United Kingdom",
+      "customerSince": "2024-08",
+      "contact": "Hollie Marsh, Head of Planning",
+      "results": ["Markdown spend down 24%", "Full-price sell-through up 11 percentage points", "Size-curve accuracy improved for 80% of styles"],
+      "referenceable": true
+    },
+    {
+      "name": "Nyström Bygghandel AB",
+      "industry": "Builders' merchant",
+      "country": "Sweden",
+      "customerSince": "2026-10",
+      "contact": "Erik Nyström, CEO",
+      "results": ["Onboarding in progress (signed October 2026)"],
+      "referenceable": false
+    }
+  ]
+}

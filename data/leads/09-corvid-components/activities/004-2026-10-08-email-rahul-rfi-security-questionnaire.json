@@ -1,0 +1,26 @@
+{
+  "id": "a-09-004",
+  "leadId": "lead-09",
+  "type": "email",
+  "date": "2026-10-08T17:41:00+01:00",
+  "title": "Rahul introduces himself with an RFI and a 120-question security questionnaire",
+  "ownerId": "tm-daniel",
+  "summary": "Rahul Mehta takes over the evaluation. He sends Corvid's RFI (five vendors, due 16 October via Louise Grant's supplier portal) and the Halberd Group security questionnaire (120 questions, due 23 October), and asks for a 60-minute technical session on 22 October without a demo or a salesperson.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-09-rfi",
+  "direction": "inbound",
+  "from": { "name": "Rahul Mehta", "email": "rahul.mehta@corvidcomponents.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [
+    { "name": "Gemma Clarke", "email": "gemma.clarke@corvidcomponents.example" },
+    { "name": "Louise Grant", "email": "louise.grant@corvidcomponents.example" }
+  ],
+  "subject": "Corvid Components: demand planning RFI and supplier security questionnaire",
+  "body": "Daniel,\n\nGemma has briefed me on your conversation and passed on your one-pager, which I appreciated for its lack of adjectives. I'm Head of IT at Corvid and I'll be running our evaluation of demand-planning tools. Gemma remains the business owner; I own the process.\n\nSo we start on the same page:\n\n1. RFI. Attached. It has gone to five vendors. Responses through Louise Grant's supplier portal (Louise is copied and will send you a login) by 17:00 on Friday 16 October. Late responses are not scored. Please answer the questions we asked rather than the ones you wish we had asked.\n\n2. Security questionnaire. Also attached: the Halberd Group supplier security questionnaire, version 4, 120 questions. Due Friday 23 October. Where the answer is 'no' or 'not yet', say so. I score honesty above optimism. Evidence (certificates, policies, the SOC 2 report) can be referenced by name for now; I'll ask for what I need, and I'm happy to sign an NDA for anything confidential.\n\n3. Technical session. I'd like 60 minutes with someone who can answer questions on architecture, identity, data residency, integration with D365 F&O and Snowflake, and how your models work. Not a demo, and not a salesperson, no offence intended. You're welcome to attend. I can do Thursday 22 October at 10:00.\n\n4. Scope. For the avoidance of doubt, Corvid has not decided to buy anything. A legitimate outcome of this process is that we change nothing, or that we improve master planning inside F&O.\n\nRegards,\nRahul\n\nRahul Mehta\nHead of IT\nCorvid Components Ltd\n+44 7700 900 586",
+  "attachments": [
+    { "fileName": "Corvid_RFI_Demand_Planning_2026.pdf" },
+    { "fileName": "Halberd_Group_Supplier_Security_Questionnaire_v4.xlsx" }
+  ]
+}

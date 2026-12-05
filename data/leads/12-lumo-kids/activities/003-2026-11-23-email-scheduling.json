@@ -1,0 +1,20 @@
+{
+  "id": "a-12-003",
+  "leadId": "lead-12",
+  "type": "email",
+  "date": "2026-11-23T09:05:00+01:00",
+  "title": "Marcus proposes a 20-minute intro call on Friday 27 November",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus proposes a 20-minute intro call on Friday 27 November at 11:00 Finnish time and offers to move it if Black Friday gets in the way.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-12-outreach",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Sanna Virtanen", "email": "sanna.virtanen@lumokids.example" }],
+  "cc": [],
+  "subject": "Re: Size curves for kids who keep growing",
+  "body": "Hi Sanna,\n\nTotally fine that it's just an intro, and thanks for being upfront about Petri, that's really helpful!\n\nHow about Friday 27 November at 11:00 your time (10:00 here in Stockholm), 20 minutes? I'll call your mobile, no slides, no homework. And if Black Friday turns out to be crazy (I'm guessing it will), just move it, no problem at all.\n\nAlso, \"can you send us size 98\" is going straight into my notebook.\n\nThanks!\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23",
+  "attachments": []
+}

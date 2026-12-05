@@ -1,0 +1,57 @@
+{
+  "id": "doc-15-tco",
+  "leadId": "lead-15",
+  "type": "tco_analysis",
+  "title": "Pawtrail Nordic: Build versus Buy, 3-Year Total Cost of Ownership (draft)",
+  "version": "0.3",
+  "date": "2026-12-04",
+  "authorId": "tm-marcus",
+  "status": "draft",
+  "summary": "Draft three-year TCO comparing Tideline Growth (EUR 284,000) with an in-house build. A forecast-only build as scoped by the CTO costs about EUR 198,000 but leaves out replenishment, planner workflow and write-back; a like-for-like build costs about EUR 348,000 and goes live six to seven months later, with an indicative cost of delay of EUR 95,000-111,000. Salary figures come from Felicia Holm via Ahmed; all assumptions are open for Pawtrail to change.",
+  "sections": [
+    {
+      "heading": "Purpose and status",
+      "body": "Ahmed asked for an honest comparison of buying Tideline against building forecasting and replenishment with Pawtrail's own data team, using real internal costs rather than vendor guesses. This is draft 0.3, prepared by Marcus Ek with the technical scope reviewed by Priya Raman (Senior Solutions Engineer). It is meant to be challenged: every assumption is listed so Jakob, Felicia and Ahmed can change the inputs. Where we were unsure, we leaned towards the cheaper build estimate."
+    },
+    {
+      "heading": "Method",
+      "body": "Horizon: three years (January 2027 to December 2029). Costs are cash and internal time, in EUR at 11.0 SEK/EUR, undiscounted. Internal time is costed at a fully loaded SEK 88,000 per FTE-month (about EUR 8,000), the figure Felicia Holm gave Ahmed for a data engineer or data scientist (salary, employer contributions, pension, equipment and overhead). One FTE-year is therefore about EUR 96,000. Benefits (lower inventory, fewer stockouts, less expiry) are assumed to be similar once each option is live, so they are not in the totals; the difference in when they start is shown separately as cost of delay."
+    },
+    {
+      "heading": "Key assumptions",
+      "body": "1. Scope: about 7,500 SKUs, one main warehouse plus the Svedala overflow site, Business Central, Shopify Plus, the in-house WMS and the auto-ship engine. 2. Tideline at list price: Growth tier EUR 72,000 a year, no discount. A three-year commitment typically gets 8-12%, which is not assumed here. CPI-linked increases (capped at 5% a year) are not included. 3. Implementation fee EUR 20,000, the bottom of the Growth range; integrating the in-house WMS by API or file could push it towards EUR 25,000-35,000. 4. Infrastructure for a build (compute, storage, monitoring, tooling) EUR 500 a month. 5. Build effort estimates are Priya's, based on what Tideline's own platform needed for comparable scope, and are deliberately conservative (low). 6. Go-live: Tideline 8-12 weeks after kickoff; like-for-like build about 9 months after start."
+    },
+    {
+      "heading": "Option A: Buy Tideline Growth",
+      "body": "Subscription: 3 x EUR 72,000 = EUR 216,000. Implementation fee (one-off): EUR 20,000. Internal implementation effort: about 2.5 FTE-months (Ahmed around 1 month, a data engineer around 1.5 months for the WMS feed and the BigQuery data share) = EUR 20,000. Internal run effort after go-live: about 0.1 FTE for data checks and administration, 3.5 FTE-months over the period = EUR 28,000. Three-year total: EUR 284,000. Includes forecasting, replenishment proposals with supplier lead-time variability and MOQ/pallet constraints, the planner approval queue, explainable drivers, REST API and webhooks, a BigQuery data share of forecasts and drivers, a named Customer Success Manager and support. Forecasts and data remain Pawtrail's; customer data is never used to train models for other customers."
+    },
+    {
+      "heading": "Option B: Build, forecasts only (CTO's estimate)",
+      "body": "Build: two people for three months = 6 FTE-months = EUR 48,000. Maintenance and retraining: 0.5 FTE for the remaining 33 months = 16.5 FTE-months = EUR 132,000. Infrastructure: 36 x EUR 500 = EUR 18,000. Three-year total: EUR 198,000. This is cheaper on paper than Option A, and we want to say that plainly. It is also a different scope: it produces SKU-level forecasts in BigQuery, but ordering would still run through Ahmed's current SQL and Business Central reorder points. Not included: safety stock against a service-level target, supplier lead-time variability (for example the German dry-food supplier at 6 to 21 days against a promised 10), MOQ and pallet rounding, best-before caps, an approval workflow for planners, exception alerts and write-back of proposals into Business Central. The Health Check suggests most of the stock and stockout effect comes from replenishment logic rather than the forecast alone."
+    },
+    {
+      "heading": "Option C: Build, like-for-like",
+      "body": "Forecasting with stockout censoring, the auto-ship schedule as known demand, weather and campaign features, and intermittent-demand models for the long tail: 8 FTE-months = EUR 64,000. Replenishment engine (safety stock per service level, lead-time variability per supplier, MOQ and pallet rules, best-before caps): 6 FTE-months = EUR 48,000. Planner workflow and UI (approval queue, exceptions, override tracking) and write-back to Business Central: 5 FTE-months = EUR 40,000. Testing, backtesting harness, monitoring and hardening: 2 FTE-months = EUR 16,000. Build subtotal: 21 FTE-months = EUR 168,000, about 9 months elapsed with two to three people. Maintenance and improvement: 0.75 FTE for the remaining 27 months = 20.25 FTE-months = EUR 162,000. Infrastructure: EUR 18,000. Three-year total: EUR 348,000."
+    },
+    {
+      "heading": "Summary",
+      "body": "Option A, buy Tideline Growth: EUR 284,000 over three years, live about 3 months after kickoff, about 6 FTE-months of internal time. Option B, build forecasts only: EUR 198,000, live about 3-4 months after start, 22.5 FTE-months of internal time, replenishment and workflow not included. Option C, build like-for-like: EUR 348,000, live about 9 months after start, 41.25 FTE-months of internal time. Against like-for-like scope, buying is about EUR 64,000 cheaper over three years before cost of delay and frees roughly 35 FTE-months of the data team."
+    },
+    {
+      "heading": "Cost of delay and benefits (not in the totals)",
+      "body": "From the Health Check (12 November) and Ahmed's figures: about SEK 6.8M of stock above the recommended policy at a 97% service level; the Svedala overflow warehouse at SEK 140,000 a month; expiry write-offs of SEK 2.1M in 2025; stockouts on 7.2% of top-500 SKU-weeks (about SEK 8M of lost or delayed sales over 12 months). If the overflow site can be given up and expiry falls by a cautious 20%, each month without a full solution costs about SEK 175,000 (about EUR 15,900). Option C goes live six to seven months after Option A, an indicative EUR 95,000-111,000 of delay. Releasing SEK 6.8M of working capital ahead of the Series C is not valued here but is likely to matter to Sara and Felicia."
+    },
+    {
+      "heading": "Sensitivities",
+      "body": "Each SEK 10,000 change in the fully loaded cost per FTE-month moves Option A by about EUR 5,000, Option B by about EUR 20,000 and Option C by about EUR 37,500. A three-year commitment at a typical 8-12% discount would lower Option A by about EUR 17,000-26,000. If the WMS integration takes the implementation fee to EUR 35,000, Option A rises to EUR 299,000. If Jakob's team could deliver Option C in half the estimated effort, it would cost about EUR 264,000, roughly level with Option A, but would still go live later."
+    },
+    {
+      "heading": "Not captured and open questions",
+      "body": "Not captured: what the data team would not build in 2027 if it builds this (the recommendation engine, the auto-ship churn model, Finland launch support); key-person risk if the one data scientist leaves; planner adoption. Open questions for Pawtrail: 1) Is SEK 88,000 per FTE-month right for Felicia's model? 2) Does Jakob agree with the scope of Option C, and would he cost it differently? 3) Can marketing share a campaign calendar, which matters for either option? 4) Does Sara value earlier working-capital release before the Series C? 5) Tideline to confirm what evaluation access to the API can be offered to Jakob's team before signing (a dedicated sandbox is part of the Enterprise tier, not Growth)."
+    },
+    {
+      "heading": "Next steps",
+      "body": "Ahmed and Felicia review the inputs; Jakob challenges the build scope. Marcus and Priya update to version 0.4. Proposed walkthrough with Sara, Jakob and Ahmed on 16 December, before the Q1 planning on 17-18 December."
+    }
+  ]
+}

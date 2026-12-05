@@ -1,0 +1,22 @@
+{
+  "id": "a-14-001",
+  "leadId": "lead-14",
+  "type": "email",
+  "date": "2026-07-08T09:12:00+01:00",
+  "title": "Daniel replies to Gabriela's website form and proposes a discovery call",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel answers Gabriela Rossi's website enquiry about Tideline Fresh and being live before Easter 2027. He sends the Fresh product sheet, proposes a 45-minute Zoom on 15 July and asks three preparation questions about seasonal SKUs, the ERP and write-offs.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-fresh-module"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-14-inbound",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Gabriela Rossi", "email": "gabriela.rossi@maisonlefevre.example" }],
+  "cc": [],
+  "subject": "Tideline Fresh for Maison Lefèvre: a first conversation",
+  "body": "Dear Gabriela,\n\nThank you for your note through our website yesterday. Chocolate with a shelf life, three seasons and an Easter deadline: you have described the problem more precisely in four lines than most people manage in an hour, so I will try to be equally brief.\n\nI look after Belgium and the Netherlands for Tideline from London (the Eurostar staff and I are on first-name terms). I have attached the product sheet for Fresh, which covers the shelf-life side. The seasonal side, launches with no history and moving holidays such as Easter, sits in the core forecasting, and that is usually the more interesting conversation.\n\nWould 45 minutes on Zoom work next week? I could do Wednesday 15 July at 10:00 or 14:00 Brussels time, or suggest another slot.\n\nThree questions, only if you have the answers to hand:\n1. Roughly how many of your SKUs are seasonal one-offs each year?\n2. Which ERP do you run, and where does the seasonal plan actually live today?\n3. What did last season's leftovers cost you, even approximately?\n\nOn Easter 2027: it falls on 28 March, eight days earlier than this year. If you need to be live for it, the calendar is already a stakeholder.\n\nBest regards,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Tideline_Fresh_Product_Sheet.pdf", "materialId": "mat-fresh-module" }
+  ]
+}

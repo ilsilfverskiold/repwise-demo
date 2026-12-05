@@ -1,0 +1,487 @@
+{
+  "id": "a-10-007",
+  "leadId": "lead-10",
+  "type": "online_meeting",
+  "date": "2026-11-17T10:00:00+01:00",
+  "title": "Proof of Value results with Lena Brandt, Michaela Steiner and Andreas Pichler",
+  "ownerId": "tm-hannah",
+  "summary": "Priya presents the Proof of Value, starting with euros as the CFO asked. In a rolling backtest over 26 weeks (May-October 2026), simulated in-scope write-offs fall from EUR 2.21M with the legacy plan to EUR 1.72M with Tideline (-22%, about EUR 0.97M a year); the legacy simulation is within 3% of booked write-offs. Accuracy (1 - WMAPE at SKU x delivery point x week, lag 1 week) rises from 66.1% to 78.4%; promotion-week error falls from 47.8% to 31.6%; simulated service level from 96.4% to 97.1%; bias from +6.8% to +1.2%. The biggest gain is on promotions changed after first entry; on big flyer promotions the model plus Andreas's final estimate is best. Caveats: milk surplus not modelled, the holdout includes the August heat wave, 37 promotions without end dates, 11% of SKU-weeks without a legacy forecast excluded on both sides. Michaela Steiner is constructive, asks for a conservative range for the board and how savings would be measured after go-live, and signals questions on contract terms. Andreas says the method was fair but cannot promise his team will keep the calendar up to date every day. Proposal promised for 24 November.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-10-pov-results"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 60,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Lena Brandt",
+      "title": "Head of S&OP",
+      "side": "prospect",
+      "personId": "p-10"
+    },
+    {
+      "name": "Michaela Steiner",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-10-2"
+    },
+    {
+      "name": "Andreas Pichler",
+      "title": "Sales Director",
+      "side": "prospect",
+      "personId": "s-10-4",
+      "leftEarly": true
+    }
+  ],
+  "agenda": [
+    "What we agreed to measure, and how (two minutes)",
+    "Results in euros: simulated write-offs and service level",
+    "Forecast accuracy: all weeks, promotion weeks, bias",
+    "Promotions in detail: as planned, changed, and the overrides",
+    "Caveats and what we did not measure",
+    "Questions, and the way to a proposal and the board"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:04",
+      "text": "Guten Morgen. Frau Steiner, welcome, and thank you for making time. I'm Hannah Fischer, and this is Priya Raman, who ran the Proof of Value."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:00:48",
+      "text": "Guten Morgen. Michaela is fine. Lena told me you'll start with euros. I'm holding you to that."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:20",
+      "text": "Euros first, I promise. Good morning, everyone. Andreas, good morning."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:01:41",
+      "text": "Morning. I have forty minutes, then the chain. You know."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:03",
+      "text": "Then the promotions part comes before minute forty, Andreas. We sent the full report this morning; Priya will go through the key pages, and I'd suggest questions at any time. Priya?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:56",
+      "text": "Two minutes on what we agreed, because it matters for how much you can trust the rest. We used twenty-four months of your data. We trained on the first eighteen and then rolled through the last six, May to October 2026: twenty-six Mondays. Every Monday the model only saw what you knew on that Monday, including the promotion calendar as it was that day, and planned one week ahead, which is when your milk plan is fixed. Your legacy-tool snapshots, with the planners' promotion additions, got exactly the same treatment. Lena and Andreas agreed the method in writing before I ran anything."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:05:37",
+      "text": "And who checked that you didn't, how do you say, tune it afterwards?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:03",
+      "text": "Good question. The method page has a date, the twenty-eighth of October, and the model configuration was fixed before the first holdout Monday. Lena has the logs, and she can rerun any week if she wants. I'd honestly encourage her to."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:07:12",
+      "text": "I already reran three weeks on Sunday. [laughter] Same numbers."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:07:33",
+      "text": "Of course you did. Okay. Euros."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:48",
+      "text": "Page three. In scope are the write-offs Lena called planning-related: expired finished goods in your warehouses and rejections and returns from the chains. Over the six months, if you had produced to the legacy plan with your shelf-life rules, the simulation gives two point two one million euros of write-offs. If you had produced to Tideline's plan, one point seven two million. That's minus twenty-two percent, about four hundred and eighty-five thousand euros in six months, or about nine hundred and seventy thousand a year."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:10:04",
+      "text": "Two point two one is a simulation. What did we actually book in those six months?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:34",
+      "text": "Two point two seven million. So the simulation of the legacy plan is within three percent of your books. That's why I trust the comparison: the simulation isn't flattering the old plan or punishing it."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:11:33",
+      "text": "Within three percent. Okay. That's good. And service level?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:11:53",
+      "text": "Simulated delivery service level to the chains' DCs goes from ninety-six point four to ninety-seven point one percent. So the waste doesn't come down by delivering less. It comes down by producing more of the right thing at the right age."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:13:02",
+      "text": "That's important, Michaela. If we cut waste by being short, the chains fine us and Andreas has a bad week."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:13:38",
+      "text": "I have a bad week anyway. [laughter]"
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:13:55",
+      "text": "Nine hundred and seventy thousand a year. Is that a realistic number or a best case? I have to defend it in front of farmers."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:39",
+      "text": "It's the simulated result, assuming the plants produce to the plan. In reality there'll be days when the plant can't, or someone overrides for a good reason. If I were writing the board paper, I'd say: the backtest shows about one million a year, and we plan with a range of six hundred thousand to one million. I'd rather you over-deliver."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:16:18",
+      "text": "Six hundred thousand to one million. That I can defend. Go on."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:16:42",
+      "text": "Before you go on, Priya, by category? I want to know where it comes from."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:11",
+      "text": "Page five. Cup yoghurt minus twenty-nine percent, drinking yoghurt minus twenty-four, desserts minus eighteen, fresh milk minus fourteen, ESL milk minus nine. Fresh milk has the shortest shelf life, but it has few promotions and very stable demand, so there's less to gain. The yoghurts are where promotions and the customer windows come together. That's about two thirds of the euros."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:18:50",
+      "text": "Exactly as I'd have guessed. Good. That's believable for the board, it's not magic, it's yoghurt."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:19:21",
+      "text": "And stock? Does the finished-goods stock go down? Does it tie up less cash?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:48",
+      "text": "A little. The simulated average stock in the fresh warehouses is about six percent lower. For products that turn every few days that's not much cash, a few hundred thousand euros once. I wouldn't put it in the board paper as a main argument."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:21:01",
+      "text": "No. Our cash is in the cheese cellars, not in the yoghurt. Okay, accuracy."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:29",
+      "text": "Page four, accuracy. One minus weighted MAPE, at SKU, delivery point and week, one week ahead. All weeks: the legacy plan sixty-six point one percent, Tideline seventy-eight point four. Promotion weeks only, as forecast error: forty-seven point eight percent for the legacy plan, thirty-one point six for Tideline. That's down by about a third. And bias, which I always report separately: the legacy plan over-forecast by six point eight percent on average, Tideline by one point two."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:23:32",
+      "text": "Six point eight over. That's the dip. We always plan the week after a promotion as if nothing happened."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:07",
+      "text": "Most of it, yes. About two thirds of the over-forecast sits in the two weeks after promotions. And that's also where a big part of the write-off reduction comes from. It's the same story as the fifty-eight percent in the sample."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:25:15",
+      "text": "Lena, the forty-seven point eight, is that your forty-eight percent from last year?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:25:41",
+      "text": "Same definition, different period. Last year I measured forty-eight. So yes, it's very close, which is reassuring."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:13",
+      "text": "Andreas, now promotions, because you have to leave. Page six. We agreed three groups. Promotions that happened as planned: the legacy plan with your estimates thirty-eight point five percent error, Tideline twenty-nine. Promotions that changed after first entry, moved or a different discount: legacy seventy-one point two percent, Tideline thirty-nine point five. That's the biggest difference in the whole Proof of Value."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:27:54",
+      "text": "Because the chain moved them and your model read my spreadsheet the same night."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:21",
+      "text": "Exactly. It read the calendar version that existed that Monday. The legacy plan only got the change when the spreadsheet reached planning. So honestly, a big part of that gain is your spreadsheet, used as data."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:29:22",
+      "text": "So my spreadsheet is better than the legacy tool. [laughter] I'll tell Georg that."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:49",
+      "text": "Please do. And the third thing, the one I promised you in Salzburg. For the big flyer promotions, pages one to three, we tested your final estimate as an override on top of the model. That combination had the lowest error of everything: twenty-seven point one percent. Better than the model alone, and better than your estimate alone."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:31:24",
+      "text": "Better than the model alone."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:31:37",
+      "text": "Better than the model alone. On the small promotions without a flyer, the model alone was better. Which is what we thought."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:32:17",
+      "text": "So the rule writes itself. Andreas does the big ones, the model does the rest."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:32:46",
+      "text": "Hm. And the cancelled ones?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:00",
+      "text": "Excluded, as you asked. Nineteen in the holdout. They're in the normal weeks as normal weeks, nothing else."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:33:33",
+      "text": "Okay. And the thirty-seven without end date? Those are mine, I know. 2025 mostly."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:00",
+      "text": "Eleven of them fall in the holdout. I treated them as one calendar week, Monday to Sunday, on both sides, because that's what the planners did too. Where the chain actually ran Thursday to Wednesday, both plans are a bit wrong. It's on the caveats page."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:35:16",
+      "text": "Fair. Okay. My view, since Georg will ask me. The method was fair. You did what you said, you took my two points. The numbers, I believe them."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:36:05",
+      "text": "Thank you, Andreas. That means a lot, honestly."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:36:23",
+      "text": "Wait, I'm not finished. The numbers assume my people write every change the same day. Every day. Fourteen chains. I can't promise that. When it's Friday at five and the chain calls, the key account manager goes home. So the number is real if we work differently. That's not software, that's my people."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:37:50",
+      "text": "That's completely right, and I'd put it in the board paper exactly like that. The result depends on the calendar being data on the same day. We can make it easy, two columns and a check every evening, but we can't make it happen."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:39:03",
+      "text": "And I'll help, Andreas. Not police. Help."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:39:20",
+      "text": "We'll see. I have to go to the chain. Michaela, call me if you want my view on the money. Servus."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:39:50",
+      "text": "Servus, Andreas. Danke."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:39:58",
+      "text": "Priya, the caveats, please. I'd like Michaela to hear them from us, not find them later."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:40:22",
+      "text": "Page eight. Four things. One, the milk. The one point six million of surplus milk and raw-material losses is not in the Proof of Value. It depends on decisions in S&OP that I can't simulate fairly. Scenario should help there, but I haven't measured it, so I don't count it."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:41:26",
+      "text": "So the one million is without the milk."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:41",
+      "text": "Without the milk. Two, the holdout includes the August heat wave. Both plans did badly in those three weeks, Tideline somewhat less badly. I didn't remove those weeks, because the board would rightly ask about them. Three, the thirty-seven promotions without end dates, Andreas just asked. Four, about eleven percent of the SKU, delivery point and week combinations in the holdout had no legacy forecast. Mostly new products, new listings at a DC, and small combinations the legacy tool simply didn't forecast. We excluded those weeks on both sides, so nobody gets an advantage."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:43:38",
+      "text": "And my February gap?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:47",
+      "text": "Outside the holdout, so it didn't matter. It's only in the training period, and the model doesn't use the legacy forecasts for training."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:44:19",
+      "text": "Good. I was worried about it for two weeks. [laughter]"
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:44:36",
+      "text": "Eleven percent excluded. Is that a lot? I don't know these things."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:44:55",
+      "text": "It's more than I'd like. But in volume it's only about four percent of the cases shipped, because those combinations are small. And excluding them on both sides is the fair choice. In real life, Tideline would forecast those too, but I can't compare them with anything."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:45:56",
+      "text": "Okay. My questions. First: after go-live, how do we know we actually get the savings? Not in a simulation. In the books."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:46:27",
+      "text": "May I take that one? In the implementation, the first thing we agree with your finance team is the baseline: write-offs by reason code over the last twelve months, the same definitions as in this Proof of Value. Then we report against it every month, and there's a formal review at ninety days. Your team already checked the write-off data against the books for this Proof of Value, within zero point four percent, so the baseline is almost done."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:48:06",
+      "text": "And if we don't reach it?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:48:18",
+      "text": "Then we sit down and find out why, with the 'Why this number?' history and the overrides. Is it the forecast, the rules, the calendar, the plant? I'd rather promise you transparency than a guarantee I can't keep."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:49:08",
+      "text": "Transparency I'll take. A guarantee I wouldn't believe anyway. Second question. Price. Lena told me Enterprise, around a hundred and fifty thousand a year plus implementation. Is that still right?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:49:49",
+      "text": "It is. The proposal will be with you on the twenty-fourth. Our Enterprise list price for your scope is a hundred and fifty-five thousand a year, implementation around sixty-five thousand, once. For a three-year term there's a discount, and I'll put the exact numbers in writing."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:50:48",
+      "text": "Three years. Then I'll have questions on the terms. We're a cooperative, Frau Fischer, Hannah. Our cash follows the milk money: we pay the farmers every month, and our big customer payments come in quarterly rhythms. And a three-year contract with a price that goes up every year is difficult to explain to the board."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:51:59",
+      "text": "I understand. Please send me the questions when you have the proposal, and I'll see what is possible. I don't want to promise anything on the phone that I then have to take back."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:52:44",
+      "text": "That's a good answer. Most vendors promise everything on the phone. [laughter] And the first year is above our two hundred thousand, I guess, with the implementation."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:53:21",
+      "text": "It will be a little above, yes. I'll show it clearly in the proposal, year by year, so there's no surprise."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:53:51",
+      "text": "Good. Third. One sentence for the board: what does it cost, what does it save?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:54:13",
+      "text": "Try this: 'On two years of our own data, Tideline would have cut planning-related write-offs by about a fifth, roughly six hundred thousand to one million euros a year, at a cost of about one hundred and fifty thousand euros a year.'"
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:55:08",
+      "text": "On our own data. That's the important part. Lena, put it in."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:55:27",
+      "text": "Already in. [laughter] Priya, one more for me. The heat-wave weeks. What was the accuracy there?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:55:51",
+      "text": "Legacy fifty-eight point nine, Tideline seventy point two, for the three weeks. Both bad. The model saw the temperature, but it didn't know the milk would be short. That's a Scenario question, not a forecast question."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:56:39",
+      "text": "Which is the other half of the project. Okay. I'm, honestly, I'm very happy. And a little emotional, it's my data. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:57:10",
+      "text": "Then the next steps. Proposal on the twenty-fourth. Lena, you start the board paper, and I'd be happy to help with the structure. And Georg's reference call. The customer in Sweden has offered the second of December, if Georg can do it."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:58:05",
+      "text": "I'll ask him. He'll do it if it's in the morning."
+    },
+    {
+      "speaker": "Michaela Steiner",
+      "timestamp": "00:58:23",
+      "text": "Thank you, both. That was clear. I'll read the report tonight, the whole thing. Including the caveats page, first."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:58:50",
+      "text": "Page eight. That's the page I'd read first too. Thank you, Michaela."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the written proposal with year-by-year costs, the three-year discount and terms",
+      "due": "2026-11-24"
+    },
+    {
+      "owner": "Michaela Steiner",
+      "description": "Read the PoV report and send questions on contract and payment terms after the proposal",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Lena Brandt",
+      "description": "Start the board paper using the PoV range (EUR 0.6-1.0M a year) and the caveats",
+      "due": "2026-12-04"
+    },
+    {
+      "owner": "Lena Brandt",
+      "description": "Ask Georg Huber to take the reference call with the Swedish customer on 2 December (morning)",
+      "due": "2026-11-20"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send Lena the backtest logs and the configuration for her own reruns",
+      "due": "2026-11-18"
+    }
+  ],
+  "repNotes": "PoV results landed. Write-offs in scope -22% (EUR 2.21M -> 1.72M over 26 wks, ~EUR 0.97M/yr), legacy simulation within 3% of the books. 1-WMAPE 66.1% -> 78.4%; promo WMAPE 47.8% -> 31.6%; service 96.4% -> 97.1%; bias +6.8% -> +1.2%. Biggest gain on changed promos (71.2% -> 39.5%); model + Andreas's override best on big flyer promos (27.1%) - he liked that. Andreas: 'method fair, I believe the numbers' BUT can't promise his team writes changes the same day. Michaela constructive: wants range (0.6-1.0M) for board, baseline after go-live; flagged terms: cooperative cash rhythm, dislikes a price that rises every year on 3 years. Price lock request coming. Talk to Johan this week."
+}

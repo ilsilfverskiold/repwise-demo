@@ -1,0 +1,26 @@
+{
+  "id": "a-10-008",
+  "leadId": "lead-10",
+  "type": "email",
+  "date": "2026-11-24T11:20:00+01:00",
+  "title": "Hannah sends the proposal and the Proof of Value report",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah sends Lena and Michaela Steiner the proposal: Enterprise with Fresh and Scenario, EUR 155,000 list, EUR 142,600 a year on a 3-year term (8% discount), implementation EUR 65,000, so year one is EUR 207,600, slightly above the EUR 200,000 budget line. She attaches the final PoV report, sets out the year-by-year costs, the standard terms (annual billing, CPI capped at 5%, implementation 50/50) and invites Michaela's questions on terms. Georg Huber's reference call is confirmed for 2 December.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-10-proposal", "doc-10-pov-results"],
+  "threadId": "thr-10-proposal",
+  "direction": "outbound",
+  "from": { "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" },
+  "to": [
+    { "name": "Lena Brandt", "email": "lena.brandt@alpenmilch-salzburg.example" },
+    { "name": "Michaela Steiner", "email": "michaela.steiner@alpenmilch-salzburg.example" }
+  ],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Alpenmilch x Tideline: proposal and Proof of Value report",
+  "body": "Dear Lena, dear Michaela,\n\nas promised on 17 November, please find attached our proposal and the final report of the Proof of Value. Thank you again for the open discussion, and Michaela, for reading the caveats page first. That is exactly how it should be read.\n\nThe proposal in short:\n\n1. Scope: Tideline Enterprise with Forecast, Replenish, Connect, Fresh and Scenario, for the fresh plants in Salzburg and St. Johann and all delivery points, with cheese in Scenario as milk use and cellar capacity. Unlimited users, single sign-on through Entra ID, EU-only hosting.\n2. Subscription: list price EUR 155,000 a year. On a three-year term we offer 8% discount: EUR 142,600 a year.\n3. Implementation: EUR 65,000 once, about 14 weeks. Kickoff in February 2027, go-live of the fresh planning in May 2027, before the summer season, and the first S&OP cycle in Scenario in June. The legacy tool can then be switched off well before the end of 2027.\n4. Year by year (three-year term): year one EUR 207,600 (subscription EUR 142,600 plus implementation EUR 65,000), years two and three EUR 142,600 each, before any CPI adjustment. Total over three years: EUR 492,800.\n5. Standard terms: subscription billed annually in advance, net 30 days; implementation invoiced 50% at kickoff and 50% at go-live; the annual price adjusted in line with CPI, capped at 5% a year.\n\nI want to be transparent about one point: year one is EUR 7,600 above the EUR 200,000 in the digitalisation budget. I have shown it clearly in section 6 of the proposal rather than hiding it in the timing of invoices. Michaela, you mentioned on 17 November that you would have questions on the terms and on the cooperative's cash rhythm. Please send them to me, ideally this week, and I will clarify internally what is possible before Lena's board paper is final.\n\nThe Proof of Value report is the final version of what Priya presented, with one addition you asked for: the conservative range for the board (EUR 0.6-1.0 million a year in planning-related write-offs) next to the backtest result (about EUR 0.97 million).\n\nOn references: Georg's call with our customer in Sweden is confirmed for Wednesday, 2 December, at 9:00. I will send Georg the dial-in separately and I will not be on the call unless he asks me to be.\n\nThe proposal is valid until 31 January 2027, so that it covers the board meeting on 22 January. Lena, I am happy to help with the board paper in any way that is useful: the structure, the numbers, a version of the slides for a farmer board. Shall we find an hour next week?\n\nWith kind regards / Freundliche Grüße\nHannah\n\nHannah Fischer\nAccount Executive DACH, Tideline\nTideline Technologies AB, Berlin office\n+49 151 0000 4471\nhannah.fischer@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Alpenmilch_Salzburg_2026-11-24.pdf", "documentId": "doc-10-proposal" },
+    { "fileName": "Tideline_PoV_Results_Alpenmilch_Salzburg_final.pdf", "documentId": "doc-10-pov-results" }
+  ]
+}

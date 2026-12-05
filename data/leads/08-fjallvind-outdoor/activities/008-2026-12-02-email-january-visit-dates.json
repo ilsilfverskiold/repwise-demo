@@ -1,0 +1,20 @@
+{
+  "id": "a-08-008",
+  "leadId": "lead-08",
+  "type": "email",
+  "date": "2026-12-02T08:47:00+01:00",
+  "title": "Marcus proposes dates for a visit to Umeå in January",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus proposes 14, 15 or 20 January for a day in Umeå with Priya, built around the buyers (footwear first), a store and warehouse walk and an optional lunch with Gustav at Karin's discretion. He confirms Hollie Marsh at Wild Fern is willing to take a reference call.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-08-discovery",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Karin Holmqvist", "email": "karin.holmqvist@fjallvind.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Re: Summary of our call: the season at Fjällvind",
+  "body": "Hej Karin,\n\nThank you again for last week's call. I've thought about it a lot, and it's changed how I want to do this, in a good way.\n\nHere are three options for a day in Umeå after the buyers are back:\n\n- Thursday 14 January\n- Friday 15 January\n- Wednesday 20 January\n\nA rough idea for the day, to change as you like:\n- Morning: sit with Jonas and the footwear team while they plan next winter. No presentation. Priya and I mostly listen.\n- Late morning: a walk through the Umeå store and the warehouse.\n- Afternoon: if it's useful, Priya shows Jonas a backtest on footwear only, his numbers next to ours, and he tells us honestly whether it helps. For that we'd need a footwear extract before Christmas, but only if you want to. It's fine to do it after the visit instead.\n- Lunch with Gustav: only if you think the morning went well. Entirely your call.\n\nPriya Raman (cc) would come with me. She's the one who'd work with the buyers on the data, and she's allergic to dashboards with sixty KPIs.\n\nOn the reference: Hollie Marsh, Head of Planning at Wild Fern, is happy to talk to you about size curves and how her buyers took to it. She suggested a 30-minute call in the week of 14 December or in early January. Shall I send you her availability?\n\nAnd I'll bring a proper jacket. Or buy one from you.\n\nHälsningar,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": []
+}

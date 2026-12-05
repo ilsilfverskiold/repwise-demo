@@ -1,0 +1,451 @@
+{
+  "id": "lead-05",
+  "slug": "05-rautakulma",
+  "person": {
+    "id": "p-05",
+    "firstName": "Mikko",
+    "lastName": "Lahtinen",
+    "fullName": "Mikko Lahtinen",
+    "pronouns": "he/him",
+    "title": "CFO",
+    "department": "Finance",
+    "seniority": "C-level",
+    "email": "mikko.lahtinen@rautakulma.example",
+    "phone": "+358 40 000 0517",
+    "location": "Tampere, Finland",
+    "timezone": "Europe/Helsinki",
+    "languages": [
+      "Finnish",
+      "Swedish",
+      "English"
+    ],
+    "ageRange": "55-60",
+    "buyingRole": "economic_buyer",
+    "budgetAuthority": "Owns the 2027 working-capital programme ('Kassavirta 2027'). Approves investments up to EUR 200,000 on his own; contracts above that are co-signed by the CEO, Juha Rautio.",
+    "reportsTo": "Juha Rautio, CEO",
+    "communicationStyle": "Very few words and long silences. Dry humour delivered with a straight face. Emails are one or two lines without a greeting. Says 'ok' when he is following, which is not the same as agreeing. Wants numbers, not adjectives; asks one precise question and then waits.",
+    "preferredChannel": "email",
+    "motivations": [
+      "Release EUR 10-15M of working capital from the EUR 95M inventory by the end of 2027",
+      "Fewer end-of-season markdowns on garden and winter ranges",
+      "A planning process that does not depend on Excel and three key people",
+      "Credibility with the Rautio family board on the working-capital programme"
+    ],
+    "concerns": [
+      "IT capacity: the AX 2012 to Dynamics 365 migration takes all of Antti's team until Q3 2027",
+      "Paying for software and not seeing the cash released ('everyone promises twenty percent')",
+      "Two integrations, one to AX 2012 now and another to D365 next year",
+      "Store managers ignoring system proposals, as they ignore the AX reorder points today"
+    ],
+    "rapportNotes": [
+      "Ice fishing on Lake Näsijärvi every winter; on 2026-10-29 he said the ice 'is not yet worth discussing'",
+      "Sauna every weekend at his cottage near Ruovesi in the Lakeland; has a smoke sauna he built with his brother",
+      "Two grown children; his daughter studies medicine in Turku",
+      "Drinks black coffee, a lot of it; answered Marcus's 'how are you' with 'Busy. Next question.' and then smiled",
+      "Studied at Hanken in Helsinki; speaks good Swedish but prefers English with Marcus",
+      "Riikka says his silences mean he is thinking, not that he is unhappy: 'When Mikko does not like something he says hmm, interesting'"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/mikko-lahtinen",
+      "headline": "CFO at Rautakulma Oy | Working capital, retail finance",
+      "about": "CFO at Rautakulma, a family-owned hardware and DIY chain with 38 stores in Finland. I have worked in finance for wholesale and retail companies for almost 30 years. My view is simple: inventory is cash that has gone to sleep. I am interested in working capital, cash flow and planning that the business actually follows. I do not post much.",
+      "location": "Tampere, Pirkanmaa, Finland",
+      "connections": 612,
+      "followers": 744,
+      "experience": [
+        {
+          "title": "Chief Financial Officer",
+          "company": "Rautakulma Oy",
+          "location": "Tampere, Finland",
+          "start": "2018-05",
+          "end": null,
+          "description": "Responsible for finance, controlling, treasury and IT budget. Leading the working-capital programme Kassavirta 2027. Member of the management team. Finance owner of the ERP migration from AX 2012 to Dynamics 365."
+        },
+        {
+          "title": "Finance Director",
+          "company": "Hämeen Metallitukku Oy",
+          "location": "Tampere, Finland",
+          "start": "2011-03",
+          "end": "2018-04",
+          "description": "Finance director for a steel and metals wholesaler. Reduced net working capital by 18% in three years. Led the sale of the company to a Nordic industrial group in 2017."
+        },
+        {
+          "title": "Group Controller",
+          "company": "Saimaan Pakkaus Oy",
+          "location": "Lappeenranta, Finland",
+          "start": "2004-08",
+          "end": "2011-02",
+          "description": "Group reporting, budgeting and investment calculations for a packaging manufacturer with plants in Finland and Estonia."
+        },
+        {
+          "title": "Financial Analyst",
+          "company": "Pohjola-Teollisuus Oy",
+          "location": "Helsinki, Finland",
+          "start": "1996-09",
+          "end": "2004-07",
+          "description": "Investment analysis and monthly reporting for an industrial group."
+        }
+      ],
+      "education": [
+        {
+          "school": "Hanken School of Economics",
+          "degree": "Master of Science (Economics and Business Administration)",
+          "field": "Accounting and Finance",
+          "startYear": 1990,
+          "endYear": 1996
+        }
+      ],
+      "skills": [
+        "Working Capital Management",
+        "Financial Planning & Analysis",
+        "Cash Flow Forecasting",
+        "Treasury",
+        "Retail Finance",
+        "IFRS",
+        "Investment Appraisal",
+        "Cost Control",
+        "ERP Projects",
+        "Board Reporting",
+        "Mergers & Acquisitions"
+      ],
+      "certifications": [],
+      "languages": [
+        "Finnish (native)",
+        "Swedish (professional)",
+        "English (professional)"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-12",
+          "type": "post",
+          "text": "Spring. Garden season started two weeks early in Pirkanmaa. Good for sales. We will see in July what it did to the inventory.",
+          "reactions": 58,
+          "comments": 4
+        },
+        {
+          "date": "2026-06-30",
+          "type": "comment",
+          "text": "Agree. Interest at 4% makes every euro on the shelf visible. Also the ones that have been there since 2023.",
+          "reactions": 31,
+          "comments": 2
+        },
+        {
+          "date": "2026-09-03",
+          "type": "comment",
+          "text": "Most companies do not have a working capital problem. They have a forecasting problem that shows up in the balance sheet.",
+          "reactions": 112,
+          "comments": 9
+        },
+        {
+          "date": "2026-10-02",
+          "type": "repost",
+          "text": "Our 38th store is open in Seinäjoki. Congratulations to the team. Coffee was good.",
+          "reactions": 204,
+          "comments": 17
+        },
+        {
+          "date": "2026-11-13",
+          "type": "comment",
+          "text": "ERP migrations are like sauna. Everybody says it is good for you. Nobody says how long you have to sit there.",
+          "reactions": 167,
+          "comments": 22
+        },
+        {
+          "date": "2026-11-27",
+          "type": "post",
+          "text": "Ice on Näsijärvi: 6 cm. Not yet.",
+          "reactions": 89,
+          "comments": 11
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "LinkedIn comment 2026-09-03 (the comment Elin's outreach referenced)",
+      "Email reply 2026-09-10",
+      "Discovery call 2026-09-24",
+      "Teams meeting 2026-10-07",
+      "Tampere HQ and store visit 2026-10-29",
+      "Voice memo 2026-10-29",
+      "Company annual report 2025"
+    ]
+  },
+  "company": {
+    "id": "c-05",
+    "name": "Rautakulma",
+    "legalName": "Rautakulma Oy",
+    "domain": "rautakulma.example",
+    "website": "https://www.rautakulma.example",
+    "industry": "Retail",
+    "subIndustry": "Hardware, building materials and DIY retail",
+    "description": "Finnish hardware and DIY chain founded in 1958 as a single ironmonger's shop in Tampere. Today 38 stores across southern and central Finland, a webshop with click-and-collect, and trade accounts for small builders, property maintenance companies and farms. Third-generation family-owned by the Rautio family. Sells tools, building materials, paint, garden, heating and seasonal goods; strongly seasonal, with garden in spring and heating, snow and winter goods from October.",
+    "founded": 1958,
+    "hq": {
+      "address": "Lempääläntie 41",
+      "city": "Tampere",
+      "country": "Finland"
+    },
+    "locations": [
+      "HQ and flagship store, Tampere",
+      "Central distribution centre, Lempäälä",
+      "Seasonal overflow warehouse, Lempäälä (rented, garden and winter goods)",
+      "38 stores in Pirkanmaa, Uusimaa, Southwest Finland, Kanta-Häme, Central Finland, South Ostrobothnia and Satakunta",
+      "Webshop with click-and-collect in all stores"
+    ],
+    "employees": 900,
+    "employeeGrowthYoY": 2,
+    "revenue": {
+      "amount": 310000000,
+      "currency": "EUR",
+      "year": 2025
+    },
+    "ownership": "Family-owned (Rautio family, third generation). CEO Juha Rautio is family; CFO Mikko Lahtinen is not.",
+    "fiscalYearEnd": "31 December",
+    "customers": "Consumers (about 65% of sales) and trade customers: small builders, property maintenance companies and farms (about 35%)",
+    "salesChannels": [
+      "38 stores",
+      "Webshop with click-and-collect",
+      "Trade accounts with invoice and delivery"
+    ],
+    "skuCount": 28000,
+    "warehouses": 2,
+    "stores": 38,
+    "techStack": {
+      "erp": "Microsoft Dynamics AX 2012 R3 (end of life); migration to Dynamics 365 Finance & Operations with go-live planned for Q3 2027",
+      "wms": "AX 2012 warehouse module at the Lempäälä DC",
+      "ecommerce": "Adobe Commerce (Magento)",
+      "bi": "Power BI on a SQL Server reporting database",
+      "planning": "Static min/max reorder points in AX 2012, reviewed once a year, plus Excel for seasonal pre-buys and store allocations",
+      "other": [
+        "POS from a Finnish retail-systems vendor",
+        "Supplier EDI through an integration operator"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 95000000,
+        "currency": "EUR"
+      },
+      "turnsPerYear": 2.3,
+      "serviceLevel": "Not measured per SKU. Riikka estimates shelf availability around 94% on average and below 85% on seasonal peak weekends.",
+      "wasteOrObsolescence": "About EUR 6M of garden and winter goods carried over each year; 22% of the 2026 spring garden range was left at the end of June and sold at 30-50% off. Write-downs EUR 2.4M in 2025."
+    },
+    "painPoints": [
+      "Inventory of EUR 95M at about 2.3 turns a year; Mikko wants to release EUR 10-15M of working capital by the end of 2027",
+      "AX 2012 reorder points are set once a year and ignore seasonality: stores are overstocked in quiet weeks and run out on the first warm or first snowy weekend",
+      "First snow in November 2025: snow shovels and roof rakes sold out in 9 stores within two days while the DC still had stock",
+      "22% of the 2026 spring garden range left at the end of June, cleared at 30-50% off",
+      "12 buyers at HQ spend roughly a day a week each in Excel on seasonal pre-buys and allocations; store managers override AX proposals by feel",
+      "AX 2012 is end of life and the IT team is fully booked on the Dynamics 365 migration until Q3 2027"
+    ],
+    "strategicInitiatives": [
+      "Working-capital programme 'Kassavirta 2027': release EUR 10-15M from inventory",
+      "Migration from AX 2012 to Dynamics 365 Finance & Operations, go-live planned Q3 2027",
+      "Growing trade-customer sales with delivery from the DC",
+      "Remodelling six stores in 2027"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-18",
+        "headline": "Rautakulma's 2025 revenue EUR 310 million, operating margin falls to 2.9%",
+        "summary": "Revenue grew 1% but higher interest costs and markdowns on seasonal goods cut profitability. The company announced a working-capital programme and the replacement of its ERP system.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-06-09",
+        "headline": "Rautakulma picks implementation partner for Dynamics 365 move",
+        "summary": "The Tampere-based chain has chosen a Finnish Microsoft partner to replace its AX 2012 system. Go-live is planned for the third quarter of 2027.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-10-01",
+        "headline": "Rautakulma opens its 38th store in Seinäjoki",
+        "summary": "The new 4,200 m² store includes a drive-in timber yard and a trade counter.",
+        "source": "Company LinkedIn page"
+      },
+      {
+        "date": "2026-11-16",
+        "headline": "Early snow sends shoppers to hardware stores in Pirkanmaa",
+        "summary": "Several chains reported record weekend sales of snow shovels and de-icing products after 20 cm of snow fell in the Tampere region; some stores ran out by Sunday.",
+        "source": "Regional business press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/rautakulma",
+      "followers": 8400,
+      "employeesOnLinkedIn": 310,
+      "tagline": "Rautakulma: tools, materials and advice since 1958."
+    },
+    "dataSources": [
+      "Company website",
+      "Company annual report 2025",
+      "Company press releases 2026",
+      "Regional business press",
+      "Discovery call 2026-09-24",
+      "Teams meeting 2026-10-07",
+      "Tampere visit 2026-10-29",
+      "Technical session with Antti Korhonen 2026-11-17"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-05-1",
+      "fullName": "Riikka Salo",
+      "pronouns": "she/her",
+      "title": "Head of Supply Chain & Purchasing",
+      "email": "riikka.salo@rautakulma.example",
+      "buyingRole": "champion",
+      "attitude": "champion",
+      "influence": "high",
+      "notes": "Runs the 12 buyers and the Lempäälä DC. Energetic, direct, very good English, translates Mikko for Marcus. Got an Averly demo in spring and found it 'nice for ten stores, not for thirty-eight'. Sent the two-year sales extract on 2026-11-30 without being chased. Wants the store managers to stop overriding by feel."
+    },
+    {
+      "id": "s-05-2",
+      "fullName": "Antti Korhonen",
+      "pronouns": "he/him",
+      "title": "CIO",
+      "email": "antti.korhonen@rautakulma.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Owns the AX 2012 to Dynamics 365 F&O migration (go-live Q3 2027). Skipped the 2026-10-07 meeting and missed the Tampere visit because of an AX batch-job incident. In the 2026-11-17 session he was polite but lukewarm: 'after go-live in Q3'. The D365 implementation partner has pitched Kinetiq SCM as part of the migration; Antti likes the idea of 'one project'."
+    },
+    {
+      "id": "s-05-3",
+      "fullName": "Juha Rautio",
+      "pronouns": "he/him",
+      "title": "CEO",
+      "email": "juha.rautio@rautakulma.example",
+      "buyingRole": "influencer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "Third generation of the owning family. Not met. Co-signs contracts above EUR 200,000 (year one here is EUR 220,000). Mikko: 'Juha follows the numbers.'"
+    }
+  ],
+  "deal": {
+    "id": "deal-05",
+    "name": "Rautakulma: Enterprise forecasting and replenishment for 38 stores",
+    "ownerId": "tm-marcus",
+    "supportingTeam": [
+      "tm-elin",
+      "tm-priya"
+    ],
+    "stage": "qualified",
+    "probability": 35,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-09-08",
+    "expectedCloseDate": "2027-03-31",
+    "source": "outbound_sdr",
+    "sourceDetail": "Elin Sjöberg contacted Mikko on 2026-09-08 after he commented on a LinkedIn post about working capital ('a forecasting problem that shows up in the balance sheet'). He replied 'Send me something with numbers.'",
+    "tier": "enterprise",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 150000,
+      "implementation": 70000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 220000
+    },
+    "budget": {
+      "status": "in_process",
+      "statedAmount": "\"If you can show me ten million released, budget is not the problem.\"",
+      "maxAnnualEur": null,
+      "statedBy": "Mikko Lahtinen, CFO (discovery call 2026-09-24, repeated in Tampere 2026-10-29)",
+      "fiscalTiming": "Calendar fiscal year. Would be funded from the 2027 working-capital programme; no separate line item yet.",
+      "notes": "No number agreed. Mikko ties the budget to a credible cash-release figure on Rautakulma's own data. Year one at list is EUR 220,000, above Mikko's EUR 200,000 signing limit, so the CEO co-signs."
+    },
+    "meddic": {
+      "metrics": [
+        "Release EUR 10-15M of the EUR 95M inventory by the end of 2027 (Mikko's bar: 'ten million')",
+        "Cut end-of-season carryover: 22% of the 2026 spring garden range was left in June",
+        "Stockouts on seasonal peak weekends (first snow, first warm weekend)",
+        "About a day a week per buyer spent in Excel"
+      ],
+      "economicBuyer": "Mikko Lahtinen (CFO). CEO Juha Rautio co-signs above EUR 200,000 and has not been met.",
+      "decisionCriteria": [
+        "A conservative cash-release number on Rautakulma's own data",
+        "Works with AX 2012 now and Dynamics 365 F&O later without paying for two integrations",
+        "Buyers and store managers understand the proposals and can override them",
+        "Value before the 2027 winter season"
+      ],
+      "decisionProcess": "Riikka evaluates with her buyers; Antti signs off on integration and timing; Mikko decides on the business case; Juha Rautio co-signs above EUR 200,000. Next: tailored demo on 11 December, then (in the draft mutual action plan) a Proof of Value in January and a decision by the end of March 2027. Antti has not agreed to the timeline.",
+      "paperProcess": "Not discussed in detail. Mikko mentioned Rautakulma's standard IT purchasing terms and an external law firm for contracts.",
+      "identifiedPain": [
+        "Working capital tied up in EUR 95M of inventory",
+        "Static AX reorder points that ignore seasonality",
+        "Stockouts on the first snow and first warm weekends while the DC has stock",
+        "Markdowns on garden and winter carryover",
+        "Dependence on Excel and a few experienced buyers"
+      ],
+      "champion": "Riikka Salo, Head of Supply Chain & Purchasing",
+      "competition": [
+        "Kinetiq SCM, pitched by the Dynamics 365 implementation partner",
+        "Averly Planning (Riikka saw a demo in spring 2026)",
+        "Status quo: AX reorder points and Excel"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Kinetiq SCM",
+        "status": "active",
+        "notes": "Pitched by Rautakulma's D365 implementation partner as part of the migration. Antti likes 'one project, one partner'. Expensive and a long implementation, and it would also start after the D365 go-live."
+      },
+      {
+        "name": "Averly Planning",
+        "status": "active",
+        "notes": "Riikka saw a demo in spring 2026. Cheap and familiar, weak on multi-location. Riikka: 'nice for ten stores, not for thirty-eight'."
+      },
+      {
+        "name": "Status quo (AX reorder points and Excel)",
+        "status": "status_quo",
+        "notes": "Antti's preferred option until the D365 go-live in Q3 2027."
+      }
+    ],
+    "risks": [
+      "IT timing: Antti wants to start 'after go-live in Q3' 2027. If he holds that line, a Q1 signature makes little sense to Mikko and the deal slides into autumn 2027",
+      "Marcus's gut feel (60% in his 2026-10-29 voice memo) is well above the evidence; the CRM says 35%",
+      "Mikko gives no buying signals beyond 'show me ten million'; the business case has to be conservative and on their own data",
+      "CEO Juha Rautio not met; he co-signs above EUR 200,000 and year one is EUR 220,000",
+      "Kinetiq SCM bundled into the ERP migration by the implementation partner",
+      "Marcus told Riikka in Tampere that a PoV could be done before Christmas; Priya has not committed to it",
+      "Antti has skipped two of three meetings; day-to-day the deal depends on Riikka alone"
+    ],
+    "nextStep": {
+      "date": "2026-12-11",
+      "description": "Tailored demo with Riikka and Mikko on Teams, built by Priya on Rautakulma's two-year sales extract (garden and winter categories, five stores plus the DC). Ask Mikko to bring Juha, or agree when Juha sees the business case.",
+      "ownerId": "tm-marcus"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-09-08",
+      "exitedAt": "2026-09-24",
+      "triggerActivityId": "a-05-001",
+      "changedBy": "tm-elin",
+      "note": "Outbound by Elin after Mikko's LinkedIn comment on working capital; he replied asking for numbers."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-09-24",
+      "exitedAt": "2026-10-29",
+      "triggerActivityId": "a-05-004",
+      "changedBy": "tm-marcus",
+      "note": "Discovery call with Mikko. Pain: EUR 95M inventory, wants EUR 10-15M released. Budget tied to the business case."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-10-29",
+      "exitedAt": null,
+      "triggerActivityId": "a-05-006",
+      "changedBy": "tm-marcus",
+      "note": "Tampere visit. Riikka confirmed as champion, Mikko confirmed as economic buyer, budget source is the working-capital programme. CIO absent; timing open."
+    }
+  ]
+}

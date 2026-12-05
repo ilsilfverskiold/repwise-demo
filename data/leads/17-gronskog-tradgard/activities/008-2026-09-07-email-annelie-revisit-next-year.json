@@ -1,0 +1,20 @@
+{
+  "id": "a-17-008",
+  "leadId": "lead-17",
+  "type": "email",
+  "date": "2026-09-07T07:42:00+02:00",
+  "title": "Annelie: a tough season, they will revisit next year",
+  "ownerId": "tm-marcus",
+  "summary": "Annelie writes in a new email thread, apologising for the silence: a cold May and a very dry June and July left plant sales 11% under budget, and in August the board froze all new investments for 2026, including the planning system. They will revisit next year; Marcus should not hold the September slot.",
+  "stageAtTime": "closed_lost",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-17-proposal"],
+  "threadId": "thr-17-next-year",
+  "direction": "inbound",
+  "from": { "name": "Annelie Forsberg", "email": "annelie.forsberg@gronskog.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [],
+  "subject": "Tideline and next year",
+  "body": "Hej Marcus,\n\nI'm sorry for the silence. You have been very patient, and I have been very bad at email, as I warned Elin.\n\nIt has been a tough season. A cold, late May and then the driest June and July in years, with watering bans in three of our municipalities. Plant sales ended 11% under budget and the write-offs went the wrong way. In August the board froze all new investments for the rest of the year, and the planning system was one of them. The million is gone for 2026.\n\nI still think what you and Priya showed us is right for Grönskog, and Tobias asks about it every week. We will revisit it next year, when we know what the 2027 investment plan looks like. Please don't hold the September slot for us.\n\nWarm regards from a very dry Enköping,\nAnnelie\n\nAnnelie Forsberg\nCOO, Grönskog Trädgård AB\n+46 70 174 06 59",
+  "attachments": []
+}

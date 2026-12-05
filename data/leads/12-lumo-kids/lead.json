@@ -1,0 +1,383 @@
+{
+  "id": "lead-12",
+  "slug": "12-lumo-kids",
+  "person": {
+    "id": "p-12",
+    "firstName": "Sanna",
+    "lastName": "Virtanen",
+    "fullName": "Sanna Virtanen",
+    "pronouns": "she/her",
+    "title": "Inventory & Category Lead",
+    "department": "Purchasing & Inventory",
+    "seniority": "Lead",
+    "email": "sanna.virtanen@lumokids.example",
+    "phone": "+358 40 000 0263",
+    "location": "Helsinki, Finland",
+    "timezone": "Europe/Helsinki",
+    "languages": [
+      "Finnish (native)",
+      "English (fluent)",
+      "Swedish (good)"
+    ],
+    "ageRange": "30-34",
+    "buyingRole": "champion",
+    "budgetAuthority": "None. Says so herself: \"I'm not the budget holder.\" Petri Mäkinen (COO) owns purchasing, logistics and stores and decides on anything like this; the founder sees large spends.",
+    "reportsTo": "Petri Mäkinen, COO",
+    "communicationStyle": "Friendly, quick and informal; short emails with exclamation marks, often written at lunch or between store visits. Honest about what she does and does not control. Currently swamped with the Christmas season and working in stores at weekends.",
+    "preferredChannel": "email",
+    "motivations": [
+      "Make a success of the new Inventory & Category Lead role (promoted September 2026)",
+      "Cut end-of-season clearance from about 15% of clothing units to 10%, which matters for the sustainability report",
+      "Stop selling out of the toys every child wants by 10 December",
+      "Get the stores to stop emailing her for transfers"
+    ],
+    "concerns": [
+      "Not the budget holder; needs Petri on board and does not want to look naive in front of him",
+      "Timing: Christmas peak, then the stocktake in the first week of January",
+      "Another big IT project after the long Shopify POS rollout",
+      "Whether it works for children's sizes, where the size curve moves as children grow"
+    ],
+    "rapportNotes": [
+      "Promoted from clothing buyer to Inventory & Category Lead in September 2026; was working the back office of the Kamppi store on Black Friday",
+      "Plays floorball in a Tuesday evening league",
+      "Going to Kilpisjärvi in Lapland with her partner for New Year",
+      "Laughed at Marcus's 'moi' and told him he cannot have been to Tampere without trying mustamakkara",
+      "Says Petri prints things and reads them with a pen"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/sanna-virtanen",
+      "headline": "Inventory & Category Lead at Lumo Kids | Data and sustainability in retail",
+      "about": "I believe the most sustainable product is the one you don't have to sell at 70% off. I work on the boring-but-important side of retail: getting the right sizes and the right toys to the right store at the right time, so fewer things end up in the sale or in a landfill. Before my current role I bought children's clothing for five years, so I know exactly how it feels to stand in a store full of size 140 snowsuits in March. Interested in data, circular retail and anything that makes planners' lives easier.",
+      "location": "Helsinki, Uusimaa, Finland",
+      "connections": 912,
+      "followers": 1340,
+      "experience": [
+        {
+          "title": "Inventory & Category Lead",
+          "company": "Lumo Kids",
+          "location": "Helsinki",
+          "start": "2026-09",
+          "end": null,
+          "description": "New role bringing inventory planning for clothing, toys and baby & accessories together across 14 stores and the webshop. Working with the category buyers and store managers on allocation, transfers and end-of-season clearance."
+        },
+        {
+          "title": "Category Buyer, Children's Clothing",
+          "company": "Lumo Kids",
+          "location": "Helsinki",
+          "start": "2021-08",
+          "end": "2026-09",
+          "description": "Bought children's clothing (sizes 50-146) for 13, then 14, stores and the webshop. Introduced the first size-run analysis and the second-hand corner pilot."
+        },
+        {
+          "title": "Assistant Buyer, Childrenswear",
+          "company": "Tavaratalo Kaleva Oy",
+          "location": "Helsinki",
+          "start": "2019-09",
+          "end": "2021-07",
+          "description": "Supported the childrenswear buying team of a Finnish department store group: order administration, size splits and supplier follow-up."
+        },
+        {
+          "title": "Merchandise Analyst Trainee",
+          "company": "Pohjoisranta Retail Group",
+          "location": "Espoo",
+          "start": "2018-06",
+          "end": "2019-08",
+          "description": "Weekly sales and stock reporting for home and textiles; first taste of how much stock sits in the wrong place."
+        }
+      ],
+      "education": [
+        {
+          "school": "Aalto University School of Business",
+          "degree": "MSc (Economics and Business Administration)",
+          "field": "Information and Service Management",
+          "startYear": 2017,
+          "endYear": 2019
+        },
+        {
+          "school": "Aalto University School of Business",
+          "degree": "BSc (Economics and Business Administration)",
+          "field": "Business",
+          "startYear": 2014,
+          "endYear": 2017
+        }
+      ],
+      "skills": [
+        "Category Management",
+        "Inventory Planning",
+        "Assortment Planning",
+        "Buying",
+        "Retail Analytics",
+        "Microsoft Excel",
+        "Shopify",
+        "Sustainability in Retail",
+        "Supplier Management",
+        "Data Visualisation"
+      ],
+      "certifications": [],
+      "languages": [
+        "Finnish",
+        "English",
+        "Swedish"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-13",
+          "type": "post",
+          "text": "Kids outgrow clothes in months, not years. That's exactly why our second-hand corners in two Helsinki stores have been such a hit this spring. Next challenge: buying fewer things that never get a first owner.",
+          "reactions": 186,
+          "comments": 21
+        },
+        {
+          "date": "2026-07-01",
+          "type": "post",
+          "text": "End-of-season data, honest edition: why do we always have sizes 50 and 140 left? The middle sizes sell, the ends wait for the sale. If you work in childrenswear and have cracked this, my DMs are open.",
+          "reactions": 143,
+          "comments": 34
+        },
+        {
+          "date": "2026-09-07",
+          "type": "post",
+          "text": "Happy to share that I'm starting a new position as Inventory & Category Lead at Lumo Kids! Five years of buying children's clothing, now trying to make clothing, toys and 14 stores talk to each other. Wish me luck (and Excel).",
+          "reactions": 402,
+          "comments": 88
+        },
+        {
+          "date": "2026-10-20",
+          "type": "article",
+          "text": "Three things I learned in my first month as inventory lead: 1) the stock is almost never missing, it's just in the wrong store; 2) every store manager has a spreadsheet you don't know about; 3) 'gut feeling' is often good, but nobody can explain it to the next person.",
+          "reactions": 231,
+          "comments": 27
+        },
+        {
+          "date": "2026-11-16",
+          "type": "comment",
+          "text": "Commenting on Tideline's post about size curves: This! In kids' clothing the size curve moves every single season because, well, the kids literally grow. Would love to see how anyone models that.",
+          "reactions": 19,
+          "comments": 3
+        },
+        {
+          "date": "2026-12-02",
+          "type": "post",
+          "text": "Toy season check-in: the building sets are holding, plush is moving, and I've visited six stores in five days. If you see me in a Lumo store at 20:00 rearranging advent calendars, no you didn't.",
+          "reactions": 158,
+          "comments": 14
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile and her comment on Tideline's post (2026-11-16)",
+      "Wild Fern case study download (website form)",
+      "Email 2026-11-19",
+      "Intro call 2026-11-27",
+      "Email 2026-12-01"
+    ]
+  },
+  "company": {
+    "id": "c-12",
+    "name": "Lumo Kids",
+    "legalName": "Lumo Kids Oy",
+    "domain": "lumokids.example",
+    "website": "https://www.lumokids.example",
+    "industry": "Specialty retail",
+    "subIndustry": "Children's clothing and toys",
+    "description": "Finnish retailer of children's clothing (sizes 50-146), toys and baby equipment, founded in 2009 by Minna Aaltonen. 14 stores in southern and central Finland plus a webshop, with an own-brand clothing line alongside Nordic and European brands. Positions itself on quality and sustainability, with second-hand corners piloted in two Helsinki stores.",
+    "founded": 2009,
+    "hq": {
+      "address": "Sturenkatu 27 A",
+      "city": "Helsinki",
+      "country": "Finland"
+    },
+    "locations": [
+      "Helsinki (HQ and 3 stores, including Kamppi)",
+      "Espoo (2 stores)",
+      "Vantaa (1 store and the central warehouse)",
+      "Tampere (2 stores)",
+      "Turku (2 stores)",
+      "Oulu, Jyväskylä, Kuopio, Lahti (1 store each)"
+    ],
+    "employees": 120,
+    "employeeGrowthYoY": 4,
+    "revenue": {
+      "amount": 38000000,
+      "currency": "EUR",
+      "year": 2025
+    },
+    "ownership": "Founder-owned: Minna Aaltonen holds the majority, the rest is held by her family.",
+    "fiscalYearEnd": "31 December",
+    "customers": "Families with children aged 0-12 across Finland; loyalty club of about 140,000 members",
+    "salesChannels": [
+      "14 stores",
+      "Webshop (Shopify)",
+      "Click & collect"
+    ],
+    "skuCount": 9000,
+    "warehouses": 1,
+    "stores": 14,
+    "techStack": {
+      "erp": "Kaski ERP (Finnish mid-market ERP: purchasing, finance, stock)",
+      "ecommerce": "Shopify (webshop and POS in all 14 stores)",
+      "bi": "Shopify reports and Excel",
+      "planning": "One Excel workbook per category buyer (clothing, toys, baby & accessories); store managers request replenishment and transfers by email",
+      "other": [
+        "Loyalty club platform"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 8400000,
+        "currency": "EUR"
+      },
+      "turnsPerYear": 2.7,
+      "serviceLevel": "Not measured. Core sizes and best-selling toys sell out in some stores while other stores hold stock.",
+      "wasteOrObsolescence": "About 15% of clothing units cleared at 50% off or more at the end of the season, mostly the smallest and largest sizes; unsold Christmas toys go to the January sale."
+    },
+    "painPoints": [
+      "Size-run leftovers: about 15% of clothing units cleared at 50%+ off at the end of the season, mostly sizes 50-62 and 134-146",
+      "Toy seasonality: almost half of toy sales in November-December; in 2025 the best-selling building sets sold out on 10 December while about EUR 300k of plush and board games went to the January sale",
+      "Stock spread across 14 stores: e.g. winter overalls in size 92 sold out in Espoo and Vantaa while Oulu had stock; around 600 store-to-store transfers a month arranged by email and phone",
+      "Planning in separate Excel workbooks by three category buyers; no store-level forecast",
+      "Webshop orders fulfilled only from the Vantaa warehouse, while store stock is invisible to planning"
+    ],
+    "strategicInitiatives": [
+      "Reduce end-of-season clearance and textile waste (sustainability report)",
+      "Second-hand corners, piloted in two Helsinki stores in spring 2026",
+      "Central inventory role created in September 2026 to connect buying, stores and webshop"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-10",
+        "headline": "Lumo Kids opens its 14th store, in Kuopio",
+        "summary": "The Helsinki-based children's retailer continues its expansion into eastern Finland with a 450 m² store in the city centre.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-05-20",
+        "headline": "Lumo Kids pilots second-hand corners in two Helsinki stores",
+        "summary": "Customers can sell back outgrown Lumo clothing for store credit; the company says the pilot is part of its plan to cut textile waste.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-09-02",
+        "headline": "Lumo Kids creates a central inventory and category role",
+        "summary": "Sanna Virtanen, previously children's clothing buyer, becomes Inventory & Category Lead, reporting to COO Petri Mäkinen.",
+        "source": "Company LinkedIn page"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/lumo-kids",
+      "followers": 6400,
+      "employeesOnLinkedIn": 58,
+      "tagline": "Clothes and toys for growing up, sustainably."
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Regional business press",
+      "Email from Sanna 2026-11-19",
+      "Intro call 2026-11-27"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-12-1",
+      "fullName": "Petri Mäkinen",
+      "pronouns": "he/him",
+      "title": "COO",
+      "email": "petri.makinen@lumokids.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "unknown",
+      "influence": "high",
+      "notes": "Not engaged yet. Owns purchasing, logistics and the stores. Engineer by background; per Sanna he 'will ask what it costs before he asks what it does', cares about margin and working capital, and is wary of IT projects after the long Shopify POS rollout. Prints documents and reads them with a pen. Sanna asked us not to invite him directly; she forwards. Usually in the office on Fridays."
+    }
+  ],
+  "deal": {
+    "id": "deal-12",
+    "name": "Lumo Kids: Forecast + Replenish (tier to be confirmed)",
+    "ownerId": "tm-marcus",
+    "supportingTeam": [],
+    "stage": "new",
+    "probability": 5,
+    "forecastCategory": "pipeline",
+    "createdAt": "2026-11-18",
+    "expectedCloseDate": "2027-05-31",
+    "source": "linkedin",
+    "sourceDetail": "Sanna commented on a Tideline LinkedIn post about size curves (2026-11-16) and had downloaded the Wild Fern Apparel case study; Marcus connected and emailed her on 2026-11-18.",
+    "tier": "starter",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 30000,
+      "implementation": 8000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 38000
+    },
+    "budget": {
+      "status": "unknown",
+      "statedAmount": "Not discussed. Sanna: \"I'm not the budget holder.\"",
+      "maxAnnualEur": null,
+      "statedBy": "Sanna Virtanen",
+      "fiscalTiming": "Fiscal year follows the calendar year. The 2027 budget was set in October; per Sanna, Petri 'finds money for things he believes in'.",
+      "notes": "Placeholder at Starter list price. Marcus quoted 'Starter from thirty thousand' on the intro call. Starter covers 5,000 SKUs and 2 locations; Lumo has about 9,000 SKUs, 14 stores, a webshop and a warehouse, so Growth (EUR 72k plus extra-location capacity) is the realistic fit."
+    },
+    "meddic": {
+      "metrics": [
+        "About 15% of clothing units cleared at 50%+ off; Sanna's target is 10%",
+        "Almost half of toy sales in November-December; best sellers out of stock by 10 December 2025, about EUR 300k of toys into the January sale",
+        "Around 600 store-to-store transfers a month"
+      ],
+      "economicBuyer": "Petri Mäkinen, COO (not engaged yet).",
+      "decisionCriteria": [
+        "Price first (per Sanna, Petri asks what it costs before what it does)",
+        "Not a big IT project",
+        "Works for children's sizes, where the curve moves as children grow",
+        "Store-level allocation and transfers"
+      ],
+      "decisionProcess": "Unknown beyond: Sanna champions, Petri decides, the founder sees large spends. First step is a discovery with Sanna and Petri in January.",
+      "paperProcess": "Unknown.",
+      "identifiedPain": [
+        "Size-run leftovers",
+        "Toy seasonality around Christmas",
+        "Stock in the wrong store, manual transfers"
+      ],
+      "champion": "Sanna Virtanen (potential): engaged and knows the pain, but newly promoted and without budget.",
+      "competition": [
+        "Unknown; not asked yet. Status quo is Excel and Shopify reports."
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (Excel and Shopify reports)",
+        "status": "status_quo",
+        "notes": "Three buyers' workbooks plus emails from store managers. Other vendors not asked about yet."
+      }
+    ],
+    "risks": [
+      "Budget holder (Petri, COO) not involved yet; Sanna has no budget",
+      "Wrong timing: Christmas peak, then the stocktake in early January",
+      "Tier mismatch: placeholder is Starter (EUR 30k) but 9,000 SKUs and 14 stores need Growth; Petri was effectively told 'from 30k'",
+      "Marcus told Sanna we connect to 'pretty much anything'; Kaski ERP has no prebuilt connector (file/SFTP or API to be confirmed)",
+      "No children's-retail reference; Sanna noted that being first does not excite Petri",
+      "Competition and budget not yet qualified"
+    ],
+    "nextStep": {
+      "date": "2027-01-08",
+      "description": "Discovery with Sanna and Petri Mäkinen (Teams), 10:00 Finnish time. Invite sent to Sanna to forward; Petri not yet confirmed.",
+      "ownerId": "tm-marcus"
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-11-18",
+      "exitedAt": null,
+      "triggerActivityId": "a-12-001",
+      "changedBy": "tm-marcus",
+      "note": "Lead created after Sanna's LinkedIn comment and case-study download; Marcus's first email."
+    }
+  ]
+}

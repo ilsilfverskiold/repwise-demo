@@ -1,0 +1,49 @@
+{
+  "id": "doc-01-roi",
+  "leadId": "lead-01",
+  "type": "roi_analysis",
+  "title": "Fjällgård Livs × Tideline: ROI Analysis for Fresh Forecasting and Replenishment",
+  "version": "1.0",
+  "date": "2026-10-08",
+  "authorId": "tm-sofia",
+  "status": "sent",
+  "summary": "Business case built on the 18-month backtest (fresh accuracy 61% to 78%, simulated fresh waste down 28%). Even if Tideline delivers only half of the backtest result, the conservative case pays back in about 9 months from kickoff and returns about 4.7 times the three-year cost. The subscription alone breaks even at a 2.3% relative reduction in fresh waste.",
+  "sections": [
+    {
+      "heading": "1. Purpose and short answer",
+      "body": "This analysis answers one question for Fjällgård's management: does Tideline Growth with the Fresh add-on pay for itself, and how quickly, if we are cautious about the results? Short answer: yes. In the conservative case, where we assume Fjällgård gets only half of the waste reduction we measured in the backtest, the first-year cost of about SEK 1.89M is recovered roughly 9 months after kickoff (about 5 months after go-live). The subscription on its own is covered if fresh waste falls by 2.3% relative, that is from 6.8% to about 6.64% of fresh purchases. Everything below shows how we got there so that Peter and his team can change any assumption they disagree with. The workbook behind the numbers is available on request."
+    },
+    {
+      "heading": "2. Baseline: Fjällgård today",
+      "body": "All baseline figures come from Fjällgård's own data (the backtest extract covering March 2025 to August 2026) and from the discovery sessions on 26 August and 4 September 2026.\n\n- Fresh and chilled purchases: about SEK 604M a year (3,800 SKUs across Hisings Backa and Borås).\n- Fresh waste: 6.8% of fresh purchases, about SEK 41.1M a year. Dairy and ready meals account for just over half.\n- Stockouts: about 4% of order lines are short or missing. At revenue of SEK 2.3bn that is roughly SEK 92M of demand not served on the day; we assume 40% of it is lost rather than delayed, at an 18% gross margin, so about SEK 6.6M of margin a year.\n- Inventory: SEK 128M in total, of which about SEK 85M ambient. Carrying cost assumed at 8% a year.\n- Ordering: eight buyers spend most of every morning on fresh orders in Excel."
+    },
+    {
+      "heading": "3. What the backtest showed",
+      "body": "Priya Raman ran the backtest on 18 months of Fjällgård data and presented it on 1 October 2026. The method: we freeze the clock at a past date, let the model see only the data up to that day, forecast the following weeks, compare with what was actually sold, then move the clock forward one week and repeat. Accuracy is reported as 1 minus MAPE (mean absolute percentage error), weighted by volume, at SKU, warehouse and week level.\n\n- Fresh forecast accuracy: 61% with the current method (reconstructed from Fjällgård's actual purchase orders) versus 78% with Tideline.\n- Simulated fresh waste: when the purchase proposals are replayed against the real shelf lives, supplier lead times and pack sizes, fresh waste falls by 28%.\n- Largest gains in dairy and ready meals; smallest in seafood, where supply is lumpy and prices move weekly.\n\nThe backtest did not include promotions data for the first five months, and it cannot simulate how buyers would have overridden the proposals. Both are reasons to treat 28% as an upper estimate, which is why the business case below is built on half of it."
+    },
+    {
+      "heading": "4. Benefit assumptions",
+      "body": "We show two cases. Neither assumes any reduction in headcount: the time buyers save is planned to absorb the two retirements in 2027 and to move buyers towards supplier work, so it is listed as a benefit but not given a value.\n\nConservative case (the one we recommend Fjällgård plans on):\n- Fresh waste down 14% (half the backtest result): SEK 41.1M × 14% = SEK 5.75M a year.\n- Stockouts from 4.0% to 3.5% of order lines: one eighth of the lost margin recovered, SEK 0.83M a year.\n- Ambient inventory down 5% at the same service level: SEK 4.25M of working capital released once; carrying-cost saving SEK 0.34M a year.\n- Total recurring benefit: SEK 6.92M a year.\n\nExpected case (the backtest result, in line with Norrlands Dagligvaror's 31% in their first year):\n- Fresh waste down 28%: SEK 11.5M a year.\n- Stockouts from 4.0% to 3.0%: SEK 1.66M a year.\n- Ambient inventory down 10%: SEK 8.5M released once; carrying-cost saving SEK 0.68M a year.\n- Total recurring benefit: SEK 13.84M a year.\n\nRamp-up: kickoff mid-January 2027, go-live mid-April, nothing counted during the two hypercare weeks, 50% of the benefit from May to July and full benefit from August. Year one therefore counts 6.5 months of full benefit."
+    },
+    {
+      "heading": "5. Cost assumptions",
+      "body": "Exchange rate used: EUR 1 = SEK 11.00. Prices as in Tideline's 2026 price list; this analysis uses list price and a one-year term so that it does not depend on any discount.\n\n- Subscription: Growth (EUR 72,000) plus Fresh (EUR 12,000) = EUR 84,000 a year, SEK 924,000.\n- Implementation: EUR 28,000 fixed fee, SEK 308,000, invoiced 50% at kickoff and 50% at go-live.\n- Fjällgård's own time: Ali Rezaei about 30% for 12 weeks, Lina Karlsson and two buyers part-time for configuration and testing, training for all eight buyers. Estimated at SEK 450,000.\n- WMS vendor's fee for the nightly batch and best-before export file: SEK 35,000 once, plus an estimated SEK 18,000 a year in running fees (Ali Rezaei's quote, 1 October).\n- Contingency: 20% on all one-off costs, SEK 158,600. We would rather Peter see a buffer in the plan than a surprise in the accounts.\n\nYear one total: SEK 1.894M. Years two and three: SEK 942,000 each (subscription plus WMS running fee, before the CPI adjustment, which is capped at 5% a year)."
+    },
+    {
+      "heading": "6. Results",
+      "body": "Three-year view, SEK millions (costs / benefits / net):\n\nConservative case\n- Year 1 (2027): 1.89 / 3.75 / +1.86\n- Year 2 (2028): 0.94 / 6.92 / +5.98\n- Year 3 (2029): 0.94 / 6.92 / +5.98\n- Three years: 3.78 / 17.59 / +13.81, a return of about 4.7 times the cost\n- Payback: about 9 months from kickoff (September 2027), about 5 months after go-live\n- Plus SEK 4.25M of working capital released once\n\nExpected case\n- Year 1: 1.89 / 7.50 / +5.61\n- Years 2 and 3: 0.94 / 13.84 / +12.90 each\n- Three years: 3.78 / 35.18 / +31.40, about 9.3 times the cost\n- Payback: about 7 months from kickoff (early August 2027)\n- Plus SEK 8.5M of working capital released once"
+    },
+    {
+      "heading": "7. Sensitivity: what has to be true",
+      "body": "The most useful number for a skeptical reader is the break-even point, so here are three:\n\n- To cover the annual subscription (SEK 924,000), fresh waste has to fall by 2.3% relative: from 6.8% to 6.64% of fresh purchases. The backtest showed 28%.\n- To cover the full year-one cost including implementation, internal time, the WMS file and contingency (SEK 1.89M), it has to fall by 4.6% relative within the first year of running.\n- If waste does not move at all, the stockout and inventory benefits alone (SEK 1.17M a year in the conservative case) still cover the subscription.\n\nThe biggest risk to the benefits is adoption rather than the model: if buyers override most proposals, the result will look like today's. That is why the implementation plan includes override tracking, which shows each week whether overrides improved or worsened the forecast, and why Lina's team is part of the configuration from week one."
+    },
+    {
+      "heading": "8. Not included",
+      "body": "We have deliberately left out benefits that are real but hard to put a number on: knowledge capture before the 2027 retirements, buyer time freed for supplier negotiations, better data for CSRD food-waste reporting (Fresh records waste by reason code), lower transport cost from fuller and fewer emergency deliveries, and the value of planning for the new Borås cold store. We have also left out any discount Fjällgård may negotiate on a multi-year term, which would improve every figure above."
+    },
+    {
+      "heading": "9. Next steps",
+      "body": "1. Peter and his team review the assumptions; we are happy to rerun the workbook with Fjällgård's own exchange rate, margin or carrying-cost figures.\n2. Tideline sends a written proposal by 15 October 2026.\n3. Proposal walkthrough with Annika Fjällgård and Peter Svensson, with Henrik, at the end of October.\n\nPrepared by Sofia Lindgren (Senior Account Executive) with Priya Raman (Senior Solutions Engineer), Tideline."
+    }
+  ]
+}

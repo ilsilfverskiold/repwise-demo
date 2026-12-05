@@ -1,0 +1,30 @@
+{
+  "id": "a-13-006",
+  "leadId": "lead-13",
+  "type": "email",
+  "date": "2026-09-10T16:20:00+02:00",
+  "title": "Proposal sent: Growth for six branches, one-year or three-year option",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia sends the proposal as promised in Västerås: Growth for all six branches at EUR 72,000 a year, implementation EUR 22,000 fixed, with a one-year option at list and a three-year option at 5% off. The business case is built on a 15% inventory reduction (about SEK 25M released, about SEK 5.7M a year in recurring benefit). The Ekberg case study and the implementation playbook are attached, and the review on 24 September is confirmed.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": ["mat-case-ekberg", "mat-implementation"],
+  "relatedDocumentIds": ["doc-13-proposal"],
+  "threadId": "thr-13-proposal",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [
+    { "name": "Erik Nyström", "email": "erik.nystrom@nystrombygghandel.example" },
+    { "name": "Camilla Nyström", "email": "camilla.nystrom@nystrombygghandel.example" }
+  ],
+  "cc": [
+    { "name": "Fredrik Åberg", "email": "fredrik.aberg@nystrombygghandel.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Proposal: Tideline for Nyström Bygghandel (six branches)",
+  "body": "Hej Erik and Camilla,\n\nThank you again for last Thursday, and for the yard tour. My shoes have almost recovered.\n\nAs promised, the proposal is attached. The short version:\n\n1. Scope: Tideline Growth (Forecast, Replenish with branch-to-branch transfers, Connect) for all six branches and about 16,000 items. File integration with BYGGA, and a data share to Fredrik's Power BI so his dashboards keep working.\n2. Price: EUR 72,000 a year. Implementation EUR 22,000, fixed, half at kickoff and half at go-live.\n3. Two options: one year at list price, or three years at 5% off (EUR 68,400 a year, EUR 227,200 in total including implementation).\n4. Business case, Camilla, built the way you asked: 15% inventory reduction across the company, not the 22% we saw in the Västerås and Eskilstuna backtest. That is about SEK 25M of working capital released once, and about SEK 5.7M a year in recurring benefit (carrying cost, transfers, recovered margin on stockouts), against a subscription of about SEK 792,000 a year. Payback about four months after go-live. Your own costs are listed too: Fredrik's time and the Mälarsoft fee for the import file, which we have left as a line for Fredrik to fill in once Mälarsoft replies in writing.\n5. Timeline: twelve weeks from kickoff. Signed by the end of September, you are live in January. Signed by the end of October, you are live by mid-February, before the spring season, with no slack.\n\nAlso attached: the Ekberg Industri case study (the spare-parts distributor with the hinge problem, 88% to 96% service on the long tail) and our implementation playbook, so you can see what each of the twelve weeks asks of Fredrik and the branch managers. Rule number one from Erik's father's project is in there as week 3: the branch managers validate the data before anything goes live.\n\nThe review is booked for Thursday 24 September at 14:00 on Teams with all three of you. If you would rather go through it in Västerås, I am happy to take the train, but I will bring an umbrella this time.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Nystrom_Bygghandel.pdf", "documentId": "doc-13-proposal" },
+    { "fileName": "Tideline_Case_Ekberg_Industri.pdf", "materialId": "mat-case-ekberg" },
+    { "fileName": "Tideline_Implementation_Playbook.pdf", "materialId": "mat-implementation" }
+  ]
+}

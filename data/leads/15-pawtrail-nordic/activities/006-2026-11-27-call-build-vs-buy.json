@@ -1,0 +1,224 @@
+{
+  "id": "a-15-006",
+  "leadId": "lead-15",
+  "type": "call",
+  "date": "2026-11-27T16:30:00+01:00",
+  "title": "Ahmed calls about build versus buy, the TCO and API docs",
+  "ownerId": "tm-marcus",
+  "summary": "Calling from the warehouse on Black Friday, Ahmed told Marcus that Jakob had sent Sara a one-page estimate for an in-house build (three months, two people, about SEK 600k, forecasts only). He asked for an honest three-column, three-year TCO using Felicia's figure of SEK 88,000 per FTE-month, API documentation, and a clear answer on the sandbox Jakob has already promised his team. He proposed a meeting with Sara, Jakob and himself on 16 December, before Q1 planning on 17-18 December.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-integrations"
+  ],
+  "relatedDocumentIds": [],
+  "direction": "inbound",
+  "durationMinutes": 16,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Ahmed Yusuf",
+      "title": "Head of Inventory & Fulfilment",
+      "side": "prospect",
+      "personId": "p-15"
+    }
+  ],
+  "outcome": "Marcus to send a draft TCO (three scopes, three years, real salaries, cost of delay shown separately) to Ahmed only, plus API docs to Ahmed and Jakob, by Friday 4 December. Marcus to confirm what test access is possible before Jakob plans around a sandbox. Ahmed to set up a Google Meet with Sara on 16 December.",
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:04",
+      "text": "Marcus Ek!"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:00:08",
+      "text": "Marcus, it's Ahmed, Pawtrail. Do you have fifteen minutes? I'm in the warehouse, it's Black Friday, so it's loud."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:23",
+      "text": "For you, always! Wow, Black Friday, how's it going down there? I can hear the beeping."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:00:35",
+      "text": "Three times normal volume. The subscriber bag campaign did three point four times on the twelve-kilo salmon on Wednesday alone, when the email went out. Good thing I ordered the four extra pallets. Bad thing I ordered them on guesswork. Anyway. Quick, because I have to go back down. Is your recorder on? Good, then I don't have to say it twice."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:34",
+      "text": "It's on, yes, the call recorder. Go for it."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:01:42",
+      "text": "Two things. Build versus buy, and the API docs. First one. Jakob sent Sara a one-pager on Tuesday. 'In-house demand forecasting: three months, two people, roughly six hundred thousand kronor.' That's it. One page."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:24",
+      "text": "Oh wow, okay. That was fast. Did he include the ordering part? Like, the stuff we talked about?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:02:38",
+      "text": "No. Forecasts in BigQuery, and then one line: 'ordering continues in existing tooling'. Existing tooling is me. On a Monday. With a fever."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:02",
+      "text": "[laughter] Okay. So, what do you need from us?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:03:11",
+      "text": "Your TCO. And it has to be honest, because if it's a sales document, Jakob will take it apart in front of Sara and I'll look stupid for bringing it. So, three columns. One: Jakob's scope, at his estimate, his three months. Two: like-for-like, what it would take us to build what you actually do. The ordering, the pallet rounding, Brandt's lead times, the approval screen for the planners, maintenance, someone on call. Three: you, with the implementation and our internal time in it, not just your price."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:31",
+      "text": "Totally, that makes a lot of sense. Three columns. And the salaries, did you get a number from Felicia?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:04:45",
+      "text": "Eighty-eight thousand kronor a month, fully loaded, per data person. Salary, employer fees, pension, laptop, desk, everything. That's her number, so nobody can say you made it up. Use three years for all three columns. Same horizon. And put the cost of delay separately. Don't mix it into the totals. Jakob hates that, he says it's how vendors hide things."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:05:36",
+      "text": "Eighty-eight thousand a month, three years, cost of delay on its own. Got it, I'm writing it down. And I'll get Priya to do the build estimate, she knows what it actually took us to build all that."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:06:03",
+      "text": "Good. Priya, not you. No offence."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:11",
+      "text": "[laughter] None taken, honestly. Priya's way smarter than me."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:06:21",
+      "text": "And one more thing on the TCO. Don't make it look like we lose either way. If Jakob's scope really is cheaper, say so. Then say what's missing. Sara respects that. If everything says Tideline wins, she won't believe any of it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:54",
+      "text": "That's really good advice, thank you. Honest version. I promise."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:07:06",
+      "text": "Second thing, the API. Did you send Jakob the docs?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:15",
+      "text": "Not yet, sorry! I wanted Priya to check we send the latest integration guide, there's a new version, and she's been travelling. I'll get it out with the TCO."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:07:39",
+      "text": "Okay. Send the docs to both of us, then. Jakob asked you directly, so do that, otherwise he'll say we hid them. But the TCO only to me. I check it, then I take it to Felicia, then Sara."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:08",
+      "text": "Docs to both, TCO only to you. Got it."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:08:16",
+      "text": "Questions I want the docs to answer, because Jakob will ask them. One, does the API return the drivers per forecast? I want them in BigQuery, so I can show the warehouse team why we're ordering six pallets and not four. Two, rate limits. Three, can we push our own table in, the campaign calendar, if marketing ever fills it in. Four, webhooks when proposals are ready. Five, is the BigQuery share nightly or intraday?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:09:22",
+      "text": "Okay, so, drivers, yes, that's in there. Webhooks, yes. BigQuery share, I'm pretty sure it can be nightly or intraday, that's our Connect module. The campaign table and the rate limits I honestly don't know off the top of my head, so I'll get Priya to answer those properly in writing rather than me guessing."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:10:05",
+      "text": "Good. Writing is better. And, Marcus, the sandbox. Jakob asked me about it on Wednesday. He's already told Leo he'll get a test environment in December to play with your API. Is that real?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:36",
+      "text": "[pause] Uh. Okay. Honestly, let me double-check that one. I think it might depend on the tier, and I really don't want to promise something wrong. Can I come back to you on that next week?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:11:02",
+      "text": "Please check. Soon. If Jakob plans around it and then it doesn't come, that's the deal gone. He remembers everything. He still mentions a vendor that promised him SSO in twenty-twenty-two."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:29",
+      "text": "Understood. I'll check with Priya and our VP on Monday and come back to you first, before Jakob, okay? And if it's not a full sandbox, I'll find out what we can do instead."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:11:53",
+      "text": "Fine. Then Sara. She does the Q1 planning with Felicia on the seventeenth and eighteenth. She's in Stockholm most of the week before, for, you know. Meetings. If you want to be in front of her, it's the sixteenth. Google Meet, thirty minutes, maybe forty-five. Jakob and me too."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:34",
+      "text": "The sixteenth works, honestly, I'll move anything. Morning or afternoon?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:12:47",
+      "text": "I'll ask her. Don't email her directly. Send me the TCO, I'll propose the meeting to her with the TCO already checked. That's how it works with Sara. If something comes to her from a vendor first, it goes to Jakob for an opinion, and you know his opinion."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:22",
+      "text": "[laughter] I do. Okay. And what's going to matter most to her, do you think? So I put it on page one."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:13:36",
+      "text": "Cash and focus. Svedala, the six point eight million, and what Jakob's team stops doing if they build it. And the last question, always: what happens if we don't do it. Put that on page one. The model stuff goes in the back for Jakob."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:11",
+      "text": "Love it. Cash, focus, cost of doing nothing up front, model stuff in the back. When do you want the draft?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:14:25",
+      "text": "When can you send it?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:31",
+      "text": "Next Friday? The fourth? That gives Priya time to do the build estimate properly."
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:14:44",
+      "text": "The fourth. Then I have the weekend to go through it, and Monday I sit with Felicia. Okay. And, Marcus, thanks for not pretending to know the rate limits. Jakob would have caught it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:12",
+      "text": "Ha, I've learned that lesson the hard way, honestly. Good luck with the rest of Black Friday. Is the warehouse holding up?"
+    },
+    {
+      "speaker": "Ahmed Yusuf",
+      "timestamp": "00:15:27",
+      "text": "Ninety-eight point something within twenty-four hours so far. Ask me again on Monday. Oh, the line just stopped. I have to go. Bye."
+    }
+  ],
+  "repNotes": "Ahmed called from the warehouse (Black Friday, 3x volume, salmon bag 3.4x on Wed).\nJakob sent Sara a 1-pager: 3 months, 2 people, ~600k SEK. Forecasts only; ordering 'in existing tooling' (= Ahmed!).\nAhmed wants HONEST 3-column TCO, 3 yrs, Felicia's number 88k SEK/FTE-month, cost of delay separate. Say it if Jakob's scope is cheaper. TCO to Ahmed ONLY. API docs to both.\nSANDBOX: Jakob already told Leo he gets a test env in Dec. Uh oh. Check with Priya + Johan Monday.\nSara: 16 Dec Meet, set up via Ahmed. Q1 planning 17-18 Dec. Lead with cash + focus + cost of doing nothing."
+}

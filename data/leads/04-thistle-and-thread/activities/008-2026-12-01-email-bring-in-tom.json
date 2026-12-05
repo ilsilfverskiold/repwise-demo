@@ -1,0 +1,23 @@
+{
+  "id": "a-04-008",
+  "leadId": "lead-04",
+  "type": "email",
+  "date": "2026-12-01T12:34:00+00:00",
+  "title": "Charlotte brings in Tom Barrett (CFO): meeting set for 11 December",
+  "ownerId": "tm-daniel",
+  "summary": "After Black Friday, Charlotte copies in Tom Barrett (CFO) and sets a Zoom for Friday 11 December, 10:00-10:45, on scope and the business case, with Nisha invited. She passes on that Nisha found the call with Daniel 'actually useful'.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-04-tom",
+  "direction": "inbound",
+  "from": { "name": "Charlotte Hughes", "email": "charlotte.hughes@thistleandthread.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [
+    { "name": "Tom Barrett", "email": "tom.barrett@thistleandthread.example" },
+    { "name": "Nisha Patel", "email": "nisha.patel@thistleandthread.example" }
+  ],
+  "subject": "Tom + Tideline - Fri 11 Dec",
+  "body": "Hi Daniel,\n\nWe survived Black Friday - 20% for 48 hours, held the line, and margin on the weekend was actually up on last year. Small wins!\n\nLet's bring Tom in - I've copied him here. Friday 11 Dec, 10:00-10:45 on Zoom, invite on its way. Tom's asked for \"scope and the business case, roughly\", so maybe the size-split piece and what a backtest would show us? Nisha's invited too.\n\nAlso - Nisha said your call was \"actually useful\", which from Nisha is basically a five-star review.\n\nSpeak on the 11th,\nCharlotte\n\nCharlotte Hughes\nVP E-commerce | Thistle & Thread\n+44 7700 900 318",
+  "attachments": []
+}

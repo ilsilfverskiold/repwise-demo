@@ -1,0 +1,79 @@
+{
+  "id": "mat-security",
+  "title": "Security & Compliance Overview",
+  "type": "whitepaper",
+  "format": "pdf",
+  "fileName": "Tideline_Security_Compliance_Overview.pdf",
+  "version": "4.2",
+  "lastUpdated": "2026-08-28",
+  "ownerTeam": "Security",
+  "audience": "IT managers, security and enterprise architects, data-protection officers, procurement and legal teams evaluating Tideline.",
+  "description": "How Tideline protects customer data: ISO/IEC 27001:2022 certification and the SOC 2 Type II report, EU-only hosting (Sweden primary, Netherlands disaster recovery), encryption, SSO and SCIM, access control, staff access, secure development, penetration testing, availability and backups, incident response, data retention and deletion, sub-processors, the DPA, and how models are trained.",
+  "whenToUse": "Send when IT, security or procurement get involved, typically from qualified stage onwards, and before answering a security questionnaire: many answers can reference it. Offer the SOC 2 Type II report and the penetration-test summary under NDA. Route questions it does not answer to security@tideline.example through the Solutions Engineer.",
+  "sections": [
+    {
+      "heading": "Summary",
+      "body": "Tideline Technologies AB processes our customers' sales, stock, order and supplier data to produce demand forecasts and replenishment proposals. That data is commercially sensitive, so we treat security as part of the product, not as a project.\n\n- Certified to ISO/IEC 27001:2022; SOC 2 Type II report available under NDA.\n- Hosted in the EU only: primary region in Sweden, disaster recovery in the Netherlands. No customer data is processed outside the EU.\n- Encrypted in transit and at rest.\n- SSO (SAML 2.0 and OpenID Connect) and SCIM provisioning on Enterprise; enforced multi-factor authentication for all other sign-ins.\n- Customer data is never used to train models for other customers.\n- A GDPR-compliant data processing agreement (DPA) is part of every contract."
+    },
+    {
+      "heading": "Certifications and audits",
+      "body": "Tideline's information security management system is certified to ISO/IEC 27001:2022 by an accredited certification body. The scope covers the development, operation and support of the Tideline Platform and the supporting business functions in Stockholm, London and Berlin. Surveillance audits take place annually and recertification every three years; the certificate is available on request.\n\nTideline is audited annually against the AICPA SOC 2 Trust Services Criteria for Security, Availability and Confidentiality. The SOC 2 Type II report covers a twelve-month observation period and is issued by an independent audit firm. Because it describes our controls in detail, we share it under NDA.\n\nWe also complete customer security questionnaires, including standard industry formats, and can arrange a call between your security team and ours."
+    },
+    {
+      "heading": "Hosting and data residency",
+      "body": "The Tideline Platform runs on a major public cloud provider, in EU regions only:\n\n- Primary region: Sweden. All production processing, storage and model training takes place here.\n- Disaster-recovery region: the Netherlands. Encrypted backups and a standby environment are replicated here.\n\nCustomer data is not stored or processed outside the EU, including by our sub-processors. Remote access to customer tenants for support and operations is limited to Tideline staff based in the EU. Customers in Norway, which is part of the EEA, and in the United Kingdom have their data processed in the same EU regions. We do not offer in-country hosting outside these regions.\n\nEach customer has a logically separate tenant. Tenant isolation is enforced in the application and data layers, and every request is authorised against the tenant it belongs to."
+    },
+    {
+      "heading": "What data we process",
+      "body": "Tideline needs operational data, not personal data. Typical data sets are the item master, locations, sales or shipment transactions, stock levels, open purchase and transfer orders, suppliers and lead times, prices and promotions, and for Fresh customers batches and expiry dates.\n\nPersonal data is limited to user accounts (name, work email, role and activity logs) and, in some cases, contact details for suppliers in the Supplier Portal. Customer or consumer identifiers are not needed for forecasting. Our connectors exclude them by default; e-commerce order data, for example, is reduced to item, location, date, quantity and price before it leaves your systems. Where a customer chooses to send such fields, they are covered by the DPA."
+    },
+    {
+      "heading": "Encryption",
+      "body": "- In transit: TLS 1.2 or higher for all connections to the platform, the API and SFTP endpoints, with TLS 1.3 preferred. HTTP Strict Transport Security is enforced and weak cipher suites are disabled.\n- At rest: AES-256 encryption for databases, object storage, backups and file transfers at rest.\n- Keys: encryption keys are managed in the cloud provider's key-management service, with access restricted to a small number of named engineers and automatic rotation.\n- Secrets such as API credentials and connector passwords are stored in a dedicated secrets manager, never in code or configuration files."
+    },
+    {
+      "heading": "Identity, authentication and access control",
+      "body": "Enterprise customers sign in through their own identity provider using SAML 2.0 or OpenID Connect, for example Microsoft Entra ID, Okta or Google Workspace. SCIM 2.0 provisioning creates, updates and deactivates users automatically, so leavers lose access as soon as they are removed from your directory.\n\nOn Starter and Growth, users sign in with Tideline accounts protected by enforced multi-factor authentication, password rules aligned with current guidance and lockout after repeated failed attempts.\n\nAccess inside the platform is role-based. Standard roles are Administrator, Planner, Buyer, Viewer and Integration (for API clients), and access can be restricted further by location, category or supplier. Approvals in the replenishment queue can be limited by order value. Every sign-in, configuration change, override and approval is recorded in an audit log that administrators can view and export.\n\nAPI clients authenticate with OAuth 2.0 client credentials. Credentials are scoped to specific endpoints and can be rotated or revoked by the customer's administrators at any time."
+    },
+    {
+      "heading": "Tideline staff access",
+      "body": "Access to production systems is limited to engineers who need it for their role, uses single sign-on with hardware-backed multi-factor authentication, and is granted just in time for a defined period. All administrative actions are logged and reviewed.\n\nSupport staff can only see a customer's tenant when the customer has granted support access, which administrators can enable for a set period from within the platform. Access rights are reviewed quarterly and removed on the day an employee leaves.\n\nAll employees sign confidentiality agreements, complete security and data-protection training on joining and annually, and are background-checked where local law allows."
+    },
+    {
+      "heading": "Secure development and operations",
+      "body": "Every code change is peer-reviewed and passes automated tests, static code analysis and dependency scanning before it can be deployed. Infrastructure is defined as code and reviewed in the same way. Development, test and production environments are separated, and production customer data is never used in development or test. Enterprise customers have their own sandbox environment for testing integrations and configuration.\n\nWe patch critical vulnerabilities in our dependencies and infrastructure within 7 days and high-severity ones within 30 days. Production systems are hardened from standard images and monitored for configuration drift."
+    },
+    {
+      "heading": "Penetration testing and vulnerability management",
+      "body": "An independent, accredited security firm performs a penetration test of the platform, API and supporting infrastructure at least once a year and after major architectural changes. Findings are tracked to closure in our risk register, and the executive summary of the latest test is available under NDA.\n\nBetween tests we run continuous automated vulnerability scanning of our external attack surface and container images. We operate a responsible-disclosure programme; security researchers can report issues to security@tideline.example."
+    },
+    {
+      "heading": "Availability, backup and disaster recovery",
+      "body": "The platform runs across multiple availability zones in the Swedish region. Enterprise contracts include a premium SLA of 99.9% monthly availability and a 1-hour response time for priority 1 incidents; Starter and Growth customers receive the standard service levels in their contract. Current status and incident history are published at https://status.tideline.example.\n\nDatabases are replicated continuously, and encrypted backups are taken daily and copied to the Netherlands disaster-recovery region. Our recovery objectives for a full regional outage are a recovery point objective (RPO) of 1 hour and a recovery time objective (RTO) of 8 hours. We test failover to the Netherlands at least once a year and restore from backup quarterly."
+    },
+    {
+      "heading": "Incident response",
+      "body": "Tideline runs a 24/7 on-call rotation for production incidents. Our documented incident-response plan covers detection, triage, containment, eradication, recovery and post-incident review, and is exercised at least twice a year.\n\nIf we become aware of a personal-data breach affecting a customer, we notify the customer without undue delay and within 48 hours at the latest, with the information they need to meet their own obligations under GDPR. For security incidents that do not involve personal data but affect a customer's service or data, we inform the customer's named contacts and follow up with a written incident report."
+    },
+    {
+      "heading": "Data retention and deletion",
+      "body": "During the subscription, Tideline keeps the history needed for forecasting, by default a rolling five years of transaction data, and the forecasts, proposals and audit logs generated on the platform. Enterprise customers can set custom retention periods.\n\nCustomers can export all of their data, forecasts and settings at any time in CSV or Parquet format, through the platform, the API or a data-warehouse share. At the end of the contract, the customer has 30 days to export, after which the tenant and its data are deleted from production within a further 30 days. Backups expire on a rolling 35-day cycle, so all copies are gone within 95 days of contract end. On request we confirm deletion in writing."
+    },
+    {
+      "heading": "Sub-processors",
+      "body": "Tideline uses a small number of sub-processors, all bound by data-processing terms at least as strict as our DPA and all processing customer data in the EU:\n\n- Cloud infrastructure provider: hosting, storage and compute (EU regions in Sweden and the Netherlands)\n- Transactional email service: system notifications such as approval reminders and password resets\n- Customer support platform: support tickets and the information customers include in them\n- Application monitoring and logging service: error and performance monitoring, with customer data fields masked\n\nThe current list, with names and locations, is part of the DPA and available on request. We give customers 30 days' notice before adding or replacing a sub-processor, and customers may object."
+    },
+    {
+      "heading": "GDPR and the data processing agreement",
+      "body": "Tideline acts as a processor for the personal data in a customer's tenant and as a controller only for account administration and billing. Our standard DPA follows Article 28 GDPR and covers the subject matter and duration of processing, the categories of data and data subjects, our technical and organisational measures, sub-processors, assistance with data-subject requests, breach notification and audit rights. Because all processing takes place inside the EU, no international data-transfer mechanisms are needed.\n\nCustomers' legal teams sometimes propose their own DPA template; we review these case by case. Our data-protection contact can be reached at privacy@tideline.example."
+    },
+    {
+      "heading": "How models are trained",
+      "body": "Forecasting models are trained per tenant, on that customer's own data plus public calendar and weather data. Customer data is never used to train models for other customers, and it is not shared with third-party AI providers. We improve the platform using aggregated, non-identifiable performance statistics such as accuracy by model type, never raw customer data."
+    },
+    {
+      "heading": "Documents available on request",
+      "body": "- ISO/IEC 27001:2022 certificate and statement of applicability (summary)\n- SOC 2 Type II report (under NDA)\n- Penetration-test executive summary (under NDA)\n- Standard DPA and sub-processor list\n- Business continuity and disaster-recovery summary\n- Completed standard security questionnaire\n\nAsk your Tideline account executive or Solutions Engineer, or write to security@tideline.example."
+    }
+  ]
+}

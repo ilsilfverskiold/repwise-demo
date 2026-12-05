@@ -1,0 +1,169 @@
+{
+  "id": "a-04-001",
+  "leadId": "lead-04",
+  "type": "in_person_meeting",
+  "date": "2026-10-14T14:30:00+01:00",
+  "title": "Stand conversation with Charlotte Hughes at Retail Futures Summit",
+  "ownerId": "tm-daniel",
+  "summary": "Charlotte Hughes (VP E-commerce, Thistle & Thread) stopped at the Tideline stand after seeing the Wild Fern markdown figure. She described heavy markdowns, size-curve mismatches on new drops and rising 3PL storage costs, and named the CFO, the CEO and the head of merchandise planning as the people who would decide. She photographed the stand QR code and asked for something in the diary the following week.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [
+    "mat-case-wildfern"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Retail Futures Summit 2026, Tideline stand C22",
+    "address": "Exhibition Hall 2, Royal Victoria Dock",
+    "city": "London",
+    "country": "United Kingdom"
+  },
+  "durationMinutes": 15,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Charlotte Hughes",
+      "title": "VP E-commerce",
+      "side": "prospect",
+      "personId": "p-04"
+    }
+  ],
+  "agenda": [
+    "Unplanned stand conversation: markdowns and size curves",
+    "Quick look at style-level size splits on the demo iPad"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Daniel's phone at the stand with Charlotte's permission. Very noisy exhibition hall; several passages could not be transcribed."
+  },
+  "transcript": [
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:03",
+      "text": "...do you mind if I record this? It's, uh, it's mad loud in here and my memory's not what it was. Just for my own notes."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:00:09",
+      "text": "Go for it. Honestly, record everything, I won't remember any of today. Charlotte. Thistle and Thread. I do the e-commerce side, VP e-commerce, which mostly means I get shouted at about conversion."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:24",
+      "text": "Daniel, tide line. Tideline. So you were reading the banner. The markdown one."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:00:30",
+      "text": "'Markdowns down twenty-four percent.' Yeah, that's what stopped me. Is that real or is that a, you know, a banner number?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:38",
+      "text": "It's real. It's one customer, Wild Fern, womenswear, online. I wouldn't assume you'd get the same number, but it's a real number from a real planning team, not a..."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:00:49",
+      "text": "Wild Fern! I know Hollie. Oh god. We're basically the northern Wild Fern, don't tell them I said that. [laughter] Okay. So. Our problem. Two drops a month, womenswear, sizes six to eighteen, and the tens and twelves are gone in the first week, like gone, and then I'm sitting on sixes and eighteens that end up at fifty percent off in the sale. Every. Single. Drop. And then we [inaudible] reorder the tens and they land when everyone's moved on to the next drop."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:33",
+      "text": "How much of the range ends up marked down, roughly?"
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:01:38",
+      "text": "Last season? About a third of units went out on some kind of discount. Our gross margin is down six points in a year. Six. The board has, um, noticed. [background announcement] Sorry, is that the keynote? No. Okay. Yeah, so the board noticed."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:12",
+      "text": "And who decides the depth and the size split today? Buying, or..."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:02:17",
+      "text": "Merch planning. Nisha. Nisha's brilliant, she's got this spreadsheet that's like, it's a work of art, honestly, but it's built on last season, and last season is, you know, last season. And half of what we sell is new every drop, there's no history for it. She tried some app over the summer, the Shopify one, Forecastly I think, and it was fine for the black trousers, the core stuff, but for the drops it just [inaudible]."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:03:04",
+      "text": "New styles are the hard bit. Can I show you something quickly on the iPad? So this is a demo store, made-up brand. If I click into this style, a midi wrap dress that's never been sold, it borrows the size curve and the sales curve from items that behave like it. Same price band, same fabric, same fit. And this panel here is the why: it's saying the twelve is up because wrap dresses in this price band skew to twelve and fourteen, and the six is down because... [inaudible] ...and then the planner can override it and we track whether the override was right. I won't pretend it's magic. You'd want to see it on your own data."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:05:42",
+      "text": "Oh, it shows the why. Nisha would like that bit. She'd hate the rest of it until she'd tested it, but she'd like that bit. [crosstalk] What do you plug into? We're Shopify Plus and NetSuite, and the stock sits at a 3PL in Leicestershire, which is its own [inaudible]."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:30",
+      "text": "Shopify Plus and NetSuite are both standard connectors. The 3PL we'd usually take as a nightly stock file. That bit's normally the least of your problems."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:06:41",
+      "text": "Normally. [laughter] They charge us per pallet per week and the storage bill is up, like, a third on last year. Because we're sitting on all the wrong sizes. It's all the same problem, isn't it. Margin, storage, the sale. Same problem wearing different hats."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:15",
+      "text": "Usually is. Sorry, one sec. [inaudible] The tote bags are at the end, help yourself. Sorry. Can I ask what made you stop? Most people walk past forecasting stands quite quickly."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:08:39",
+      "text": "[laughter] Because our investors keep saying the word profitability at me. Harbourline. Every board meeting. And because I'm the one shouting about this internally and I need something that isn't just me shouting. Who would sign it, you're about to ask. Not me. Tom, our CFO, he signs anything like this. Isla, obviously, it's her brand, she'll want a view. And Nisha has to love it or it's dead. Honestly. She'd [inaudible] it in a week if she didn't."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:02",
+      "text": "That's useful to know early. Timing-wise, you've got peak coming. Is this a January conversation, or..."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:10:14",
+      "text": "No, no, talk to me before. Just stick something in my diary next week, I'll make it work. Peak is, peak is peak, but I want to understand it before we do the spring-summer buy, and the budget for next year gets argued about over Christmas anyway. Have you got a, I'll lose a card, I lose every card. Can I just photograph your QR thing? There. Done. [laughter] That's you in my camera roll now, next to forty pictures of dresses."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:21",
+      "text": "That works. I'll email you tomorrow with something short and a slot for next week. And I'll keep the Wild Fern details for when we speak properly."
+    },
+    {
+      "speaker": "Charlotte Hughes",
+      "timestamp": "00:13:02",
+      "text": "Perfect. Sorry, I have to run, I'm meant to be in a panel at three. Well, in the audience of a panel. Lovely to meet you, Daniel. Markdowns. Remember me as markdowns."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-10-14T15:25:00+01:00",
+    "recordedBy": "tm-daniel",
+    "durationSeconds": 196,
+    "transcript": "Okay. Thistle and Thread. Charlotte Hughes, VP e-commerce. Fifteen minutes at the stand, mostly her talking, which is fine. Live wire. Genuinely. Talks faster than the transcription app can cope with, so expect gaps in that recording. On paper this is a textbook fit. D2C womenswear, six and a half thousand SKUs she said, style colour size, Shopify Plus, NetSuite, a 3PL in Leicestershire. Two drops a month. Growth tier, Starter is too small for them. And the pain is real and she said it without me asking. Markdowns are killing them. A third of units discounted last season, gross margin down six points in a year, storage at the 3PL up a third. Investors saying profitability at every board meeting. That is not a nice-to-have, that is a P and L problem. In reality. She is not the budget holder. She said so herself, which I appreciate. CFO is a Tom, Tom Barrett I think, need to check, and the founder, Isla, will want a view. And the person who actually builds the buy is Nisha, head of merch planning, with, quote, a spreadsheet that's a work of art. Charlotte said Nisha would have to love it or it's dead. Believe her. The planner with the beautiful spreadsheet is the deal, not the VP with the energy. Also, Nisha already tried Forecastly over the summer, so the we-tried-a-tool-and-it-didn't-work objection comes pre-loaded. Uh. She did not take a card. She photographed the QR code on the banner. Which is either very modern or a polite way of committing to nothing. We'll find out which. She wants something in the diary next week. She will say yes to the diary. Whether she turns up is a separate question, Black Friday is six weeks away and fashion e-com goes dark from now to January. Scores, in my head. Pain, four out of five. Access to power, one, she's a sponsor, not a buyer. Timing, two. Real lead though, not a tote-bag tourist. Ten percent would be generous at this point, so it goes in at new. Actions. Short follow-up email tomorrow morning, she won't read a long one. Hold in her diary for next week. Find out who Tom is. Keep the Wild Fern case ready and maybe ask Hollie at some point if she'd talk to them, though if they know each other socially that cuts both ways. And a note to self, stop saying I won't pretend it's magic, I've said it four times today and it's starting to sound like I'm pretending it's magic. Recording this walking along the dock to find coffee that isn't from the stand machine. That machine is a crime. Right. Done."
+  },
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send a short follow-up email with the one-pager and a proposed slot for the following week",
+      "due": "2026-10-15"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Put a calendar hold in Charlotte's diary for a 45-minute discovery call",
+      "due": "2026-10-15"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Find out who Tom Barrett (CFO) is and his background",
+      "due": "2026-10-21"
+    }
+  ]
+}

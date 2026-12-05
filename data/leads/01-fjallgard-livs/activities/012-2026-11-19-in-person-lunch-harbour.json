@@ -1,0 +1,39 @@
+{
+  "id": "a-01-012",
+  "leadId": "lead-01",
+  "type": "in_person_meeting",
+  "date": "2026-11-19T12:00:00+01:00",
+  "title": "Negotiation lunch in Gothenburg with Henrik, Peter and Johan Berg",
+  "ownerId": "tm-sofia",
+  "summary": "Lunch near the fish harbour with Henrik Dahl and Peter Svensson; Sofia brings Johan Berg (VP Sales). Johan offers a 3-year term at 10% off the subscription with quarterly billing and the 3% uplift waived; the CPI cap stays at 5%. Peter accepts in principle and drops the 15% request. Proposal v2 to follow by 27 November.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-01-proposal-v1"],
+  "location": { "name": "Restaurang Kajen 4", "address": "Fiskhamnsgatan 4", "city": "Gothenburg", "country": "Sweden" },
+  "durationMinutes": 95,
+  "participants": [
+    { "name": "Sofia Lindgren", "title": "Senior Account Executive", "side": "seller", "personId": "tm-sofia" },
+    { "name": "Johan Berg", "title": "VP Sales", "side": "seller", "personId": "tm-johan" },
+    { "name": "Henrik Dahl", "title": "COO", "side": "prospect", "personId": "p-01" },
+    { "name": "Peter Svensson", "title": "CFO", "side": "prospect", "personId": "s-01-2" }
+  ],
+  "agenda": [
+    "Peter's commercial requests (discount, quarterly billing, CPI cap, fixed implementation fee)",
+    "Term: one year versus three years",
+    "Timeline to signature and January kickoff"
+  ],
+  "recording": { "recorded": false, "transcribedBy": "None (not recorded)", "note": "Business lunch; not recorded. Sofia dictated a voice memo afterwards." },
+  "transcript": [],
+  "voiceMemo": {
+    "recordedAt": "2026-11-19T13:58:00+01:00",
+    "recordedBy": "tm-sofia",
+    "durationSeconds": 241,
+    "transcript": "Okay, notes on Fjällgård, the lunch, Kajen 4, walking to Central now, it's drizzling sideways off the harbour so excuse the wind. Johan took a taxi to Landvetter. One. The outcome is good. Three years, ten percent off the subscription, quarterly billing, and the three percent uplift waived. Peter dropped the fifteen without even really arguing for it. CPI cap stays at five, Johan held that one, which, fine, that's the one thing he held. Implementation fixed fee goes into the contract text, that was never an issue. So, seventy-five six a year, eighteen nine a quarter, twenty-eight implementation, TCV two fifty-four eight. I'll get v2 out by the twenty-seventh. Two. Peter. Different man. Arrived on time, actually, first time ever, and he had two bowls of the fish soup, and after Johan made the offer he literally uncrossed his arms and leaned back and said I can work with that. He needed to win something visible in front of Annika and he got it. Good. That's the deal done in his head. Three. Johan. Charming as always, sailing stories with Henrik for twenty minutes, very good at the table, Peter liked him. But, and I'm going to say this here because I won't say it to his face today. I briefed him on the train this morning. Quarterly billing is the thing Peter wants most, so we trade it for something. A signature date before the eighteenth, or a case study after go-live, or a reference for Annika's network. He nodded. And then he gave the quarterly billing and the waived uplift away in the first twenty minutes, between the soup and the main course, before Peter had even made his case, and got nothing back. Nothing. It's maybe ten thousand euros over three years with the uplift and the cash timing, and it's not the money, it's that we had one card and he played it as a gift. Partly my fault. I should have made the ask myself before he started talking, it's my deal and I let the VP lead because he's the VP. Note to self, next time with Johan, agree who speaks first on terms, and agree it out loud. Four. Henrik, walking out, very quietly: Annika's pen is ready, just send it. So the economic buyer was never the problem, the problem was Peter's pride and the Business Central ghost. Five. Henrik asked about Havbris again, whether they'll buy, and I said that's Ole Martin's story to tell, not mine. He liked that, I think. Six, next steps. Proposal v2 by the twenty-seventh, contract and DPA to their lawyer, Henrik will send me her name, signature by the eighteenth so the kickoff on the eleventh holds. Probability seventy-five, moving it to commit. The risk now is legal and the calendar, not the decision. And the buyers, after signature, that's still the real risk on this account, Lina's people. Okay. Train's in twelve minutes. Done."
+  },
+  "actionItems": [
+    { "owner": "Sofia Lindgren", "description": "Send proposal v2: 3-year term, 10% off subscription, quarterly billing with uplift waived, implementation EUR 28,000 split 50/50", "due": "2026-11-27" },
+    { "owner": "Johan Berg", "description": "Record internal approval of 10% three-year discount and quarterly billing without uplift", "due": "2026-11-20" },
+    { "owner": "Henrik Dahl", "description": "Send the name of Fjällgård's lawyer for the DPA and contract review", "due": "2026-11-27" },
+    { "owner": "Sofia Lindgren", "description": "Send the subscription agreement and DPA with the fixed implementation fee written into the contract", "due": "2026-11-27" }
+  ]
+}

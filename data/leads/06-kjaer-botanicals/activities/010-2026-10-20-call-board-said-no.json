@@ -1,0 +1,204 @@
+{
+  "id": "a-06-010",
+  "leadId": "lead-06",
+  "type": "call",
+  "date": "2026-10-20T11:30:00+02:00",
+  "title": "Freja calls: the board said no",
+  "ownerId": "tm-marcus",
+  "summary": "Freja calls to say the board, through angel representative Birgitte Holm, rejected the proposal, and that they are looking at Forecastly (about DKK 30,000 a year) plus a part-time planner. Marcus offers payment options and to 'talk to Johan'; Freja asks whether he had not already done that. She expects to decide by mid-November.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-06-proposal"
+  ],
+  "direction": "inbound",
+  "durationMinutes": 17,
+  "participants": [
+    {
+      "name": "Freja Kjær",
+      "title": "Founder & CEO",
+      "side": "prospect",
+      "personId": "p-06"
+    },
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    }
+  ],
+  "outcome": "Board rejected the EUR 18,000 proposal. Freja is testing Forecastly with Mads and considering a part-time planner; decision by mid-November. Marcus will 'talk to Johan' about other options.",
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:07",
+      "text": "Freja! Hi! What a nice surprise. How are you?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:00:19",
+      "text": "Hi Marcus. I'm okay. I'm, do you have ten minutes? I wanted to call instead of writing an email. It felt more fair."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:40",
+      "text": "Of course, of course. Always. Uh oh, that sounds serious. [laughter]"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:00:54",
+      "text": "[laughter] It's not a disaster. But it's not good news. We had the board meeting on Thursday. I presented the proposal, the eighteen thousand, I did the whole thing, the balm, the serum, Priya's numbers. And Birgitte, she's the investors' person on the board, she said no. In about four minutes."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:52",
+      "text": "Oh no. Four minutes. Okay. What, um, what did she say? If you don't mind me asking."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:02:11",
+      "text": "She asked why a forty-five person company needs software that costs as much as a part-time employee. Two hundred thousand kroner in the first year, with the implementation. And she said, if we have a planning problem, hire a planner. [dog barking] Pebber, nej! Sorry. The postman. Every day."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:07",
+      "text": "[laughter] Say hi from me. Okay. Hmm. That's, yeah. I'm sorry, Freja."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:03:23",
+      "text": "And honestly? She has a point. I hate that she has a point. [laughter] We're raising maybe next year, and every cost is, they look at everything. And it's over the hundred thousand I said in the beginning. I knew it was, I was just hoping."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:10",
+      "text": "No, I hear you. Can I, um, can I ask, is it the total, or is it how it's paid? Because maybe we could do something with the payments. Like quarterly instead of up front, or spread the implementation over the year?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:04:50",
+      "text": "It's the total. Mads said the same thing, it doesn't matter if we pay it in January or in four pieces, it's still two hundred thousand. For us that's a person."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:05:20",
+      "text": "Okay. Okay, um, let me talk to Johan. He's our VP of sales. Let me see what else we can do. I don't want to lose you over this."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:05:46",
+      "text": "But didn't you already do the startup thing with him? The eighteen? I thought that was already, like, the special price."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:07",
+      "text": "Uh, yeah. Sort of. I mean, it's, it was, um. Let me just see what's possible. I'll be honest with you, eighteen is already a lot lower than we normally go."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:06:42",
+      "text": "I know. And I really appreciate it. Really, Marcus. You've been so nice. I don't want you to get in trouble for us."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:03",
+      "text": "[laughter] Don't worry about me. So, um, what are you thinking instead? Are you looking at something else?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:07:24",
+      "text": "Yes. I'll be honest, because you've been honest with me. My friend with the candle brand, she uses that Shopify app. Forecastly. It's about thirty thousand kroner a year. Mads has a trial running since last week. And then, Birgitte's idea actually, we hire a part-time planner. Twenty hours a week. Maybe a student from CBS, someone who sits here and talks to Kolding every week and owns the forecast. Mads did the maths. The app plus a person is about the same as your proposal, but we get a person."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:55",
+      "text": "Yeah. Hmm. I mean, Forecastly is fine for the web shop, but they don't really do the B2B side, the stockists, and nothing on the batch sizes from Kolding. You'd lose the, like, the ordering logic Priya showed you."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:09:40",
+      "text": "I know. Priya's thing was so much better. Honestly, it's not even close. But a planner can do the B2B part and call Kolding. Software can't call Kolding. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:08",
+      "text": "[laughter] Not yet. Um. Would it help if I talked to Birgitte? Like, walked her through the numbers? The balm alone, fourteen hundred jars, that's a lot of money at cost."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:10:43",
+      "text": "No, Marcus. Sorry. She's made up her mind, and she doesn't like vendors calling her. And I need my credit with the board for Germany next year. I can't spend it on this. I hope you understand."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:20",
+      "text": "No, totally. Totally understand. Germany's the big one."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:11:34",
+      "text": "It is. [dog barking] Okay, Pebber, it's gone, the van is gone. Sorry. Where was I?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:53",
+      "text": "Germany. And the app trial. So is it decided, or is there still, like, a window?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:12:12",
+      "text": "It's not a hundred percent. Mads is testing the app until the beginning of November, and we want to see if it can handle the gift sets at all. I'll let you know by the middle of November. I promise I won't just disappear. I hate when people do that."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:56",
+      "text": "I really appreciate that. And look, if there's anything, if the app doesn't work out, or if you want Priya to look at something, just call me. Seriously."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:13:22",
+      "text": "Thank you. Can I ask something? Is there, like, something smaller? Something between the app and you?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:43",
+      "text": "Um. Honestly, Starter is our smallest. There's the free Forecast Health Check, where Priya runs your data and gives you a report, but that's a one-off, it's not, like, a tool you use every day. I'll ask Johan, but I don't want to promise you something I can't do. Again. [laughter]"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:14:29",
+      "text": "Again? [laughter] Okay. That's fair. That's honest."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:43",
+      "text": "I'm learning. [laughter] How's the serum doing, by the way? Did the new batch arrive?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:15:00",
+      "text": "Two batches, we ordered two this time, Mads learned something from Priya, even without the software. [laughter] So we have serum until February. And we won the packaging award! For the refill pouch."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:33",
+      "text": "No way! Congratulations! That's amazing, I saw something on LinkedIn but I didn't know it was you."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:15:49",
+      "text": "It was us! [laughter] Okay, Marcus, I have to go, I have the photographer again. Thank you for being so nice about this. Really."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:16:10",
+      "text": "Of course. Thank you for calling, Freja, it means a lot, honestly most people just email. Say hi to Mads. And Pebber."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:16:31",
+      "text": "I will. Hej hej!"
+    }
+  ],
+  "repNotes": "Board said no. Birgitte (angel rep) 'in about four minutes': 'why does a 45-person company need software that costs as much as a part-time employee'.\nFreja: 'she has a point'. Forecastly ~30k DKK/yr trial running + part-time planner (CBS student). Decision mid-Nov.\nShe asked if the 18k was already the Johan price. Ugh. Need to come clean w Johan re the 18k before anything else.\nWon't let me call Birgitte. 15%? Probably dead. Sad, love this brand."
+}

@@ -1,0 +1,454 @@
+{
+  "id": "a-03-009",
+  "leadId": "lead-03",
+  "type": "online_meeting",
+  "date": "2026-11-26T14:00:00+01:00",
+  "title": "Proposal review with Matthias Bergmann and Sabine Krämer",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah reviews the proposal with Managing Director Matthias Bergmann, CFO Sabine Krämer and Jonas. Matthias questions Tideline's stability as a young venture-backed company (140 people, Series B), asks for an exit option after year one and for data escrow, and mentions that Yusuf Demir advised waiting for S/4HANA. Sabine confirms the budget fit. Jonas reports a positive first reaction from the works council chair. Matthias asks for written answers in the procurement questionnaire before Christmas.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [
+    "mat-pitch-deck"
+  ],
+  "relatedDocumentIds": [
+    "doc-03-proposal",
+    "doc-03-mutual-action-plan"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 58,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Jonas Weber",
+      "title": "Director of Operations",
+      "side": "prospect",
+      "personId": "p-03"
+    },
+    {
+      "name": "Matthias Bergmann",
+      "title": "Managing Director",
+      "side": "prospect",
+      "personId": "s-03-1",
+      "joinedLateMinutes": 3
+    },
+    {
+      "name": "Dr. Sabine Krämer",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-03-2"
+    }
+  ],
+  "agenda": [
+    "Objectives and success criteria (recap)",
+    "Solution, scope and timeline",
+    "Commercial options",
+    "Works council",
+    "Questions from Herr Bergmann and Dr. Krämer",
+    "Next steps to 20 January"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:00:03",
+      "text": "Hallo Hannah. Sabine is here. Matthias is coming from another meeting, two minutes."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:44",
+      "text": "Hallo Jonas, hallo Sabine. No problem at all. Is the Christmas market already open in Esslingen? I saw pictures."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:01:38",
+      "text": "Since Tuesday. It's dangerous. The Glühwein stand is between my car and the office."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:21",
+      "text": "[laughter] That's poor planning. Or very good planning."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:02:50",
+      "text": "Guten Tag, entschuldigen Sie. Good afternoon. Matthias Bergmann. Frau Fischer, I'm sorry, the bank. They always take longer than planned."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:03:24",
+      "text": "Guten Tag, Herr Bergmann. Thank you for taking the time. I have a short agenda, six points, but if you prefer..."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:04:00",
+      "text": "I have read the proposal. Twice. Jonas has explained the rest to me, several times. [laughter] If you allow, I would like to ask my questions first. My English is from school and from customers, so please forgive me if I am direct. It is not impolite. It is the language."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:18",
+      "text": "Of course. Please. Direct is good."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:05:33",
+      "text": "First question. Who are you? Tideline. A hundred and forty people, Jonas says. Founded in 2019. My great-grandfather founded this company in 1926. You understand my question."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:06:17",
+      "text": "I understand it. Let me give you the facts first and then the honest part. Tideline was founded in 2019 in Stockholm. Today a hundred and forty employees, offices in Stockholm, London and here in Berlin. Two hundred and twelve customers in nine countries. We raised a Series B in February last year, thirty-two million euros, led by Kvarnberg Ventures with Atlas Peak Capital, forty-one million in total. We're ISO 27001 certified and have a SOC 2 Type II report."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:08:16",
+      "text": "Series B. This is venture capital. Venture capital wants to sell the company in five years. Or it wants to go to the stock exchange. In both cases, I do not know who you are in five years."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:09:16",
+      "text": "That's the honest part. I can't promise you that Tideline will never be bought. Nobody can, and I would not believe anyone who did. What I can tell you is what protects Bergmann regardless of who owns us. Your contract stays valid if the owner changes. Your data belongs to you, you can export all of it at any time, not only at the end. And if you want, your data and all the forecasts can be copied every night to Bergmann's own storage. Then you always have everything, whatever happens to us."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:11:35",
+      "text": "Every night. To our own server."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:11:49",
+      "text": "To your own server, or to Kessler Digital's, or a data warehouse. It's a standard function of our integration layer. Effectively it's a data escrow that you control yourself, without a third party."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:12:42",
+      "text": "And the software? If you disappear, I have the data. I do not have the forecasts for next month. I have Günter's file, and Günter is retired."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:26",
+      "text": "That's true. A source-code escrow, where a third party holds the software, isn't something we normally offer. I don't want to say yes or no today. I'll ask our legal team whether it's possible, under which conditions and at what cost, and you'll have it in writing."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:14:38",
+      "text": "Good. In writing. Second question. Three years. Your recommendation is three years. Three years is a long time with a company that I do not know. I would like an exit. If after the first year it does not work, we leave. Without lawyers."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:15:47",
+      "text": "I expected the question, Jonas warned me. [laughter] There are two ways today. Option B in the proposal is one year, at list price, and you decide every year. Option A is three years with eight percent. What I'd like to propose, and I have to confirm it with our VP Sales, Johan Berg, is a middle way: three years with the discount, and an exit right at the end of the first year if the success criteria we agreed are not on track. Service level and inventory, measured by you, with Sabine's definitions."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:18:07",
+      "text": "And if we use the exit, do we pay back the discount for year one?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:18:34",
+      "text": "If the criteria are not met, I would argue no. If you leave for another reason, then probably yes, the difference to the one-year price. But please let me come back with the exact wording, I don't want to invent a contract clause in a Teams meeting."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:19:46",
+      "text": "No. Please do not invent. [laughter] But the direction is good. An exit linked to the results. This I can explain to my family. Third question. Germany. Who in Germany works with you? Jonas has told me about the Swedish company. I said to him, Schweden ist nicht Schwaben."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:21:02",
+      "text": "He told me. [laughter] And you're right. Our German customers are in retail and wholesale, none in manufacturing. Ekberg is the closest in terms of the problem. What I'm trying to arrange is a call with one of our German customers about working with Tideline as a company. Support, reliability, how we behave when something goes wrong. Not about spare parts. Would that help?"
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:22:39",
+      "text": "It would help. A German voice. Even if it is a shop."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:23:02",
+      "text": "Matthias, if I may. Herr Sandell from Ekberg was very concrete. Same SAP, same problem. I would give his reference more weight than a German shop."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:23:44",
+      "text": "I know, Jonas. You told me. I want both."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:24:03",
+      "text": "Then I'll try to get you both. Sabine, Jonas, shall I go through the proposal itself now, or do you have questions first?"
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:24:41",
+      "text": "Let me do the numbers, quickly, so Matthias hears them from me. Option A: eighty-two thousand eight hundred per year, three years. Implementation thirty-five thousand, which I would put into the project budget Bestandsoptimierung. So the annual line stays below the hundred thousand we earmarked. Option B: ninety thousand per year and we are free every year. The difference over three years is about twenty-one thousand six hundred."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:26:24",
+      "text": "Twenty-one thousand for freedom. Hm. With an exit after year one, I would take Option A. Without it, Option B. Write this down, Frau Fischer."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:27:05",
+      "text": "I'm writing it down. Literally."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:27:18",
+      "text": "And the payback. On the backtest numbers, three and a half million less stock in steady state, at our cost of capital, plus fewer write-downs, the subscription pays back in the first year, even if we only reach half of it. I've done the calculation conservatively. I'm comfortable with the numbers. I'm less comfortable with things I can't calculate."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:28:48",
+      "text": "Which brings me to Herr Demir."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:29:02",
+      "text": "Yes?"
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:29:09",
+      "text": "Herr Demir said to me in the S/4 steering committee last week: wait for S/4. One system, one project. He has kept our SAP running for twelve years. I listen to Herr Demir."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:30:02",
+      "text": "Matthias, we discussed this. S/4 is the third quarter of 2028. Günter leaves in June 2027."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:30:31",
+      "text": "I know, Jonas. The argument with Herr Maier is the strongest argument. I understand it. But I want Herr Demir to say yes. Not to say 'I warned you'."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:31:18",
+      "text": "That's completely fair, and I'd want the same in your position. What I can offer: we've proposed a technical session with Herr Demir, Florian Kessler and Priya, our solutions engineer, on the extract and especially on the S/4 cutover. Read-only until the migration, nothing writes into ECC, and Kessler does the SAP work so Herr Demir's team isn't loaded. Herr Demir hasn't confirmed a date yet. If you could, maybe, encourage a date before Christmas, that would help a lot."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:33:17",
+      "text": "I will speak with Herr Demir. Not to push him. To ask him to look at it properly."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:33:49",
+      "text": "Thank you. That's all I'd ask."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:34:03",
+      "text": "And the Betriebsrat? Jonas said there is a topic."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:34:22",
+      "text": "Yes. I gave Herr Köhler the description from Hannah yesterday, before their session. His first reaction was positive. He said: reasonable, if the evaluation per person can be switched off technically and not only by permissions. They will discuss it on the ninth of December. If they want a works agreement, it will be short."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:35:46",
+      "text": "Good. The Betriebsrat must be with us. We do not do things against our people. Frau Fischer, can it be switched off? Technically?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:36:24",
+      "text": "I'm waiting for the final confirmation from our product team, I expect it by the fourth of December. I don't want to say yes until I have it in writing. If the answer is no, I'll tell you that too, and what the alternative would be."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:37:35",
+      "text": "Good. You do not say yes too quickly. This I notice."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:37:57",
+      "text": "I was a consultant for a long time. Saying yes too quickly is how projects die."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:38:25",
+      "text": "[laughter] Ja. Das stimmt."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:38:37",
+      "text": "May I walk you through the timeline quickly? Because I think it shows why January matters."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:39:05",
+      "text": "Please."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:39:12",
+      "text": "If you decide on the twentieth of January and we sign by the end of January, kickoff is the eighth of February in Esslingen. Three weeks for the data and the connector, with Kessler. Three weeks of configuration with Herr Maier, his criticality classes, his suppliers, he signs off the settings. Three weeks of parallel running. Go-live on the third of May. Then Herr Maier has six weeks with the system before he retires, and two younger planners take over with him next to them. If the decision moves to March, go-live moves to July, and Herr Maier is gone."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:41:41",
+      "text": "Hm. You make a good case for January. I have not decided anything, Frau Fischer. I want to be clear."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:42:15",
+      "text": "I understand. I'm not asking you to decide today."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:42:33",
+      "text": "Two small questions. Jonas tells me you do not use the word AI. Why not? Everybody else does. On every brochure in my letterbox."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:43:13",
+      "text": "Partly because Jonas asked us not to, in the first meeting. [laughter] And partly because it doesn't help. What the system does is statistics on your history, with the drivers visible for every number. Herr Maier can see why it proposes nine and not eight, and he can disagree. If we called it AI, people would expect magic, and then be disappointed when it doesn't know about a customer's new line."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:45:00",
+      "text": "Herr Maier told me about the customer's new line. He was very pleased that he was better than the computer on that part."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:45:39",
+      "text": "He told everyone in the canteen. Twice."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:45:54",
+      "text": "[laughter] Second question. Herr Kessler. He is our SAP partner, and he recommends you. Does he receive money from you?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:46:29",
+      "text": "Kessler Digital would be paid for the SAP work in the implementation, as our subcontractor. That's inside the thirty-five thousand, and it's in the proposal. There is no commission for the introduction. And Florian recommended not waiting for S/4 in his steering meeting with Jonas before he ever introduced us."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:47:46",
+      "text": "This is correct. He said it in August, in the steering meeting, before your name was mentioned."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:48:15",
+      "text": "Good. I like to know who is paid by whom. It is the Swabian in me."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:48:44",
+      "text": "And one point from me for the negotiation. The proposal says the annual price adjustment follows CPI with a cap of five percent. Five is high. I would like to talk about that together with the exit clause."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:49:44",
+      "text": "Noted. It's a cap, not a target, our increases have followed CPI. But I'll take it into the same conversation with Johan Berg, so you get one answer and not three."
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:50:34",
+      "text": "One practical point. Procurement will send you their supplier questionnaire. Claudia Brenner. It's long. Company data, financial statements, insurance, ISO, the AVV, the supply chain act declaration."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:51:18",
+      "text": "Put your answers to my questions also in the questionnaire. Exit, escrow, the company. Then everything is in one place and our lawyer reads it once. Before Christmas."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:52:04",
+      "text": "Understood. Everything in the questionnaire, before Christmas. When will it come?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:52:25",
+      "text": "I will send it to you next week. Procurement usually gives ten days."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:52:49",
+      "text": "Perfect. So my list. One, written answers on company stability and change of control, the exit after year one linked to the success criteria, and data escrow, nightly export and the question of a software escrow. All in the questionnaire. Two, a German customer for a call about Tideline as a company. Three, the technical answer on switching off the per-person view, by the fourth of December, for the works council on the ninth. Four, the technical session with Herr Demir, with your help, Herr Bergmann. Is there anything I've missed?"
+    },
+    {
+      "speaker": "Dr. Sabine Krämer",
+      "timestamp": "00:55:05",
+      "text": "The exit clause wording, also for our lawyer. Not only the idea."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:55:27",
+      "text": "The wording, yes. I'll have our legal team draft it."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:55:47",
+      "text": "Frau Fischer. You have been honest today. You said 'I don't know' three times. I appreciate it. Most salespeople say 'no problem' three times."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:56:27",
+      "text": "Thank you, Herr Bergmann. I'd rather say 'I don't know' in November than 'sorry' in March."
+    },
+    {
+      "speaker": "Matthias Bergmann",
+      "timestamp": "00:56:56",
+      "text": "[laughter] Jonas, she speaks like you. Good. Auf Wiedersehen."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "timestamp": "00:57:14",
+      "text": "Thank you, Hannah. I'll send the questionnaire."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:57:30",
+      "text": "Vielen Dank, everyone. Auf Wiedersehen."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Hannah Fischer",
+      "description": "Agree an exit option after year one (linked to the success criteria) with Johan Berg and have legal draft the clause wording",
+      "due": "2026-12-09"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Clarify with legal whether a source-code escrow is possible, and describe the nightly data export to Bergmann's own storage",
+      "due": "2026-12-09"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Confirm whether the per-planner override view can be deactivated technically; update the works-council description",
+      "due": "2026-12-04"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Find a German customer willing to talk to Matthias Bergmann about working with Tideline",
+      "due": "2026-12-18"
+    },
+    {
+      "owner": "Matthias Bergmann",
+      "description": "Ask Yusuf Demir to look properly at the technical session before Christmas",
+      "due": "2026-12-04"
+    },
+    {
+      "owner": "Jonas Weber",
+      "description": "Send the procurement supplier questionnaire",
+      "due": "2026-12-02"
+    }
+  ],
+  "repNotes": "Matthias: polite, direct, cautious. 'My great-grandfather founded this in 1926.' Wants: exit after yr 1 (linked to results), data escrow + maybe source-code escrow, German reference ('a German voice, even if it is a shop'). Option A WITH exit, else Option B -> need Johan's OK on the exit clause ASAP. !! Yusuf told Matthias 'wait for S/4' in the steering committee -> Yusuf is lobbying the decision-maker directly. Matthias will talk to him. Sabine comfortable with numbers. Betriebsrat: Köhler OK if technical switch-off -> product answer by 4 Dec is critical. Everything goes into procurement questionnaire."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "a-08-001",
+  "leadId": "lead-08",
+  "type": "in_person_meeting",
+  "date": "2026-10-08T12:00:00+02:00",
+  "title": "Lunch conversation with Karin Holmqvist at Nordic Retail Days",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus sits next to Karin Holmqvist, Head of Purchasing at Fjällvind Outdoor, at lunch during Nordic Retail Days. She describes pre-season buying 6-9 months ahead and about 18% of each season left over and sold at 40-50% off. When another guest talks about BI dashboards she goes quiet and later mentions a 2023 BI project that 'didn't land'. She takes Marcus's card and asks him to send something short.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "location": { "name": "Nordic Retail Days (conference lunch area)", "address": "Mässvägen 3", "city": "Stockholm", "country": "Sweden" },
+  "durationMinutes": 50,
+  "participants": [
+    { "name": "Marcus Ek", "title": "Account Executive", "side": "seller", "personId": "tm-marcus" },
+    { "name": "Karin Holmqvist", "title": "Head of Purchasing", "side": "prospect", "personId": "p-08" }
+  ],
+  "agenda": ["Conference lunch (informal)"],
+  "recording": { "recorded": false, "transcribedBy": "Not recorded", "note": "Informal lunch conversation at a conference table; not recorded." },
+  "transcript": [],
+  "voiceMemo": {
+    "recordedAt": "2026-10-08T13:20:00+02:00",
+    "recordedBy": "tm-marcus",
+    "durationSeconds": 241,
+    "transcript": "Okay, um, Nordic Retail Days, eighth of October, I'm standing in the hall outside the main stage, it's packed, so sorry about the noise. So lunch was honestly the best part of the day so far. They had reindeer stew, like renskav with mash and lingonberries, which at a conference is, wow. And I randomly sat next to this woman, Karin Holmqvist, Head of Purchasing at Fjällvind Outdoor, Umeå, twenty-two stores up north, ski and outdoor stuff. At first she was super quiet, like polite but kind of closed, you know, the Norrland thing, and then I asked if the reindeer was as good as up north and she said, quote, it's fine for Stockholm. And that was it, she's hilarious once you get her going. She's done Vasaloppet nine times and her husband waxes her skis and always gets it wrong, she had a whole story about that. Anyway. Business. They buy everything six to nine months ahead, like the winter range in January for October, and she said about eighteen percent of the season is left over at the end and they sell it at forty, fifty percent off. That's huge. If they're a billion kronor, that's real money. Um. Then the guy across from us, from some pharmacy chain, started going on about BI dashboards and AI and whatever, and Karin just went quiet. Like completely, looked at her stew. Later, when he'd gone for coffee, she said they did a BI project in 2023 that, quote, didn't land, and she was the one who pushed for it. And then she changed the subject. So I didn't push. I think that's a really sore spot, I need to be careful there. What she said she wants is, and I wrote it on a napkin, things that buyers actually use. Not dashboards. She talked a lot about the buyers' gut feeling, like a buyer who's stood in the Kiruna store in February knows things. Which, fair. Okay, and, um, I might have said we have loads of seasonal retail customers in the Nordics, which, um, is a stretch, honestly. We have Wild Fern, but that's UK fashion. And we have lots of retail, just not, like, outdoor up north. I need to figure out what I can actually show her before she asks. Gut feeling: this could be a really nice one. Growth with Scenario, like ninety k, easily. She took my card and said send me something, but not too much. Ha. Okay. The coffee here is terrible by the way, I'm going to find the espresso stand before the afternoon panel. Follow-up email tomorrow morning. Bye."
+  },
+  "actionItems": [
+    { "owner": "Marcus Ek", "description": "Send a short follow-up email to Karin", "due": "2026-10-09" },
+    { "owner": "Marcus Ek", "description": "Find a seasonal-retail reference that is honest to offer", "due": "2026-10-23" }
+  ]
+}

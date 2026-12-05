@@ -1,0 +1,446 @@
+{
+  "id": "a-01-010",
+  "leadId": "lead-01",
+  "type": "online_meeting",
+  "date": "2026-10-29T10:00:00+01:00",
+  "title": "Proposal walkthrough with Annika Fjällgård (CEO) and Peter Svensson (CFO)",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia walks Annika, Peter and Henrik through proposal v1. Annika is positive from the start and says she wants to look the vendor in the eye. Peter asks about payment terms (quarterly instead of annual in advance), exit clauses, data return and what happens if the implementation runs over; Sofia explains the fixed fee and that multi-year terms carry a discount. Annika asks for a call with Maria Öhman.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-01-proposal-v1",
+    "doc-01-roi"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 47,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Henrik Dahl",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-01"
+    },
+    {
+      "name": "Annika Fjällgård",
+      "title": "CEO",
+      "side": "prospect",
+      "personId": "s-01-1"
+    },
+    {
+      "name": "Peter Svensson",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-01-2",
+      "joinedLateMinutes": 4
+    }
+  ],
+  "agenda": [
+    "What we heard from Fjällgård",
+    "The solution in five minutes",
+    "Numbers: price, ROI and payback",
+    "Implementation plan and what it needs from Fjällgård",
+    "Questions and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:00:06",
+      "text": "Hello? Is this, am I in the right meeting?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:20",
+      "text": "You are. Good morning, Annika, I'm Sofia. Thank you for making time."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:00:37",
+      "text": "Good morning. Henrik has talked about you so much I feel I know you already. [laughter] He's here somewhere, he said he'd sit in his own office so we don't get the echo."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:01:23",
+      "text": "I'm here. Morning. Peter is coming, he's two minutes away."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:01:38",
+      "text": "Peter is always two minutes away. [laughter] Sofia, while we wait. I read the ROI. Henrik made me read it properly, with a pen. I liked that you wrote what you didn't count."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:23",
+      "text": "Thank you. It's the part that usually gets skipped, so I'm glad someone read it."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:02:45",
+      "text": "My grandfather ran this company with a notebook and a telephone. My father with a notebook, a telephone and a fax. [laughter] I'm not sentimental about the notebook. But I am about the people who know things. So that's what I'm listening for today."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:45",
+      "text": "That's a good thing to listen for. I'll come back to it."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:04:03",
+      "text": "Sorry. Here. Peter. Go ahead, don't wait for me."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:16",
+      "text": "Good morning Peter. Perfect timing, we haven't started. I'll keep this to forty-five minutes. Five things: what we heard, the solution in five minutes, the numbers, the plan, and your questions, which I suspect is where most of the time should go. Is it all right if I record? It's only for my notes."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:05:29",
+      "text": "Yes, fine."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:05:34",
+      "text": "Fine."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:36",
+      "text": "So, what we heard. Fresh waste six point eight percent of fresh purchases, about forty-one million kronor last year. Stockouts on four percent of order lines. Eight buyers ordering thirty-eight hundred fresh items every morning in Excel, and two of the most experienced retiring next year. And a CSRD report coming that needs real waste numbers. And a hard deadline: live before the summer, because Henrik won't start anything in June."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:07:12",
+      "text": "Correct."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:15",
+      "text": "The solution, very briefly. Every night Tideline forecasts demand per item, per warehouse, per day. In the morning each buyer gets a queue of purchase proposals, the unusual ones first, and approves, changes or rejects them. For fresh, the proposals know how much shelf life is left on each batch in the cold room, so they don't count stock that's going to expire as if it will sell. Every forecast shows why it is what it is, and when a buyer changes something, the system records whether the change helped. Nothing is ordered without a person approving it."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:09:26",
+      "text": "And the buyers. Lina came to see me last week. She's, how do I say, cautiously positive. Which for Lina is a lot."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:09:58",
+      "text": "For Lina that's a standing ovation. [laughter]"
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:10:09",
+      "text": "She said Gunnel tested your model on Midsummer and it won. And on the Lysekil hotel and it lost. And that Gunnel was, quote, almost pleased about both."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:47",
+      "text": "That's exactly it. The model does the routine better than a person can at six in the morning. The things only Gunnel knows, she puts in as events, and they stay in the system after she retires. That's the knowledge you're listening for. It doesn't happen by itself, though. In the plan we've put a buyer briefing in week one, led by Lina and Henrik, before anyone sees a screen. The buyers need to hear from you, not from us, that this isn't about replacing them."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:12:43",
+      "text": "It isn't. I can say that. I will say that."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:57",
+      "text": "Thank you. Then the numbers. Peter, you've had the ROI for three weeks, so I'll be brief and you can tell me what to defend. The proposal is Growth plus Fresh, eighty-four thousand euros a year at list, about nine hundred and twenty-four thousand kronor. Implementation twenty-eight thousand euros, fixed. On a one-year term, year one is a hundred and twelve thousand euros, about one point two three million kronor. In the conservative case, half of the backtest, payback is around nine months from a January kickoff. Break-even on the subscription alone is a two point three percent relative reduction in waste."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:15:14",
+      "text": "I read it. The method is fine. I changed the carrying cost to ten percent, it doesn't change much."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:41",
+      "text": "Good, I'd rather you change it than trust mine. Anything else you'd change?"
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:15:59",
+      "text": "The gross margin. You used eighteen. On fresh we're closer to sixteen, the restaurants squeeze us. So the stockout line is too high."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:31",
+      "text": "Then it drops from about eight hundred and thirty thousand to about seven hundred and forty thousand a year in the conservative case. The payback barely moves, because ninety percent of the case is waste. But I'll correct it in the next version so the document matches your numbers, not mine."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:17:40",
+      "text": "Good. I don't like documents that are almost right."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:17:54",
+      "text": "My questions are about the terms. Not the model."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:07",
+      "text": "Go ahead."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:18:11",
+      "text": "One. Annual in advance. That's, with implementation, one point two million kronor out of the door in January. We'd prefer quarterly. Is that possible?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:45",
+      "text": "It's possible. Our standard is annual in advance. Quarterly billing on Growth needs approval from our VP of Sales, and normally comes with a three percent uplift."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:19:22",
+      "text": "Three percent for paying a few months later. That's an expensive loan."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:19:39",
+      "text": "It's not meant as a loan, it's to cover the admin, but I understand how it looks from your side. Let me note it as a request and come back to you rather than negotiate it on the call."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:20:32",
+      "text": "Fine. Two. Exit. If it doesn't work, what does it cost us to leave? After year one, after month six?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:21:00",
+      "text": "On a one-year term, as proposed, you simply don't renew. Three months' notice before the end of the year. Within the year there's no termination for convenience, only for breach, so if we don't deliver what's in the contract, you can terminate. If you'd like a longer term, we can talk about a lower annual price, and then the exit is obviously later."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:22:25",
+      "text": "What's lower?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:29",
+      "text": "For three years, typically somewhere between eight and twelve percent. I'd want to put it in writing properly rather than say a number on a call."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:23:05",
+      "text": "Hm. Three. Our data. If we leave, or if you're bought by someone, or you go bankrupt. What happens to it?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:23:35",
+      "text": "Your data is yours. You can export everything at any time through the system or the API. If the contract ends, for any reason, we give you a full export within thirty days and delete everything within ninety, with written confirmation. That's in the DPA. We're a hundred and forty people, Series B funded in February last year, two hundred and twelve customers, so I don't expect to go bankrupt, but the contract shouldn't depend on my optimism."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:25:19",
+      "text": "I like that last sentence. [laughter]"
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:25:29",
+      "text": "Four. Implementation. It says fixed fee. What happens if it runs over? Whose problem is it?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:25:52",
+      "text": "Ours, if it's our scope. The twenty-eight thousand covers everything in section four of the proposal. If it takes us sixteen weeks instead of twelve, you pay twenty-eight thousand. The only thing that changes the fee is if you ask for more scope, say the webshop or the route planner, and then we quote it separately and you approve it in writing first. Nothing gets added quietly."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:27:22",
+      "text": "And your dependency on Ali? If Ali doesn't deliver?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:27:35",
+      "text": "Then the plan moves, and we tell you the same week, not at the end. The plan has Ali at thirty percent for six weeks, with the weeks named. If that's not realistic, I'd rather know now and plan around it."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:28:31",
+      "text": "It's realistic. I've already blocked it with him."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:28:43",
+      "text": "Hm. [pause] Okay. Those are my questions for now. I'll have more on the contract."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:04",
+      "text": "I'd expect nothing less. I'll send you the subscription agreement and the DPA this week so you have time to read every page. Henrik warned me you do."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:29:43",
+      "text": "Henrik talks too much. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:51",
+      "text": "Let me quickly show the plan, since it's what most of this depends on. Twelve weeks from the eleventh of January. Weeks one and two: kickoff, the buyer briefing, Business Central connector, Ali's WMS file. Weeks three to five, Lina's team checks the data, lead times, order days, shelf lives. That's the boring part that decides whether it works. Weeks six to eight, dairy and fruit and veg run in parallel with Excel in Hisings Backa, so Gunnel and Bosse can compare every day. Weeks nine and ten, everything fresh in Hisings Backa, then Borås. Go-live the fifth of April, two weeks of hypercare. First quarterly review in July, after the first summer week."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:32:24",
+      "text": "Running in parallel. So the buyers can see it's right before they depend on it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:32:45",
+      "text": "Exactly. And so they can see where it's wrong. Both matter."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:33:01",
+      "text": "And the waste reporting. Our new sustainability manager, Elsa, started in September, and the first thing she asked me was why Borås writes 'other' on half its waste. [laughter] Can she use your numbers directly for CSRD?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:33:52",
+      "text": "She can use them as the basis. The Fresh module records waste per item, category, warehouse and reason, and it can go straight into Power BI. What it can't do is make Borås choose the right reason. That's a training question, and honestly a good one to fix in weeks three to five while Lina's team is checking the data anyway."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:35:14",
+      "text": "I'll take Borås. They'll choose the right reason."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:35:26",
+      "text": "And the new cold store in Borås, next autumn. Does that cost more? Is it a new location for you?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:35:54",
+      "text": "No. An extension on the same site is the same location. Even if you opened a third warehouse, Growth covers up to ten locations and twenty-five thousand SKUs, and you're at two and eleven thousand. There are no per-user fees either, so if you hire buyers, nothing changes."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:36:59",
+      "text": "And the CPI clause. Capped at five percent. Five is a lot."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:37:16",
+      "text": "It's our standard cap, and in the last three years we've applied the actual CPI, which has been well below it. I'll note it as a point on your list."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:37:58",
+      "text": "It's on my list."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:38:04",
+      "text": "Can I ask something that isn't in the proposal? Why you? There are cheaper things. Peter has found at least one."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:38:34",
+      "text": "I've asked for a quote. That's my job."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:38:46",
+      "text": "It is, and you should. I'd ask any vendor one question: does it order differently for a yoghurt with three days left and one with fourteen. That's where your six point eight percent lives. If the cheaper option does that, and your buyers like it, it might be the right choice. If it doesn't, you'll have saved on the licence and kept the waste. And the second thing is the buyers. If they don't trust it, it doesn't matter what it costs."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:40:36",
+      "text": "Hm. Good answer. Henrik said you'd say something like that."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:40:51",
+      "text": "I said she wouldn't badmouth anyone. I was right."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:41:04",
+      "text": "One more thing. I'd like to speak to Maria at Norrlands myself. Not because I doubt Henrik, I just want to hear it from a, from someone who has lived with it for two years."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:41:52",
+      "text": "Of course. I'll ask Maria today and send you two or three times. She's said she's happy to."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:42:17",
+      "text": "Thank you. Then let me be honest with you, Sofia, so you don't waste your energy. Henrik convinced me in August. I'm here to look you in the eye, and I've done that. From my side this is a yes in principle. Peter will sort out the terms with you, and Peter is, he'll be thorough."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:43:33",
+      "text": "I will."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:43:37",
+      "text": "Thank you, Annika, that's very clear and I appreciate it. Peter, thorough is fine. What would help me most is your list of questions and requests in one go, so we can answer them in one go."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:44:27",
+      "text": "You'll get it through Henrik. Within two weeks."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:44:40",
+      "text": "Good. Then to summarise. I send the subscription agreement and DPA this week. I arrange a call between Annika and Maria. Peter sends questions and requests through Henrik within two weeks. And we aim to sign by mid-December so the kickoff on the eleventh of January holds. Anything I've missed?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:45:47",
+      "text": "No. Good meeting. Short."
+    },
+    {
+      "speaker": "Annika Fjällgård",
+      "timestamp": "00:45:54",
+      "text": "Thank you, Sofia. And say hello to Maria from me. We met once at a, at a food fair in Jönköping, years ago. She won't remember."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:46:30",
+      "text": "I'll tell her. I bet she does. Thank you all."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send the subscription agreement and DPA to Peter Svensson and Henrik Dahl",
+      "due": "2026-10-30"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Arrange a reference call between Annika Fjällgård and Maria Öhman (Norrlands Dagligvaror)",
+      "due": "2026-11-05"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Check with Johan Berg on quarterly billing and multi-year pricing options",
+      "due": "2026-11-05"
+    },
+    {
+      "owner": "Peter Svensson",
+      "description": "Send consolidated questions and commercial requests via Henrik",
+      "due": "2026-11-12"
+    }
+  ],
+  "repNotes": "Annika: 'Henrik convinced me in August. This is a yes in principle.' EB done.\nPeter: quarterly billing (3% uplift = 'expensive loan'), exit, data, overrun. Not price yet. Price comes next, via Henrik.\nPeter has 'asked for a quote'. Averly, almost certainly. Didn't take the bait.\nAsk Johan early about quarterly + 3-year so we don't improvise later.\nAnnika wants Maria call. Book it."
+}

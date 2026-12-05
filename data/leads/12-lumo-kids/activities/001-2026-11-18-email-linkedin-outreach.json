@@ -1,0 +1,20 @@
+{
+  "id": "a-12-001",
+  "leadId": "lead-12",
+  "type": "email",
+  "date": "2026-11-18T10:12:00+01:00",
+  "title": "Marcus reaches out after connecting with Sanna on LinkedIn",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus emails Sanna after she commented on a Tideline post about size curves and downloaded the Wild Fern case study. He picks up her point that children's size curves move as children grow and suggests a short, no-pressure call.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-case-wildfern"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-12-outreach",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Sanna Virtanen", "email": "sanna.virtanen@lumokids.example" }],
+  "cc": [],
+  "subject": "Size curves for kids who keep growing",
+  "body": "Moi Sanna!\n\nThanks for connecting on LinkedIn, and for your comment on our size-curve post. \"The kids literally grow\" made the whole office laugh, and honestly it's a really good point that nobody had made before. I also saw that you'd downloaded our Wild Fern case study, so I hope it was useful even though they do womenswear and not snowsuits!\n\nA bit about me: I'm an Account Executive at Tideline, and I look after customers in Finland, Denmark and Swedish SMB. Tideline does demand forecasting and replenishment for retailers, so things like which sizes to buy, how much of each toy before Christmas, and which store should have the stock. I was in Tampere a few weeks ago and I'm already looking for an excuse to come back to Finland.\n\nNo pitch, I promise: would you be up for a 20-minute call some time in the next couple of weeks? I'd love to hear how you're thinking about size runs and the 14 stores, and I can share what we've seen at other retailers. If now is the worst possible time (I'm guessing Christmas is coming at you fast), just say so and I'll come back in January.\n\nHave a great day!\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23",
+  "attachments": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "a-06-002",
+  "leadId": "lead-06",
+  "type": "email",
+  "date": "2026-08-11T15:37:00+02:00",
+  "title": "Marcus replies to Freja the same afternoon",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus replies enthusiastically, proposes a Google Meet on 18 August and says pricing 'depends a lot on the setup', without answering the cost question.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-06-demo-request",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Freja Kjær", "email": "freja@kjaerbotanicals.example" }],
+  "cc": [],
+  "subject": "Your demo request: let's talk!",
+  "body": "Hej Freja,\n\nThanks so much for reaching out, and what a great message! 1,900 jars of balm hurts just reading it. I used to run a hotel restaurant before I got into software, so I have a very personal relationship with things expiring in a stockroom.\n\nBoth of your problems, throwing away what doesn't sell and running out of what does, are exactly what we help with, so I'd love to hear more. How about a 30-minute Google Meet next Tuesday, 18 August, at 10:00? I'll send an invite; just move it if it doesn't suit.\n\nOn pricing: it depends a lot on the setup, so let's talk first and then I'll make sure we find something that works for you.\n\nAnd congratulations on the serum going viral! Selling out is a good problem to have (even if five weeks of it doesn't feel like it).\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": []
+}

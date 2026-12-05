@@ -1,0 +1,30 @@
+{
+  "id": "a-14-006",
+  "leadId": "lead-14",
+  "type": "email",
+  "date": "2026-10-09T15:48:00+01:00",
+  "title": "Daniel sends proposal v1 with one-year and three-year options and the contract documents in Word",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel sends proposal v1 to Gabriela, Vincent and Sophie: Growth + Fresh + Scenario at EUR 102,000/yr list plus EUR 32,000 implementation; Option A one year at list, Option B three years at 8% off (EUR 93,840/yr). Standard annual billing in advance and implementation 50/50. Go-live 12 February 2027 if signed by 6 November. MSA, DPA and SLA schedule attached in Word as Sophie asked; proposal valid until 6 November.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": ["mat-implementation"],
+  "relatedDocumentIds": ["doc-14-proposal-v1"],
+  "threadId": "thr-14-proposal",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Gabriela Rossi", "email": "gabriela.rossi@maisonlefevre.example" }],
+  "cc": [
+    { "name": "Vincent Dubois", "email": "vincent.dubois@maisonlefevre.example" },
+    { "name": "Sophie Claes", "email": "sophie.claes@maisonlefevre.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Tideline proposal for Maison Lefèvre (v1) and contract documents",
+  "body": "Dear Gabriela,\n\nAs promised in Ghent, please find attached our proposal, with a copy for Vincent and Sophie.\n\nIn short:\n\n- Scope: Tideline Growth (Forecast, Replenish, Connect) with the Fresh and Scenario add-ons, for all 1,200 SKUs, the Ghent, Wavre and Dartford stock and Ines's seven boutique clusters. Nobody takes Bart's pen.\n- Subscription at list: EUR 102,000 per year (Growth EUR 72,000, Fresh EUR 12,000, Scenario EUR 18,000). Implementation EUR 32,000, fixed.\n- Option A, one year: EUR 102,000 plus implementation.\n- Option B, three years: 8% off the subscription for the whole term, EUR 93,840 per year.\n- Standard terms: subscription annually in advance, implementation 50% at kickoff and 50% at go-live, CPI-linked indexation capped at 5%.\n- Timeline: kickoff in the week of 16 November, live for the planners on 12 February 2027, ahead of wave two on 15 February.\n\nThe proposal is valid until 6 November, which is also the last date that keeps 12 February comfortable.\n\nSophie, as you asked, our MSA, the DPA and the SLA schedule are attached in Word. Vincent, I have kept to our standard payment terms in the proposal; I know March matters to you and I am happy to discuss on the 23rd.\n\nPriya's rerun of the Cœur Framboise test with the gold attribute went to Laurent and Gabriela last week. For the record, London is now within the range.\n\nI look forward to the review on Friday 23 October.\n\nBest regards,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Maison_Lefevre_v1.pdf", "documentId": "doc-14-proposal-v1" },
+    { "fileName": "Tideline_Implementation_Playbook.pdf", "materialId": "mat-implementation" },
+    { "fileName": "Tideline_Master_Subscription_Agreement_2026.docx" },
+    { "fileName": "Tideline_Data_Processing_Agreement_2026.docx" },
+    { "fileName": "Tideline_SLA_Schedule_Growth_2026.docx" }
+  ]
+}

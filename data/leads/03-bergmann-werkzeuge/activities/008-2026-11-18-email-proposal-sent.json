@@ -1,0 +1,27 @@
+{
+  "id": "a-03-008",
+  "leadId": "lead-03",
+  "type": "email",
+  "date": "2026-11-18T16:45:00+01:00",
+  "title": "Hannah sends the proposal, mutual action plan and works-council description",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah sends Jonas (cc Sabine Krämer) the proposal for Growth + Scenario with a recommended 3-year option (EUR 82,800 a year after 8% discount, EUR 35,000 implementation) and a 1-year option, the mutual action plan up to the 20 January decision, and a German description of override logging for the works council. She notes open points: technical deactivation of the per-planner view, and Matthias Bergmann's expected questions on exit and stability.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-03-proposal", "doc-03-mutual-action-plan"],
+  "threadId": "thr-03-proposal",
+  "direction": "outbound",
+  "from": { "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" },
+  "to": [{ "name": "Jonas Weber", "email": "jonas.weber@bergmann-werkzeuge.example" }],
+  "cc": [
+    { "name": "Dr. Sabine Krämer", "email": "sabine.kraemer@bergmann-werkzeuge.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Bergmann x Tideline: proposal, mutual action plan and works-council description",
+  "body": "Dear Jonas, dear Sabine,\n\nAs agreed, please find attached our proposal, the mutual action plan and the description for the works council. A short guide, so you do not have to search:\n\n1. Proposal (attached, 9 sections). Growth tier with the Scenario add-on, all 22,000 SKUs licensed, phase 1 on about 14,000 spare parts in the central warehouse and the service centre. Implementation in 12 weeks with Kessler Digital, read-only on SAP ECC 6.0, go-live target 3 May 2027, so that Herr Maier can check and sign off the settings before June.\n\n2. Commercials. Two options:\n   a) Recommended: 3-year term, EUR 82,800 per year (EUR 90,000 list, minus 8%), plus EUR 35,000 implementation. Total over three years: EUR 283,400.\n   b) 1-year term: EUR 90,000 plus EUR 35,000 implementation.\n   Sabine, as discussed in Esslingen, the annual amount in option a) fits within the EUR 100,000 Bestandsoptimierung earmark, with the implementation from the project budget.\n\n3. Mutual action plan (attached). All steps until the management meeting on 20 January, including Bergmann's internal ones: procurement questionnaire, technical session with Herr Demir, works council, AVV and contract. Please correct anything that is wrong; it is your plan as much as ours.\n\n4. Works council. The description of override logging (in German, 3 pages) is attached for Herr Köhler. What I can already confirm: overrides are logged with user, time and reason code; access to reports is controlled by roles; the retention period of the override log is configurable (default 24 months). What I am still confirming with our product team: whether the per-planner view can be deactivated technically for all roles, not only by permissions. I expect the answer by 4 December and will update the description before the session on 9 December. Until then, the proposal says the per-planner view stays deactivated until Bergmann and the works council agree.\n\n5. Open points from your side that I know of:\n   - Herr Demir: the technical session with Florian and Priya is not yet confirmed. I will follow up again this week.\n   - Herr Bergmann's questions on Tideline's stability and an exit option: I am preparing a written answer together with our VP Sales, Johan Berg, and will bring it to the meeting on 26 November.\n   - A German-speaking reference: still open. I am asking our German customers whether one of them would speak about working with Tideline as a company, even if not on spare parts.\n\nI hope this is complete. If anything is unclear, please call me rather than wait for the meeting, I would much rather answer a question twice.\n\nViele Grüße\nHannah\n\nHannah Fischer\nAccount Executive DACH, Tideline\nTideline Technologies AB, Berlin office\n+49 151 0000 4471\nhannah.fischer@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Bergmann_Praezisionswerkzeuge_2026-11-18.pdf", "documentId": "doc-03-proposal" },
+    { "fileName": "Bergmann_Tideline_Mutual_Action_Plan_v1.0.docx", "documentId": "doc-03-mutual-action-plan" },
+    { "fileName": "Tideline_Beschreibung_Override-Protokollierung_Betriebsrat.pdf" }
+  ]
+}

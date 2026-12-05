@@ -1,0 +1,259 @@
+{
+  "id": "a-08-007",
+  "leadId": "lead-08",
+  "type": "call",
+  "date": "2026-11-24T16:30:00+01:00",
+  "title": "Karin calls: the story of the 2023 BI project",
+  "ownerId": "tm-marcus",
+  "summary": "Karin tells the story of the BI and assortment-planning project she sponsored (SEK 4.2M, 14 months, abandoned in 2024) and says she wants to start small and slowly with the buyers. She asks for a reference from a seasonal retailer; Marcus mentions Nyström Bygghandel but has to admit they only signed in October and are not a reference yet. Karin invites him to Umeå in January, after the 12th, to meet the buyers; the CEO maybe later.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-case-wildfern"
+  ],
+  "relatedDocumentIds": [],
+  "direction": "inbound",
+  "durationMinutes": 28,
+  "participants": [
+    {
+      "name": "Karin Holmqvist",
+      "title": "Head of Purchasing",
+      "side": "prospect",
+      "personId": "p-08"
+    },
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    }
+  ],
+  "outcome": "The real objection is in the open: the failed 2023 BI project Karin sponsored. She wants a small start in one category, buyers first, and a seasonal-retail reference, which Tideline does not have in the Nordics. Invitation to Umeå after 12 January to meet the buyers; Gustav possibly at lunch if it goes well. Budget either in the February-March round or next year.",
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:10",
+      "text": "Marcus Ek, hej!"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:00:19",
+      "text": "Hej Marcus, it's Karin Holmqvist. Fjällvind. Do you have half an hour? I want to tell you something before we go any further. I thought it's better on the phone than in an email."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:55",
+      "text": "Hej Karin! Of course, yes, absolutely. Let me just close the door. Okay. I'm all yours."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:01:31",
+      "text": "Good. So. You remember when Maja said 'the old platform' and I said let's not go there. I want to go there now. Because otherwise you won't understand why I'm slow."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:13",
+      "text": "Okay. Yeah. I'd really like to understand."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:02:29",
+      "text": "In 2022 I pushed for a BI project. An assortment-planning platform with dashboards, with a consultancy from Stockholm. I had been to a conference, I'd seen the slides, I was, hmm, enthusiastic. I wrote the business case myself. Four point two million kronor. I presented it to the board. Twice. And it took fourteen months instead of six."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:00",
+      "text": "Oof."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:04:07",
+      "text": "And when it was finished, it had sixty KPIs on the first page. Red and green everywhere. The buyers called it 'the Christmas tree'. [laughter] Nobody opened it. Except one buyer, kids' footwear, she believed in it, she ordered from its forecast for the winter. The data from our old system had been migrated wrong and nobody noticed. We had nine hundred pairs of kids' winter boots in Falun in March."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:05:47",
+      "text": "Oh no."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:05:54",
+      "text": "Oh yes. And after that, nobody trusted it, and in 2024 we switched it off. Gustav was in his first year. He didn't say much. But he remembers. Everybody remembers. My name is on that one, Marcus."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:55",
+      "text": "Thank you for telling me. Honestly. That explains a lot. And, um, I'm sorry, that sounds really hard, especially for the buyer with the boots."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:07:31",
+      "text": "She still has a photo of the boots on her wall. As a warning. [laughter] It's funny now. It wasn't funny then."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:00",
+      "text": "Can I ask, if you did it again, what would you do differently? Like, what would have to be true this time?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:08:29",
+      "text": "[pause] Start small. One category, not everything. With the buyers from day one, not the consultants and IT in a room for six months and then a big presentation. I want the buyers to use it before anything goes to Gustav. And slowly. No big bang. I'm not doing a big bang again."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:09:47",
+      "text": "That makes total sense. And honestly, that's how we'd want it too. We could start with one category, like winter footwear, or the shell jackets Maja talks about, and run the Health Check on just that. The buyer for that category sits with Priya and looks at the backtest, her numbers against ours, and she decides if it's useful."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:11:02",
+      "text": "Hmm. One category. Maybe that. Maybe footwear. Jonas, my footwear buyer, is young, he likes numbers. Britt in ski would kill me. [laughter] Twenty-two years. She has her own system in her head."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:50",
+      "text": "[laughter] Let's not start with Britt then."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:12:03",
+      "text": "No. Not Britt. Britt we convince last. If Britt says yes, everyone says yes."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:26",
+      "text": "Got it. Britt is the final boss. [laughter]"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:12:39",
+      "text": "[laughter] Don't tell her I said that. Okay. The other thing. I need to talk to someone who has done it. A seasonal retailer. Someone who sat where I sit and can tell me the truth, not the sales version. You said you'd come back with the best match."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:38",
+      "text": "Yeah. So, um, our newest Swedish customer is Nyström Bygghandel in Västerås, a builders' merchant, six branches, and builders' merchants are actually pretty seasonal too, with the building season and the garden stuff, and they..."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:14:33",
+      "text": "Can I call them?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:46",
+      "text": "Um. Honestly? Not yet. They only just signed, at the end of October. They're in onboarding right now, the first data integration is happening as we speak, so they're not, like, a reference yet. They can't tell you if it works, because it isn't live. I shouldn't have brought them up like that."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:15:57",
+      "text": "So you don't have one."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:16:16",
+      "text": "Not a Nordic outdoor or sports retailer, no. Not yet. I'd rather be honest with you than give you the consultant answer."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:16:46",
+      "text": "Good. The BI people had twenty references. All perfect. [laughter] And at the lunch you said you have lots of seasonal retailers in the Nordics."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:17:21",
+      "text": "I did. That was, um, enthusiastic. We have a lot of retail and wholesale in the Nordics, grocery, builders' merchants, distributors, but not seasonal outdoor. I'm sorry. I got carried away over the stew."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:18:10",
+      "text": "[laughter] It's okay. Now I believe you more. That's strange, but it's true."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:33",
+      "text": "[laughter] I'll take it. What I can offer: Hollie Marsh, she's Head of Planning at Wild Fern in the UK, from the case study. She'd talk to you about size curves and how the buyers took to it, she's very straight. And Maria Öhman at Norrlands Dagligvaror, that's grocery up in Norrland, so totally different products, but she could tell you what it was like for her buyers, the trust part."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:19:57",
+      "text": "The English woman. On the size curves and the buyers. Yes. Maybe that one. Grocery, I don't know. Milk is not a ski boot. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:20:30",
+      "text": "[laughter] No, true. Milk doesn't come in XXL. I'll ask Hollie and set it up whenever suits you."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:20:55",
+      "text": "Good. And Marcus. I want you to come up. To Umeå. Meet the buyers, Jonas, Britt, a couple of others. See the store, see the warehouse. Not a presentation. Sit with them. In January, when the season is on and they're planning next winter. Then you see what we really do."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:22:00",
+      "text": "I'd love that. Seriously. Could I bring Priya, our solutions engineer? She's the one who'd sit with the buyers on the data."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:22:26",
+      "text": "Bring her. And bring a proper jacket. We sell them, if you don't have one. [laughter] It's minus twenty in January."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:22:52",
+      "text": "[laughter] I'll buy one in the store, that's my contribution to your margin. And Gustav, would it make sense for him to join part of it?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:23:25",
+      "text": "Not yet. After the buyers. Maybe for lunch, if it goes well. If I bring Gustav and the buyers are not convinced, it's the Christmas tree again."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:24:00",
+      "text": "Understood. Buyers first. Um, the only thing I'm thinking about is the timing. If you'd want something in the budget for May, we'd need to have something for Gustav by February, right?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:24:43",
+      "text": "Yes. If not, then next year. I'm okay with next year. Are you?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:25:09",
+      "text": "Uh. Yes. Of course. I mean, I'd rather do it right than fast."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:25:31",
+      "text": "Good answer. Even if I don't believe you completely. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:25:47",
+      "text": "[laughter] Fair. Okay. When in January works?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:26:00",
+      "text": "Not December, December is Christmas in the stores, nobody has time. After the twelfth of January, when the buyers are back. Send me some dates. I'll check with Jonas and Britt."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:26:39",
+      "text": "Perfect. I'll send a few options next week. And Karin, thank you, really, for telling me about the BI project. It changes how I'll approach this. In a good way."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:27:15",
+      "text": "That was the idea. Okay. I'm going home. It's dark already. It's always dark. [laughter] Hej då, Marcus."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:27:41",
+      "text": "Hej då, Karin! Drive safe."
+    }
+  ],
+  "repNotes": "Karin called to tell me the BI story herself. SEK 4.2M, 14 months, 60 KPIs, 'the Christmas tree', 900 pairs of kids' boots in Falun, switched off 2024. Her name on it. THAT is the objection.\nWants: one category (footwear, Jonas), buyers first, slowly. Britt (ski, 22 yrs) = final boss.\nAsked for seasonal ref. Mentioned Nyström, had to admit they just signed and aren't referenceable. Also called out my 'loads of seasonal customers' line from lunch. Ouch. She said she believes me more now??\nUmeå visit after 12 Jan w Priya. Gustav maybe lunch 'if it goes well'.\nBudget Feb-Mar or next year. She's 'okay with next year'. I said me too (I'm not)."
+}

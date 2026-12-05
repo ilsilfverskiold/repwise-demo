@@ -1,0 +1,593 @@
+{
+  "id": "a-10-004",
+  "leadId": "lead-10",
+  "type": "in_person_meeting",
+  "date": "2026-10-13T09:00:00+02:00",
+  "title": "Plant visit and S&OP workshop in Salzburg",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah and Priya visit Alpenmilch in Salzburg. Lena has the whole S&OP cycle on a whiteboard and shows where it breaks. Priya presents a first look at a 50-SKU sample: flyer promotions lift volume 3.4 times (up to 5.1), the week after drops about 21%, 29 of 118 promotions in 2025 changed after first entry, and about 58% of the expired yoghurt in the sample was produced for promotions that were followed by a dip. Andreas Pichler's estimates for big flyer promotions are good, and Priya says so. After the plant tour, Stefan Gruber covers S/4HANA (batch management with shelf-life dates, planned independent requirements, Entra ID SSO, EU hosting) and the effort for his team of four. After a cheese tasting, CEO Georg Huber joins for the last 30 minutes and asks who else in Austria uses Tideline (nobody yet); Andreas reminds him of Kinetiq's dairy logos. Georg asks for proof on Alpenmilch's own numbers in euros, a reference he can call, and for Andreas to judge whether the promotion results are real. Demo on 27 October and a Proof of Value agreed in principle.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-fresh-module",
+    "mat-integrations",
+    "mat-security",
+    "mat-case-norrlands"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Alpenmilch Salzburg, head office and fresh-dairy plant",
+    "address": "Bergheimer Straße 120",
+    "city": "Salzburg",
+    "country": "Austria"
+  },
+  "durationMinutes": 240,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Lena Brandt",
+      "title": "Head of S&OP",
+      "side": "prospect",
+      "personId": "p-10"
+    },
+    {
+      "name": "Andreas Pichler",
+      "title": "Sales Director",
+      "side": "prospect",
+      "personId": "s-10-4"
+    },
+    {
+      "name": "Stefan Gruber",
+      "title": "Head of IT and SAP",
+      "side": "prospect",
+      "personId": "s-10-3",
+      "joinedLateMinutes": 135
+    },
+    {
+      "name": "Dr. Georg Huber",
+      "title": "CEO (Geschäftsführer)",
+      "side": "prospect",
+      "personId": "s-10-1",
+      "joinedLateMinutes": 210
+    }
+  ],
+  "agenda": [
+    "09:00 Welcome and the S&OP cycle on one whiteboard (Lena Brandt)",
+    "09:30 First look at the 50-SKU sample: promotions, dips and shelf-life windows (Priya Raman, with Andreas Pichler)",
+    "10:30 Tour of the fresh-dairy plant and dispatch",
+    "11:15 IT: S/4HANA, batch data, requirements, SSO and hosting (Stefan Gruber)",
+    "12:00 Cheese tasting",
+    "12:30 Questions from Dr. Georg Huber and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Hannah's phone with everyone's consent. The plant tour (about 10:30-11:15) was not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:00:06",
+      "text": "Come in, come in. This is the Untersberg room, coffee is there, and yes, I couldn't wait. I drew it this morning at seven."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:01:41",
+      "text": "Wahnsinn. That's the whole S&OP cycle? Good morning, Lena. Good morning, Andreas. Thank you for having us. Before we start, is it okay if I record today, only for our notes? The tour we won't record."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:03:57",
+      "text": "Fine with me. Okay, so, the whiteboard. Four columns, four weeks. On the left, in blue, that's the milk. I draw it as a river because that's what it is, it comes whether we want it or not. Twelve percent more in May than in January, and this August eight percent less for three weeks. The four weeks: demand review, supply review, pre-S&OP, executive S&OP with Georg. And the red arrows are where it breaks. Four red arrows. One: promotions arrive late in week one, sorry Andreas, it's on the board now. Two: the S&OP plan is in Excel by product family and chain, and the daily plan comes from the legacy tool by SKU, so we discuss one plan and produce another. Three: in week two the milk balance is made with last month's demand, because this month's isn't finished. Four: the daily requirements don't know the customers' shelf-life windows."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:45",
+      "text": "Which plan does the plant actually run on, in the end?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:13:36",
+      "text": "The daily one. S&OP sets the frame: how much milk goes to cheese and butter, whether we need Saturday shifts, which private-label tenders we accept. The daily plan decides what we fill today. And those two don't talk to each other."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:16:09",
+      "text": "So S&OP decides where the milk goes, and daily planning decides what gets produced. And Sales decides what the chains get."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:17:34",
+      "text": "The chains decide what the chains get. I only find out first."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:28",
+      "text": "May I? I'd like to draw where Tideline would sit, so we don't talk past each other. Green marker. Forecast and Fresh here, under the daily plan, by SKU and delivery point, with the shelf-life windows: that's red arrow four. The same forecast rolled up feeds the S&OP here, so you discuss the plan you produce: arrow two. Scenario here in week two, the milk river next to the demand, in euros: arrow three. And this arrow, from Sales, every night."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:23:18",
+      "text": "You're drawing on my whiteboard. [laughter] Go ahead, green is free."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:24:09",
+      "text": "Every night. From me. Hm."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:39",
+      "text": "From your spreadsheet, as it is that evening. You don't have to send anything. And notice what's not green: the production schedule, the milk intake, the negotiations with the chains. Those stay where they are. Arrow one is only half green, by the way. We can read the calendar every night, but only if somebody writes the change into it. That's a process question, not software."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:28:38",
+      "text": "Genau. Then let's go to the data. Priya?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:18",
+      "text": "Yes. Thank you, Lena and Andreas, for the sample. Fifty SKUs: cup yoghurts, drinking yoghurt, fresh milk, ESL milk. Two years of daily shipments to forty-one delivery points, the shelf-life rules, and Andreas's 2025 tab with a hundred and eighteen promotions for those products. Before I show anything, one warning. This is a first look, not a backtest. Please don't put any of these numbers into a board paper."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:33:34",
+      "text": "Too late, I'm writing them down. [laughter] Go on."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:18",
+      "text": "Five things. One, the uplift. With a flyer, the median promotion week is three point four times the normal week. The biggest was five point one, drinking yoghurt in June. Without a flyer, one point eight. Two, the dip. The week after a promotion is on average twenty-one percent below normal, and the second week still eight percent below."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:37:52",
+      "text": "Twenty-one. That's more than I'd have said."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:30",
+      "text": "It's bigger for the products people stock up on, drinking yoghurt and the big natural yoghurt. Three, cannibalisation. When the five-hundred-gram natural yoghurt is on promotion, the fruit yoghurts of the same brand at the same chain sell about twelve percent less that week. Four, the calendar. Of the hundred and eighteen promotions, twenty-nine changed after they were first entered. Seventeen were moved, eight changed the discount, four were cancelled. The median notice was nine days."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:43:02",
+      "text": "Nine days. And the plant needs the milk plan ten days ahead. There it is."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:44:06",
+      "text": "And five, the one I found most interesting. I matched the write-offs for the sample against production dates. About fifty-eight percent of the expired yoghurt in the sample was produced in the last days of a promotion, for volume that was planned at promotion level and then met the dip."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:47:10",
+      "text": "So the dip is the waste. Andreas, the dip is the waste."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:48:05",
+      "text": "The dip is not Sales. When the promotion is over, it's planning."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "00:48:59",
+      "text": "It's everybody's, Andreas. That's my point. It's nobody's job, so it's everybody's yoghurt in the bin."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:50:07",
+      "text": "If I may, maybe that's the good news. If the model has the dip in it, nobody needs to have it in their job description. It's just in the plan."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:52:03",
+      "text": "Hm. Okay. And my numbers? You had my estimates. Go on, say it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:01",
+      "text": "I will. For the big promotions, flyer pages one to three, your estimate was within fifteen percent of what actually shipped in twenty-seven of forty-one cases. That's better than the simple model I ran for this look, honestly. Where it's weaker is the small promotions without a flyer. There, the estimate is often the same number as the year before, and the error is much bigger."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:56:59",
+      "text": "Because nobody has time for the small ones. I told you."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:57:50",
+      "text": "You did. And that's why I'd keep your overrides on the big ones and let the model do the small ones. You'd have less work and the plan would be better."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "00:59:49",
+      "text": "And when the chain doesn't send the new date? Then your model is as blind as my spreadsheet."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:01:04",
+      "text": "Exactly as blind. The difference is only what happens the night the date arrives. Today it waits until the spreadsheet reaches Lena. With us, the uplift and the dip move that night."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "01:03:06",
+      "text": "Is this AI? Lena told you not to say AI, I'm sure."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:04:01",
+      "text": "[laughter] She did. It's statistics. A mix of classical time-series models and machine learning, trained on your own history. I'll just call it the model. And every number has a 'Why this number?' button, so you can always see what it thinks the promotion and the dip are."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "01:06:58",
+      "text": "Show them the shelf-life part. That's the one I care about."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:07:49",
+      "text": "Yes. In the rules file, six of the forty-one delivery points have a stricter rule than the chain's standard. And one chain has a summer rule, May to September, twenty-one days instead of nineteen on yoghurt. So a cup yoghurt with twenty-eight days has a nine-day window for most customers and only seven days for the strict ones in summer. If you produce on Monday for the strict customers, the stock is too old for them from the following Monday. Today the planners do this in their heads."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "01:13:02",
+      "text": "In their heads and on yellow sticky notes on the monitor. You'll see them on the tour."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:14:13",
+      "text": "In Fresh, the requirement for the strict customers is calculated against the stock that's still young enough for them, and the older stock is suggested for customers with shorter rules, food service or the farm shops, before it becomes a write-off. In a backtest I'd simulate exactly that and count the euros."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:17:24",
+      "text": "Can I ask a question about the promotions in the backtest, for later? Andreas, if we do a Proof of Value, would you be willing to look at the method for the promotion part before Priya runs anything? So that if the result comes, you already agreed that the method is fair."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "01:20:34",
+      "text": "You want me to sign it before I see it."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:21:22",
+      "text": "Na ja, I want you to tell us if it's unfair before it costs anybody time. Including the promotions where the chain changed the date. Priya would separate those."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "01:23:14",
+      "text": "I'll look at it. I don't promise anything."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:23:55",
+      "text": "That's all we need. I'll write it in one page, no maths. Well, a little maths for Lena."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "01:25:10",
+      "text": "Two pages for me. [laughter] Okay, it's twenty-five past ten, Herr Moser from the plant is waiting downstairs with hairnets. Phones in the pocket, please, and no recording in the plant."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:15:08",
+      "text": "Okay, we're recording again. Stefan, thank you for joining. Andreas has one call and comes back for the cheese, he said, and the cheese is apparently not optional."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:16:52",
+      "text": "Servus. Stefan Gruber, IT and SAP. Nothing in this house is optional when it's cheese. I have a few questions and they're all about how much work. My team is four people, and one of them is on paternity leave from December."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:19:22",
+      "text": "Then let's be concrete. Maybe it helps that I was an SAP consultant for eight years before sales, mostly MM and WM. So please ask the SAP questions in SAP language."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:21:15",
+      "text": "Ah, good. That helps. First, how do you get the data out? I don't want custom code in our S/4. We went live in 2022 and I spent two years removing custom code from the old system."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "02:23:29",
+      "text": "No custom code. The S/4HANA connector uses the standard OData services and CDS views. You create a technical user with read authorisations, and it extracts sales orders, deliveries, stock, the material and customer master and batches, every night. We'll send you the list of services so you can check them."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:26:24",
+      "text": "Batches. That's important for her. We have batch management with shelf-life expiration date active in all three plants since the go-live."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "02:27:45",
+      "text": "Then we have stock by production date and by expiry date without any extra work. That's the most important input for Fresh. Many producers don't have that clean."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:29:29",
+      "text": "And how do the requirements come back? The legacy tool writes a file every night, and an upload program creates the planned independent requirements. Then the MRP run at five."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:31:20",
+      "text": "Planned independent requirements, MD61 logic. Ach, I know that report much too well. We'd do the same: write-back of the requirements, by plant and material, either as a file into your existing upload program or through the standard API. Then nothing changes for the MRP run and nothing changes for the MES."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:34:22",
+      "text": "The same upload program. That I like. The plants don't notice anything except the numbers. Timing: the requirements have to be in SAP before five. What if your run fails in the night?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "02:36:22",
+      "text": "The nightly runs are monitored, and the Enterprise tier has a 99.9% availability commitment and one hour response for a priority-one incident. If a run ever fails, yesterday's plan stays valid and the write-back simply doesn't overwrite it. In practice the extract runs after midnight and the requirements are ready around four. And hosting, before you ask: EU only. Primary in Sweden, disaster recovery in the Netherlands. ISO 27001, and a SOC 2 Type II report under NDA."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:40:49",
+      "text": "Not Austria, fine, as long as it's EU. The auditing association will ask. Users: everything here goes through Entra ID. I won't create local users in anybody's tool, not one."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "02:42:39",
+      "text": "Enterprise includes single sign-on with Entra ID and SCIM, so when someone leaves and you disable them in Entra, they lose access to Tideline too."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:44:14",
+      "text": "Good. Now the real question. How many days from my team?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:45:03",
+      "text": "From our playbook, the IT lead needs two to three days in the first three weeks, for access and the connector, then a few hours a week. With the write-back and SSO, I'd honestly plan eight to ten days in total across the project. And on Enterprise there's a Solutions Architect on our side who does the SSO and the architecture with you."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:48:40",
+      "text": "Eight to ten. I'll write fifteen, then I'm happy if it's ten. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:49:36",
+      "text": "That's a very German way of planning. I approve."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:50:18",
+      "text": "Austrian. We add fifty percent and then we're late anyway. One more thing, and I'll be honest. Normally I would say: we have S/4, we use SAP's own planning module. That's my reflex. But there's no project for that before 2028, I have no budget and no people for it, and the legacy tool dies at the end of next year. So I'm not against you. I just need it to be standard."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "02:54:28",
+      "text": "Thank you for saying it openly. Standard connector, standard write-back, standard SSO. And if you ever do move to SAP's planning later, the data is yours. There's a nightly export of everything."
+    },
+    {
+      "speaker": "Stefan Gruber",
+      "timestamp": "02:56:25",
+      "text": "And the board will ask me if it's AI and where the data goes. That's the question I always get from them."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "02:57:50",
+      "text": "The models are trained on your own data, in your own environment. Your data isn't used to train anything for other customers. I can write that in one sentence for the board paper."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "02:59:50",
+      "text": "Okay, it's twelve. Cheese. Everybody to the tasting room. Andreas is already there, I can hear him."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "03:04:30",
+      "text": "So. From left to right. Young Bergkäse, three months. Then nine months, from the lower cellar in Seekirchen. Then fourteen months, that's the one we don't sell enough of. The Emmentaler. And the butter from St. Johann, on the bread. Hannah, you're already on the fourteen months, I see. It's from June last year, the spring flush. You're eating surplus milk. Very sustainable. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "03:09:03",
+      "text": "That's actually my question. How much surplus milk can cheese take, and for how long?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "03:10:19",
+      "text": "About eight percent more for three to four weeks. Then the cellars are full and we have to sell cheese young, or sell milk at a loss on the spot market. That's the one point six million. The cellars are the constraint, not the milk."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "03:13:35",
+      "text": "Then that's exactly what goes into Scenario as a capacity: cellar space by week. And you'd see in week two of the S&OP when the cellars will be full, not when they are."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "03:16:03",
+      "text": "And then I go to the chains with a promotion on Bergkäse. That's what we do every spring. The chains want the nine months for the price of the three months."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "03:18:24",
+      "text": "So the promotion is also a way to move surplus milk. That's interesting, that goes both ways in the plan."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "03:20:00",
+      "text": "Everything goes both ways in a cooperative. Take more of the fourteen months, Frau Fischer. Hannah. You're too thin for Salzburg."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "03:21:40",
+      "text": "Georg is coming at half past. Hannah, he'll ask his three questions. Be ready."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:30:20",
+      "text": "Grüß Gott. Huber. Please, sit, sit, finish your cheese. I hear you've been drawing on Lena's whiteboard."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "03:31:05",
+      "text": "Grüß Gott, Herr Dr. Huber. Hannah Fischer, and this is Priya Raman. Thank you for taking time. And for the cheese."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:31:58",
+      "text": "The cheese is the farmers' work, not mine. I was a vet for twenty years before I sat at this desk, so please forgive me if I ask simple questions. Lena, in four sentences?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "03:33:18",
+      "text": "Four sentences. They can plan by customer and shelf-life window, which the legacy tool can't. A first look at fifty products says more than half of our expired yoghurt comes from the week after promotions. Stefan says the integration is standard. And they want to prove it on two years of our data before we talk about a contract."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:35:32",
+      "text": "Good. Then I have three questions, and I'm sure Lena warned you. What does it cost, what does it save, and who else uses it. In Austria."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "03:36:38",
+      "text": "Yes. Cost: for a cooperative of your size I'd expect our Enterprise tier, around a hundred and fifty thousand euros a year, plus a one-time implementation. I'll put a precise number in writing after the proof. Savings: honestly, we don't know yet. Priya's first look shows where the money is, the write-offs after promotions, but I don't want to give you a number before we've measured it on your data."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:39:15",
+      "text": "And who else?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "03:39:29",
+      "text": "In Austria, nobody yet. You would be the first. In Germany we have customers in retail and wholesale. Our strongest fresh reference is a grocery wholesaler in Sweden that cut fresh waste by thirty-one percent in the first year. None of our customers is a dairy."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "03:41:16",
+      "text": "Kinetiq had three dairies on the slide, Georg. You remember."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:41:45",
+      "text": "I remember, Andreas."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "03:42:00",
+      "text": "And a project of a year and, I'd guess, three hundred thousand a year. For nineteen hundred SKUs."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:42:47",
+      "text": "I know, Lena. I'll tell you how I think about it, Frau Fischer. I don't like being first. The board likes it even less. They are farmers. When the neighbour buys a new tractor and it works, they buy one. When nobody has it, they wait a year and watch."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "03:44:41",
+      "text": "Then may I offer the next best thing to a neighbour? Your own farm. We take two years of your history and pretend it's a Monday a year ago. The model only sees what you knew that day, it plans, we compare with what really happened, and with what your legacy tool said at the time. Lena kept those forecasts every week. Then we move a week forward and do it again, a whole year. And at the end we count in euros what would have expired, with your shelf-life rules. If it shows nothing, you have it in writing and you don't buy. And we agree the method with Lena and Andreas before I run anything."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:48:58",
+      "text": "Our numbers, in euros. That's something the board understands. Good. Andreas, then you tell me if the promotion numbers are real. I trust you on promotions more than any computer."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "03:50:10",
+      "text": "I'll tell you, Georg."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:50:27",
+      "text": "And Frau Fischer, find me someone I can call. Not a slide. A person who uses it, even if not in Austria, even if not milk. I want to hear what went wrong, not what went right."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "03:51:54",
+      "text": "I will. A customer you can call, without me on the line unless you want me there. And I'll ask them to tell you what went wrong. Something always does."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:53:06",
+      "text": "Something always does. Good. Honest I like. Being first I don't. We'll see. What's the plan?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "03:53:49",
+      "text": "A demo with your promotions on the twenty-seventh of October. If that holds, Lena sends the data in the first days of November, Priya has results by mid-November, and a written proposal follows at the end of November. Then Lena has December for the board paper, before the twenty-second of January."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:55:45",
+      "text": "December for the board paper, and Christmas in between. Lena, you'll write it?"
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "03:56:21",
+      "text": "I'll write it. You'll present it."
+    },
+    {
+      "speaker": "Dr. Georg Huber",
+      "timestamp": "03:56:43",
+      "text": "If the numbers are there, I'll present it. If they're not, I won't. That's fair, I think. Andreas, your train."
+    },
+    {
+      "speaker": "Andreas Pichler",
+      "timestamp": "03:57:33",
+      "text": "Quarter past one. I'm going. Priya, send me the one page. Not two."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "03:58:10",
+      "text": "One page for you, two for Lena. Promised."
+    },
+    {
+      "speaker": "Lena Brandt",
+      "timestamp": "03:58:35",
+      "text": "I'll walk you out. And Hannah, take the fourteen-month cheese, I wrapped one for each of you."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Write a one-page description of the Proof of Value method for the promotion part (for Andreas) and a two-page version (for Lena), including separate scoring of promotions changed after first entry",
+      "due": "2026-10-20"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Find a reference customer Georg Huber can call directly, ideally fresh or food production, and brief them to talk about what went wrong",
+      "due": "2026-10-27"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send Stefan Gruber the integration guide, the list of OData services and CDS views, and the security overview",
+      "due": "2026-10-15"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Book the promotion demo on 27 October with Lena, Andreas and Stefan",
+      "due": "2026-10-15"
+    },
+    {
+      "owner": "Lena Brandt",
+      "description": "Prepare the full data extract for a Proof of Value (24 months, all fresh SKUs, legacy-tool snapshots, promotions, write-offs)",
+      "due": "2026-11-03"
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-10-13T13:47:00+02:00",
+    "recordedBy": "tm-hannah",
+    "durationSeconds": 246,
+    "transcript": "So. Alpenmilch, Salzburg, thirteenth of October. I'm on the Railjet to Munich, Priya flies home from there at five, she's asleep next to me with a piece of cheese in her bag. Okay. Things to remember. One. When we walked in, Lena had the whole S&OP cycle on the whiteboard. Four weeks, the milk drawn as a river, four red arrows where it breaks. In ten minutes I understood their process better than after two calls. She is the best champion I've had, honestly. Two. Priya's first look. The dip after promotions is the waste, about fifty-eight percent of the expired yoghurt in the sample. Lena nearly jumped. And Priya told Andreas his estimates for the big flyer promotions are good, twenty-seven of forty-one within fifteen percent. That was the moment he stopped crossing his arms. Three. Stefan. Practical, a team of four, one on paternity leave from December. Batch management with expiry dates is active, PIRs through the same upload program, SSO through Entra, EU hosting fine. His reflex is SAP's planning module but there's no project before 2028. I think I did well there, finally the SAP years are good for something. Four. Cheese tasting, Lena knew the age of every cheese, and the cellars are the real constraint for surplus milk, not the milk. Good for Scenario. Five. Georg. Na ja. This is the problem. 'Who else in Austria uses it?' Nobody. I said nobody. Did I say it too fast? I think honest was right, Lena nodded, and he said he likes honest. But the board are farmers who buy the tractor the neighbour has, and we have no neighbour. Six. Andreas brought up Kinetiq's three dairies in front of Georg. And then Georg made Andreas the judge of whether the promotion numbers are real. So our strongest number depends on the person who likes us least. If he decides the method isn't fair, he can stop it in one sentence in front of Georg. Risks, in order: no Austrian reference and no dairy; Andreas; a board paper over Christmas; Stefan's small team; and the promotion history before 2025 is prose. Follow-ups. Ask marketing which customer Georg could call, Norrlands maybe, and whether they would talk about what went wrong. Priya's one-page method for Andreas, and get his okay in writing before the PoV starts, that's the most important thing this month. Recap to Lena tonight, integration guide to Stefan, book the demo for the twenty-seventh. And I should ask Johan early what we can do on a three-year price, because Lena said the CFO will ask. Ende."
+  },
+  "repNotes": "Best meeting so far. Lena's whiteboard: S&OP in 4 weeks, milk as river, 4 red arrows. First look (50 SKUs): flyer uplift 3.4x (max 5.1), dip -21%/-8%, cannibalisation -12%, 29/118 promos changed (median notice 9 days), ~58% of expired yoghurt from end-of-promo volume. Andreas's big-promo estimates good (27/41 within 15%). Stefan OK with standard connector, PIR write-back, Entra SSO, EU hosting; IT effort 8-10 days ('I'll write 15'). Georg: 'who else in Austria?' Nobody. Andreas raised Kinetiq's dairy logos. Georg wants own numbers in euros + a reference he can call + Andreas to judge the promo numbers. Get Andreas to agree the PoV method in writing before running."
+}

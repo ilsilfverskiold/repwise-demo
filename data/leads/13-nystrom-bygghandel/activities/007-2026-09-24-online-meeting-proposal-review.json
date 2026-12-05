@@ -1,0 +1,444 @@
+{
+  "id": "a-13-007",
+  "leadId": "lead-13",
+  "type": "online_meeting",
+  "date": "2026-09-24T14:00:00+02:00",
+  "title": "Proposal review: Camilla's numbers and the discount",
+  "ownerId": "tm-sofia",
+  "summary": "Camilla goes through the proposal line by line: she accepts the 10% carrying cost, asks for a conservative case without the recovered stockout margin, adds Mälarsoft's written quote to Nyström's own costs, checks the CPI cap and a future seventh branch, and asks that Nyström's name is not used in marketing. Priya covers the BYGGA file integration and data exit. On price Camilla asks for 20% off the three-year option; Sofia rules out 20% but says 5% is not the last word. Erik says the money is there and it works, and asks to talk to whoever decides; a call with Johan Berg is set for 7 October.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [
+    "mat-security",
+    "mat-integrations"
+  ],
+  "relatedDocumentIds": [
+    "doc-13-proposal"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 56,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya",
+      "leftEarly": true
+    },
+    {
+      "name": "Erik Nyström",
+      "title": "CEO and co-owner",
+      "side": "prospect",
+      "personId": "p-13"
+    },
+    {
+      "name": "Camilla Nyström",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-13-1"
+    },
+    {
+      "name": "Fredrik Åberg",
+      "title": "Logistics Manager",
+      "side": "prospect",
+      "personId": "s-13-2"
+    }
+  ],
+  "agenda": [
+    "Camilla's questions on the business case",
+    "Integration with BYGGA and Mälarsoft's quote",
+    "Data, security and exit",
+    "Commercial terms",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams"
+  },
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:06",
+      "text": "Hi everyone. Erik, I can only see the ceiling, I think your camera's pointing up."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:00:34",
+      "text": "It's the laptop. It's on a pile of catalogues. [laughter] There. Better? I'm in the office for once. Camilla made me."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:01:12",
+      "text": "I didn't make you. I said if you take this from the yard on your phone again I'll do the negotiation without you. Hello, Sofia. Hello, Priya."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:01",
+      "text": "Hello! Fredrik, I can see your Power BI behind you. Is that the transfer dashboard?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:02:29",
+      "text": "It's always open. [laughter] I added the page you suggested. Not on the weekend. Mostly not on the weekend."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:04",
+      "text": "I'll pretend I didn't hear that. Thank you all for making time. I recorded this so I don't have to write while Camilla asks questions, if that's all right. The agenda I'd suggest is: Camilla's questions on the business case first, because I suspect there are several, then Priya on the integration and data, then the commercial terms. Priya has to leave after about thirty minutes for another customer. Does that work?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:05:12",
+      "text": "It works. And yes, there are several. I printed it. I have three pages of notes. Don't worry, most of them are small."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:05:54",
+      "text": "She always prints it. In 2019 she printed our bank's whole credit agreement and found an error on page forty-one."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:06:31",
+      "text": "Page thirty-eight. [laughter] Okay. First, the carrying cost. You use ten percent of the inventory value. I checked it against our numbers: interest on the credit facility, insurance, the warehouse space, damage and shrink. We land at about eleven. So ten is fair, maybe a bit low. That one I accept."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:02",
+      "text": "Good. I'd rather it was a bit low than a bit high."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:08:24",
+      "text": "Second, the transfers. One point two million a year, a third of the transfer cost. Fredrik, where does the three and a half million total come from?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:09:13",
+      "text": "From me. Fourteen hundred transfers a month, the driver's time, the extra trips that aren't on the normal route, and the handling at both ends. I used two hundred kronor for a small transfer on an existing truck and up to fourteen hundred for a special trip. It's in my dashboard, I can send you the calculation."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:10:55",
+      "text": "Send it to me. If it's Fredrik's number I trust it more than if it's yours, Sofia. No offence."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:30",
+      "text": "None taken. I'd trust Fredrik's number more than mine too."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:11:49",
+      "text": "Third. This one I don't like. Two million a year in recovered margin from fewer stockouts. How do you know a customer who doesn't find plasterboard doesn't just come back the next day? Then it's not lost, it's late."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:59",
+      "text": "You're right that it's the softest number in the case. We estimated it from the stockout days in the backtest, the average margin on those items, and an assumption that about half of the missed sales go to a competitor. For a builder at seven in the morning, Erik said in Västerås, half is probably low. But I can't prove it. So I'd suggest you take it out entirely for the board version. Without it, the recurring benefit is about three point seven million a year against a subscription of about seven hundred and ninety thousand. Payback still well under a year."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:16:00",
+      "text": "That's the version I'll show the board. Can you send it like that? Same document, with that line moved to 'not counted'."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:40",
+      "text": "I'll send it tomorrow. And I'll keep the twenty-five million in working capital as the headline, because that's the one that isn't really in question if the backtest holds."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:17:33",
+      "text": "Twenty-five million is a lot of Bengts. [laughter]"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:17:48",
+      "text": "Fourth. Our costs. You left a line for Mälarsoft. Fredrik?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:18:07",
+      "text": "They answered in writing. With a price. [laughter] Thirty-eight thousand kronor to set up the import file for approved orders and transfers, and fifteen hundred a month for maintenance. The export I'll do myself, it's the same tables as my Power BI export, just more columns."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:19:30",
+      "text": "Fifteen hundred a month for a file. [pause] Fine. It's still small. Put it in, Sofia. And Fredrik's time, forty percent for five weeks, I've costed that myself. I'm not asking you to."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:20:29",
+      "text": "Can I add something on the Mälarsoft side? I'd like to send their developer our file specification directly this week, so they build the import in our format from the start. We've seen a version of this before, with another Swedish ERP, and the most expensive mistake is when the vendor builds the file first and we discover a field missing in week four."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:22:23",
+      "text": "Their developer is called Rasmus. I'll introduce you. He's good, but he's alone, so he's slow in the autumn."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:58",
+      "text": "Then the earlier the better. The export side, Fredrik: one file per night, after BYGGA's day-end. When does day-end run?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:23:35",
+      "text": "Twenty-two hundred. It's done by about half past ten, unless Strängnäs forgets to close the till. [laughter] Then midnight."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:10",
+      "text": "Then the file goes to our SFTP at, say, one in the morning, forecasts and proposals run overnight, and the branch managers have their list at half past five. Approved lines go back as an import file at nine and eleven, so the orders reach the suppliers the same day. Transfers go into the file that the yard picks from in the afternoon, for the six-fifteen truck the next morning."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:26:14",
+      "text": "Half past five. Anders will be happy. He's at work at five."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:26:37",
+      "text": "Data. Who owns it, where is it, and what happens if we stop after three years?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:27:07",
+      "text": "You own it. It's hosted in the EU, primary in Sweden, backup in the Netherlands. We never use one customer's data to train models for another. If you stop, you get a full export within thirty days and we delete everything within ninety, with a written confirmation. It's all in the security overview and the data processing agreement, which I'll send to you directly so you have the documents and not just my word."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:29:18",
+      "text": "Good. And the export after three years, it's in a format we can use? Not a file only you can read?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:57",
+      "text": "Plain CSV files and a description of every column. Fredrik could load it into Power BI in an afternoon."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:30:31",
+      "text": "In an hour. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:30:40",
+      "text": "In an hour. I'm sorry, I have to drop now for another customer. Fredrik, I'll email you and Rasmus the file specification tomorrow. Camilla, the security documents today. Thank you all."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:31:21",
+      "text": "Thank you, Priya. The demo was the best part. Tell your boss."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:38",
+      "text": "I'll tell her boss. Thank you, Priya. [pause] Camilla, was there anything else on the business case before we talk price?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:32:07",
+      "text": "One small thing. The proposal says branch managers will spend less time ordering. I agree, but don't put it in money. I don't want the board thinking we can cut a branch manager. We can't, and we won't."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:32:58",
+      "text": "That's why it's under 'not counted'. And it should stay there. The time goes back to the trade customers, not out of the payroll."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:33:30",
+      "text": "The branch managers have to hear that from me, not from a document. I'll tell them at the branch meeting in October."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:34:00",
+      "text": "Two more small ones, then. The price adjustment. CPI, capped at five percent. In 2023 CPI was close to ten. If that happens again, we pay five more every year?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:34:40",
+      "text": "From the second year, yes, at most five percent a year, and only on the subscription, never on the implementation. If CPI is two, it's two. I'd rather be honest that it's there than have you find it on page thirty-eight."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:35:34",
+      "text": "[laughter] Fine. And Erik wants a seventh branch. Tell her, Erik."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:35:50",
+      "text": "Västerås north, by the new industrial area. Maybe 2028, if the market comes back. Or a separate warehouse for the yard, so we can move the boards out of the city. What does that cost with you?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:36:39",
+      "text": "Growth covers up to ten locations and twenty-five thousand items, so a seventh branch or a separate warehouse costs nothing extra on the subscription. The setup work for a new location, the transfer lanes, the data, the training, we'd quote separately when you know what it is. I'll write that into the order form so it isn't just something I said on a call."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:38:03",
+      "text": "Please write it in. Erik says many things on calls."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:38:18",
+      "text": "And most of them happen. [laughter] Okay. The price."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:38:31",
+      "text": "The price. I told you in Västerås I'd ask, so I'm asking. Seventy-two thousand euros is about seven hundred and ninety thousand kronor a year. That's two warehouse workers. Construction starts in the region are down almost twenty percent from 2022 and our margin is down with them. We're a family business. When we sign for three years, we stay for three years, and probably ten. Five percent for that is not much. I'd like twenty percent off the three-year option."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:40:17",
+      "text": "Thank you for being direct, it makes this easier. I'll be direct back. Twenty isn't going to happen, and I'd rather say that now than let you think it might. The five percent in the proposal isn't the last word either. I have some room on my own, and beyond that it's Johan Berg, our VP of Sales, who decides. But before anyone puts a number on the table, I'd like to know what actually matters to you. Is it the annual number, the cash flow in year one, or the total over three years?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:42:21",
+      "text": "All three. [laughter] No. Honestly, the annual number. The board looks at the annual cost against the annual benefit. And year one, because the implementation comes on top."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:42:58",
+      "text": "That helps. The implementation is already split, half at kickoff and half at go-live, so in this financial year you'd only see the first half. Is there anything else on the table, other than the percentage? Payment terms, the term itself?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:43:53",
+      "text": "Annual in advance is fine, we have the cash. The term, three years is fine. It's the percentage. And one more thing that isn't money. I saw in the order form template that you can use the customer's name and logo in marketing. I don't want that. Not now. If it works, we'll talk."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:45:04",
+      "text": "Understood. I'll change that before you see an order form. My suggestion would be that we may say you're a customer, but no case study, no logo on the website and no reference calls without your written consent. And if it works, we'll ask you nicely after go-live."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:46:07",
+      "text": "That's fine. Ask nicely."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:46:14",
+      "text": "Can I say something? [pause] Sofia, you've done everything right. You came to the yard, Priya showed us our own Mondays, the proposal arrived on the day you said. We have the money. That was never the question. The question was whether it works, and I think it works. Now it's only the price, and I don't negotiate through a messenger. Not because of you. I want to talk to the person who decides."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:47:51",
+      "text": "That's fair, and Johan will want to talk to you too. When could you do it? He's travelling until the end of next week."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:48:23",
+      "text": "Next week I'm in Finland, at two sawmills, Tuesday to Friday. And the week after, Monday, I have the bank. So Tuesday or Wednesday the week after next."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:49:01",
+      "text": "That's the sixth or seventh of October."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:49:11",
+      "text": "Let's say Wednesday the seventh, in the morning, a phone call, Erik, since that's what you prefer. Johan, you and me. Camilla, do you want to be on it?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:49:50",
+      "text": "No. Erik can do it, and then he'll tell me what he agreed and I'll tell him whether it's good enough. [laughter] That's how it works here."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:50:27",
+      "text": "That's exactly how it works here."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:50:36",
+      "text": "One thing I'd like to say before then, so nobody is surprised. The timeline. If we agree on the seventh and you sign within a couple of weeks, kickoff is in November and go-live is mid-February, before the spring. If it slips into November, I'd recommend starting with Västerås and Eskilstuna before the season and the other four after. I'm not saying that to push you. It's just the calendar."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:52:08",
+      "text": "The end of October. I remember. I wrote it down in Västerås."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:52:25",
+      "text": "Can I start with Rasmus and the file specification before it's signed? It takes him weeks anyway."
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:52:48",
+      "text": "You can talk to Rasmus. You can't order anything from Rasmus. Mälarsoft sends invoices for phone calls."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:53:11",
+      "text": "Talk, not order. Understood."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:53:18",
+      "text": "Then to summarise. I send the board version of the business case tomorrow, without the stockout margin, and with Mälarsoft's quote in your costs. Priya sends the security documents to Camilla today and the file specification to Fredrik and Rasmus tomorrow. I change the reference clause. And I book a call with Johan and Erik on Wednesday the seventh of October, in the morning. Did I miss anything?"
+    },
+    {
+      "speaker": "Camilla Nyström",
+      "timestamp": "00:54:47",
+      "text": "Fredrik's transfer calculation to me. That's all."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:54:58",
+      "text": "And tell Johan I'm a bandy coach. I'm used to people who don't give up. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:55:20",
+      "text": "I'll warn him. Thank you all. Good luck in Finland, Erik."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send board version of the business case: recovered stockout margin moved to 'not counted', Mälarsoft quote added to Nyström's costs",
+      "due": "2026-09-25"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send security overview and DPA to Camilla",
+      "due": "2026-09-24"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send BYGGA file specification to Fredrik and Rasmus at Mälarsoft AB",
+      "due": "2026-09-25"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Replace the standard reference clause: customer name only, no case study, logo or reference calls without written consent",
+      "due": "2026-10-02"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Book call with Johan Berg and Erik for Wednesday 7 October, morning",
+      "due": "2026-09-25"
+    },
+    {
+      "owner": "Fredrik Åberg",
+      "description": "Send transfer cost calculation to Camilla",
+      "due": "2026-09-25"
+    }
+  ],
+  "repNotes": "Camilla printed the proposal and had three pages of notes. Accepted the 10% carrying cost (her own number is ~11%). Asked for the stockout margin to be dropped from the board version: without it ~SEK 3.7M/yr benefit vs ~SEK 0.79M subscription. Mälarsoft quote: SEK 38k setup + SEK 1.5k/month, Nyström's cost. Seventh branch (Västerås north, maybe 2028) fits in Growth, write it into the order form.\nAsked for 20% off the 3-year option. Told her 20 is out and that 5% isn't the last word; didn't name a number. Annual number matters most to the board. No logo/case study/reference calls without consent.\nErik: 'We have the money. The question was whether it works, and I think it works.' Wants to talk to whoever decides, not through a messenger. Call with Johan on 7 Oct.\nMy read: Erik will open high with Johan and settle. 3-year deals usually land at 8-12%; I'd like Johan to hold at the low end and tie it to signing by end of October so the February go-live holds. Stage → negotiation."
+}

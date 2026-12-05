@@ -1,0 +1,43 @@
+{
+  "id": "a-07-004",
+  "leadId": "lead-07",
+  "type": "email",
+  "date": "2026-10-19T08:52:00+01:00",
+  "title": "Recap of the deep-dive, data request and Ekberg case study",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel recaps the session with Pieter and Bram, lists the Exact Globe data request, attaches the Ekberg Industri case study and Tideline's NDA, and includes a short paragraph Pieter can forward to Marloes to request 30 minutes.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-case-ekberg"
+  ],
+  "relatedDocumentIds": [],
+  "threadId": "thr-07-deep-dive",
+  "direction": "outbound",
+  "from": {
+    "name": "Daniel Okafor",
+    "email": "daniel.okafor@tideline.example"
+  },
+  "to": [
+    {
+      "name": "Pieter Janssen",
+      "email": "pieter.janssen@velomaat.example"
+    }
+  ],
+  "cc": [
+    {
+      "name": "Bram Visser",
+      "email": "bram.visser@velomaat.example"
+    }
+  ],
+  "subject": "Friday's session: recap, data list and the Ekberg case",
+  "body": "Hi Pieter, hi Bram,\n\nThanks for Friday. Bram, I owe you twelve minutes and possibly a beer; we'll see what the data says about Shen Wei.\n\nWhat I took away (correct me where I've got it wrong):\n\n- Buying runs Monday and Tuesday with seven buyers. Exact proposes about 2,500 lines on a Monday; nobody orders them as they are. Bram's model corrects them with real lead times, MOQs, season factors and phase-outs.\n- Quoted lead times from Taiwan are 90-120 days. Real ones are longer and worse for orders placed in December and January (Chinese New Year). Exact only knows the quoted figure; receipt dates are reliable, promised dates are not.\n- Containers are topped up with 'filler' to save freight, and some of that becomes slow stock.\n- Confirmations come by email, PDF and WhatsApp. Perhaps ten of the top thirty suppliers would use a portal.\n- Two new buyers depend on Bram for everything. Bram's personal goal: Monday is Monday, not Monday and Tuesday.\n- The EUR 9M of e-bike components is a clean-up being handled separately. We would not claim it. The problem to solve is the day-to-day mix (fast movers out, slow movers piling up) and not repeating the model-year problem every September.\n- Bram's addition, which I agree with: even a perfect forecast doesn't make a supplier ship on time. What we can do is carry the right buffer per supplier and see delays earlier.\n\nData request, for whenever Kees has the NDA back (attached, our standard mutual NDA):\n1. Sales order lines, 36 months: item, customer, quantity, order date, requested delivery date.\n2. Purchase order lines, 36 months: item, supplier, quantity, order date, goods receipt date(s).\n3. Item master: supplier, MOQ, pack size, and volume or carton size where you have it.\n4. Stock per location today, and open purchase orders.\n5. Optional: lead-time and MOQ columns from Bram's supplier tabs, so we can compare them with what the receipts say. Only Priya Raman (our solutions engineer) and I will see these.\n\nA flat export from SQL is perfect; no need to clean anything. Messy is more realistic.\n\nThe Ekberg Industri case is attached. Industrial spare parts rather than bikes, but long and variable supplier lead times and lots of lumpy, slow items: service level from 88% to 96% and inventory down 19%, live in 10 weeks. Bram, their supply chain director, Patrik Sandell, was about as enthusiastic as you at the start. He's happy to take a call if you'd like to compare notes.\n\nPieter, for Marloes, here is a paragraph you can forward as is:\n\n'Tideline (demand forecasting and replenishment, Stockholm, 212 customers) met Pieter and Bram about the buying process. Their view: most of Velomaat's excess comes from planning on quoted rather than real supplier lead times, container top-ups and model-year phase-outs that only one person tracks. They suggest 30 minutes with Marloes to understand the cash target and the board timeline before any further work, and then a session on Velomaat's own data.'\n\nIf the first week of November works for her, I'm flexible.\n\nBest,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    {
+      "fileName": "Tideline_Case_Ekberg_Industri.pdf",
+      "materialId": "mat-case-ekberg"
+    },
+    {
+      "fileName": "Tideline_Mutual_NDA_Velomaat.pdf"
+    }
+  ]
+}

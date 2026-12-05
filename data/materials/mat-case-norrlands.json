@@ -1,0 +1,47 @@
+{
+  "id": "mat-case-norrlands",
+  "title": "Case Study: Norrlands Dagligvaror, 31% less fresh waste",
+  "type": "case_study",
+  "format": "pdf",
+  "fileName": "Tideline_Case_Norrlands_Dagligvaror.pdf",
+  "version": "2.1",
+  "lastUpdated": "2026-03-18",
+  "ownerTeam": "Marketing (Customer Marketing)",
+  "audience": "Food and grocery wholesalers, food-service distributors and grocery retailers; COOs, heads of purchasing and buyers who own fresh categories.",
+  "description": "How Norrlands Dagligvaror, a grocery and food wholesaler in northern Sweden, cut fresh waste by 31% in the first 12 months, raised forecast accuracy from 63% to 81% and gave its buyers about two hours a day back, using Tideline Forecast, Replenish and Fresh on Microsoft Dynamics 365 Business Central.",
+  "whenToUse": "Any prospect with perishable or chilled ranges, buyers who order daily, or a waste-reduction or CSRD agenda. Strongest with Nordic food wholesalers and food-service distributors. Maria Öhman is referenceable; arrange calls through Customer Success.",
+  "sections": [
+    {
+      "heading": "At a glance",
+      "body": "Customer: Norrlands Dagligvaror AB, Sundsvall, Sweden\nIndustry: grocery and food wholesale\nSize: 610 employees, revenue SEK 3.6bn, 14,500 active SKUs of which 4,100 fresh and chilled, distribution centres in Sundsvall and Luleå\nSystems: Microsoft Dynamics 365 Business Central, a warehouse management system with batch and expiry tracking\nTideline: Growth tier with Forecast, Replenish and the Fresh add-on; customer since March 2024, live in 11 weeks\nResults in the first 12 months: fresh waste down 31%, forecast accuracy from 63% to 81%, buyers spending about 2 hours less per day on ordering"
+    },
+    {
+      "heading": "Situation",
+      "body": "Norrlands Dagligvaror supplies around 420 grocery stores, convenience stores, restaurants and public kitchens across northern Sweden from two distribution centres in Sundsvall and Luleå. Distances are long: some stores receive two deliveries a week and sit more than 400 kilometres from the nearest DC. Demand swings with the seasons in ways a southern wholesaler rarely sees. The mountain resorts fill up in the winter sports weeks and at Easter, summer cottages come alive in July, and Midsummer and the start of the hunting season move whole categories.\n\nFresh and chilled goods (dairy, bread, fruit and vegetables, meat, ready meals) made up 4,100 of the 14,500 active SKUs and around SEK 1.1bn of annual purchases. A team of eleven buyers ordered them in Excel, using Business Central reorder points as a starting point and their own experience for everything else."
+    },
+    {
+      "heading": "Challenge",
+      "body": "In 2023 fresh waste stood at 5.9% of fresh purchases, around SEK 65M a year. At the same time stores complained about empty shelves on exactly the days that mattered, and the order-line fill rate to customers had slipped to 94.2%. Forecast accuracy, measured afterwards as 1 minus volume-weighted MAPE at SKU-DC-week level, was 63%.\n\nThe buyers were not the problem; they were the system. Each spent about four and a half hours a day building orders, and much of the know-how lived in the heads of three senior buyers. 'We had excellent people doing work a computer should do, and still throwing away a lorry-load of yoghurt a week,' says Maria Öhman, COO.\n\nAn earlier attempt had stalled: a forecasting add-on that produced numbers nobody could explain was switched off after six months, and the buyers were understandably wary of the next tool. Norrlands set three requirements: forecasts the buyers could understand and challenge, ordering that took shelf life into account, and a go-live before the 2024 summer season."
+    },
+    {
+      "heading": "Solution",
+      "body": "Norrlands chose Tideline's Growth tier with the Fresh add-on.\n\nForecast produces daily demand forecasts per SKU and DC, including the effects of chain promotions, Swedish holidays, local events and the weather. Each forecast shows its drivers, so a buyer can see that next week's cream forecast is up because of a promotion and the run-up to Midsummer, not because the model has drifted. Buyers can override any number; every override is logged with a reason, and Norrlands reviews monthly which overrides improved accuracy.\n\nReplenish turns the forecasts into purchase proposals that respect each supplier's lead time, order days, minimum order quantities and pallet sizes, against service-level targets set per category. Proposals within tolerance are approved in bulk; the approval queue shows the exceptions first.\n\nFresh adds shelf life to every decision. Stock that will expire before it can be sold is excluded from usable stock, allocation follows first-expired-first-out, and dairy, bread and fruit and vegetables run on daily ordering cycles. Near-expiry stock is flagged early with markdown suggestions; Norrlands offers it to store customers as short-date deals and passes what remains to food-redistribution partners."
+    },
+    {
+      "heading": "Implementation",
+      "body": "The project kicked off in March 2024 and went live in 11 weeks. Tideline's Business Central connector loaded three years of sales, purchase and stock history; batch and expiry data came from the warehouse system as a nightly file over SFTP. The data validation workshop in week four found duplicate item numbers and a supplier with two lead times, both fixed at source.\n\nThe baseline backtest in week five compared Tideline with the buyers' existing method on the previous twelve months and showed a clear gain in every fresh category. Dairy was chosen as the pilot: for three weeks the dairy buyers ran Tideline's proposals alongside their spreadsheets and compared the two each morning. Training took two half-day sessions per buyer group. Go-live came in early June, in time for Midsummer, and Fresh was extended to all fresh categories by September 2024.\n\n'The parallel run was what convinced the team,' says Maria Öhman. 'After two weeks the buyers were arguing with the proposals less than with each other.'"
+    },
+    {
+      "heading": "Results",
+      "body": "Measured over the first 12 months after go-live against the previous 12 months:\n\n- Fresh waste down 31%, from 5.9% to 4.1% of fresh purchases: about SEK 20M a year at current volumes.\n- Forecast accuracy (1 minus volume-weighted MAPE, SKU-DC-week) up from 63% to 81%.\n- Buyers spend about 2 hours less per day on ordering, down from around four and a half hours.\n- Order-line fill rate to customers up from 94.2% to 97.6%.\n\nThe time saved did not go into headcount reductions. Buyers now spend it on supplier negotiations, range reviews and the stores with the most volatile demand. When two senior buyers announced their retirement in 2025, their knowledge was already largely captured in Tideline's settings, overrides and reason codes."
+    },
+    {
+      "heading": "In her words",
+      "body": "“Our buyers didn't trust a black box, and with Tideline they didn't have to. They could see why every number was what it was, and within two months they stopped second-guessing it. Cutting fresh waste by almost a third is good for our margins and for our sustainability report, but what I value most is that we're no longer dependent on three people's memory.”\n\nMaria Öhman, COO, Norrlands Dagligvaror AB"
+    },
+    {
+      "heading": "What's next",
+      "body": "Norrlands now uses the waste data from Fresh in its sustainability reporting and in its preparation for CSRD. The next step is to extend Replenish to transfers between the Sundsvall and Luleå DCs, so slow-moving stock can be rebalanced before it ages."
+    }
+  ]
+}

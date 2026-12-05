@@ -1,0 +1,496 @@
+{
+  "id": "a-11-007",
+  "leadId": "lead-11",
+  "type": "online_meeting",
+  "date": "2026-11-26T10:00:00+01:00",
+  "title": "Tailored demo on Havbris export order data",
+  "ownerId": "tm-sofia",
+  "summary": "Priya shows a backtest on Havbris's export orders: weekly accuracy per customer and product group about 70% versus about 55% for the current baseline, higher at destination level (Seoul 84%, Shanghai 68%); booking at the 80th percentile would have cut empty air capacity from about 11% to about 6% in simulation. The model missed two of the three 'news' weeks Ingrid picked. Kjetil is impressed; Ingrid remains skeptical that price- and relationship-driven orders can be forecast. Priya is explicit that harvest and catch are out of scope.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 64,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Ole Martin Strand",
+      "title": "Logistics Director",
+      "side": "prospect",
+      "personId": "p-11"
+    },
+    {
+      "name": "Kjetil Brekke",
+      "title": "Production Planner",
+      "side": "prospect",
+      "personId": "s-11-2"
+    },
+    {
+      "name": "Ingrid Lunde",
+      "title": "Export Sales Director",
+      "side": "prospect",
+      "personId": "s-11-3"
+    }
+  ],
+  "agenda": [
+    "What data we used and how the backtest works",
+    "Results: importer orders per customer, product group and destination",
+    "Price as a driver",
+    "Air-freight booking simulation",
+    "Ingrid's three test weeks",
+    "What fits, what doesn't, and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:00:04",
+      "text": "Good morning. It's Kjetil and Ole Martin, together, on my laptop. The phone is in the drawer again. [laughter]"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:00:25",
+      "text": "Kjetil wanted to glue it. I said no."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:34",
+      "text": "Good morning both! Perfect audio. And I see Ingrid has joined. Hi Ingrid, I'm Sofia, it's very nice to finally meet you."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:00:58",
+      "text": "Hi. Yes, hello. Sorry, I'm also on a call with Tokyo in thirty minutes, so I might have to step out for a few minutes at some point."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:28",
+      "text": "Of course. And thank you for the three weeks you sent Kjetil, Priya has looked at all of them. This is Priya Raman, our solutions engineer, she's done all the work. Is it okay if I record, for our notes?"
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:02:10",
+      "text": "Fine."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:02:13",
+      "text": "Ja, fine."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:16",
+      "text": "Hi everyone. I'll share my screen. Okay, can you see a slide with a salmon on it? I couldn't resist."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:02:38",
+      "text": "We see the salmon. That's a four to five kilo. Superior. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:52",
+      "text": "I'll take that as a compliment to the stock photo. So, first what I used. Kjetil sent export orders from October 2025 to October 2026, about thirty-eight thousand order lines, a hundred and sixty-four customers with codes, about four hundred and twenty active product numbers, which I grouped into thirty-one product groups with Kjetil's help. Plus Ole Martin's freight bookings, translated from colours, thank you Kjetil, and the weekly cold-store stock. And because twelve months isn't enough to see a Christmas or a Lunar New Year before you have to forecast one, I asked Kjetil for weekly totals per destination back to 2019, so the model could learn the seasonal shape."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:04:46",
+      "text": "The customers are anonymised?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:04:51",
+      "text": "Completely. I only know them as K-zero-one-seven and so on, and the country. I don't know who anyone is, which is probably a good thing for what I'm about to say about them. [laughter] Now, how I tested it, because that matters more than any number. I freeze the clock at a date in the past. The model only sees the data up to that day. It forecasts the next weeks, and then I compare with what actually happened. Then I move the clock forward one week and do it again. No peeking. I did that every week from December 2025 to October 2026, so Christmas and Lunar New Year are both in the test."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:06:50",
+      "text": "Good."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:52",
+      "text": "And the forecast horizon I tested is seven to ten days ahead, because that's when Ole Martin books on Tuesday. Not two days ahead, when the orders are already in. That would be cheating. And accuracy, as always for us, is one minus MAPE: the average percentage error, turned around so higher is better, weighted by kilos so a tiny customer doesn't dominate."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:07:58",
+      "text": "And you compare with what?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:04",
+      "text": "With what you do today, as best I can reconstruct it. For the customer level, the same week last year adjusted for the trend, because that's what Kjetil says the sales team uses as a starting point. For the destination level, Ole Martin's actual bookings. Okay. The results. Per customer, per product group, per week, one week ahead: the baseline is about fifty-five percent. The model is about seventy."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:09:16",
+      "text": "Seventy percent. So thirty percent wrong."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:23",
+      "text": "On average, at the most detailed level, yes. Per customer and product group, fresh salmon to Asia is the hardest, about sixty-six. Frozen is easier, about seventy-eight, because a lot of it is contracts. But Ole Martin doesn't book planes per customer. He books per destination. And when you add the customers up, a lot of the errors cancel out. So per destination, per week: Seoul eighty-four percent versus seventy-one for the bookings. Tokyo eighty-one versus sixty-nine. Singapore seventy-seven versus sixty-six. And Shanghai sixty-eight versus fifty-two."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:10:52",
+      "text": "Shanghai is always the worst. Always. Even my nose doesn't work for Shanghai."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:11:07",
+      "text": "The model agrees with your nose. [laughter] Shanghai has the fewest customers and they're the most price-sensitive, so it's noisy. Now, this next part is the one I find most interesting. Price. Kjetil, you said the price moves everything. It does. On the Asian fresh lanes, when the weekly price falls ten percent, orders rise twelve to fifteen percent, mostly in the following one or two weeks. In Europe it's much weaker, about four percent. The model learned that from the price on every order line. So here, if I click on Seoul, week nine, you can see the forecast went up eighteen percent, and the drivers panel says: plus eleven from the price drop the week before, plus five from the run-up to, uh, the season, and two from the customer trend."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:13:23",
+      "text": "That's exactly what happened in week nine. The price dropped, and Seoul went crazy."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:13:39",
+      "text": "Seoul went crazy because I called them and told them the price was dropping. [pause] That's not a model. That's a telephone."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:03",
+      "text": "That's a really good point, and I can't separate the two in the data. The price drop and your phone call happen in the same week, so the model sees them as one effect. What it learns is: when the price drops, Seoul orders more. Whether it's because of your call or the price, it would forecast the same thing, as long as you keep making the calls."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:15:13",
+      "text": "Hm. I'll keep making the calls."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:21",
+      "text": "Which is honestly the point. Nobody's proposing to replace the phone calls. The question is whether the Tuesday booking can be better informed."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:46",
+      "text": "So let me show that. The booking simulation. I took the model's forecast per destination and replayed the year as if Ole Martin had booked at different levels of the forecast range. If he'd booked at the most likely number, the median, empty kilos would have dropped from about eleven percent to about four, but spot purchases would have gone up a lot, because half the time demand is above the median. If he'd booked at the eightieth percentile, so the level we expect to be exceeded only one week in five, empty kilos go from about eleven percent to about six, and spot purchases are slightly lower than today. In money, roughly ten million kroner less in empty space, and a bit less on spot."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:17:55",
+      "text": "Ten million. [pause] That's, uh, that's half. Almost half. That was my number."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:10",
+      "text": "I'd call it an upper estimate. The simulation assumes the forwarders would have given you exactly the space you asked for, which I know isn't always true, and it doesn't include the charter flights before Lunar New Year. But the direction is clear."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:18:55",
+      "text": "Can I see the range for one week? Like the weather forecast."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:09",
+      "text": "Yes, here. Tokyo, next week, as if today was the Tuesday. Most likely forty-one tonnes. The band shows eighty percent of the outcomes between thirty-four and forty-nine. And if you hover here, the eightieth percentile is forty-six. So Ole Martin would book forty-six, and the system would show him why, and he could still decide forty-four because he knows something."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:20:11",
+      "text": "Like the storm in '96. We didn't know..."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:20:21",
+      "text": "Not now, Ole Martin. [laughter]"
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:20:27",
+      "text": "Okay, okay. Later. But it's the same. You see the range, you decide."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:20:42",
+      "text": "This would replace my whole Thursday. And half of Ole Martin's Tuesday. Honestly. I spend Thursday putting the five Excel files together."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:06",
+      "text": "That's nice to hear. Now Lunar New Year, because I know that's the one everyone's waiting for. In February this year, the model got the shape of the peak right, the three weeks before and the drop afterwards. On the size, Seoul was within nine percent. China it underestimated by about eighteen percent. Which is better than the bookings, but you'd still have needed the charter."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:22:14",
+      "text": "Eighteen percent under is not terrible. I was thirty under."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:26",
+      "text": "Okay. Now Ingrid's three weeks, which I enjoyed the most. Ingrid, you picked weeks where you thought nobody could have predicted what the customers did. Week eleven, when one of the Korean importers doubled his order. Week twenty-four, when Shanghai collapsed. And week thirty-eight, the price spike."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:23:15",
+      "text": "Yes. Let's see."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:19",
+      "text": "Week eleven, the model missed it completely. It forecast normal volume for that importer and he doubled. There's nothing in the data before that week that hints at it."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:23:50",
+      "text": "Because another supplier had a quality problem that week, and his customers needed fish. I knew it on the Monday. Nobody else did."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:15",
+      "text": "Exactly. Week twenty-four, also missed. Shanghai orders fell by sixty percent and the model forecast a normal week."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:24:35",
+      "text": "Import inspections. The containers stood in the port for two weeks, so nobody ordered fresh. It was in the news in China, not here."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:01",
+      "text": "And week thirty-eight, the price spike. That one the model got roughly right, it took Asian orders down about twenty percent and the real drop was twenty-four. Because the price was in the data."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:25:37",
+      "text": "So it misses exactly the weeks that matter."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:47",
+      "text": "I'd put it slightly differently, if you'll let me. It misses the weeks that are news. It gets the weeks that are pattern. Week eleven and week twenty-four were news, and you knew about them before anyone, from your customers. No model would have seen them in last year's orders. But most weeks aren't news, and in those weeks the model is better than the booking. Today, both kinds of weeks are handled by Ole Martin's nose and your phone. The idea would be that the model takes the pattern weeks, and the nose and the phone are free for the news weeks."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:27:33",
+      "text": "[pause] That's a nice sentence. But customers order on price and relationships. Your model saw last year. Last year is not this year. Korea is growing, we signed a three-year deal in June. Your model doesn't know that."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:13",
+      "text": "It knows the orders since June, so it's seen the new volume for about five months, and it picks up trends fairly quickly. But you're right that it doesn't know what's in the contract. If the contract says the volume doubles in March, that's something someone has to tell it, as an event. That's what overrides are for."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:29:13",
+      "text": "So my team has to type things into your system."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:25",
+      "text": "Only the things that matter, and only if they want the forecast to know. Today they tell Ole Martin by phone, and he puts it in his Excel. It would be the same information, in a place where Kjetil can see it too when Ole Martin is fishing."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:30:15",
+      "text": "When I'm fishing. Ja. That's the point."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:30:23",
+      "text": "[pause] Seventy percent. I still don't book a plane on seventy percent."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:30:37",
+      "text": "Ingrid, we book planes today on forty. Within ten percent forty percent of the weeks. I checked."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:30:56",
+      "text": "That's Ole Martin's nose, not my team's."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:31:04",
+      "text": "Thank you, Ingrid. [laughter]"
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:31:10",
+      "text": "I'm sorry, I have to step out for Tokyo for ten minutes. Continue, I'll come back."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:37",
+      "text": "Of course. Thank you, Ingrid. Priya, while Ingrid's out, maybe the frozen side and the supply side, so we're clear on the limits."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:15",
+      "text": "Yes. The supply side first, because I want to be very clear. I can't forecast harvests or catches, and I didn't try. What I did was take Kjetil's harvest plans as a constraint. So here, week seven next year, you see the demand range for four-to-five kilo fish against what the farms have planned. Demand is above the harvest plan in about three weeks out of the next eight. That's not a forecast of the fish, it's a warning that the plan and the demand don't match, early enough to do something about it."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:34:45",
+      "text": "That's useful. Today I find that out on the Monday."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:35:03",
+      "text": "And the frozen stock. I looked at the freeze-or-fly decision. Our Fresh module can rank fresh stock by the days of life left and the probability it sells in time, and suggest freezing earlier. But your decision also depends on the frozen price, the line capacity and the customer contracts, and that's more than Fresh was built for. I'd honestly call it a phase two, after the freight part works. And the frozen stock itself, the cod from March, the Scenario module can show what happens to the cold store under different price assumptions, which I think Silje would like. But it won't sell the cod for you."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:37:55",
+      "text": "Nobody can sell that cod. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:38:06",
+      "text": "So if I summarise the fit, Priya, as you'd say it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:25",
+      "text": "Good fit: forecasting importer orders by destination, and supporting the air-freight booking with ranges. Medium fit: price scenarios and frozen-stock planning, useful but needing configuration. Not a fit: forecasting supply. And a known weakness: news weeks, which need Ingrid's team."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:39:30",
+      "text": "That's fair. That's really fair."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:42:05",
+      "text": "I'm back. Sorry. Tokyo wants more next week, by the way. [laughter] Did I miss anything important?"
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "00:42:55",
+      "text": "Priya showed the harvest plan against the demand. And she said the supply side and the freezer are not really what it's for. Only the planes, properly."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:44:14",
+      "text": "At least that's honest. [pause] Can I ask, if we did this, what happens when the model and my team disagree? Who wins?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:45:21",
+      "text": "Whoever is right. [laughter] Seriously, the person who makes the booking decides, and the system records both, the model's number and the human number, and afterwards shows which was closer. Over a few months you'd see where your team beats the model, I'd guess news weeks and new customers, and where it doesn't. Most teams find it's a bit of both."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:48:17",
+      "text": "And who sees that? If my team is wrong?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:48:44",
+      "text": "You decide who sees what. It's not meant as a scoreboard. In most companies it ends up showing that the people with customer contact are very good at exactly the weeks that matter most, which is your argument, Ingrid."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:50:37",
+      "text": "Hm. Okay. I'm not convinced, I'll be honest. I think the customers are more complicated than this. But I see why Kjetil likes it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:51:47",
+      "text": "That's a completely fair place to be after one demo. What would convince you, or what would you need to see?"
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:52:48",
+      "text": "Live. Not last year. If it can forecast next month, with my customers, while my team does their job, and it's better than Ole Martin, then I'll believe it. A backtest is, it's a very clever way of being right afterwards."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:54:47",
+      "text": "That's a fair criticism of every backtest, including mine. A live test is the honest answer."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:55:34",
+      "text": "So we test it live. Small. That's what Silje will say also, I think. Small, and real."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:56:24",
+      "text": "Then let's not decide that today without Silje. Ole Martin, would you talk to her and tell her what you saw, and what Ingrid thinks? Honestly, both sides. Then we design the next step around what she wants."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "00:58:14",
+      "text": "Ja. I'll talk to Silje next week. Ingrid, you'll tell her also?"
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "00:58:50",
+      "text": "I'll tell her what I think. She'll ask me anyway."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:59:20",
+      "text": "Perfect. Priya will send a short summary of the results today, with the caveats, so Silje has it in writing. Ingrid, thank you for the three weeks. Two out of three for you."
+    },
+    {
+      "speaker": "Ingrid Lunde",
+      "timestamp": "01:00:56",
+      "text": "[laughter] Two out of three. Tell Ole Martin that's better than his nose."
+    },
+    {
+      "speaker": "Kjetil Brekke",
+      "timestamp": "01:01:34",
+      "text": "Thank you, Priya. Really. Can I get access to the demo, to play with Tokyo?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:02:19",
+      "text": "I'll send you a login to the sandbox for two weeks. Play with all of it. Break it if you can."
+    },
+    {
+      "speaker": "Ole Martin Strand",
+      "timestamp": "01:03:20",
+      "text": "He will break it. [laughter] Thank you, all. Ha det."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send a written summary of the backtest results and caveats",
+      "due": "2026-11-26"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Give Kjetil Brekke two weeks of sandbox access",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Ole Martin Strand",
+      "description": "Brief Silje Havbris on the demo, including Ingrid's view",
+      "due": "2026-12-04"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Follow up with Ole Martin after his talk with Silje and design the next step",
+      "due": "2026-12-04"
+    }
+  ],
+  "repNotes": "Priya was excellent. Honest fit map: planes good, freezer/price medium, supply no.\nResults: ~70% vs ~55% customer level, Seoul 84 vs 71, Shanghai 68 vs 52. Booking at P80: empty 11% → ~6%, ~NOK 10M (upper estimate).\nKjetil: 'would replace my whole Thursday'. Real champion now.\nIngrid: skeptical, smart. 2 of her 3 weeks we missed (news weeks). 'A backtest is a clever way of being right afterwards.' She wants LIVE.\nOM: 'small, and real'. Smells like Silje will want a pilot. Check pilot policy with Johan BEFORE she asks."
+}

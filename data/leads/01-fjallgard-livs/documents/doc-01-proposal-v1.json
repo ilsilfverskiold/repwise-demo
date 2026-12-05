@@ -1,0 +1,45 @@
+{
+  "id": "doc-01-proposal-v1",
+  "leadId": "lead-01",
+  "type": "proposal",
+  "title": "Proposal: Tideline Growth with Fresh for Fjällgård Livs",
+  "version": "1.0",
+  "date": "2026-10-15",
+  "authorId": "tm-sofia",
+  "status": "superseded",
+  "summary": "First proposal: Tideline Growth plus the Fresh add-on for both warehouses, one-year term at list price (EUR 84,000 a year) plus a fixed implementation fee of EUR 28,000. Kickoff 11 January 2027, go-live 5 April 2027. Superseded by v2 on 2026-11-27.",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "body": "Fjällgård Livs throws away about SEK 41M of fresh food a year (6.8% of fresh purchases), runs short on about 4% of order lines, and orders 3,800 fresh SKUs every morning in Excel, relying on the experience of buyers of whom two retire in 2027. Tideline proposes its Growth tier with the Fresh add-on: machine-learning forecasts per SKU, warehouse and day, shelf-life aware purchase proposals that buyers review and approve, and waste tracking by reason code. The backtest on Fjällgård's own 18 months of data raised fresh forecast accuracy from 61% to 78% and cut simulated fresh waste by 28%. The ROI analysis of 8 October shows payback in about 9 months from kickoff even if only half of that result is achieved. We propose to start in January 2027 and be live in both warehouses in April, well before the summer season."
+    },
+    {
+      "heading": "Objectives",
+      "body": "Agreed with Henrik Dahl and Lina Karlsson during discovery:\n\n1. Reduce fresh waste from 6.8% towards under 5% of fresh purchases within 12 months of go-live.\n2. Reduce stockouts below 3% of order lines, with priority on restaurant basics and school-kitchen contracts.\n3. Cut the time buyers spend on routine fresh ordering by about a third, so the team can absorb two retirements in 2027 without losing knowledge.\n4. Produce food-waste figures that can be used in CSRD reporting.\n5. Keep buyers in control: every proposal can be changed, and the system learns which changes help."
+    },
+    {
+      "heading": "Proposed solution",
+      "body": "Forecast produces daily forecasts per SKU and warehouse (Hisings Backa and Borås), taking into account seasonality, Swedish public and school holidays, weather in western Sweden, and promotions. Every forecast shows its drivers, so a buyer can see why the dairy forecast for Borås is up on a given Thursday.\n\nReplenish turns the forecast into purchase proposals using supplier lead times, order days, minimum order quantities, pack sizes and a target service level per category. Buyers work through an approval queue with exceptions first; routine lines can be approved in bulk.\n\nFresh adds shelf-life awareness: proposals take remaining shelf life and first-expired-first-out picking into account, near-expiry stock triggers markdown suggestions, and waste is recorded and reported by category and reason code.\n\nConnect links Tideline to Business Central (items, sales, purchase orders, receipts) every night and takes batch and best-before data from the WMS by file."
+    },
+    {
+      "heading": "Scope and modules",
+      "body": "Included:\n- Tideline Growth tier: Forecast, Replenish (full), Connect, named Customer Success Manager, business-hours support with 4-hour response, quarterly business reviews.\n- Fresh add-on for all 3,800 fresh and chilled SKUs.\n- Both warehouses and all 11,000 active SKUs (within the Growth limits of 25,000 SKUs and 10 locations).\n- Standard Business Central connector; one file-based integration with the WMS for batch and best-before data.\n- Unlimited users (no per-user fees).\n- Training for all eight buyers, Lina Karlsson as product owner, and two super users.\n\nNot included: integration with the route-planning tool, the B2B webshop or EDI flows; supplier collaboration (Supplier Portal add-on); S&OP and scenario planning (Scenario add-on). These can be added later."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "- Tideline Growth subscription: EUR 72,000 per year.\n- Fresh add-on: EUR 12,000 per year.\n- Total subscription: EUR 84,000 per year.\n- Implementation: EUR 28,000, fixed fee, invoiced 50% (EUR 14,000) at kickoff and 50% (EUR 14,000) at go-live.\n- Term: 12 months from the subscription start date, renewing annually.\n- Year-one total: EUR 112,000.\n- Billing: subscription annually in advance, net 30 days.\n- Annual price adjustment linked to CPI, capped at 5%.\n- Prices exclude VAT.\n\nMulti-year terms are available on request and typically carry a lower annual price."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "Twelve weeks, following the Tideline Implementation Playbook:\n\n- Weeks 1-2 (from 11 January 2027): kickoff in Gothenburg, a briefing for all buyers led by Lina Karlsson and Henrik Dahl before anyone sees a screen, Business Central connector live, historical data load, WMS file format agreed with Ali Rezaei.\n- Weeks 3-5: data validation with Lina's team; supplier lead times, order days and pack sizes checked; shelf lives confirmed per SKU.\n- Weeks 6-8: forecasts and proposals configured; dairy and fruit & veg run in parallel with Excel in Hisings Backa.\n- Weeks 9-10: all fresh categories in Hisings Backa; Borås added; buyer training and super-user sign-off.\n- Weeks 11-12: go-live in both warehouses (target 5 April 2027), then two weeks of hypercare.\n\nFirst quarterly business review in July 2027, after the first summer peak."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "- Fjällgård provides a project lead (Lina Karlsson), IT support from Ali Rezaei for about 30% of his time during the first six weeks, and access to buyers for testing.\n- Business Central remains on a supported version during the project; no ERP upgrade is planned for the first half of 2027.\n- The WMS can export batch and best-before data in a daily file.\n- Supplier master data (lead times, order days, pack sizes) is maintained by Fjällgård; Tideline helps clean it up in weeks 3-5.\n- The implementation fee is fixed. Additional scope is quoted separately and only with Fjällgård's written approval."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "1. Walkthrough of this proposal with Annika Fjällgård, Peter Svensson and Henrik Dahl (proposed for 29 October 2026).\n2. Contract and Data Processing Agreement shared for review.\n3. Signature by mid-December 2026 to secure a kickoff on 11 January 2027.\n\nThis proposal is valid until 30 November 2026.\n\nSofia Lindgren, Senior Account Executive, Tideline Technologies AB\nsofia.lindgren@tideline.example, +46 70 174 06 11"
+    }
+  ]
+}

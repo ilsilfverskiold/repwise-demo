@@ -1,0 +1,472 @@
+{
+  "id": "a-14-002",
+  "leadId": "lead-14",
+  "type": "online_meeting",
+  "date": "2026-07-15T10:00:00+02:00",
+  "title": "Discovery with Gabriela: three seasons, EUR 2.3M of leftovers and an Easter deadline",
+  "ownerId": "tm-daniel",
+  "summary": "Gabriela runs the call to her own agenda. Maison Lefèvre has 1,200 SKUs, about 350 of them seasonal one-offs, 60% of revenue in three peaks and EUR 2.3M of seasonal write-offs in 2025, with cocoa costs tripled. Easter 2027 production runs in three waves and the third is planned blind. Seasonal planning depends on Ines Peeters' workbook. Kinetiq was dropped in 2025 as far too big. Laurent signs, Vincent holds the money, Sophie runs procurement. Daniel gives an indicative price around EUR 100,000 a year; deep-dive with Ines set for 26 August.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Zoom",
+  "scheduledMinutes": 45,
+  "durationMinutes": 45,
+  "participants": [
+    {
+      "name": "Gabriela Rossi",
+      "title": "Operations Director",
+      "side": "prospect",
+      "personId": "p-14"
+    },
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    }
+  ],
+  "agenda": [
+    "Maison Lefèvre in five minutes",
+    "The seasonal problem",
+    "Tideline in ten minutes",
+    "Is there a fit, and what would it take to be live for Easter 2027",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Zoom (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:00:02",
+      "text": "Good morning. Daniel? I can see you but I cannot hear you."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:19",
+      "text": "Sorry, I was, uh, I was on mute, which is a very English way to start. Good morning, Gabriela. Can you hear me now?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:00:45",
+      "text": "Perfectly. Good morning. You are in London?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:58",
+      "text": "In London, yes. Twenty-six degrees and the whole city is behaving as if it's a national emergency. How's Wavre?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:01:20",
+      "text": "Wavre is grey, which is good for chocolate. Heat is our enemy. Okay. I sent an agenda this morning, I don't know if you saw it, at, eh, seven forty."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:51",
+      "text": "I saw it. Five points, timed. I was impressed and slightly frightened."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:02:08",
+      "text": "[laughter] It's only so we finish on time. I have forty-five minutes and then I am in Ghent at one. So, first point, I tell you who we are in five minutes and then you ask what you want. Va bene?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:47",
+      "text": "Va bene. Go ahead."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:02:57",
+      "text": "Maison Lefèvre. Belgian chocolate, premium, founded in nineteen fifty-two in Brussels by Henri Lefèvre. Today it's his grandson Laurent who is the CEO. Head office is here in Wavre, also the hub that ships to the boutiques, and production is our atelier in Ghent, three moulding lines. We are two hundred and thirty people, seventy-five million euro revenue. We have forty own boutiques, Belgium, Netherlands, France and since three years the UK, four in London now. Then department stores, about twenty-five accounts, airport shops through a travel retail operator, the webshop and corporate gifts."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:17",
+      "text": "And ownership is still the family?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:04:29",
+      "text": "Seventy percent the family. Thirty percent is Montclair Partners, a private equity fund in Brussels, since twenty twenty-three. They are, eh, polite. But they read the numbers very carefully, and they have one number they like to read especially, which is the write-offs."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:05:10",
+      "text": "Which brings us to your form. You mentioned seasonal leftovers. You also asked me three questions back, or I asked you three questions, I should say."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:05:37",
+      "text": "Yes, I have the answers. One, we have twelve hundred SKUs in total and about three hundred fifty are seasonal one-offs every year. Easter around one hundred forty, Christmas around one hundred sixty, Valentine's around fifty. Two, the ERP is SAP Business One, and the seasonal plan lives in, eh, an Excel file of Ines Peeters, our supply planner. Forty-one tabs. I counted them for you. Three, last year, twenty twenty-five, we wrote off or sold below cost two point three million of seasonal product. Easter zero point nine, Christmas one point zero, Valentine's zero point four."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:59",
+      "text": "Two point three on seventy-five million revenue. That's, what, three percent of revenue going to the staff shop, roughly?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:07:21",
+      "text": "Staff shop, the outlet in Wavre, and some is simply destroyed. And this was twenty twenty-five. Cocoa is now three times what it was in twenty twenty-three. So the same egg that we throw away costs three times more to make. Laurent says we are throwing away gold, which is, eh, a little bit dramatic, but he is not completely wrong."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:16",
+      "text": "And sixty percent of revenue in those three peaks, your form said."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:08:33",
+      "text": "About sixty. Christmas is the biggest, then Easter, then Valentine's. The rest of the year is the classic pralines, the ballotins, which are steady. Steady is easy. The seasons are where I lose sleep."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:09:06",
+      "text": "Talk me through one season, then. Easter, since that's the one you put in the form. From the first decision to the last egg."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:09:32",
+      "text": "Okay. The design of the range is done in spring of the year before, so for Easter twenty twenty-seven, the range is already decided, the new figures, the new boxes. Then the packaging. Foil, printed boxes, the ribbons. The foil comes from Italy, the boxes from a printer in Flanders, and the lead time is ten to fourteen weeks, so the packaging is ordered in October, November. Before we know anything."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:34",
+      "text": "So you commit packaging before you commit chocolate."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:10:48",
+      "text": "Exactly. Then production in Ghent is in three waves. Wave one from the middle of January, that's the hollow figures for the department stores and the wholesale, they pre-order, so it's more or less known. Wave two from the middle of February, for the boutiques and the airports. And wave three, in March, is the top-up. And wave three, Daniel, is planned blind. We look at how the first weeks are selling, Ines makes a number, Laurent makes a different number, we produce something in between, and after Easter we know who was right. Usually nobody."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:09",
+      "text": "[laughter] And the leftovers after Easter mostly come from wave three?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:12:25",
+      "text": "Mostly. And from the allocation. Because we send too much to one boutique and too little to another. In Brussels Sablon we are out of the bunnies on Good Friday and in, eh, a boutique in Lille we have sixty left on the Tuesday after Easter. And the shelf life is six to nine months, but the boutiques pull everything eight weeks before the best-before date. We don't sell a tired praline. So a bunny that was fine in April is not fine in, in the autumn anyway. It's finished."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:42",
+      "text": "And next year Easter is the twenty-eighth of March. Eight days earlier than this year."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:14:01",
+      "text": "You looked it up."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:12",
+      "text": "I looked it up. It's the kind of thing that breaks a spreadsheet that says 'same week as last year'."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:14:35",
+      "text": "Ines has a tab for that. Tab number, I don't know, nineteen. She moves the weeks by hand. It works because she is very careful. But it's Ines. If Ines is ill in February, I have a problem. If Ines wins the lottery, I have a big problem, and she plays the lottery."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:23",
+      "text": "That's the most honest description of key-person risk I've heard this year. How many planners are there in total?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:15:45",
+      "text": "Ines and one colleague, Tom, who is more junior. And Bart Willems in Ghent, who is the production manager, he does the production schedule on a whiteboard and a shared Excel. He is very good. He is also very, eh, attached to the whiteboard."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:27",
+      "text": "Everyone's attached to their whiteboard. And the other side, service. When you're not throwing things away, are you running out of things?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:16:51",
+      "text": "Both, which is the stupid part. The classic pralines, the ones that sell every day, in the peak weeks the boutiques are out. We measure ninety-two percent availability on the core pralines in the peak weeks. Target is ninety-seven. And the department stores, our fill rate is ninety-four percent. They want ninety-eight and one of them, in Amsterdam, sends us penalty letters, very polite ones."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:17:49",
+      "text": "So production capacity goes into seasonal figures that end up in the outlet, while the pralines that would have sold run out."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:18:13",
+      "text": "Yes. You said it better than my slide for the board."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:29",
+      "text": "I used to be a consultant. Saying other people's problems in one sentence was most of the job. Can I ask how the boutiques order? Do they order, or do you push to them?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:19:03",
+      "text": "Normally they order through a list, three deliveries a week from Wavre. In the peaks we allocate, we push. The UK is different, it goes to a logistics partner in Dartford, a three PL, and from there to the London boutiques and the department stores in the UK. Since Brexit we keep stock there. Customs, eh, you know."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:55",
+      "text": "I'm afraid I do know. And the data: boutique tills, webshop, department stores?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:20:13",
+      "text": "The tills are a cloud system, they post the sales to SAP Business One every night. Sometimes a boutique doesn't post and we see it two days later. The webshop is Shopify. Department stores send orders by EDI. And the airports, the travel retail operator sends us a report every week. A PDF."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:21:01",
+      "text": "A PDF. Of course it is."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:21:13",
+      "text": "Ines types it in. [laughter] I'm not joking. Every Monday."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:21:28",
+      "text": "Usually there's a CSV behind every PDF if somebody asks nicely. We can come back to that. Can I ask why now? You've had the seasons since nineteen fifty-two."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:21:58",
+      "text": "Three reasons. Cocoa, which I said. Montclair, who agreed with Laurent a plan to cut the seasonal write-offs by one third by twenty twenty-eight, so it's in the shareholder plan, it's not a wish. And Ines, which I also said. And maybe a fourth reason, which is me. I came from planning. I've done this with a spreadsheet in Italy for five years and I don't want to do it again."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:00",
+      "text": "Fair. Have you looked at anything else? Your form came in through the Fresh page, so I assume you've been searching."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:23:24",
+      "text": "Last year, spring twenty twenty-five, we looked at Kinetiq. They came with, eh, I think six people, a beautiful presentation, nine months of implementation and a team of consultants from a partner. It was a cathedral. A cathedral to store chocolates. We are two hundred and thirty people. So we stopped. And this year I searched for shelf life and seasonal forecasting and I found your Fresh page."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:24:24",
+      "text": "A cathedral to store chocolates. I'm going to try very hard not to steal that."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:24:43",
+      "text": "You can steal it. It's from Laurent anyway. Okay. I've talked enough. Point three. Tideline in ten minutes. Please."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:05",
+      "text": "Ten minutes. Tideline is a Swedish company, Stockholm, about a hundred and forty people, two hundred and twelve customers, mostly mid-market retail, wholesale and food. We do demand forecasting and replenishment in one platform. Three things matter for you, I think. First, the forecasts are explainable. Every number has a 'why this number' view, so Ines sees that the bunny forecast is baseline plus the Easter effect plus, uh, whatever else, and she can argue with it. Planners trust what they can argue with."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:26:17",
+      "text": "And Easter, the moving date?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:26:28",
+      "text": "The holiday effects are aligned to the holiday, not the calendar week. So Easter on the twenty-eighth of March is just Easter, and the model knows that the week before Easter behaves like the week before Easter, whatever date it lands on. Tab nineteen becomes unnecessary."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:27:11",
+      "text": "Ines will be happy and offended at the same time."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:27:27",
+      "text": "That's the usual reaction. Second, new products. Your three hundred and fifty one-offs have no history. We forecast them from look-alike items: the previous launches that resemble them in price, size, channel, timing. It's not magic, it's memory. Third, Fresh, which is what you found: we plan on sellable life, so in your case best-before minus your eight weeks, first expiry first out between your warehouses, and we report waste by season. And there's a module called Scenario, for S&OP and what-ifs. In your case that's where you'd ask, what if wave three is eighty percent of what Laurent wants, what does that do to stock, cash and write-off risk, in euros."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:29:00",
+      "text": "In euros. That is important because Vincent, our finance director, does not speak units. He speaks only euros. Do you connect to SAP Business One?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:29:27",
+      "text": "We have a standard connector for Business One, and one for Shopify. The PDF we'd rather replace with the file behind it. Typical time to go live for a company your size is eight to twelve weeks. Not nine months."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:30:05",
+      "text": "Eight to twelve weeks. So if we start in November, we are live in February."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:30:24",
+      "text": "With Christmas in the middle, which for you is not exactly a quiet fortnight, yes. February is realistic if we start in mid-November. Which means a decision in October. I say that not to rush you, just because the calendar is, as I said, a stakeholder."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:31:07",
+      "text": "Yes. And wave one starts in January. So we would plan wave one the old way and use you for wave two and wave three. That's realistic. That's where the money is anyway."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:31:40",
+      "text": "That's how I'd do it too. Can I ask about how a decision like this gets made at Maison Lefèvre? Who's involved, who signs?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:32:06",
+      "text": "Laurent signs. With Vincent, we always sign with two. The budget would be in my operations budget. Vincent will want to see the money side and he will want to pay, eh, slowly, because cocoa takes all our cash. And we have a procurement manager, Sophie Claes. Every supplier above fifty thousand goes to Sophie. She's very good. You will meet her later. And you will remember her."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:33:06",
+      "text": "That sounds like a warning delivered as a compliment."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:33:20",
+      "text": "[laughter] It's both. She saved us a lot of money on packaging last year. The printer in Flanders still doesn't call me."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:33:45",
+      "text": "Noted. And Laurent, how involved will he be? CEOs of family companies are either completely absent or in every meeting."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:34:08",
+      "text": "Laurent will want to meet you. Not for the software. He wants to know if you understand chocolate. He is very charming and he is the one who designs the launches with the chocolatiers. If your machine tells him his new Valentine's box will not sell, he will not like your machine. So be careful how you say things."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:35:01",
+      "text": "Understood. The machine will be diplomatic. On budget, I'd rather be open early than surprise you later. Do you want an indicative number?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:35:26",
+      "text": "Yes, please. I prefer."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:35:37",
+      "text": "For twelve hundred SKUs and your locations, you'd be on our Growth tier, which is seventy-two thousand euros a year list. Fresh is twelve thousand a year and Scenario eighteen thousand. So with both add-ons, around a hundred thousand a year. Implementation with Business One and Shopify is typically between twenty and thirty-five thousand, one-off, depending on what we find. No per-user fees."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:36:33",
+      "text": "Around a hundred thousand a year. Okay. Against two point three million of write-offs, I can explain that. I am presenting to Laurent and Vincent before the summer break for the twenty twenty-seven budget. I will know in August if there is a line for it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:37:15",
+      "text": "That's helpful. Can I ask what you'd need to see to put it in front of them with a straight face?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:37:39",
+      "text": "That it works on our products. Not on, eh, supermarket yoghurt. On a bunny with no history and a best-before date. And that Ines believes it. If Ines says it's good, Laurent believes Ines. He doesn't believe me, I'm Italian, I'm always optimistic."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:38:20",
+      "text": "[laughter] Then the next step should be Ines. A working session where she walks me through the workbook, all forty-one tabs if necessary, and I understand how a season really gets planned. Then a tailored demo with our solutions engineer, Priya, on seasonal products."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:39:01",
+      "text": "Yes. But August, I am in Liguria the first three weeks, and Ines is off the end of July. So the last week of August. Wednesday the twenty-sixth? Ten o'clock?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:39:32",
+      "text": "Wednesday the twenty-sixth at ten works. Ninety minutes if Ines can spare it, sixty if not."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:39:52",
+      "text": "Sixty. I will join the first part. And before that, can you send me something about the new products, the look-alike? I want to understand it before I explain it to Laurent."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:40:24",
+      "text": "I'll send a short note with an example. And I'd suggest Ines brings the real thing on the twenty-sixth, not a cleaned-up version. The workbook as it is."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:40:53",
+      "text": "She will bring it. She's proud of it, and she hates it. Like everybody with a spreadsheet."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:41:14",
+      "text": "Exactly like everybody with a spreadsheet. One more question, if we have time. You mentioned the department store in Amsterdam with the penalty letters. Is availability something Montclair looks at too, or only the write-offs?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:41:48",
+      "text": "Only write-offs, honestly, and margin. Availability is my problem and the sales director's problem. But if you can show both, it's better. A bunny thrown away and a praline not sold, it's the same money, from two sides."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:42:25",
+      "text": "That's going in my notes word for word."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:42:39",
+      "text": "Okay. We finish on time, which never happens with suppliers. Let me read the actions. Daniel sends a note on the new product forecasting, and an invitation for the twenty-sixth of August at ten, sixty minutes, with Ines and me, I leave halfway. I present the budget to Laurent and Vincent before the summer. Ines prepares the workbook. Correct?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:43:31",
+      "text": "Correct. And I'll send a short summary of today so you have something to forward to Laurent."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:43:52",
+      "text": "Good. Not too long. He reads the first paragraph and then he calls me."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:44:10",
+      "text": "First paragraph it is. Thank you, Gabriela. Enjoy Liguria."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:44:25",
+      "text": "Grazie. Enjoy your national emergency. Ciao."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send a short summary of the call (first paragraph for Laurent) and a note with an example of look-alike forecasting for new seasonal launches",
+      "due": "2026-07-17"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send the invitation for the deep-dive with Ines Peeters on 26 August, 10:00-11:00",
+      "due": "2026-07-16"
+    },
+    {
+      "owner": "Gabriela Rossi",
+      "description": "Present the 2027 budget request to Laurent Lefèvre and Vincent Dubois before the summer break",
+      "due": "2026-07-24"
+    },
+    {
+      "owner": "Ines Peeters",
+      "description": "Bring the seasonal workbook as it is to the deep-dive",
+      "due": "2026-08-26"
+    }
+  ],
+  "repNotes": "Gabriela = real champion, runs the clock. Pain is quantified before I asked: EUR 2.3M seasonal write-offs 2025, cocoa x3, Montclair target -1/3 by 2028.\nWave 3 of Easter 'planned blind' = the money.\nIndicative ~100k/yr given, no flinch. Budget decision in August.\nPaper: Laurent + Vincent sign. Sophie (procurement) 'you will remember her'. Believe it.\nKinetiq dropped 2025: 'cathedral to store chocolates'.\nRisk: Laurent and his launches. Don't let the model insult the Valentine's box."
+}

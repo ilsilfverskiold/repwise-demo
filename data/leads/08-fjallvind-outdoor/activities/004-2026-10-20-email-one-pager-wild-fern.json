@@ -1,0 +1,23 @@
+{
+  "id": "a-08-004",
+  "leadId": "lead-08",
+  "type": "email",
+  "date": "2026-10-20T10:14:00+02:00",
+  "title": "Marcus sends the one-pager and the Wild Fern case study",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus sends the one-pager and the Wild Fern Apparel case study (markdowns down 24%), acknowledges that Wild Fern is UK fashion rather than Nordic outdoor, and proposes a Teams call that can include a colleague.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager", "mat-case-wildfern"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-08-nrd",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Karin Holmqvist", "email": "karin.holmqvist@fjallvind.example" }],
+  "cc": [],
+  "subject": "Re: Great chatting over the reindeer stew",
+  "body": "Hej Karin,\n\nNo need to apologise, 22 stores' worth of winter delivery sounds like a good reason!\n\nTwo things to read, both short:\n\n1. Tideline at a Glance: one page on what we do. Yes, it's a bit brochure-ish, but it's one page.\n2. Case study: Wild Fern Apparel. This is the real example. They're a womenswear brand in the UK, so not outdoor and not Norrland, but the problem is the same: a season bought months ahead, size curves that don't match the stores, and markdowns at the end. In their first year with us, markdown spend went down 24% and full-price sell-through went up 11 percentage points. The section on how the buyers worked with the size curves is probably the most interesting for you.\n\nIf it's useful, I'd be happy to set up a 45-minute Teams call. Feel free to bring a colleague, for example whoever runs the web shop, since the web is often where the season shows up first.\n\nHälsningar,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" },
+    { "fileName": "Tideline_Case_Wild_Fern_Apparel.pdf", "materialId": "mat-case-wildfern" }
+  ]
+}

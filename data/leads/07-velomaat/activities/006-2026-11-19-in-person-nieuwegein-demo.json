@@ -1,0 +1,611 @@
+{
+  "id": "a-07-006",
+  "leadId": "lead-07",
+  "type": "in_person_meeting",
+  "date": "2026-11-19T10:00:00+01:00",
+  "title": "On-site demo on Velomaat data in Nieuwegein",
+  "ownerId": "tm-daniel",
+  "summary": "Priya shows Velomaat's own data in Tideline: a backtest on 4,100 A and B items (1 − WMAPE 56% for the Exact reorder-point logic versus 70% for Tideline), real supplier lead times from receipts, purchase proposals and container building. Bram softens when the lead-time view matches his own figures. Kees accepts the Exact Globe agent approach. Marloes joins for ten minutes and asks only for the cash release six months after go-live; Daniel gives an indicative EUR 2-2.5M.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Velomaat HQ and distribution centre",
+    "address": "Ravenswade 118",
+    "city": "Nieuwegein",
+    "country": "Netherlands"
+  },
+  "durationMinutes": 110,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Pieter Janssen",
+      "title": "Supply Chain Manager",
+      "side": "prospect",
+      "personId": "p-07"
+    },
+    {
+      "name": "Bram Visser",
+      "title": "Team Lead Purchasing",
+      "side": "prospect",
+      "personId": "s-07-2"
+    },
+    {
+      "name": "Kees Hendriks",
+      "title": "IT Manager",
+      "side": "prospect",
+      "personId": "s-07-3"
+    },
+    {
+      "name": "Sanne Bakker",
+      "title": "Buyer",
+      "side": "prospect"
+    },
+    {
+      "name": "Marloes de Vries",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "s-07-1",
+      "joinedLateMinutes": 55,
+      "leftEarly": true
+    }
+  ],
+  "agenda": [
+    "Goals for today (Pieter)",
+    "What we loaded from Exact Globe and what we found",
+    "Backtest on A and B items",
+    "Supplier lead times: quoted versus real",
+    "Purchase proposals, safety stock and containers",
+    "Exact Globe integration (Kees)",
+    "Supplier Portal and model-year phase-outs",
+    "Cash release and the ROI draft; next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Daniel's phone with everyone's consent. The warehouse walk with Pieter after the meeting was not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:00:05",
+      "text": "Okay, is it recording? Good. So, welcome to Nieuwegein. Daniel and Priya came by taxi, I came by bike, and I was first. I want that in the minutes."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:51",
+      "text": "For the record, the taxi stopped at every red light. Pieter did not."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:01:18",
+      "text": "[laughs] Cyclists have a different relationship with red lights. Okay. Coffee is there, the stroopwafels are there. This is Kees, our IT manager, Bram you know, and Sanne, she's one of our new buyers since the summer. Marloes comes later, she has management team."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:22",
+      "text": "Hi everyone, I'm Priya, I'm the solutions engineer, which means I'm the one who's been living in your data for the last ten days."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:03:02",
+      "text": "So, goals for today. For me, simple: I want to see if this thing understands our business, on our data, and not on a Swedish supermarket. And Bram wants to see if it understands Bram. [laughs]"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:03:57",
+      "text": "I want to see where it's wrong. That's faster."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:19",
+      "text": "That's a perfectly good goal, Bram, and honestly the most useful one. Let me frame it in one minute and then hand to Priya. Everything you'll see today is your data, from the extract Kees sent on the ninth. No Swedish supermarkets. Priya will show you where it agrees with Bram's tabs and where it doesn't, and where it doesn't, we'll talk about who's right. Marloes has one question for us when she comes in, and I suspect we all know what it is."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:10",
+      "text": "Thanks. So first, what we loaded. Three years of sales order lines, that's about two point nine million lines. Forty-one thousand purchase order lines with the goods receipts. The item master, stock per location and open orders as of the thirty-first of October. Thirty-one thousand items in the master, of which twenty-three thousand eight hundred and some had at least one sale in the last twelve months, so that's what I call active. Three hundred and eighteen suppliers with at least one PO. A few data notes, because you'll find them anyway. The promised dates on the purchase orders are, as Bram said, not usable. About forty percent are just the order date plus the standard lead time, never updated. So I ignored them and used order date to goods receipt. About six percent of items have no volume or carton size, mostly small accessories. And there are some items with negative stock in Nieuwegein, about two hundred, which usually means a receipt booked after the shipment."
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "00:09:40",
+      "text": "The negative stock, that's the cross-dock. We book in Mönchengladbach after the truck leaves. It's a known thing."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:13",
+      "text": "Good, that's exactly the kind of thing we'd fix in implementation. Nothing here is unusual, honestly, your data is cleaner than most. Okay. Bram, can I start with the forecasts and the backtest, and then get to lead times? I know which one you want to see. So this is the forecast explorer. I'm at category level, tyres and tubes, Nieuwegein, weekly. The dark line is what you sold, the blue line is the forecast, and this band around it is how sure the model is. Narrow in winter, wide in March and April, which I think you'll agree with. If I drill down, I'm going to pick an item everyone knows. Inner tube, twenty-eight six-twenty-two, presta valve, sixty millimetre."
+    },
+    {
+      "speaker": "Sanne Bakker",
+      "timestamp": "00:12:47",
+      "text": "That's the one. Everybody runs out of that one."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:09",
+      "text": "Everybody runs out of that one, including you, in week fourteen this year and week sixteen last year. So, the model's forecast for week twelve next year, and I'm going to click 'Why this number?'. Here. Baseline about eighteen hundred units a week. Seasonality, spring, plus nine hundred and forty. Pre-orders already booked, plus two hundred and ten. Weather, this is the expected temperature effect for the Benelux in that week, plus a hundred and sixty. Easter, minus ninety, because shops close and the week before is busier. So about three thousand and twenty."
+    },
+    {
+      "speaker": "Sanne Bakker",
+      "timestamp": "00:15:12",
+      "text": "So this is where I see why it says that. Today I ask Bram."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:15:41",
+      "text": "Today she asks me. Thirty times a day. [laughs] It's fine, Sanne, I mean, it's fine."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:11",
+      "text": "And Bram, the point isn't that the model is right about week twelve. The point is you can see each piece and argue with one piece. If you think the warm-weather effect is too high, you override that week, you give a reason, and it remembers. Now, how do we know whether any of this is better than what you do today? This is the backtest, and I'll explain it the way I always do, because it matters that it's fair. We pretend it is a Monday a year ago. We forecast the coming weeks with only what we would have known on that Monday. Then we check against what really happened. Then we move one week forward and do it again. Fifty-two times. Same for your current method, on the same data, the same weeks."
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "00:19:04",
+      "text": "So the model can't cheat by looking at the future."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:28",
+      "text": "Exactly, it never sees a week before it has to forecast it. The measure is one minus weighted MAPE. Weighted means a fast-moving tube counts more than a torque wrench you sell twice a year, so it follows the money rather than averaging percentages. And we show bias separately, whether a method is systematically too high or too low, because a forecast can look okay on average and still be too high every week, and that's what fills warehouses. Result. I did this on the A and B items, four thousand one hundred of them, at item-week level for Nieuwegein. Your current method scores fifty-six percent. Tideline scores seventy. Fourteen points. And the bias: the current method is plus nine percent, so over-forecasting on average. Tideline is plus one."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:22:12",
+      "text": "Wait. Current method. What is current method? Because nobody uses Exact. We use my model."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:42",
+      "text": "That's a fair challenge, and I was going to say it before you did. I could only reconstruct the Exact reorder-point logic, the demand rate implied by your min-max settings. Your corrections in the spreadsheet aren't stored anywhere historically, you overwrite them every week. So this is Tideline versus Exact. Not Tideline versus Bram. I'd be suspicious of anyone who told you otherwise. The way to test against Bram is to run in parallel for a few weeks after go-live. You keep doing your corrections, as overrides in the system, and we measure whether each override made the forecast better or worse. Forecast value added. Then we know where Bram beats the model and where he doesn't."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:25:12",
+      "text": "[pause] Okay. That's honest. Daniel said the same thing in October. I thought it was sales talk."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:25:44",
+      "text": "Can I see the bias per category? Because I think we are too high on the e-bike things and too low on the tyres."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:24",
+      "text": "You're right on both. E-bike components, current method plus twenty-three percent bias. Tyres and tubes, minus six. So you over-forecast what's slowing down and under-forecast what's selling. Which is, I think, exactly the 'wrong forty-one million' Pieter talked about. Okay, lead times. Bram, this is the one. Replenish, suppliers, lead time. I'm going to pick Shen Wei, because I believe there's a beer riding on it."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:27:54",
+      "text": "There is a beer. Go."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:12",
+      "text": "This histogram is every purchase order to Shen Wei in the last three years, from order date to goods receipt. Two hundred and eight orders. The item card in Exact says ninety days. The median is a hundred and four. The ninetieth percentile is a hundred and thirty-one. And if I filter to orders placed in December and January, the median goes to a hundred and twenty-seven."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:29:43",
+      "text": "[pause] That's my tab. That's literally my column F. A hundred and four. And January, I add five weeks, that's, ja, about the same. [laughs] Okay. I owe Daniel a beer. I'll send him a PDF of the beer. [laughter] Show me another one. Show me Kinsei."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:30:50",
+      "text": "Kinsei Cycle Parts. Item card says ninety-five. Median, a hundred and twelve. And it's moved, look, if I split by year: twenty-four, ninety-eight days. Twenty-five, a hundred and five. This year, a hundred and nineteen. They're getting slower."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:31:47",
+      "text": "A hundred and nineteen? My tab says ninety-five for Kinsei. [pause] Hm. That I didn't know. They changed forwarder in April, to the cheap one. So we are short on Kinsei since the summer because I'm planning ninety-five and it's a hundred and nineteen. Ja. That explains the saddles."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:57",
+      "text": "That's the thing I'd want you to take away: it's not replacing your column F, it's keeping it up to date for three hundred and eighteen suppliers, and telling you when one drifts. The system flags it as an exception when a supplier's recent lead times move away from what's being planned."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:34:10",
+      "text": "For forty suppliers I can do it. For three hundred, no. The rest-of-the-world tab is, ja, it's a guess."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:34:44",
+      "text": "So, from lead times to proposals. Same inner tube. Inside the proposal you see the arithmetic. Forecast over the lead time plus the review period. Safety stock for a ninety-six percent service level target, and this is calculated from both the demand variability and that supplier's lead-time spread, so a Shen Wei item carries more buffer than an item from your German tyre supplier who's always on time. Minus stock on hand, minus what's on the water. Rounded to the carton. Proposal. Then the container builder. For Shen Wei this week the proposals add up to sixty-eight percent of a forty-foot. Two options. It ranks items you'll need soonest anyway, by weeks of cover after arrival, as filler. Or it tells you that waiting one week and combining with next week's proposals gets you to ninety-four percent, and what that week costs in service risk. You choose."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:37:50",
+      "text": "That's what I do. But it takes me two hours per supplier. And I fill with tubes because tubes are easy, not because we need tubes."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:33",
+      "text": "Let me show the approval queue quickly, because this is where the Monday goes. Monday morning: two thousand four hundred and some proposals across all suppliers. Two thousand two hundred within tolerance, which a buyer can approve in bulk. Hundred and ninety exceptions, sorted by value at risk. Supplier slipping, phase-out coming, item suddenly selling double. That's the Monday. The tolerances you set yourselves, per category, in implementation. Tight for e-bike components, loose for inner tubes. And nothing goes to a supplier without a buyer approving it unless you switch on auto-approval for a category, which most customers don't do in year one."
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "00:40:46",
+      "text": "Can I ask the boring questions now? How does the data get out of Exact Globe? Because I'm not opening a port to the internet. Not for anyone."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:31",
+      "text": "You don't have to. We install a small agent on a Windows server inside your network. It reads the Exact Globe database with a read-only SQL user, using queries we give you to review beforehand, and pushes encrypted extracts outbound over HTTPS every night. Nothing comes in. Outbound only, to an EU endpoint, Sweden primary, the Netherlands as disaster recovery."
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "00:42:54",
+      "text": "Read-only user, on the Exact database. Okay. And writing back? Purchase orders?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:20",
+      "text": "We don't write into Exact tables directly. Approved proposals come back as a file the Exact import picks up, or the agent drops them into an import table that you control. Your buyers can still see them as normal purchase orders in Exact afterwards."
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "00:44:24",
+      "text": "Good. That's how I would do it. Login? We are on Microsoft 365. Can it use our accounts?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:44:57",
+      "text": "Single sign-on is part of our Enterprise tier, I'll be straight about that. On Growth it's username and password with multi-factor authentication enforced."
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "00:45:36",
+      "text": "We are seven buyers and Pieter. We'll live. [laughs] How much of my team's time? Really."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:46:07",
+      "text": "Really: most of it is in weeks one and two. Installing the agent, creating the SQL user, reviewing the queries, maybe a day and a half. Then answering questions about your data during weeks two to four, a few hours a week. Then testing the write-back, another day. I'd say four to five days in total, spread over the first six weeks."
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "00:47:32",
+      "text": "The webshop goes live on the eighth of February. January is bad. December too, actually, we do the year-end in Exact."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:48:09",
+      "text": "That's useful to know now rather than later. If we start mid-January, can we do the agent install in the first week and keep your team off it until after the eighth?"
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "00:48:58",
+      "text": "The install, one day, okay. After that I want my people on the webshop until the eighth. Questions about data, Bram can answer most of them anyway."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:49:42",
+      "text": "Kees, I'll send you the agent spec and the query list this week, so your team can look at it whenever it suits."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:50:21",
+      "text": "Priya, can you show the e-bike thing? The model years. That's the one Marloes will care about after the cash."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:57",
+      "text": "Sure. So, phase-outs. On any item you can set a phase-out date and a successor. Here's a display unit from your data that was replaced last year. When the successor is set, the new display borrows the sales history of the old one, scaled, so it doesn't start from zero. The old one runs down. And the important part: proposals for the old item stop at a date that takes the lead time into account. If there's an open order that would arrive after the phase-out, it's flagged as an exception."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:52:56",
+      "text": "That warning. That warning would have saved..."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "00:53:16",
+      "text": "Don't say the number. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:34",
+      "text": "Someone still has to enter the phase-out date when the brand tells you. That doesn't go away. But it's one field in one place instead of a yellow cell."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "00:54:20",
+      "text": "Daniel told you about my yellow cells too? [laughs] There are no secrets in this company."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:55:10",
+      "text": "Sorry, sorry. Management team ran over. I have ten minutes. Don't stop for me. Actually, do stop. One question. What's the cash release in six months? From go-live. You've had the data for ten days now."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:56:11",
+      "text": "Honest version. On the healthy stock, the thirty-two million, six months after go-live, the draft will say somewhere around two to two and a half million. The bigger part, roughly the same again or more, comes in months seven to twelve, because of the lead times: what arrives in the first three or four months was ordered before go-live. I'll put it in writing tomorrow with every assumption and a low case next to it, so you can see what it looks like if we're wrong."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "00:58:17",
+      "text": "Two to two and a half. [writing] Without the nine million, good. Okay. That's the whole board paper, Daniel. Everything else is detail. The model, the colours, the histograms, it's very nice. The board will read one number."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:59:20",
+      "text": "Understood. Then I'd rather the number be one you can defend when they push on it. I'd suggest the board version leads with the low case."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "01:00:08",
+      "text": "We'll see when I've read it. Bram. Would you use it?"
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:00:35",
+      "text": "[pause] For the A items, yes. The lead times are right. It found one supplier I had wrong. For the rest I want to test it next to my model. A few weeks."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "01:01:32",
+      "text": "That's a yes from Bram. I've been here eight months, I've never heard one. [laughs] Kees?"
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "01:02:06",
+      "text": "No open ports, read-only, one day of install. After the webshop, okay. Before the webshop, only the install."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "01:02:43",
+      "text": "Good. Daniel, the draft tomorrow. Then I want to look at it myself and I'll tell you what the board will believe and what it won't. They'll cut whatever you write anyway."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:03:38",
+      "text": "Tomorrow. And I'll keep the assumptions in one table so the cutting is easy."
+    },
+    {
+      "speaker": "Marloes de Vries",
+      "timestamp": "01:04:10",
+      "text": "[laughs] Considerate. Priya, nice to meet you. Sorry I missed the colours. Pieter, walk them around the warehouse, show them the e-bike corner, it's educational. Okay. Bye."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:04:40",
+      "text": "[pause] She wrote it down. Daniel, she wrote the number down. That's dangerous."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:05:05",
+      "text": "I noticed. Priya, before I make it worse, does two to two and a half survive contact with your numbers?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:05:38",
+      "text": "On my rough cut, an eighteen percent reduction of healthy stock over the year, and about forty percent of that in the first six months, it's about two point three. If we're conservative, ten percent, it's closer to one point three. So two to two and a half is the middle, not the bottom."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:06:48",
+      "text": "Then the draft says two point three as the base and one point three as the low case, on the same page. And Bram checks the eighteen before Marloes does."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:07:30",
+      "text": "Okay, more coffee? Then the supplier portal, and then I want to show you the warehouse before lunch."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:13:00",
+      "text": "Okay, Supplier Portal. This is what a supplier sees when they log in. Their items, your forecast for the next six months by month, the open purchase orders, and for each order they can confirm the quantity and the ship date or propose a change. If they change a date, it comes straight back into the lead-time data and the exceptions queue on your side."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:15:19",
+      "text": "Shen Wei will make a PDF of it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:15:45",
+      "text": "[laughs] Then the portal emails Shen Wei an Excel every Monday with the forecast and the open orders, and Annie can WhatsApp you the answer. We've had worse. There's also a scorecard per supplier: on-time percentage, lead-time trend, confirmation speed. That's often useful in the negotiation Marloes mentioned on payment terms."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:17:14",
+      "text": "The two German tyre suppliers will love it. They already asked me for a forecast last year, and I sent them Bram's Excel."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:18:02",
+      "text": "On the portal, I'd be honest that its value depends on how many suppliers adopt it. Bram's estimate was ten of the top thirty. I won't put the portal in the cash number; it's upside, not the case."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:19:11",
+      "text": "Can I go back to the overrides? Because this is my real question. When I override, and I'm right, does the model learn from me? Or does it make the same mistake next year and I have to override again?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:20:24",
+      "text": "Good question, and the answer is: partly. If your override is about something that shows up in the data later, like a chain opening stores, the model sees the sales and adapts. If it's knowledge that never shows up in the data, a brand pushing a product, it can't learn that by itself. What we do is review the recurring override reasons with your customer success manager every quarter, and where it makes sense, we turn them into an input. A promotion calendar, an event, a flag."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:22:45",
+      "text": "And the report on my overrides. Who sees it?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:23:12",
+      "text": "You decide. Most customers report forecast value added per category or per team. Per-person reporting can be switched off entirely."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:23:56",
+      "text": "Per team. Ja. I don't want Sanne to be scared to override because Marloes sees her name."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:24:35",
+      "text": "Per team it is, we'll put that in the implementation plan. Bram, Marloes said something to me on the fifth that I think she meant me to pass on. She wants you to run this, not be replaced by it. In practice that means you own the settings: service-level targets, the tolerance rules, the phase-out dates. You'd be trained first, and you'd train the team."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:26:24",
+      "text": "[pause] She said that?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:26:44",
+      "text": "She said it sounds like management if it comes from her."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:27:14",
+      "text": "Okay, so what do you need from us now? For the ROI."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:27:46",
+      "text": "Three things, small. One, the carrying-cost rate. Marloes said use twenty percent and finance will correct me, so I'll use twenty in the draft. Two, an estimate of lost sales. When a shop wants a tube and you don't have it, what's that worth? Pieter, do you have anything on that?"
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:29:15",
+      "text": "We count 'not available' clicks in the webshop, and the reps log the lost orders, more or less. Our estimate last year was about nine hundred thousand euro of margin. More or less. It's not science."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:30:21",
+      "text": "Then I'll use it, label it as your estimate, and only count a quarter of it as recoverable. Marloes can delete the line if the board doesn't like it. Three, the go-live date I should assume. With Kees's webshop, I'd say kickoff mid-January, live around mid-April."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:31:43",
+      "text": "Mid-April is after the spring buying. The containers for April, May, June, they're already ordered by then. So in the first months, you can't change much."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:32:35",
+      "text": "Exactly, and that's why the six-month number is the smaller one. In the first three months the benefit comes from not re-buying what's overstocked and from moving open orders that haven't shipped. The containers ordered from mid-April arrive from about August."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:33:49",
+      "text": "Open orders not shipped, you can move some. Not with Shen Wei. With the Europeans, yes. With Kinsei, maybe, they are slow anyway. [laughs]"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:34:38",
+      "text": "That's useful. Could you give me a rough feel for what share of open orders could be moved? Doesn't need to be exact."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:35:26",
+      "text": "Open orders are six, seven million at any time. Maybe twenty percent you can move or reduce. Maybe. I'll check."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:36:09",
+      "text": "One more thing, Daniel, honestly, the price. Marloes said a hundred thousand. You said a hundred and eleven in year one. Is that the number?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:37:00",
+      "text": "That's list. Seventy-two for Growth, nine for the portal, thirty implementation. Let's get the case right first, then talk about how to make year one fit. I'd rather not negotiate against myself in front of Bram."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:38:07",
+      "text": "[laughs] Bram is not procurement. We don't have procurement. We have Marloes. That's worse. [laughter]"
+    },
+    {
+      "speaker": "Kees Hendriks",
+      "timestamp": "01:38:36",
+      "text": "Priya, one more. Where's the documentation for the agent? Is there a security document I can give our auditor? The PE people do an IT audit every year now."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:39:33",
+      "text": "Yes, there's a security and compliance overview, ISO 27001 certificate, and the SOC 2 Type Two report under NDA, which we can share now the NDA is signed. I'll send the overview with the agent spec."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:40:32",
+      "text": "Okay. Let's wrap up and then I show you the famous e-bike corner. Daniel, you summarise? You're good at that."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:41:15",
+      "text": "Happily. What we saw: on your A and B items, fourteen points better accuracy than the Exact logic, and much less over-forecasting, with the honest caveat that it's not tested against Bram yet. Real lead times per supplier that match Bram's tabs where he has them, and caught Kinsei where he didn't. Proposals and containers that do what Bram does in two hours per supplier. The integration is an outbound-only agent, one day of install in January, then nothing from Kees's team until the webshop is live. Phase-out warnings on model years. Supplier portal as upside. And Marloes's number: indicatively two to two and a half million six months after go-live, which I'll put in writing tomorrow with the low case beside it."
+    },
+    {
+      "speaker": "Bram Visser",
+      "timestamp": "01:44:28",
+      "text": "Add that we test it next to my model. That's my condition."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:45:00",
+      "text": "Added. Parallel run for the first weeks, overrides measured per team. Next steps: ROI draft to Marloes and Pieter tomorrow. Priya sends Kees the agent spec, query list and the security overview this week, and Bram gets the backtest at item level so he can pick holes in it. Bram sends a rough share of open orders that could be moved. And we review the ROI with Marloes before the seventeenth."
+    },
+    {
+      "speaker": "Pieter Janssen",
+      "timestamp": "01:46:58",
+      "text": "Okay! Warehouse. Hairnets not needed, it's bikes, not cheese. But high-vis, please. And mind the reach trucks, they don't stop for anybody, also not for London."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:47:50",
+      "text": "Noted. Thank you all, genuinely. Sanne, thanks for the questions. Kees, the boring questions were excellent."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-11-19T13:20:00+01:00",
+    "recordedBy": "tm-daniel",
+    "durationSeconds": 236,
+    "transcript": "Right. Velomaat, Thursday the nineteenth. Recording this on platform five at Utrecht Centraal. The Schiphol train is delayed, which the Dutch say the way we say fine. Priya is buying stroopwafels. Notes. One. Pieter met us at the station on his bike. Of course he did. Then he put us in a taxi and cycled alongside, and he arrived first. I'm not sure what that says about Dutch taxis but it says a lot about Pieter. Lovely man. On paper he's our champion. In reality he's a coach. He knows everything and decides nothing, and he knows it, he's said it three times now. He's not in the board meeting. Two. Bram. Arms folded for the first forty minutes. Challenged the backtest, fairly, because we compared against Exact and not against him, and Priya said so before he could, which was exactly right. Then she put up the lead-time histogram for Shen Wei. Quoted ninety, median a hundred and four. His number. And he said, quite quietly, that's my tab. That was the moment. Then it caught a supplier he didn't know had gone slow, Kinsei, and he leaned in. He doesn't smile, Bram. But he stopped folding. Three. Kees. Neutral, practical, liked no inbound ports, asked about single sign-on, accepted that's Enterprise without a fight. January is bad for him, webshop goes live on the eighth of February. Plan around it or it bites. Four. Marloes. Came in at five to eleven, coat still on, sat down, one question. Cash release in six months. That's the whole deal right there. Everything else today was decoration. And here's my mistake. I gave her a range from memory, two to two and a half million, and she wrote it down. In pen. So the draft has to say that or less, and if it's less I tell her before the board does. Priya's rough cut says two point three base, one point three low, so I got away with it. Just. Then she asked Bram if he'd use it and he said for the A items, yes. She said she'd never heard him say yes. Neither has Pieter. Five. Sanne, the new buyer, asked where she'd see why it says three thousand, and Bram said today she asks me, thirty times a day. That's the adoption story. Not Bram. The new ones. Scoring it. Pain, real, nine. Money, earmarked, a hundred against a hundred and eleven, call it seven. Power, one woman with ten minutes and a PE board above her, four. Timing, one date, the seventeenth, and if it slips, nothing until March. So on paper, demo stage, forty percent. In reality it's binary. Board says yes, it's sixty, seventy. Board says no, it's zero till spring. Leaving it at forty. Actions. Draft ROI tomorrow, base honest, low case on the same page, assumptions in one table so Marloes can cut it. Item-level backtest to Bram. Agent spec to Kees. Uh, and for the record, the coffee was good. Dutch office coffee is better than ours. Don't tell anyone. Train's here. Finally."
+  },
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send draft ROI to Marloes and Pieter: base case and low case on the same page, assumptions in one table, EUR 9M obsolete excluded",
+      "due": "2026-11-20"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send Kees the agent specification, SQL query list and the Security & Compliance Overview",
+      "due": "2026-11-24"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send Bram the item-level backtest results (Excel)",
+      "due": "2026-11-24"
+    },
+    {
+      "owner": "Bram Visser",
+      "description": "Estimate the share of open purchase orders (EUR 6-7M) that could be moved or reduced",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Pieter Janssen",
+      "description": "Book an ROI review with Marloes before the Lindenhoeve board on 17 December",
+      "due": "2026-11-27"
+    }
+  ]
+}

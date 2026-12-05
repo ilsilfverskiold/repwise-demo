@@ -1,0 +1,26 @@
+{
+  "id": "a-05-007",
+  "leadId": "lead-05",
+  "type": "email",
+  "date": "2026-11-03T09:26:00+01:00",
+  "title": "Marcus sends the Tampere recap and a draft mutual action plan",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus recaps the Tampere visit, attaches a draft mutual action plan aiming at a decision on 31 March 2027, and sends Mikko the security and compliance overview in answer to his vendor-stability question. He asks Riikka to book the integration session with Antti.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": ["mat-security"],
+  "relatedDocumentIds": ["doc-05-mutual-action-plan"],
+  "threadId": "thr-05-tampere",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [
+    { "name": "Riikka Salo", "email": "riikka.salo@rautakulma.example" },
+    { "name": "Mikko Lahtinen", "email": "mikko.lahtinen@rautakulma.example" }
+  ],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Kiitos from Stockholm! Recap of Tampere + draft action plan",
+  "body": "Hi Riikka, hi Mikko,\n\nKiitos for Thursday! Despite the AX crash it was honestly one of the most useful visits I've had this year, and I'm still thinking about those karjalanpiirakka. Please say thanks to Pekka and Jari too.\n\nA short recap of what we heard:\n\n- Kassavirta 2027: release EUR 10-15M from about EUR 95M of inventory by end of 2027. Mikko's bar is ten million, on your own data, broken down by category so it's clearly not all screws.\n- Where the money sits: seasonal pre-buys (EUR 23.8M garden, EUR 17.5M winter), 22% of the garden range left in June, store managers' own buffers on top of AX min/max (Pekka: 120 shovels where AX said 40), and stock that can't move between stores (26 garden sets and 41 parasols in Hervanta's back room).\n- Data: Jari can export two years from the reporting database without touching AX, aiming for late November. Daily stock exists from March 2022. Priya sent him the data spec and upload link on Thursday.\n- Decision: Mikko on the business case, Riikka on fit, Antti on integration and timing, and Juha co-signs above EUR 200,000.\n- Integration: AX is frozen until the D365 go-live in September 2027. We need to agree a route with Antti that doesn't cost his team hours before then.\n\nAttached is a first draft of a mutual action plan. It's a draft, so please change anything. The key dates in it: technical session with Antti in week 47, data by 27 November, a tailored demo on your garden and winter data on 11 December, Proof of Value in January, results on 10 February, and a decision by 31 March so we can support the winter pre-buy in April, which is Riikka's deadline. I've been honest in it that most of this depends on the session with Antti.\n\nRiikka, could you help us book that session? Priya and I can do any time in 16-20 November, about 60 minutes.\n\nMikko, you asked whether we'll still be around. I've attached our Security & Compliance Overview, which also covers the company (140 people, 212 customers, Series B in February 2025, ISO 27001, SOC 2 Type II, EU-only hosting) and how data export and exit work in our standard contract.\n\nThanks again, and fingers crossed for real snow (and ice on Näsijärvi) soon!\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": [
+    { "fileName": "Rautakulma_Tideline_Mutual_Action_Plan_DRAFT_v0.1.docx", "documentId": "doc-05-mutual-action-plan" },
+    { "fileName": "Tideline_Security_Compliance_Overview.pdf", "materialId": "mat-security" }
+  ]
+}

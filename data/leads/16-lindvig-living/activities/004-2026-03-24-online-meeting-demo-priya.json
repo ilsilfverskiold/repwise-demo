@@ -1,0 +1,283 @@
+{
+  "id": "a-16-004",
+  "leadId": "lead-16",
+  "type": "online_meeting",
+  "date": "2026-03-24T13:00:00+01:00",
+  "title": "Demo with Priya on Lindvig Living's Shopify data",
+  "ownerId": "tm-marcus",
+  "summary": "Priya demos forecasts and reorder proposals on 24 months of Lindvig's Shopify orders: the Bølge sofa's autumn climb would have triggered an extra Poland order in early July instead of September, the model forecast about 160 Tove chairs against 420 ordered, and a quick backtest on the top 200 products shows accuracy of 55% against 69%. Mette loves it and asks for pricing to show Anders; Marcus promises a proposal the next day.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Google Meet",
+  "scheduledMinutes": 60,
+  "durationMinutes": 52,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Mette Kragh",
+      "title": "E-commerce & Operations Manager",
+      "side": "prospect",
+      "personId": "p-16"
+    }
+  ],
+  "agenda": [
+    "Your data in Tideline: what Priya loaded",
+    "Bølge sofa: the autumn stockout",
+    "Vietnam containers: what should be in them",
+    "Quick backtest on the top 200 products",
+    "Questions and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Google Meet (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:19",
+      "text": "Hi Mette! Hi! Priya's here too. Priya, Mette. Mette, Priya."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:00:45",
+      "text": "Hi Mette, nice to meet you. Thanks for the export, and the lead-time list. The lead-time list was really helpful."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:01:35",
+      "text": "Hi! That was Kasper, he'll be so proud. [laughter] I'm in the meeting room today, it's quieter than the showroom. You can hear me okay?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:32",
+      "text": "Perfect. Okay, Priya, all yours."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:51",
+      "text": "Great. I'll share my screen. Tell me when you see a screen with Lindvig Living at the top."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:03:35",
+      "text": "Yes! Oh, that's our logo. That's a bit, okay, wow."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:59",
+      "text": "Normally I'd show you our demo tenant, Nordic Grocers, but this is a separate workspace with your data. Twenty-four months of Shopify orders, Denmark, Sweden and Norway, two thousand four hundred and twelve products, of which about nineteen hundred sold something in the last year. Lead times from your list: Poland six to eight weeks, Vietnam fifteen weeks on average, the wholesalers one to two. And I've set up the showroom and Hasselager as two locations."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:06:38",
+      "text": "Okay."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:53",
+      "text": "Let's start with the one you told Marcus about. I'm clicking into Bølge, three-seater. So the blue line is what you sold, the orange line is what the model would have forecast at the time, and the shaded band is the uncertainty. Every year it climbs from late August, peaks in Black Friday week, and then there's a smaller peak in the January sale. And in 2025, here, on the eighth of September, it goes out of stock. This grey area is the stockout. Sales go to zero, and the model knows that's not zero demand, that's lost demand."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:10:15",
+      "text": "Yes. Eleven weeks of zero. I remember every one of those weeks."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:46",
+      "text": "So if I go back to the end of June last year, as if the system had been running then, here's the proposal it would have made. Order a hundred and forty extra from Poznań in the first week of July, on top of what you had on order. With seven weeks' lead time, they'd have landed in Hasselager in late August, before the climb. In your history, the extra order went out on the first of September."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:13:34",
+      "text": "The first of September. After we'd run out. Oh my god, Kasper. [laughter] Okay."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:07",
+      "text": "Honestly, that's, that's the whole story right there."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:33",
+      "text": "To be fair, it's a backtest, and it's always easy to be clever afterwards. But the autumn climb is there in both years, and the model picks it up per product, so it's not luck. Now the harder one, Vietnam. I'm clicking into the Tove dining chair, sage green."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:16:16",
+      "text": "[laughter] No. You found the chairs."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:37",
+      "text": "I found the chairs. So in April last year four hundred and twenty went into a container. For the six months after they arrived, the model would have forecast about a hundred and sixty. And that's roughly what you sold, a hundred and fifty-something. So the proposal would have been to put about a hundred and seventy in, with a bit of safety stock, and fill the rest of the container with something else. Here's the list it suggests for that container, ranked by how soon you'd run out."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:19:40",
+      "text": "And the Sjø table is at the top. That's, yes, that one we ran out of in, um, in October."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:20:30",
+      "text": "Exactly. One thing to be clear about: on Starter you get the reorder proposals with the lead time and minimum quantities per supplier, and you'd still fill the container yourself from this list. Automatic container fill is part of the full replenishment in our bigger package. But for one or two containers a month, honestly, the list does most of the work."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:22:43",
+      "text": "That's fine. We'd want to decide what goes in anyway. But knowing it's a hundred and sixty and not four hundred, that's the thing."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:37",
+      "text": "Okay. One more thing and then I want to stop and listen. I ran a quick backtest on your top two hundred products, which is about sixty-five percent of revenue. I hid the last twelve months from the model and had it forecast week by week, as if we were standing there every Monday, and compared it with an eight-week average, which is close to what your Excel does. We measure accuracy as one minus MAPE, so the average percentage error, weighted by volume, so a sofa counts more than a cushion. The eight-week average gets fifty-five percent. The model gets sixty-nine. Most of the gain is in the autumn and on the long-lead-time items."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:27:35",
+      "text": "Fifty-five to sixty-nine. Is that a lot? I'm not a, I don't do this every day."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:14",
+      "text": "It's a solid improvement. Customers usually see twelve to twenty-five points over their baseline, so you're in the middle. Furniture is spiky, a lot of products sell three a month, so I'd keep expectations there and not promise more. A proper Proof of Value would probably land somewhere similar."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:29:56",
+      "text": "Can I see why? Like, if Kasper says, why does it want a hundred and forty sofas, can he see that?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:30:50",
+      "text": "Yes, that's the part I like most. Here, on the Bølge forecast for September, the drivers. Seasonality is the biggest, the autumn pattern. Then trend, it's been growing about eight percent a year. And then this one, the October newsletter campaign, that adds about fifteen percent in that week."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:32:35",
+      "text": "It knows about the newsletter?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:51",
+      "text": "If you tell it, or if we pick it up from the Shopify discount codes. Here I used the discount codes. Kasper can also override any number, and the system keeps track of whether his overrides were better or worse than the model. Sometimes they're better."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:34:29",
+      "text": "[laughter] Don't tell him that. What about new products? We launch maybe two hundred every spring. The new Bølge colours, the rattan. There's no history."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:35:31",
+      "text": "For new products we use look-alikes. You pick, say, the Bølge in grey as the look-alike for the Bølge in the new green, maybe at eighty percent, and it starts from that pattern and then learns from the real sales after a few weeks. It's never as good as real history, but it's better than a blank cell."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:37:33",
+      "text": "And the Shopify connection. Marcus said it's easy. Søren, our freelancer, he'll ask me what he has to do."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:20",
+      "text": "There's a standard Shopify connector. It pulls orders, products and stock every night, all three countries. Søren, or you, gives us access in Shopify, that's about ten minutes. On Starter, onboarding is four to six weeks, with webinars and email support. You'd export the approved orders per supplier as Excel or CSV and send them like you do today."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:40:26",
+      "text": "And no per-user fees, so you, Kasper, Anders, customer service, everyone can log in."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:41:01",
+      "text": "Customer service would love to see when the Bølge is coming back. [laughter] Okay. Can I see the Hasselager stock, like, what's old?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:56",
+      "text": "Sure. Here, stock by age. Everything older than twelve months, sorted by value. The top of the list is, well, you know the top of the list."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:42:55",
+      "text": "The chairs. Always the chairs. [laughter] And the outdoor lounge set from 2024. Okay. This is, wow."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:39",
+      "text": "So that's the tour. Mette, what would you want to see that I haven't shown?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:44:14",
+      "text": "Honestly? Nothing. I want this. Like, tomorrow. This is what I've been trying to do in my Excel for three years."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:45:07",
+      "text": "[laughter] I love hearing that. That's the best thing anyone's said to me this week."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:45:45",
+      "text": "But. Okay. I have to show Anders. And the first thing he'll ask is the price. He always asks the price first. So can you send me something? The price, what's included, how long it takes."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:47:00",
+      "text": "Absolutely. I'll send you pricing and a proposal tomorrow. And if you want, I'm really happy to do a short call with Anders too."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:47:56",
+      "text": "Let's see. Maybe. I'll show him the proposal first, he likes paper. [laughter] And the Bølge. Priya, can I have a screenshot of the Bølge?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:48:54",
+      "text": "Of course. I'll send you a short summary, the Bølge, the Tove chairs and the backtest, with the caveats written down so nobody oversells it. Including me."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:50:00",
+      "text": "Perfect. Sorry, I have to run, the photographer is here for the showroom. Thank you both, really. That was so good."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:50:47",
+      "text": "Thank you Mette! Talk tomorrow. Hej hej!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Send pricing and a proposal to Mette",
+      "due": "2026-03-25"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send a one-page summary of the Bølge, the Tove chairs and the quick backtest, with caveats",
+      "due": "2026-03-26"
+    },
+    {
+      "owner": "Mette Kragh",
+      "description": "Show Anders the proposal and the summary",
+      "due": "2026-04-03"
+    }
+  ],
+  "repNotes": "Mette: 'I want this. Like, tomorrow.' !!\nBølge backtest: extra order 1st wk July vs 1 Sep in reality. Tove chair: model ~160 vs 420 in the container.\nTop 200: 55% -> 69% (1-MAPE).\nAnders asks price first. Proposal tomorrow: Starter 30k + 8k impl. She said 10-15 on the disco call, but after this I think the value carries it.\nOffered call w Anders, 'maybe'. 70%?"
+}

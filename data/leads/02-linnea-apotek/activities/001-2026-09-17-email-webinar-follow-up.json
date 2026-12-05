@@ -1,0 +1,20 @@
+{
+  "id": "a-02-001",
+  "leadId": "lead-02",
+  "type": "email",
+  "date": "2026-09-17T09:14:00+02:00",
+  "title": "Elin follows up on the volatile-categories webinar",
+  "ownerId": "tm-elin",
+  "summary": "Elin thanks Amira for attending the 15 September webinar, refers to her poll answer about seasonal categories, and asks for a 15-minute call the following week.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-webinar-volatile"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-02-webinar",
+  "direction": "outbound",
+  "from": { "name": "Elin Sjöberg", "email": "elin.sjoberg@tideline.example" },
+  "to": [{ "name": "Amira Haddad", "email": "amira.haddad@linneaapotek.example" }],
+  "cc": [],
+  "subject": "Your poll answer on Tuesday's webinar (cold and flu season)",
+  "body": "Hi Amira,\n\nThanks for joining Tuesday's webinar on forecasting in volatile categories, and for staying right to the end of the Q&A.\n\nIn the poll you picked \"seasonal categories\" as the hardest thing to plan. With 74 pharmacies going into cold-and-flu season, I suspect that answer came with some feeling. I also saw your post yesterday about accuracy numbers that never say how they are weighted. Fair point, and one our solutions engineer Priya would happily argue about with you.\n\nMy colleague Sofia Lindgren works with retail chains in Norway and Sweden on exactly this: store-level forecasts for seasonal and slow-moving ranges, with order proposals the stores can actually trust.\n\nCould we have 15 minutes next week so I can understand how Linnea plans today and whether a proper conversation with Sofia makes sense? Two options on my side:\n\n- Tuesday 22 September, 13:30\n- Wednesday 23 September, 09:00\n\nIf neither works, just reply with a time that does and I'll make it happen.\n\nBest,\nElin\n\nElin Sjöberg\nSales Development Representative, Tideline\n+46 70 174 06 48\nelin.sjoberg@tideline.example",
+  "attachments": []
+}

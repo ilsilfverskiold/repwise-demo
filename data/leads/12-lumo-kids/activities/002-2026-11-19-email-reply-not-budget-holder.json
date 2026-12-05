@@ -1,0 +1,20 @@
+{
+  "id": "a-12-002",
+  "leadId": "lead-12",
+  "type": "email",
+  "date": "2026-11-19T16:52:00+02:00",
+  "title": "Sanna replies: interested, but not the budget holder",
+  "ownerId": "tm-marcus",
+  "summary": "Sanna says she is interested and lists three pains (size-run leftovers, Christmas toy seasonality, stock in the wrong store), but makes clear she is not the budget holder; COO Petri Mäkinen decides. She can do a short intro call next week if it is only an introduction.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-12-outreach",
+  "direction": "inbound",
+  "from": { "name": "Sanna Virtanen", "email": "sanna.virtanen@lumokids.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [],
+  "subject": "Re: Size curves for kids who keep growing",
+  "body": "Hi Marcus,\n\nThank you, and haha, glad the comment was useful for something!\n\nYes, I'm interested. The Wild Fern case was very relatable even though it's womenswear. For us it's mainly three things:\n- size runs: we always end up with the smallest and biggest sizes (50-56 and 134-140) in the sale\n- toys at Christmas: almost half of our toy sales are in Nov-Dec and we always run out of the wrong things\n- stock in the wrong store: we have 14 stores + the webshop and I get a lot of \"can you send us size 98\" emails :)\n\nBut to be honest from the start: I'm not the budget holder. Anything like this would go to our COO, Petri Mäkinen. And the next five weeks are Christmas, so I'm a bit swamped.\n\nIf you're ok with it being just an intro, I can do 20 minutes next week.\n\nBest,\nSanna\n\nSanna Virtanen\nInventory & Category Lead\nLumo Kids Oy\n+358 40 000 0263",
+  "attachments": []
+}

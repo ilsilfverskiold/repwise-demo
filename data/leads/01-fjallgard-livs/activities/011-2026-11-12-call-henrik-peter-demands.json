@@ -1,0 +1,214 @@
+{
+  "id": "a-01-011",
+  "leadId": "lead-01",
+  "type": "call",
+  "date": "2026-11-12T16:40:00+01:00",
+  "title": "Henrik relays Peter's commercial demands",
+  "ownerId": "tm-sofia",
+  "summary": "Henrik calls from the car with Peter's list: 15% discount, quarterly billing without the 3% uplift, a lower CPI cap, and an Averly quote of about SEK 550,000 a year (roughly 40% cheaper). Off the record Henrik says he does not want Averly because it has no shelf-life planning, and that Annika has decided. Sofia proposes a lunch in Gothenburg with Johan Berg on 19 November.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-01-proposal-v1"
+  ],
+  "direction": "inbound",
+  "durationMinutes": 19,
+  "participants": [
+    {
+      "name": "Henrik Dahl",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-01"
+    },
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    }
+  ],
+  "outcome": "Negotiation opened. Peter's requests: 15% off, quarterly billing without uplift, CPI cap 3%. Averly quote (~SEK 550k/yr) used as leverage; Henrik does not want Averly. Lunch with Henrik, Peter, Sofia and Johan Berg agreed for 2026-11-19 in Gothenburg.",
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:02",
+      "text": "Sofia Lindgren."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:06",
+      "text": "Hej, Henrik. I'm in the car, you're on the speaker, is that okay? I'm driving my daughter to handball in Partille. She's in the back with headphones, she can't hear anything. Probably."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:44",
+      "text": "Hej Henrik. That's fine. Say hi to her. Or don't, teenagers."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:57",
+      "text": "[laughter] Don't. Okay. I have Peter's list. Do you have a pen?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:13",
+      "text": "I have a pen."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:01:19",
+      "text": "One. Fifteen percent off. Two. Quarterly billing, and without the three percent, he says the three percent is, uh, his words, an insult with a decimal point. Three. The CPI cap at three percent instead of five. Four. He wants it in writing that the implementation fee is fixed, which it is, I told him it is, but he wants it in the contract and not only in the proposal. That's the list."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:43",
+      "text": "Okay. Got it. And I assume there's a reason he thinks fifteen is reasonable."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:03:00",
+      "text": "There is. He has a quote from Averly. Five hundred and fifty thousand kronor a year, and the implementation is basically nothing, a few days. That's about forty percent under you. He put it on the table at the management meeting on Monday."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:50",
+      "text": "Forty percent is a real gap. I'm not going to pretend it isn't. What did Annika say?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:04:11",
+      "text": "Annika said 'thank you, Peter' and moved to the next point. [laughter] Listen. Off the record. Can I say something off the record?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:39",
+      "text": "Of course."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:04:43",
+      "text": "I don't want Averly. I looked at it. It's fine for, uh, for a hardware shop. It doesn't know what a best-before date is. It's a spreadsheet with a nicer font. Lina's buyers would like it, because it looks like Excel, and that's exactly the problem, we would pay half a million a year to keep doing what we're doing. And the waste is in the shelf life. You said it yourself, the yoghurt with three days left."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:12",
+      "text": "I did. And I appreciate you telling me. Does Peter know you feel that way?"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:06:31",
+      "text": "Peter knows. Peter is not stupid. He's using it. He needs to be able to say to Annika and to the board that he pushed, that he got something. After, uh, after last time, he needs that. If you give him nothing, he'll make it difficult. If you give him something real, he'll sign."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:34",
+      "text": "That's useful. So it's less about the absolute number and more about being able to show he negotiated well."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:07:57",
+      "text": "Both. He's a CFO. But yes, mostly the second."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:08",
+      "text": "Okay. Let me be straight with you about what's possible, and then I'll suggest how to do it. Fifteen percent on a one-year term isn't going to happen. I can do up to ten percent on my own. Anything above that needs our VP of Sales, Johan Berg. Quarterly billing needs Johan too, with or without the uplift. Where there's real room is on term. If Fjällgård commits to three years, a discount in the range we talked about is normal, and Johan can be, uh, flexible on billing for a three-year customer."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:09:55",
+      "text": "Three years. Peter wanted an exit after one year."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:07",
+      "text": "I know. So he has to choose what matters more to him, the price or the exit. He can't have the lowest price and the shortest commitment. That's not me being difficult, that's how every vendor works."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:10:50",
+      "text": "He knows that too. He'll take three years if the number is right. The exit was, uh, opening position."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:13",
+      "text": "Then here's what I'd suggest. Rather than sending documents back and forth, let's meet. I'll bring Johan to Gothenburg, we have lunch, the four of us. You, Peter, Johan and me. Johan can make decisions at the table, which saves us two weeks of email. And Peter gets to negotiate with the person who actually approves things, which I think he'll like."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:12:25",
+      "text": "He'll like that. Peter likes lunch. He's more human after lunch. [laughter] When?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:41",
+      "text": "I'll check Johan's calendar, but I think next Thursday, the nineteenth, could work. Twelve o'clock? Somewhere near you."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:13:03",
+      "text": "The nineteenth. Wait. [pause] Yes, I have nothing in the afternoon. There's a place by the fish harbour, Kajen 4, I'll book it. Fish, of course. Peter likes their fish soup."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:40",
+      "text": "Then fish soup it is. I'll confirm Johan by tomorrow morning. Can I ask you to not reply to Peter's list in writing until then? I'd rather not have a document war before lunch."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:14:20",
+      "text": "I wasn't going to. I'll tell him we're meeting."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:32",
+      "text": "Thank you. And the CPI cap, honestly, that's a smaller thing. And the fixed fee in the contract is no problem at all, it should be there anyway, I'll make sure it is."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:15:11",
+      "text": "Good. One more thing, also off the record. Annika talked to Maria last week. She called me afterwards, she was laughing. Maria told her the story about the buyers calling it the robot. Annika has decided. She decided in August, really. She just wants Peter to feel he's done his job."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:10",
+      "text": "That's good to know, and I'll treat it carefully. I don't want Peter to feel steamrolled. That never ends well."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:16:34",
+      "text": "No. Exactly. Treat him like the decision-maker, and he'll behave like one. [pause] And, uh, how was Ålesund? Ole Martin called me on Tuesday night. He said you wore the boots well."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:12",
+      "text": "[laughter] Did he. It was a great visit, thank you again for the introduction. I'll tell you more over lunch, but I owe you one for that. They're lovely people."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:17:47",
+      "text": "He told me the storm story, didn't he. The one from '96."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:02",
+      "text": "Twice. [laughter]"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:18:06",
+      "text": "Only twice? He likes you then. Okay, I'm at the hall. Thursday, twelve, Kajen 4. I'll send Peter the invite."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:30",
+      "text": "Perfect. Good luck to your daughter. Hej då, Henrik."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:18:42",
+      "text": "Thanks. Hej då."
+    }
+  ],
+  "repNotes": "Peter's list: 15% off, quarterly w/o 3% uplift ('an insult with a decimal point'), CPI cap 3%, fixed impl fee in contract.\nAverly quote ~SEK 550k/yr, ~40% under us. Henrik off the record: does NOT want Averly ('spreadsheet with a nicer font').\nPeter needs a visible win after 'last time'. Give him something real, get something back.\nAnnika has decided (Henrik). Don't let that make us lazy on Peter.\nLunch Thu 19 Nov 12:00, Kajen 4, with Johan. Brief Johan BEFORE: trade quarterly billing for something (reference, case study, signing date)."
+}

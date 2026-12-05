@@ -1,0 +1,20 @@
+{
+  "id": "a-15-002",
+  "leadId": "lead-15",
+  "type": "email",
+  "date": "2026-11-05T08:03:00+01:00",
+  "title": "Ahmed sends eight data-format questions before uploading",
+  "ownerId": "tm-marcus",
+  "summary": "Ahmed has 26 months of data ready and asks eight precise questions: granularity, auto-ship flags and the forward subscription schedule, stockout handling, multipacks, returns, file format and BigQuery sharing, personal data, and whether to include his current SQL forecast as the baseline. He plans to upload by Friday.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-15-healthcheck",
+  "direction": "inbound",
+  "from": { "name": "Ahmed Yusuf", "email": "ahmed.yusuf@pawtrail.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Re: Your Forecast Health Check: next steps",
+  "body": "Hi Marcus, hi Priya,\n\nThanks. I have 26 months ready (Sept 2024 - Oct 2026). Before I upload, some questions:\n\n1. Granularity: we have order lines with timestamps (UTC) in BigQuery. Do you want order lines or daily totals per SKU?\n2. Auto-ship: about 35% of revenue is subscription. I can flag those order lines. I can also export the forward schedule (next delivery date and quantity per active subscription). Useful, or noise?\n3. Stockouts: we have end-of-day stock per SKU from our WMS since March 2025, before that only weekly. How do you treat zero-stock days? If you count them as zero demand you will flatter both of us.\n4. Multipacks: wet food 6-packs and 24-packs are separate SKUs. Do you want them as sold, or broken down to the single can?\n5. Returns: about 1.2% of units. Exclude?\n6. Format: Parquet or CSV? I can also share a BigQuery dataset directly if that's easier than SFTP.\n7. No customer data from our side. Customer IDs on auto-ship lines would be hashed. OK?\n8. Baseline: our current forecast is an SQL view (8-week moving average with a seasonal index), which feeds the reorder points in Business Central. I can export its weekly output for the same period so you compare against that and not against the reorder points.\n\nI can upload by Friday.\n\n/Ahmed\n\nAhmed Yusuf\nHead of Inventory & Fulfilment\nPawtrail Nordic AB\n+46 70 174 06 86",
+  "attachments": []
+}

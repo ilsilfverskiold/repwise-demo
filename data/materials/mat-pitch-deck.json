@@ -1,0 +1,223 @@
+{
+  "id": "mat-pitch-deck",
+  "title": "Tideline Company Presentation 2026",
+  "type": "pitch_deck",
+  "format": "pptx",
+  "fileName": "Tideline_Company_Presentation_2026.pptx",
+  "version": "2026.3",
+  "lastUpdated": "2026-08-04",
+  "ownerTeam": "Marketing (Product Marketing)",
+  "audience": "Operations, supply-chain, purchasing and finance leaders at mid-market retailers, wholesalers, distributors and manufacturers in first and second meetings.",
+  "description": "The standard company presentation: the planning problem in the mid-market, who Tideline is, the platform (Forecast, Replenish, Connect and the Fresh, Scenario and Supplier Portal add-ons), how Tideline fits against the alternatives, customer results, the 12-week rollout, security and pricing principles. Sixteen slides with speaker notes; built to be cut down to eight to ten slides for a specific prospect.",
+  "whenToUse": "First meetings after discovery, executive introductions and partner briefings. Cut it to the slides that match the prospect's pains before the meeting; never present all sixteen. Hand over to the demo deck once the conversation moves to the product. Send the PDF export as a leave-behind, without slide 16 unless pricing has been discussed.",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Demand forecasting and inventory planning your buyers actually trust",
+      "content": [
+        "Tideline Platform: Forecast, Replenish, Connect, Fresh, Scenario and Supplier Portal",
+        "[Presenter name, title] · [Prospect name] · [Date]",
+        "tideline.example"
+      ],
+      "visual": "Full-bleed photo of a shoreline at low tide with the waterline traced as a thin teal curve. Tideline logo top left, prospect logo placeholder bottom right.",
+      "speakerNotes": "Open with the customer, not with us. Thank them for the time and restate in one sentence why we are here, in their words from discovery (for example: 'You said fresh waste and two retiring buyers are what keep you up at night'). Confirm the time box and agree the agenda: ten minutes on Tideline, the rest on how it would work for them."
+    },
+    {
+      "number": 2,
+      "title": "Planning has outgrown the spreadsheet",
+      "content": [
+        "Too much stock and too many stockouts at the same time, often in the same category",
+        "Forecasts live in spreadsheets and ERP reorder points that nobody fully trusts",
+        "Critical know-how sits with two or three senior buyers, and some of them retire soon",
+        "Working capital, waste and CSRD reporting have become board topics",
+        "The usual alternative is an enterprise planning suite and a 9-12 month project"
+      ],
+      "visual": "Two-panel illustration: on the left a crowded spreadsheet with red and green cells and a sticky note reading 'ask Lars before ordering'; on the right a warehouse shelf that is half empty and half overflowing. Caption: 'Same category, same week.'",
+      "speakerNotes": "Ask which of these is true for them before moving on, and let them choose. Most mid-market companies we meet have between 1,000 and 100,000 SKUs, an ERP that handles reorder points well enough, and a planning team that compensates with experience and Excel. That works until volume grows, a key buyer leaves or the CFO asks for 15% less inventory. Do not dwell on the enterprise-suite point and do not name anyone; the message is that the alternative to spreadsheets does not have to be a year-long project."
+    },
+    {
+      "number": 3,
+      "title": "Tideline at a glance",
+      "content": [
+        "Founded in 2019 in Stockholm; offices in London and Berlin",
+        "140 people",
+        "212 customers in 9 countries: Sweden, Norway, Denmark, Finland, the UK, Germany, Switzerland, the Netherlands and Belgium",
+        "Series B of EUR 32M in February 2025, led by Kvarnberg Ventures with Atlas Peak Capital; EUR 41M raised in total",
+        "ISO/IEC 27001:2022 certified, SOC 2 Type II audited, EU-only data hosting"
+      ],
+      "visual": "Map of northern Europe with the nine customer countries shaded and pins for Stockholm, London and Berlin. Four large figures across the top: 2019, 140, 212, EUR 41M.",
+      "speakerNotes": "Keep this short; it is here to answer 'are you big enough?' before anyone asks. If vendor stability comes up, and it often does with family-owned businesses, mention the Series B, the 212 customers and that customers can export all of their data, forecasts and settings at any time. Do not quote revenue, growth or profitability figures that are not on this slide; refer those questions to the account executive."
+    },
+    {
+      "number": 4,
+      "title": "One platform from forecast to approved order",
+      "content": [
+        "Forecast (core): machine-learning demand forecasts at SKU-location-day level",
+        "Replenish (core): purchase-order and transfer proposals that planners review and approve",
+        "Connect (core): prebuilt ERP and e-commerce connectors, SFTP, REST API and data-warehouse sharing",
+        "Fresh (add-on): shelf-life aware planning for perishable and date-sensitive goods",
+        "Scenario (add-on): S&OP workspace and what-if planning in units and money",
+        "Supplier Portal (add-on): forecast sharing and PO collaboration with suppliers"
+      ],
+      "visual": "Layered architecture diagram. Connect at the bottom with generic icons for ERP, e-commerce and data warehouse; Forecast and Replenish in the middle as the core; Fresh, Scenario and Supplier Portal as three tiles on top marked 'add-on'. A planner icon beside Replenish with an 'approve' tick.",
+      "speakerNotes": "The story is simple: data in, forecast, proposal, human approval, order back to the ERP. Stress that planners stay in control: the system proposes, people decide. Only talk about the add-ons that matter for this prospect: Fresh for food and other perishables, Scenario for seasonal ranges and S&OP, Supplier Portal for distributors with long or unreliable lead times."
+    },
+    {
+      "number": 5,
+      "title": "Forecast: every SKU, every location, every day",
+      "content": [
+        "Forecasts per SKU, location and day, rolled up to any level: category, region, supplier, month",
+        "Promotions, seasonality, holidays, weather and price effects modelled explicitly",
+        "Promotion uplift and cannibalisation between items",
+        "Intermittent-demand models for spare parts and long-tail items",
+        "New products forecast from look-alike items",
+        "Planner overrides, with tracking of whether each override improved accuracy"
+      ],
+      "visual": "Screenshot of the forecast view: weekly line chart with actuals in dark grey, the forecast in teal and a shaded P10-P90 band; filters for SKU, location and category on the left; an accuracy tile reading '1 − WMAPE: 81%'.",
+      "speakerNotes": "Explain granularity in their terms: 'we forecast what each of your branches will sell of each item each day, then add it up any way you like'. If asked about the models: an ensemble of machine-learning and statistical models selected per item segment, trained only on the customer's own data plus public calendar and weather data. Accuracy is measured as 1 minus weighted MAPE at the level they order. Save the detail for the demo."
+    },
+    {
+      "number": 6,
+      "title": "Why is this number what it is?",
+      "content": [
+        "Every forecast is broken down into its drivers: baseline, seasonality, promotion, holiday, weather, price",
+        "Planners see in seconds why next week is higher than last week",
+        "Overrides are logged with a reason, and the system reports whether they helped",
+        "Explainability drives adoption, and adoption is where the value comes from"
+      ],
+      "visual": "Waterfall chart for one item in one week: baseline 1,200 units, seasonality +70, promotion +520, holiday −90, weather +60, forecast 1,760 units. Callout: 'Promotion: 2 for 1 in 18 stores, week 25'.",
+      "speakerNotes": "This is the slide that wins over buyers. It uses the Greek yoghurt example from the demo tenant: a baseline of 1,200 units, a promotion worth 520 more, Midsummer costing 90. Ask the room: 'If your best buyer saw this, would she agree?' In our experience trust, more than raw model accuracy, decides whether a forecasting tool gets used. Norrlands Dagligvaror's buyers spend about two hours less per day on ordering, largely because they stopped re-checking every line."
+    },
+    {
+      "number": 7,
+      "title": "Replenish: from forecast to approved order",
+      "content": [
+        "Purchase-order and transfer proposals built from the forecast, lead times, MOQs and service-level targets",
+        "Safety stock optimised per SKU against the service level you choose",
+        "Lead-time variability modelled per supplier, not one average",
+        "MOQ, pack-size, pallet and container constraints",
+        "Store and branch transfers and multi-echelon planning from DC to store",
+        "Approval queue with exceptions first, so planners spend their time where judgement is needed"
+      ],
+      "visual": "Screenshot of the approval queue: 1,912 proposals, 76 flagged as exceptions and sorted by value at risk, with columns for supplier, order value, days of cover and reason ('promotion starts', 'lead time slipped', 'near expiry').",
+      "speakerNotes": "The headline here is time. Customers typically report around 40% less planner time on routine ordering, because proposals within tolerance are approved in bulk and attention goes to the exceptions. Starter includes basic reorder proposals without multi-echelon planning; mention tier differences only if asked."
+    },
+    {
+      "number": 8,
+      "title": "Fresh: plan by shelf life, not just by quantity",
+      "content": [
+        "Orders account for remaining shelf life and first-expired-first-out (FEFO)",
+        "Daily ordering cycles for fresh categories",
+        "Near-expiry markdown suggestions before stock becomes waste",
+        "Waste tracking and reduction reporting that supports CSRD and food-waste disclosures",
+        "Typical result: fresh and perishable waste down 20-35%"
+      ],
+      "visual": "Fresh dashboard: bar chart of monthly waste as a share of fresh purchases falling from 5.9% to 4.1% over 12 months, next to a list of near-expiry items with suggested markdowns.",
+      "speakerNotes": "Fresh is an add-on on Growth (EUR 12,000 a year) and included in Enterprise; it is not available on Starter. The chart is Norrlands Dagligvaror's trajectory, shown with their permission: fresh waste down 31% in the first 12 months. Ask how they measure waste today. Many companies only know the year-end write-off, and that is a finding in itself."
+    },
+    {
+      "number": 9,
+      "title": "Scenario and Supplier Portal",
+      "content": [
+        "Scenario: monthly S&OP workspace with sign-off steps",
+        "Scenario: what-if planning on demand, price, supply disruptions and capacity",
+        "Scenario: volume to value, with projections in revenue, margin and working capital",
+        "Scenario: pre-season and seasonal buy planning",
+        "Supplier Portal: forecast sharing per supplier, PO confirmations and lead-time updates, supplier scorecards"
+      ],
+      "visual": "Split slide. Left: a Scenario comparison of 'Base plan' and 'Supplier delay + heatwave' with revenue, margin and inventory value side by side. Right: a supplier scorecard showing on-time delivery of 87% and a lead-time trend line.",
+      "speakerNotes": "Scenario is for the CFO and the S&OP lead: it turns the unit forecast into money. Wild Fern Apparel uses it to plan pre-season buys. Supplier Portal suits distributors and anyone with long or unreliable lead times. Growth prices: Scenario EUR 18,000 a year, Supplier Portal EUR 9,000 a year. Scenario is included in Enterprise; Supplier Portal is an add-on on both Growth and Enterprise."
+    },
+    {
+      "number": 10,
+      "title": "Connect: live on your systems in weeks",
+      "content": [
+        "ERP connectors: SAP S/4HANA, SAP ECC 6.0, SAP Business One, Microsoft Dynamics 365 Finance & Operations and Business Central, Oracle NetSuite, Exact Globe and Exact Online, Visma",
+        "E-commerce connectors: Shopify and Shopify Plus, Adobe Commerce (Magento), WooCommerce",
+        "Older or customised ERPs: Dynamics AX 2012 and NAV through the file-based connector, or flat files over SFTP",
+        "REST API and webhooks; nightly or intraday sync",
+        "Data share to Snowflake, Databricks, BigQuery and Power BI",
+        "Approved orders written back to your ERP"
+      ],
+      "visual": "Hub diagram with Tideline in the centre and generic system icons around it, grouped as ERP, e-commerce, files and API, and analytics. Arrows show sales, stock and orders flowing in and approved orders flowing back.",
+      "speakerNotes": "IT asks two things: how much work is this for us, and does it survive our ERP migration? Most integrations are configuration rather than code, and IT effort is typically a few days spread over the first three weeks. When the ERP changes, for example from ECC to S/4HANA, only the extraction layer changes; history, forecasts and settings stay. Ekberg Industri went live in 10 weeks on SAP ECC 6.0. Detail is in the Integration Guide."
+    },
+    {
+      "number": 11,
+      "title": "Where Tideline fits",
+      "content": [
+        "Versus spreadsheets and ERP reorder points: machine-learning forecasts, automated proposals and no dependency on a few key people",
+        "Versus enterprise planning suites: live in 8-12 weeks rather than 9-12 months, built for planners and priced for the mid-market",
+        "Versus simple forecasting apps: multi-location, B2B and wholesale, shelf life and supplier constraints",
+        "Versus building in-house: production-ready now, including the replenishment logic and planner interface that in-house projects tend to underestimate"
+      ],
+      "visual": "2×2 grid: x-axis 'time to value' from slow to fast, y-axis 'planning depth' from basic to advanced. Tideline in the top right; generic circles labelled 'Spreadsheets and ERP reorder points', 'Enterprise planning suites', 'Simple forecasting apps' and 'In-house build'. No vendor names or logos.",
+      "speakerNotes": "Never name or criticise a competitor on this slide; talk about categories. If the prospect names a vendor, acknowledge its real strengths (breadth for the suites, price and speed for the simple tools) and bring the conversation back to fit: SKU count, number of locations, shelf life, supplier constraints and time to value. For build-versus-buy discussions, offer a TCO comparison prepared with a Solutions Engineer."
+    },
+    {
+      "number": 12,
+      "title": "Results customers see",
+      "content": [
+        "Forecast accuracy up 12-25 percentage points versus spreadsheet or ERP baselines",
+        "Inventory value down 15-30% at the same or better service level",
+        "Fresh and perishable waste down 20-35%",
+        "Service level up 3-8 percentage points",
+        "Around 40% less planner time on routine ordering"
+      ],
+      "visual": "Five large figures in a row, each with a short label. Footnote: 'Ranges observed across Tideline customers in the first 12 months after go-live, measured against their own baseline.'",
+      "speakerNotes": "These are ranges, not promises; say so. The way to find their number is a Forecast Health Check (free, two weeks, 24 months of sales history) or, for a qualified opportunity, a Proof of Value on their own data. Never present the top of a range as the expected outcome; finance teams remember."
+    },
+    {
+      "number": 13,
+      "title": "Customers who made the change",
+      "content": [
+        "Norrlands Dagligvaror (grocery and food wholesale, Sweden): fresh waste down 31% in the first 12 months; forecast accuracy from 63% to 81%; buyers spend about 2 hours less per day on ordering",
+        "Ekberg Industri (industrial components and spare parts, Sweden): spare-parts service level from 88% to 96%; inventory value down 19% (SEK 34M); live in 10 weeks on SAP ECC",
+        "Wild Fern Apparel (fashion e-commerce, UK): markdown spend down 24%; full-price sell-through up 11 percentage points; size-curve accuracy improved for 80% of styles"
+      ],
+      "visual": "Three case tiles with customer logos, the headline result in large type and a one-line quote. Maria Öhman, COO, Norrlands Dagligvaror: 'Our buyers could see why every number was what it was.' Patrik Sandell, Supply Chain Director, Ekberg Industri: 'We went live on ECC in ten weeks, and when we migrate, Tideline moves with us.' Hollie Marsh, Head of Planning, Wild Fern Apparel: 'Now we buy the size curve our customers actually wear.'",
+      "speakerNotes": "Pick the story closest to the prospect and leave the others as a mention. All three customers are referenceable. Reference calls are arranged through Customer Success, once the prospect is at demo stage or later; never contact a reference customer directly. The full case studies are in the collateral library."
+    },
+    {
+      "number": 14,
+      "title": "Live in 8-12 weeks",
+      "content": [
+        "Weeks 1-3, Connect: kickoff, connectors and the first full data load",
+        "Weeks 4-5, Validate: data validation workshop and a baseline backtest against your current method",
+        "Weeks 6-8, Configure and train: service-level targets, ordering rules, roles and planner training",
+        "Weeks 9-11, Parallel run in pilot categories, ending in a go/no-go decision",
+        "Week 12, Go-live, followed by four weeks of hypercare and handover to your Customer Success Manager",
+        "Starter typically 4-6 weeks; Enterprise 12-20 weeks"
+      ],
+      "visual": "Horizontal timeline of five phases over 12 weeks in teal blocks, with milestone diamonds at week 1 (kickoff), week 5 (baseline signed off), week 11 (go/no-go) and week 12 (go-live). A row underneath shows the customer's time commitment per phase.",
+      "speakerNotes": "The Implementation Playbook has the detail. Be honest about what we need from them: a project lead for about two days a week, IT for a few days in the first month, and two to four key users for training and the parallel run. Most delays come from data access and from ERP projects running in parallel, so ask about both now rather than at kickoff."
+    },
+    {
+      "number": 15,
+      "title": "Security and trust built in",
+      "content": [
+        "ISO/IEC 27001:2022 certified; SOC 2 Type II report available under NDA",
+        "EU-only hosting: primary region in Sweden, disaster recovery in the Netherlands",
+        "GDPR-compliant DPA with processing only inside the EU",
+        "Your data is never used to train models for other customers",
+        "Encryption in transit and at rest, role-based access, SSO and SCIM on Enterprise"
+      ],
+      "visual": "Icon row: certificate badge, EU map with Sweden and the Netherlands highlighted, padlock, and a shield labelled 'your data stays yours'. Footer pointing to the Security & Compliance Overview.",
+      "speakerNotes": "Point IT and procurement to the Security & Compliance Overview and offer the SOC 2 Type II report under NDA. For Norwegian or UK prospects who ask whether data leaves the country: it is processed in the EU (Sweden, with disaster recovery in the Netherlands) and never outside it. We do not offer in-country hosting outside the EU; do not suggest otherwise."
+    },
+    {
+      "number": 16,
+      "title": "Pricing and next steps",
+      "content": [
+        "Transparent per-tier pricing with no per-user fees",
+        "Starter: EUR 30,000 a year for up to 5,000 active SKUs and 2 locations",
+        "Growth: EUR 72,000 a year for up to 25,000 active SKUs and 10 locations",
+        "Enterprise: from EUR 140,000 a year, unlimited SKUs and locations, Fresh and Scenario included",
+        "Next step: a free Forecast Health Check on 24 months of your sales history, with results in two weeks",
+        "For qualified evaluations: a tailored demo and a Proof of Value on your own data"
+      ],
+      "visual": "Three pricing columns with tier name, annual price and SKU and location limits; a call-to-action box on the right reading 'Book your Forecast Health Check' with the account executive's name, email and phone number.",
+      "speakerNotes": "Show this slide only if pricing has come up or the stakeholders expect it; otherwise end on next steps. Prices exclude VAT and implementation (Starter EUR 8,000 fixed, Growth EUR 20,000-35,000, Enterprise EUR 45,000-90,000). Close by proposing a concrete next step with a date: the Health Check, a tailored demo with the key stakeholders, or a data request for a Proof of Value."
+    }
+  ]
+}

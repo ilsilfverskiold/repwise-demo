@@ -1,0 +1,32 @@
+{
+  "id": "a-09-006",
+  "leadId": "lead-09",
+  "type": "email",
+  "date": "2026-10-23T15:47:00+01:00",
+  "title": "Security questionnaire answers, follow-ups from the deep-dive, NDA for SOC 2",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel submits the completed 120-question security questionnaire and the written follow-ups Rahul asked for (SCIM mapping, F&O data entities, API spec, sub-processors), attaches the Security & Compliance Overview and the Integration Guide, states the customer-managed-keys gap verbatim, and offers the SOC 2 Type II report, pen-test and DR summaries under a mutual NDA.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": ["mat-security", "mat-integrations"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-09-rfi",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Rahul Mehta", "email": "rahul.mehta@corvidcomponents.example" }],
+  "cc": [
+    { "name": "Gemma Clarke", "email": "gemma.clarke@corvidcomponents.example" },
+    { "name": "Louise Grant", "email": "louise.grant@corvidcomponents.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Re: Corvid Components: demand planning RFI and supplier security questionnaire",
+  "body": "Rahul,\n\nThank you for yesterday. Priya enjoyed it, which is not something she says about most security sessions.\n\nThe completed Halberd Group questionnaire (v4, all 120 questions) is attached and has also gone into Louise's portal. Where the answer is no or partial, it says so; there are four, summarised at the end of this email. Our RFI response went into the portal on 16 October.\n\nThe written follow-ups you asked for:\n\n1. SSO and SCIM: SAML 2.0 and OIDC; SCIM 2.0 Users and Groups endpoints. Attribute mapping, tenant URL format and the group-to-role mapping are in the attached note. SSO-only enforcement per tenant, with one break-glass admin account whose credentials and MFA you hold; every use raises an alert.\n2. D365 F&O: the list of data entities we read, the permissions we need, and the proposed pattern (history and daily changes from Snowflake, F&O only for intraday where needed) are in the attached integration note and section 4 of the Integration Guide. Write-back is planned purchase orders only, or a data-management import file. Firming stays in F&O.\n3. API: the OpenAPI 3 specification is public at https://tideline.example/developers/api. OAuth 2.0 client credentials, scoped tokens, per-tenant rate limits, HMAC-signed webhooks, twelve months' notice before a version is retired.\n4. Sub-processors: the current list is Annex 3 of the attached DPA. All process data in the EU only. Thirty days' notice of changes with a right to object.\n5. Data residency: EU only, primary Sweden, DR Netherlands. The DPA covers UK GDPR and includes the UK addendum.\n6. Confidential reports: the SOC 2 Type II report, the May 2026 pen-test executive summary with the retest letter, and the September DR test summary can go to you the day the attached mutual NDA is signed.\n\nThe four 'no' or 'partial' answers, stated plainly:\n- Q47, customer-managed encryption keys: Not today; on the roadmap; no date committed.\n- Q63, dedicated single-tenant production environment: no; Enterprise includes a separate sandbox, production is multi-tenant with per-tenant keys.\n- Q88, UK data-centre region: no; EU only.\n- Q112, availability through a cloud marketplace: not today; we contract directly.\n\nAs agreed, nobody has polished the first one.\n\nIf anything needs a follow-up call, Priya and I can make time next week.\n\nBest regards,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Tideline_Security_Compliance_Overview.pdf", "materialId": "mat-security" },
+    { "fileName": "Tideline_Integration_Guide.pdf", "materialId": "mat-integrations" },
+    { "fileName": "Halberd_Supplier_Security_Questionnaire_v4_Tideline_Response.xlsx" },
+    { "fileName": "Tideline_SCIM_and_SSO_Configuration_Note_Corvid.pdf" },
+    { "fileName": "Tideline_D365FO_Integration_Note_Corvid.pdf" },
+    { "fileName": "Tideline_Data_Processing_Agreement_2026.pdf" },
+    { "fileName": "Tideline_Mutual_NDA_Corvid.pdf" }
+  ]
+}

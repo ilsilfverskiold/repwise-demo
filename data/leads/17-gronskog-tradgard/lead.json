@@ -1,0 +1,431 @@
+{
+  "id": "lead-17",
+  "slug": "17-gronskog-tradgard",
+  "person": {
+    "id": "p-17",
+    "firstName": "Annelie",
+    "lastName": "Forsberg",
+    "fullName": "Annelie Forsberg",
+    "pronouns": "she/her",
+    "title": "COO",
+    "department": "Operations",
+    "seniority": "C-level",
+    "email": "annelie.forsberg@gronskog.example",
+    "phone": "+46 70 174 06 59",
+    "location": "Enköping, Sweden",
+    "timezone": "Europe/Stockholm",
+    "languages": [
+      "Swedish",
+      "English",
+      "German (basic)"
+    ],
+    "ageRange": "48-52",
+    "buyingRole": "economic_buyer",
+    "budgetAuthority": "Approves investments up to SEK 1.5M within the board-approved investment plan. The 2026 plan, approved in March 2026, included about SEK 1M a year for a planning system. Anything outside the plan goes to CEO Per Wallin and the family board.",
+    "reportsTo": "Per Wallin, CEO",
+    "communicationStyle": "Warm, busy and decisive in person: makes decisions in the room and laughs a lot. Slow on email: reads on her phone in the evening and answers days or weeks later, often in a new thread. Told Elin on the first call she is 'terrible with email'. Always on the phone with a centre manager in April-June.",
+    "preferredChannel": "in_person",
+    "motivations": [
+      "Cut plant write-offs by a third (SEK 5.4M in 2025)",
+      "Have the top plants on the bench at every centre on a May Saturday",
+      "Stop the centres ordering on gut feeling and the Sunday-night weather app",
+      "Be live before the pre-season booking with growers in October"
+    ],
+    "concerns": [
+      "Centre managers who have ordered for twenty years and will say 'the computer doesn't know Köping'",
+      "Everything depends on the weather and the season's result",
+      "Time: April to June is all hands on deck and July is holiday",
+      "Staying inside the SEK 1M a year in the investment plan"
+    ],
+    "rapportNotes": [
+      "Grows about a hundred dahlia varieties at home in Litslena outside Enköping",
+      "Has worked at Grönskog for 22 years, starting as centre manager in Enköping; 'I'm not family, I just work here'",
+      "Brought the first Swedish strawberries from a grower in Fjärdhundra to the demo on 2026-06-04, and the café made strawberry cake",
+      "Spends July at the family's summer cottage on Ängsö with the phone off: 'Sweden closes'",
+      "Two grown-up children; her daughter studies in Umeå",
+      "Drove in on the E18 during the discovery call and joined from the car first"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/annelie-forsberg",
+      "headline": "COO at Grönskog Trädgård | Nine garden centres around Mälaren | Plants, people and a lot of weather",
+      "about": "I've worked with plants and people for 25 years, 22 of them at Grönskog. Today I'm responsible for our nine garden centres around Lake Mälaren and Uppsala, our central warehouse in Enköping and the 260 colleagues (400 in May) who make spring happen. Garden retail is farming with a till: half the year happens in three months, and the weather decides the rest. I trained as a hortonomist at SLU and still think the best meetings happen between the trolleys. At home: far too many dahlias.",
+      "location": "Enköping, Uppsala County, Sweden",
+      "connections": 1420,
+      "followers": 2380,
+      "experience": [
+        {
+          "title": "COO",
+          "company": "Grönskog Trädgård AB",
+          "location": "Enköping, Sweden",
+          "start": "2019-01",
+          "end": null,
+          "description": "Responsible for the nine garden centres, the central warehouse, purchasing and logistics. Opened Bålsta in 2025."
+        },
+        {
+          "title": "Head of Retail Operations",
+          "company": "Grönskog Trädgård AB",
+          "location": "Enköping, Sweden",
+          "start": "2012-03",
+          "end": "2018-12",
+          "description": "Led the centre managers, store layout and seasonal staffing; grew the chain from six to eight centres."
+        },
+        {
+          "title": "Centre Manager, Enköping",
+          "company": "Grönskog Trädgård AB",
+          "location": "Enköping, Sweden",
+          "start": "2004-02",
+          "end": "2012-02",
+          "description": "Ran the flagship centre: plants, café, Christmas market and about 60 seasonal staff every spring."
+        },
+        {
+          "title": "Plant Buyer",
+          "company": "Mälardalens Plantskola AB",
+          "location": "Västerås, Sweden",
+          "start": "2000-06",
+          "end": "2004-01",
+          "description": "Bought perennials and bedding plants from Swedish and Dutch growers for a wholesale nursery."
+        }
+      ],
+      "education": [
+        {
+          "school": "Swedish University of Agricultural Sciences (SLU)",
+          "degree": "MSc",
+          "field": "Horticultural Science (Hortonom)",
+          "startYear": 1995,
+          "endYear": 2000
+        }
+      ],
+      "skills": [
+        "Retail Operations",
+        "Horticulture",
+        "Purchasing",
+        "Seasonal Planning",
+        "Category Management",
+        "Supplier Negotiation",
+        "Store Operations",
+        "Leadership",
+        "Change Management",
+        "Sustainability",
+        "Customer Experience"
+      ],
+      "certifications": [],
+      "languages": [
+        "Swedish (native)",
+        "English (full professional)",
+        "German (elementary)"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-04-17",
+          "type": "post",
+          "text": "Spring opening weekend at all nine centres! 140 seasonal colleagues started this week, the first pansies are out on the benches and the coffee machine in Enköping is already working overtime. Welcome, spring. We've been waiting for you.",
+          "reactions": 386,
+          "comments": 41
+        },
+        {
+          "date": "2026-05-15",
+          "type": "post",
+          "text": "Frost night in the middle of May. At 3 a.m. our teams in Köping and Eskilstuna were out covering 4,000 trays with fleece. Nobody asked them to. This is why I love this job. (And yes, the geraniums made it.)",
+          "reactions": 712,
+          "comments": 66
+        },
+        {
+          "date": "2026-06-22",
+          "type": "post",
+          "text": "Midsummer done! Thank you to every colleague who sold birch branches, strawberry plants and summer flowers until the very last minute on Friday. Now: watering cans, and a few days off.",
+          "reactions": 298,
+          "comments": 22
+        },
+        {
+          "date": "2026-08-25",
+          "type": "post",
+          "text": "An honest post. This has been one of the toughest seasons in my 22 years: a cold, late May and then the driest June and July in a long time, with watering bans in three of our municipalities. Plant sales are well below budget. We'll learn from it, and we'll be back. Thank you to every customer who came anyway.",
+          "reactions": 941,
+          "comments": 118
+        },
+        {
+          "date": "2026-11-23",
+          "type": "post",
+          "text": "Christmas at Grönskog: amaryllis, hyacinths and the first Christmas trees from Bergslagen arrived today. The Christmas market in Enköping opens Saturday. Come for the glögg, stay for the moss.",
+          "reactions": 254,
+          "comments": 19
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Cold call 2026-05-12 (Elin Sjöberg)",
+      "Discovery meeting 2026-05-20",
+      "Visit and demo in Enköping 2026-06-04 (recording and voice memo)",
+      "Email 2026-09-07"
+    ]
+  },
+  "company": {
+    "id": "c-17",
+    "name": "Grönskog Trädgård",
+    "legalName": "Grönskog Trädgård AB",
+    "domain": "gronskog.example",
+    "website": "https://www.gronskog.example",
+    "industry": "Retail",
+    "subIndustry": "Garden centres",
+    "description": "Family-owned chain of nine garden centres around Lake Mälaren and Uppsala, founded in Enköping in 1974 and owned by the Wallin family. Sells bedding plants, perennials, shrubs, trees, seeds, soil, garden tools, pots and furniture, plus Christmas goods in winter; each centre has a café. About 45% of revenue comes in April-June. Plants are bought from Swedish and Dutch growers: about 60% of the spring volume is booked in October-November, the rest is ordered as top-ups twice a week in season by each centre manager.",
+    "founded": 1974,
+    "hq": {
+      "address": "Västra Ringvägen 21",
+      "city": "Enköping",
+      "country": "Sweden"
+    },
+    "locations": [
+      "Head office, garden centre and central warehouse, Enköping",
+      "Garden centre, Västerås",
+      "Garden centre, Köping",
+      "Garden centre, Eskilstuna",
+      "Garden centre, Strängnäs",
+      "Garden centre, Bålsta (opened 2025)",
+      "Garden centre, Sigtuna",
+      "Garden centre, Uppsala Nord",
+      "Garden centre, Uppsala Syd"
+    ],
+    "employees": 260,
+    "employeeGrowthYoY": 3,
+    "revenue": {
+      "amount": 640000000,
+      "currency": "SEK",
+      "year": 2025
+    },
+    "ownership": "Family-owned (Wallin family, second and third generation); CEO Per Wallin",
+    "fiscalYearEnd": "31 December",
+    "customers": "Private garden owners around Mälaren and Uppsala (about 92% of revenue) and landscapers and housing associations (about 8%)",
+    "salesChannels": [
+      "Nine garden centres with cafés",
+      "Click-and-collect web shop",
+      "B2B sales to landscapers and housing associations"
+    ],
+    "skuCount": 7500,
+    "warehouses": 1,
+    "stores": 9,
+    "techStack": {
+      "erp": "Microsoft Dynamics 365 Business Central (since 2022)",
+      "ecommerce": "WooCommerce web shop for click-and-collect",
+      "bi": "Power BI, set up by an external consultant",
+      "planning": "Excel per category for the pre-season booking with growers; in-season top-up orders entered in Business Central by each centre manager on Mondays and Thursdays, based on last year and experience",
+      "other": [
+        "Retail POS integrated with Business Central",
+        "Growers' ordering portals"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 38000000,
+        "currency": "SEK"
+      },
+      "turnsPerYear": 4.1,
+      "serviceLevel": "Not measured systematically. On Mother's Day weekend 2025 about 1 in 9 of the top-200 plant items was sold out at some centre by Saturday lunch.",
+      "wasteOrObsolescence": "Plant write-offs of SEK 5.4M in 2025, about 8% of plant purchases; bedding plants are the worst (a sellable window of 14-20 days on the bench)."
+    },
+    "painPoints": [
+      "Plant write-offs of SEK 5.4M in 2025 (about 8% of plant purchases)",
+      "Stockouts on peak weekends: about 1 in 9 of the top-200 plant items sold out at some centre by Saturday lunch on Mother's Day weekend 2025, while other centres had stock left (Uppsala Nord out of strawberry plants by 11:00 while Strängnäs had two trolleys)",
+      "45% of revenue in April-June; a cold May or a dry June hits the whole year",
+      "Nine centre managers order top-ups on gut feeling and last year's sales; no transfers between centres although trucks go out daily from Enköping",
+      "Pre-season booking in October-November is done in Excel by the purchasing team"
+    ],
+    "strategicInitiatives": [
+      "2026 investment plan (approved March 2026): solar roofs, a new greenhouse in Enköping and digital tools, including a planning system",
+      "Cut plant write-offs by a third",
+      "Grow B2B sales to landscapers"
+    ],
+    "recentNews": [
+      {
+        "date": "2025-09-10",
+        "headline": "Grönskog Trädgård opens its ninth garden centre in Bålsta",
+        "summary": "The family-owned chain opens a 6,000 square-metre centre with a café, its first new location in seven years.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-03-18",
+        "headline": "Grönskog Trädgård's owners approve a SEK 25 million investment plan for 2026",
+        "summary": "The plan covers solar roofs on four centres, a new greenhouse in Enköping and digital tools for purchasing and planning.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-08-28",
+        "headline": "Dry summer hits garden centres around Mälaren",
+        "summary": "Watering bans and heat cut plant sales; Grönskog Trädgård says plant sales are well below budget and investments are under review.",
+        "source": "Regional business press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/gronskog-tradgard",
+      "followers": 9600,
+      "employeesOnLinkedIn": 118,
+      "tagline": "Nine garden centres around Mälaren. Since 1974."
+    },
+    "dataSources": [
+      "Company website",
+      "Cold call 2026-05-12",
+      "Discovery meeting 2026-05-20",
+      "Visit and demo in Enköping 2026-06-04",
+      "Company press release",
+      "Regional business press"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-17-1",
+      "fullName": "Tobias Lund",
+      "pronouns": "he/him",
+      "title": "Purchasing Manager",
+      "email": "tobias.lund@gronskog.example",
+      "buyingRole": "champion",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Leads four buyers and buys the plants himself; owns the pre-season booking Excel. Sent 24 months of Business Central data within a week. Very keen after Priya's demo ('intraday on Saturdays, that would be a dream'); according to Annelie he 'asks about it every week'. No budget authority. On holiday from 6 July. Was copied on the proposal and both follow-ups but was never given a date or a task to drive the review."
+    }
+  ],
+  "deal": {
+    "id": "deal-17",
+    "name": "Grönskog Trädgård: Growth + Fresh",
+    "ownerId": "tm-marcus",
+    "supportingTeam": [
+      "tm-elin",
+      "tm-priya"
+    ],
+    "stage": "closed_lost",
+    "probability": 0,
+    "forecastCategory": "omitted",
+    "createdAt": "2026-05-12",
+    "expectedCloseDate": "2026-06-30",
+    "closedAt": "2026-09-07",
+    "source": "outbound_sdr",
+    "sourceDetail": "Elin Sjöberg's cold call to Annelie Forsberg on 2026-05-12 (outbound sequence to Swedish garden and home retailers). Annelie picked up in the Västerås centre and booked a Teams meeting with Marcus and Tobias for 20 May.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "fresh",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 84000,
+      "implementation": 25000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 109000
+    },
+    "budget": {
+      "status": "approved",
+      "statedAmount": "\"We've set aside about a million kronor\" (a year, for the system; implementation from the IT project budget)",
+      "maxAnnualEur": 88000,
+      "statedBy": "Annelie Forsberg (discovery meeting 2026-05-20)",
+      "fiscalTiming": "Calendar year. In the 2026 investment plan approved by the owners in March 2026; Annelie signs inside the plan.",
+      "notes": "EUR 84,000 a year is about SEK 960,000: 'tight, but inside'. The EUR 25,000 implementation was to come from the IT project budget. In August 2026, after a weak season, the board froze all new investments for the rest of the year and the money was withdrawn."
+    },
+    "meddic": {
+      "metrics": [
+        "Plant write-offs SEK 5.4M in 2025 (about 8% of plant purchases)",
+        "About 1 in 9 of the top-200 plant items sold out at some centre by Saturday lunch on Mother's Day weekend 2025",
+        "Backtest on spring 2025 (2026-06-04): accuracy (1-MAPE) 52% to 70% on the top 300 plant items; write-offs about a quarter (SEK 1.3M) lower on those items"
+      ],
+      "economicBuyer": "Annelie Forsberg (COO); signs inside the approved investment plan",
+      "decisionCriteria": [
+        "Fits the SEK 1M a year in the investment plan",
+        "Live before the pre-season booking with growers in October",
+        "Works with Business Central and the centre managers' ordering",
+        "Centre managers can see why and override"
+      ],
+      "decisionProcess": "Annelie decides on Tobias's recommendation; no board step needed inside the plan. Target in May: decide before the July holidays. At the end of the demo the only agreed step was 'send it over and we'll look at it after midsummer'; no meeting was booked.",
+      "paperProcess": "Not discussed. Annelie signs an order form.",
+      "identifiedPain": [
+        "Plant write-offs",
+        "Peak-weekend stockouts while other centres have stock",
+        "Centre managers ordering on gut feeling",
+        "Pre-season booking in Excel"
+      ],
+      "champion": "Tobias Lund (supportive, no budget authority)",
+      "competition": [
+        "Status quo: Excel and the centre managers' experience"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (Excel and the centre managers' experience)",
+        "status": "chosen",
+        "notes": "After the weak season the board froze new investments for 2026; Annelie will 'revisit next year'."
+      }
+    ],
+    "risks": [
+      "No meeting booked after the demo: 'send it over and we'll look at it after midsummer'",
+      "Proposal sent by email only, without a walkthrough or a decision date",
+      "Buying window closes at midsummer: April-June is peak season and July is holiday",
+      "Investment depends on the season's result; a cold May and a dry summer put it at risk",
+      "Rep's 80% after the visit rested on mood, not on a booked next step",
+      "Champion Tobias had no task or date to drive the review and was on holiday from 6 July"
+    ],
+    "nextStep": null,
+    "outcome": {
+      "result": "lost",
+      "date": "2026-09-07",
+      "reason": "Proposal emailed with no next step booked",
+      "details": "At the end of the on-site demo in Enköping on 4 June Annelie said 'send it over and we'll look at it after midsummer', and Marcus left without a meeting in the calendar; his voice memo called it 'basically done, I'd say eighty percent'. The proposal was emailed on 12 June with 'let me know when suits after midsummer'. Check-ins on 1 July and 17 August got no reply. After a cold May and a very dry June and July the board froze all new investments in August, and on 7 September Annelie wrote that they would revisit next year. Budget, authority and pain were all confirmed; the deal was lost on process and timing.",
+      "lessons": [
+        "Book the next meeting in the room: when the buyer says 'send it over and we'll look at it after midsummer', put a proposal walkthrough in the calendar before leaving, ideally before midsummer",
+        "Never send a proposal by email only: present it to the economic buyer and agree a decision date",
+        "Work back from the buying window: with 45% of revenue in April-June and July holidays, the decision had to happen in June, before the season's result could put the money at risk",
+        "Calibrate probability on evidence: 'eighty percent' had no booked meeting, no decision date and no signed timeline behind it",
+        "Give the champion a task and a date: Tobias was keen but had nothing to drive and went on holiday on 6 July"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-05-12",
+      "exitedAt": "2026-05-20",
+      "triggerActivityId": "a-17-001",
+      "changedBy": "tm-elin",
+      "note": "Elin's cold call reached Annelie in the Västerås centre; Teams meeting with Marcus and Tobias booked for 20 May."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-05-20",
+      "exitedAt": "2026-05-20",
+      "triggerActivityId": "a-17-003",
+      "changedBy": "tm-marcus",
+      "note": "Discovery with Annelie and Tobias on Teams: SEK 5.4M plant write-offs, peak-weekend stockouts, nine centre managers ordering on gut feeling."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-05-20",
+      "exitedAt": "2026-06-04",
+      "triggerActivityId": "a-17-003",
+      "changedBy": "tm-marcus",
+      "note": "Same meeting: Annelie is the economic buyer and signs; about SEK 1M a year approved in the March investment plan; target live by end of October. Visit and demo booked for 4 June."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-06-04",
+      "exitedAt": "2026-06-12",
+      "triggerActivityId": "a-17-004",
+      "changedBy": "tm-marcus",
+      "note": "On-site demo with Priya in Enköping on their data. Annelie: 'send it over and we'll look at it after midsummer'. No follow-up meeting booked. Marcus: 80%."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-06-12",
+      "exitedAt": "2026-09-07",
+      "triggerActivityId": "a-17-005",
+      "changedBy": "tm-marcus",
+      "note": "Proposal emailed (doc-17-proposal): Growth + Fresh, EUR 84,000 a year plus EUR 25,000 implementation. No walkthrough booked."
+    },
+    {
+      "stage": "closed_lost",
+      "enteredAt": "2026-09-07",
+      "exitedAt": null,
+      "triggerActivityId": "a-17-008",
+      "changedBy": "tm-marcus",
+      "note": "Annelie: a tough season, the board froze new investments; they will revisit next year. Reason: proposal emailed with no next step booked."
+    }
+  ]
+}

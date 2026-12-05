@@ -1,0 +1,43 @@
+{
+  "id": "mat-fresh-module",
+  "title": "Tideline Fresh: Product Sheet",
+  "type": "product_sheet",
+  "format": "pdf",
+  "fileName": "Tideline_Fresh_Product_Sheet.pdf",
+  "version": "2.0",
+  "lastUpdated": "2026-05-05",
+  "ownerTeam": "Marketing (Product Marketing)",
+  "audience": "Companies selling perishable and date-sensitive goods (food and grocery wholesalers and retailers, dairy, bakery, meat, seafood and confectionery producers, cosmetics and health products) and their operations, purchasing, S&OP and sustainability leads.",
+  "description": "Product sheet for Tideline Fresh, the shelf-life aware planning add-on: the problem it solves, its capabilities (ordering on remaining shelf life and FEFO, customer minimum remaining shelf life, daily ordering cycles, near-expiry markdown suggestions, waste tracking and reporting), how it works for wholesalers, retailers and producers, typical results, data requirements, and availability and pricing.",
+  "whenToUse": "Prospects with perishable or date-sensitive ranges, a waste-reduction target or food-waste and CSRD reporting needs. Send after discovery confirms a shelf-life pain, together with the Norrlands Dagligvaror case study. Be clear about scope with producers: Fresh plans requirements against shelf life; it does not schedule production lines.",
+  "sections": [
+    {
+      "heading": "Tideline Fresh at a glance",
+      "body": "Fresh adds shelf life to every planning decision in Tideline. Forecasts and replenishment proposals take into account how long each unit can still be sold, so you order what you can sell before it expires, sell what is about to expire before it becomes waste, and can report exactly what was wasted and why.\n\nTypical result: fresh and perishable waste down 20-35%."
+    },
+    {
+      "heading": "The problem",
+      "body": "With perishable goods every forecast error has a price tag. Order too much and the surplus expires; order too little and the shelf is empty on the day it matters. Most ERPs and spreadsheets treat all stock on hand as equally usable, even when part of it expires tomorrow, so orders come too late, and near-expiry stock is discovered when it is already waste. And because waste is often only known as a write-off at month end, nobody can see which items, locations or decisions cause it."
+    },
+    {
+      "heading": "What Fresh does",
+      "body": "- Shelf-life aware ordering: proposals count only usable stock, meaning stock that can still be sold before it expires, and consider the shelf life of incoming deliveries.\n- First-expired-first-out (FEFO): allocations from distribution centre to store, branch or customer follow expiry dates.\n- Minimum remaining shelf life: customer-specific requirements on delivery are respected, so stock that a customer would reject is not planned for that customer.\n- Daily ordering cycles: fresh categories can run on daily forecasts and proposals, with intraday stock updates where needed.\n- Near-expiry markdown suggestions: items at risk of expiring are flagged early enough for a markdown, a short-date offer or a redistribution partner to work, ranked by value.\n- Waste tracking and reporting: waste is recorded by item, location and cause (expired, damaged, recalled, quality), with reports that support CSRD and food-waste disclosures."
+    },
+    {
+      "heading": "For wholesalers, retailers and producers",
+      "body": "Wholesalers and retailers use Fresh to order daily from suppliers, allocate stock to stores or customers by expiry date and act on near-expiry stock in time.\n\nProducers of dairy, bakery, meat, seafood, confectionery and other date-sensitive products use Fresh to plan daily finished-goods requirements per SKU with shelf life at dispatch and customers' minimum remaining shelf life taken into account. These requirements feed the producer's own production scheduling; Fresh does not sequence production lines or plan raw-material intake. Combined with Scenario, the S&OP team can compare demand with expected supply and capacity, in units and in money."
+    },
+    {
+      "heading": "Results",
+      "body": "Norrlands Dagligvaror, a grocery and food wholesaler in northern Sweden, cut fresh waste by 31% in the first 12 months with Fresh, from 5.9% to 4.1% of fresh purchases, while forecast accuracy rose from 63% to 81% and buyers spent about two hours less per day on ordering. Across Tideline customers, fresh and perishable waste typically falls by 20-35%."
+    },
+    {
+      "heading": "What Fresh needs",
+      "body": "- Shelf life per item (total, and at receipt where suppliers deliver with varying remaining life)\n- Stock by batch or expiry date, typically from the warehouse management system or ERP\n- Customers' minimum remaining shelf life on delivery, where it applies\n- Waste or write-off transactions with a reason code, if available\n\nWhere batch data is not available, Fresh can estimate stock age from receipts and sales on a first-in-first-out basis until batch data is connected."
+    },
+    {
+      "heading": "Availability and pricing",
+      "body": "Fresh is an add-on to the Growth tier at EUR 12,000 per year and is included in Enterprise. It is not available on Starter. Fresh is usually configured in phase 3 of the standard implementation, and many customers start with one fresh category in the parallel run before extending it to the rest of the range.\n\nTo see what Fresh could do for your range, ask for a Forecast Health Check or, for qualified evaluations, a Proof of Value on your own data."
+    }
+  ]
+}

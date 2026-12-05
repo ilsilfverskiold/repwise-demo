@@ -1,0 +1,20 @@
+{
+  "id": "a-17-007",
+  "leadId": "lead-17",
+  "type": "email",
+  "date": "2026-08-17T08:45:00+02:00",
+  "title": "Marcus's second follow-up after the summer (no reply)",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus follows up after the holidays, mentions the hot and dry summer, says he is holding a kickoff slot for 7 September until the end of August and offers a call or a visit. No reply.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-17-proposal"],
+  "threadId": "thr-17-proposal",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Annelie Forsberg", "email": "annelie.forsberg@gronskog.example" }],
+  "cc": [{ "name": "Tobias Lund", "email": "tobias.lund@gronskog.example" }],
+  "subject": "Re: Tideline proposal for Grönskog Trädgård",
+  "body": "Hej Annelie, hej Tobias,\n\nWelcome back, I hope you both managed to get some real time off!\n\nI wanted to follow up on the proposal from June. I know it's been a hot and very dry summer, so I can imagine the centres have had a tough few weeks.\n\nTo be live before the pre-season booking in October we'd now need to start in early September, so I've asked our implementation team to hold a kickoff slot for you on 7 September. I can keep it until the end of August.\n\nWould 30 minutes this week or next work? Or I'm happy to drive out to Enköping, I still owe you for the strawberries.\n\nBest,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": []
+}

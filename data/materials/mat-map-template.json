@@ -1,0 +1,47 @@
+{
+  "id": "mat-map-template",
+  "title": "Mutual Action Plan Template",
+  "type": "template",
+  "format": "docx",
+  "fileName": "Tideline_Mutual_Action_Plan_Template.docx",
+  "version": "1.3",
+  "lastUpdated": "2026-03-02",
+  "ownerTeam": "Sales (Revenue Enablement)",
+  "audience": "Account executives and their champions at the prospect; shared with the prospect's project lead, economic buyer and procurement.",
+  "description": "A shared plan, written with the customer, that runs from today's evaluation step to signature and kickoff: the shared objective and success criteria, the teams on both sides, milestones with owners and dates, the decision and approval process, open questions and risks, and the agreed next step. All fields are placeholders in square brackets.",
+  "whenToUse": "Introduce from qualified or demo stage, once a champion is engaged and a target go-live date exists. Draft it with the champion, not for them; send it with the proposal and update it after every meeting. If the prospect will not commit to dates in a mutual plan, treat that as a signal about the deal.",
+  "sections": [
+    {
+      "heading": "How to use this template",
+      "body": "This plan is a shared document between [Customer] and Tideline. It lists everything both sides need to do to reach a decision by [decision date] and go live by [go-live date], who owns each step and when it is due. It is not a contract, and either side can propose changes at any time.\n\nInstructions for the Tideline account executive (delete before sharing):\n- Work backwards from the customer's go-live date or business deadline (season start, budget meeting, board date).\n- Fill in the milestones with the champion in a working session; agree owners by name, not by department.\n- Include the customer's internal steps (budget approval, security review, works council, board meeting), not only ours.\n- Review the plan at the end of every meeting and send the updated version the same day."
+    },
+    {
+      "heading": "1. Shared objective",
+      "body": "Why [Customer] is evaluating Tideline, in the customer's own words:\n[One or two sentences, for example: 'Reduce fresh waste and free up buyer time before the 2027 summer season, without adding headcount.']\n\nBusiness deadline: [event or date that makes the timing matter, for example a season start, ERP milestone or board meeting]\nTarget go-live: [date]\nScope under evaluation: [tier, modules, locations, categories]"
+    },
+    {
+      "heading": "2. Success criteria",
+      "body": "| # | Metric | Today (baseline) | Target | How it will be measured |\n|---|---|---|---|---|\n| 1 | [e.g. Forecast accuracy, 1 − WMAPE] | [x%] | [y%] | [Backtest / Proof of Value] |\n| 2 | [e.g. Inventory value] | [EUR x] | [−y%] | [Finance, 12-month average] |\n| 3 | [e.g. Waste as % of fresh purchases] | [x%] | [y%] | [Waste reports by cause] |\n| 4 | [e.g. Planner time on routine ordering] | [x h/day] | [y h/day] | [Time study with key users] |"
+    },
+    {
+      "heading": "3. Teams",
+      "body": "[Customer]:\n| Name | Title | Role in the decision | Involved in |\n|---|---|---|---|\n| [Name] | [Title] | Executive sponsor / economic buyer | [Business case, final approval] |\n| [Name] | [Title] | Project lead / champion | [All milestones] |\n| [Name] | [Title] | IT and integration | [Technical session, security review] |\n| [Name] | [Title] | Finance | [ROI review, commercial terms] |\n| [Name] | [Title] | Procurement / legal | [Contract, DPA] |\n| [Name] | [Title] | Key user(s) | [Demo, Proof of Value] |\n\nTideline:\n| Name | Title | Role |\n|---|---|---|\n| [Name] | Account Executive | Overall owner of the plan |\n| [Name] | Solutions Engineer | Demo, Proof of Value, technical questions |\n| [Name] | Customer Success Manager | Implementation planning (from proposal stage) |\n| [Name] | VP Sales | Executive sponsor on Tideline's side |"
+    },
+    {
+      "heading": "4. Milestones",
+      "body": "| # | Milestone | Owner [Customer] | Owner [Tideline] | Due date | Status |\n|---|---|---|---|---|---|\n| 1 | Discovery: goals, pains and scope agreed | [Name] | [AE] | [Date] | [Done / In progress / Not started] |\n| 2 | Tailored demo with key stakeholders | [Name] | [AE, SE] | [Date] | [ ] |\n| 3 | Data extract for Health Check or Proof of Value delivered | [IT lead] | [SE] | [Date] | [ ] |\n| 4 | Proof of Value results presented | [Project lead] | [SE] | [Date] | [ ] |\n| 5 | Technical and integration session with IT | [IT lead] | [SE] | [Date] | [ ] |\n| 6 | Security review completed (questionnaire, SOC 2 report under NDA) | [IT / security] | [SE] | [Date] | [ ] |\n| 7 | Business case and ROI agreed with finance | [Finance] | [AE] | [Date] | [ ] |\n| 8 | Reference call with a Tideline customer | [Project lead] | [AE] | [Date] | [ ] |\n| 9 | Proposal reviewed with the economic buyer | [Economic buyer] | [AE] | [Date] | [ ] |\n| 10 | Internal approval (budget, board, works council as applicable) | [Name] | [AE supports] | [Date] | [ ] |\n| 11 | Contract and DPA reviewed by legal and procurement | [Legal / procurement] | [AE] | [Date] | [ ] |\n| 12 | Contract signed | [Economic buyer] | [VP Sales] | [Date] | [ ] |\n| 13 | Implementation kickoff | [Project lead] | [CSM] | [Date] | [ ] |\n| 14 | Go-live | [Project lead] | [CSM] | [Date] | [ ] |"
+    },
+    {
+      "heading": "5. Decision process and approvals",
+      "body": "| Step | Who decides | Criteria | Date / meeting |\n|---|---|---|---|\n| [Recommendation from the project team] | [Name] | [Success criteria in section 2 met] | [Date] |\n| [Budget approval] | [Name, e.g. CFO] | [ROI, payback, budget line] | [Date] |\n| [Final approval] | [Name, e.g. CEO, board] | [Approval threshold: EUR x] | [Date] |\n| [Contract signature] | [Name] | [Signing authority] | [Date] |\n\nOther approvals that apply: [works council consultation / IT architecture board / procurement supplier onboarding / data-protection review]"
+    },
+    {
+      "heading": "6. Open questions and risks",
+      "body": "| # | Question or risk | Raised by | Owner | Plan | Due |\n|---|---|---|---|---|---|\n| 1 | [e.g. Integration timing with the ERP migration] | [Name] | [Name] | [Agreed approach] | [Date] |\n| 2 | [e.g. Data residency for a non-EU subsidiary] | [Name] | [Name] | [Agreed approach] | [Date] |\n| 3 | [ ] | [ ] | [ ] | [ ] | [ ] |"
+    },
+    {
+      "heading": "7. Next step and change log",
+      "body": "Next agreed step: [what] on [date], owner [name].\n\n| Version | Date | Changed by | Summary of changes |\n|---|---|---|---|\n| 0.1 | [Date] | [Name] | First draft after [meeting] |\n| [ ] | [ ] | [ ] | [ ] |"
+    }
+  ]
+}

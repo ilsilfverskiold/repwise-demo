@@ -1,0 +1,23 @@
+{
+  "id": "a-11-001",
+  "leadId": "lead-11",
+  "type": "email",
+  "date": "2026-10-02T07:52:00+02:00",
+  "title": "Henrik Dahl introduces Ole Martin Strand (Havbris Seafood)",
+  "ownerId": "tm-sofia",
+  "summary": "Henrik Dahl of Fjällgård Livs introduces Ole Martin Strand, Logistics Director at Havbris Seafood in Ålesund, one of Fjällgård's seafood suppliers. Henrik notes Ole Martin prefers the phone and is struggling with empty air-freight capacity.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-11-intro",
+  "direction": "inbound",
+  "from": { "name": "Henrik Dahl", "email": "henrik.dahl@fjallgardlivs.example" },
+  "to": [
+    { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+    { "name": "Ole Martin Strand", "email": "olemartin.strand@havbris.example" }
+  ],
+  "cc": [],
+  "subject": "Intro: Ole Martin Strand (Havbris) – Sofia Lindgren (Tideline)",
+  "body": "Hej Sofia, hei Ole Martin,\n\nAs discussed at our supplier dinner last Friday, Ole Martin. Sofia runs our forecasting project at Fjällgård. Your planes are half empty, our yoghurt is half expired. Different problem, same disease.\n\nSofia: Ole Martin runs logistics at Havbris in Ålesund, who supply most of our salmon and cod. He does not like email. Expect a phone call.\n\n/Henrik\n\nHenrik Dahl\nCOO, Fjällgård Livs AB\n+46 70 174 06 14",
+  "attachments": []
+}

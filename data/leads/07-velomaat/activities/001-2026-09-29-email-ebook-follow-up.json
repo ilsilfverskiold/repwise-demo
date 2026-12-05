@@ -1,0 +1,20 @@
+{
+  "id": "a-07-001",
+  "leadId": "lead-07",
+  "type": "email",
+  "date": "2026-09-29T09:14:00+01:00",
+  "title": "Daniel follows up on Pieter's e-book download",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel follows up the day after Pieter downloaded the distributor e-book, guesses at post-boom e-bike overstock and proposes a 25-minute call with no slides.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-ebook-distributors"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-07-ebook",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Pieter Janssen", "email": "pieter.janssen@velomaat.example" }],
+  "cc": [],
+  "subject": "Your e-book download, and a guess about e-bike motors",
+  "body": "Hi Pieter,\n\nThanks for downloading 'Inventory Planning for Distributors After the Boom'. I'll spare you the 'did you find it useful?' email, since you only got it yesterday.\n\nI had a quick look at Velomaat instead. About 1,800 shops, most of the range coming from Taiwan and China on three- to four-month lead times, and an industry that bought for 2021 demand right up until 2021 stopped. My guess is that chapter 3 (stock that was right when it was ordered and wrong when it arrived) reads a bit close to home, especially anything with a motor or a display. If I'm wrong, delete this and enjoy the rest of the book.\n\nIf I'm not, I'd suggest 25 minutes on the phone. No slides. I'd ask how you plan today and where it hurts, and tell you honestly whether we're a fit. We mostly work with distributors between 10,000 and 60,000 SKUs; the closest comparison is probably Ekberg Industri in Sweden, spare parts with long and wobbly supplier lead times.\n\nTuesday 6 October at 14:00 your time works for me, or pick any slot here: https://tideline.example/meet/daniel-okafor\n\nBest,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": []
+}

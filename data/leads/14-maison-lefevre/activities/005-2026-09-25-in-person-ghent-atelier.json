@@ -1,0 +1,601 @@
+{
+  "id": "a-14-005",
+  "leadId": "lead-14",
+  "type": "in_person_meeting",
+  "date": "2026-09-25T10:30:00+02:00",
+  "title": "Ghent atelier: pralines, 'the magic of Valentine's' and the Cœur Framboise backtest",
+  "ownerId": "tm-daniel",
+  "summary": "After a tour of the Ghent atelier, Laurent Lefèvre opens with pralines and asks whether the AI understands 'the magic of Valentine's'. Priya answers with a look-alike backtest of the 2026 Cœur Framboise launch on Maison Lefèvre's data: forecast 40,600 boxes as of 1 December 2025 against 38,900 sold and 52,000 produced after the 'Laurent factor'. She also shows where the model missed (London above P90) and a five-weeks-before-Easter backtest for wave three. Laurent tells Gabriela to buy and Sophie to 'make it cheaper'. Sophie stays silent, takes notes and asks for the contract documents in Word. Proposal by 9 October; signature by 6 November for a mid-November kickoff.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-fresh-module",
+    "mat-implementation"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Maison Lefèvre atelier",
+    "address": "Kennedylaan 41",
+    "city": "Ghent",
+    "country": "Belgium"
+  },
+  "durationMinutes": 90,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Gabriela Rossi",
+      "title": "Operations Director",
+      "side": "prospect",
+      "personId": "p-14"
+    },
+    {
+      "name": "Laurent Lefèvre",
+      "title": "CEO",
+      "side": "prospect",
+      "personId": "s-14-1"
+    },
+    {
+      "name": "Ines Peeters",
+      "title": "Supply Planner",
+      "side": "prospect",
+      "personId": "s-14-4"
+    },
+    {
+      "name": "Sophie Claes",
+      "title": "Procurement Manager",
+      "side": "prospect",
+      "personId": "s-14-2"
+    }
+  ],
+  "agenda": [
+    "Welcome and the house (Laurent)",
+    "Valentine's 2026: Cœur Framboise backtest on Maison Lefèvre data (Priya)",
+    "Easter 2027: wave three, shelf life and allocation",
+    "Commercial process and next steps (Gabriela, Sophie)"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Daniel's phone in the tasting room with everyone's consent; the atelier tour beforehand (09:30-10:30) was not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:00:03",
+      "text": "Allez, sit, sit. You can take off the hairnets now, you look like surgeons. Before anything, you taste. You cannot talk about chocolate with an empty mouth, it's a rule of the house."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:04",
+      "text": "I'm not going to argue with the rules of the house. Thank you."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:01:37",
+      "text": "This one, the dark one with the little gold line, is from the Christmas collection. It's not public yet, so if you tell anybody I have to kill you. [laughter] Praline with roasted hazelnut and a little bit of salt from Guérande. Priya, take two, you are flying."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:00",
+      "text": "Oh, that's, wow. Okay. That's not fair, I have to present after this."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:03:33",
+      "text": "That's the strategy. Everybody is nice to us after the pralines."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:04:03",
+      "text": "Laurent. Ten minutes for you, then we follow the agenda. I printed it. There's a copy in front of everybody."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:04:46",
+      "text": "You see? Every meeting. A printed agenda and a clock. Okay, okay. Ten minutes. Shall we do a round first? Sophie, you know everybody?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:05:34",
+      "text": "Sophie Claes, procurement. I'm here to listen."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:05:59",
+      "text": "Ines, planning. Priya and Daniel know me already."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:24",
+      "text": "Priya Raman, solutions engineer at Tideline. I've spent the last two weeks with Ines's data, so I feel I know your raspberry heart quite well."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:14",
+      "text": "Daniel Okafor, I look after Belgium and the Netherlands. Thank you for the tour. I now understand why the hairnets are mandatory and why Bart doesn't want to give up his whiteboard."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:08:14",
+      "text": "Bart will die with his whiteboard. It's okay, he makes beautiful bunnies. So. Maison Lefèvre. My grandfather Henri opened the first boutique in nineteen fifty-two on the Sablon in Brussels. Two meters wide. He made everything himself in the back, with my grandmother at the till. My father brought the production here to Ghent, because the port was here and the cocoa came in here, and the head office to Wavre, because my mother wanted a garden. And I, eh, I brought the boutiques to London and the private equity to the board. My grandfather would be proud of the first and horrified by the second. We still have four chocolatiers who were trained by my father. Every new product starts with them, at that table there, not in a computer."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:36",
+      "text": "[laughter] I suspect he'd be proud of the margins if Montclair helped with those."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:12:10",
+      "text": "Margins. Yes. That's the problem now. Cocoa. You know about the cocoa. Three times. Everything we make costs three times the chocolate. I raised the prices in March, nine percent. I can't raise them every year. So the only way is, we waste less. Gabriela told me. Ines told me. Even Sophie told me, and Sophie doesn't tell me anything."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:13:50",
+      "text": "I send you emails."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:14:10",
+      "text": "She sends me emails. [laughter] Okay. But I have one question for you, and it's the only question I have. Every year, for Valentine's, we make a new box. A new heart, a new flavour. Nobody has ever bought it before, because it didn't exist. It's, how do you say, it's love in a box. People buy it because they're in love, or because they forgot and it's the thirteenth of February at six o'clock. How can a machine forecast that? Does your AI understand the magic of Valentine's?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:31",
+      "text": "That's a very good question, and I'm going to hand it to Priya, because she's better at it than I am and because she's had two pralines."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:24",
+      "text": "[laughter] Okay. Honest answer, Mr Lefèvre: no. It doesn't understand the magic. Nobody's software does. But it remembers what the magic did. Every new heart you've launched, it remembers how it sold, in which boutiques, how fast, how close to the fourteenth. So when you launch a new one, it asks: which of the earlier launches does this one look like? And it says, if this one behaves like those, here's roughly how many people will fall in love with it."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:19:34",
+      "text": "Roughly."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:50",
+      "text": "Roughly, with a range. Can I show you on your own product? Ines gave us the data, with codes instead of names, but I recognise this one. The Cœur Framboise, Valentine's twenty twenty-six."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:20:51",
+      "text": "Ah. My raspberry heart. Yes. Show me. Gabriela, she's going to tell me something bad, I can see it."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:21:33",
+      "text": "Listen first. Then complain."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:53",
+      "text": "So what I did is a test. I pretended it's the first of December twenty twenty-five. The system only knows what you knew that day: the product, two hundred and fifty grams, twenty-four fifty in the boutiques, the range family, the launch date, which channels it goes to. It doesn't know how it sold. Then it looked for look-alikes in your history, every Valentine's product since twenty twenty-three, and scored how similar each one is on those things. It picked three. The Cœur Passion from twenty twenty-four, the Rose Noire from twenty twenty-five, and the Ballotin Amour from twenty twenty-three. You can see the weights here, the Passion counts most because it's the same size and price and launched the same week. Then it takes how those three sold, day by day towards the fourteenth, scales them to this product, and that's the forecast."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:25:33",
+      "text": "The Passion was a good one. The Rose Noire, eh. Too dark. Nobody wants a black heart on Valentine's, I said it at the time."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:26:23",
+      "text": "You said it after."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:26:43",
+      "text": "[laughter] I said it after. Okay. Continue."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:27:07",
+      "text": "From those three, on the first of December, it forecast forty thousand six hundred boxes for the season, all channels. With a range: P10 about thirty-three thousand, P90 about forty-eight and a half thousand. And what actually sold, from your data, was thirty-eight thousand nine hundred."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:28:27",
+      "text": "Thirty-eight nine. And the machine said forty six. [pause] That's close. That's very close."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:01",
+      "text": "About four percent high. I won't pretend it's always that close. And the last line is what was produced. Fifty-two thousand."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:29:45",
+      "text": "Fifty-two."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:30:01",
+      "text": "My plan was forty-one and a half. And then there was the factor."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:30:34",
+      "text": "The factor. Ines, you gave them the LF column."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:31:01",
+      "text": "Gabriela said I could."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:31:21",
+      "text": "I said she could."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:31:41",
+      "text": "[laughter] A conspiracy. In my own atelier. So, thirteen thousand boxes left. Of my raspberry heart."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:18",
+      "text": "Thirteen thousand one hundred. At your cost per box, it's a bit over a hundred thousand euros, most of it in the outlet and the staff shop, some destroyed. I'm not saying it to make a point about the factor. I'm saying it because that's the number the board sees, and now you can see where it came from."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:33:57",
+      "text": "No, no. It's okay. It's okay. The magic was real. People loved it. It was just thirty-nine thousand boxes of magic, not fifty-two. [laughter] Gabriela, write that down. That's my new rule."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:34:57",
+      "text": "I'm writing it down."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:35:17",
+      "text": "Can I show you where it was wrong? Because it was, and you should see that too. Here, by boutique cluster. London. The model said about two thousand nine hundred boxes in London. London sold three thousand four hundred, above the P90. It underestimated London by eighteen percent. And it overestimated Wallonia."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:36:45",
+      "text": "London buys gold. The box had gold."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:37:09",
+      "text": "Which the model didn't know, because nobody had told it gold matters in London. Now it does. We'd add the packaging finish as an attribute, and it learns it. So the honest version is: it's not magic, it misses things, and when it misses you can see where and why, and fix it."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:38:39",
+      "text": "I like that you show me the mistake. The last ones, the big company, they showed me only success. Six people, a beautiful film with music, and a project of nine months. It was like a cathedral."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:39:47",
+      "text": "A cathedral to store chocolates."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:40:08",
+      "text": "That's mine. She steals it every time. [laughter] So, Priya, tell me. Next year. I make a new heart. I hold it in my hand and I say, this one will fly. And I want to add twenty-five percent. What does your machine do? Does it say no?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:31",
+      "text": "No. It never says no. You add it. And then it shows you two things next to your number: where that sits in the range, so if it's above the P90 you see that, and what the extra costs in euros if it doesn't sell, after the eight-week rule. You still decide. You just decide with the price written next to it."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:43:14",
+      "text": "Like a restaurant with the prices on the menu. Terrible. [laughter] Okay. Okay. I understand. And Ines will see it too?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:43:58",
+      "text": "Everybody sees it. That's the point, I think."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:44:24",
+      "text": "That's the dangerous point. Okay. My ten minutes became forty, and Gabriela is looking at her watch like a referee. I stay and I listen."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:45:14",
+      "text": "You stay and you eat less. Okay. Point three, Easter. Priya, you did the test for wave three?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:45:54",
+      "text": "I did. Ines told me wave three is decided five weeks before Easter, so I tested at exactly that point for Easter twenty twenty-six, the fifth of April, so the first of March. Same rule, only what you knew on the first of March: the first weeks of boutique sales, the department-store orders, last year aligned on Easter day. For the forty biggest SKUs in wave three."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:47:44",
+      "text": "The forty from the Thursday meeting."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:48:06",
+      "text": "Those forty. The model's quantities for wave three were twenty-two percent lower than what was produced. And with those quantities you would still have covered ninety-six percent of what actually sold. The four percent you'd have missed is mostly two bunnies in Brussels on Good Friday. In euros, the difference is roughly a third of what went to the outlet and the staff shop after Easter. I'd treat that as the optimistic end; one year of backtest is one year."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:50:15",
+      "text": "The Sablon. Always the Sablon."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:36",
+      "text": "And this is where the range helps. For those two you might decide to plan on the P80, because a bunny out of stock on the Sablon on Good Friday is also a brand problem, not only a sales problem."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:51:48",
+      "text": "That's true. Tourists take photos of an empty window. I hate that."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:52:19",
+      "text": "Which is roughly the point Gabriela made in July. A bunny thrown away and a praline not sold are the same money from two sides. The Sablon on Good Friday is a third side."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:53:22",
+      "text": "The photo side. Yes. Ines, do you want to ask about the batches?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:53:55",
+      "text": "Yes. In the tour you saw the warehouse here. And Wavre has its own stock. Sometimes Wavre has an old batch and Ghent sends a new one, and the old one stays at the back. Can it see both warehouses? Not only one?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:55:11",
+      "text": "It sees every batch in every location that SAP knows about, so Ghent, Wavre and Dartford. The proposal from Ghent to Wavre takes into account what Wavre already holds and when it stops being sellable. If Wavre has an old batch, it plans Wavre to ship that one first and Ghent to send less. And in Dartford it adds the transit and the customs risk, like we discussed. And the batches that won't make it anywhere, it lists them early, in March, not in the autumn, so the outlet gets them while they're still worth something."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:57:42",
+      "text": "And if Wavre still sends the wrong one?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:58:08",
+      "text": "Then you'll see it the next morning as an exception, and you can go and shout at Wavre with evidence."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:58:51",
+      "text": "I go to Wavre every day. I can shout personally."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "00:59:19",
+      "text": "She can. I have heard it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:59:42",
+      "text": "Can I ask a question about Bart? We saw the whiteboard. If Tideline gives you a wave-three quantity, how does it get onto the whiteboard? I'd rather design that now than discover it in February."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:00:46",
+      "text": "Good question. Bart plans the lines. He doesn't decide how many, he decides when and on which line. So the quantity comes from Ines, after the Thursday meeting, and Bart puts it on the board."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "01:01:50",
+      "text": "He takes a photo of the board and sends it on WhatsApp. That's the system."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:02:26",
+      "text": "Then we leave the whiteboard alone for Easter. The quantities come out of the approval queue, Ines approves them, Bart gets the same list he gets today, just with a better number on it. In the S&OP part later on we can show capacity per line, so when Laurent wants another wave of hearts you can see which line it comes from and what moves. But nobody needs to take Bart's pen away in February."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "01:04:28",
+      "text": "Good. Nobody takes Bart's pen. That's a condition. Write that also, Gabriela."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:04:59",
+      "text": "Written. Okay. Daniel, timing. If we sign at the beginning of November, what happens before Easter? Be precise, please."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:05:40",
+      "text": "Kickoff in the week of the sixteenth of November, here, with Ines and ideally Bart. Connectors to Business One and Shopify and the history loaded by mid-December. Two weeks off for Christmas, because you'll be busy and so will your data. Models built and backtested with Ines in January. Parallel run for the Easter range at the beginning of February, and live for the planners on the twelfth of February. Wave two starts on the fifteenth, wave three on the eighth of March."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:07:53",
+      "text": "And wave one, we do the old way."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:08:19",
+      "text": "Wave one is pre-orders, mostly known, so yes, the old way. Priya, anything I've made too optimistic?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:08:57",
+      "text": "The data. The tills. If we start in November I'd like the first month to include fixing how we read the missing days, the Namur problem. Otherwise the timeline is normal for us. Twelve weeks with a Christmas break in the middle."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:10:12",
+      "text": "Okay. And if we sign later? If it's the end of November?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:10:43",
+      "text": "Then the twelfth of February gets very tight, and we'd have to reduce what goes live before Easter to the Easter range only and do the rest after. It's possible. It's not comfortable. Every week after the sixth of November comes out of the Easter preparation, not out of my calendar."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "01:12:10",
+      "text": "[laughter] He's putting pressure. Very elegant, but it's pressure. Sophie, did you hear that?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "01:12:45",
+      "text": "I heard it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:13:03",
+      "text": "It's not pressure, it's arithmetic. Easter has never moved for a supplier."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "01:13:35",
+      "text": "Not even for the Pope. Okay. Gabriela, I think we buy the machine. Sophie, you make it cheaper."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "01:14:15",
+      "text": "That's the plan."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:14:33",
+      "text": "Okay. Point four, the process. Daniel sends a proposal by the ninth of October. On the twenty-third we review it, me, Vincent and Sophie. Then Sophie does her work. Decision the end of October and signature the sixth of November. Sophie, is that realistic for you?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "01:15:53",
+      "text": "It depends on the contract. I need your standard contract, the data processing agreement and the SLA. In Word, please. Not PDF. And the price for one year and for three years, separately."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:16:55",
+      "text": "In Word, both options, with the proposal on the ninth. Anything else you'd like to see in it?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "01:17:34",
+      "text": "No. I'll read it."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:17:54",
+      "text": "Sophie reads everything. [laughter] It's a compliment. Vincent is not here today, he's in Brussels with the bank, but he wants the payment terms clearly. He told you."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:18:49",
+      "text": "He told us. March is not a month for paying anybody in advance."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "01:19:22",
+      "text": "Vincent would not pay the Pope in advance either."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:19:49",
+      "text": "Okay, we have the Pope twice now, we can finish. Ines, anything?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "01:20:20",
+      "text": "Only, eh, the gold attribute. For London. Priya, I can give you the packaging finish for all the seasonal products, I have it in the packaging tab."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:21:13",
+      "text": "Please. And the department-store sell-out file, the one you sent last week, it helps a lot. I'll rerun the Valentine's test with the gold included, just to see."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "01:22:07",
+      "text": "Send me the result. If the machine learns that London likes gold, it's already smarter than my last marketing agency."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:22:50",
+      "text": "Actions. Daniel: the proposal on the ninth, one year and three years, the contract, DPA and SLA in Word for Sophie, and payment terms for Vincent. Priya: the Valentine's test with the gold attribute, to Laurent and me. Ines: the packaging finish to Priya. Me: the review on the twenty-third with Vincent and Sophie. Laurent: nothing, except you don't promise anything to anybody."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "01:24:34",
+      "text": "I never promise anything. I only give pralines. [laughter] Daniel, another one? The ginger, from London."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:25:11",
+      "text": "I've had, I think, five. Is there a limit?"
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "01:25:39",
+      "text": "In this house there is no limit. In this house there is only the best-before date. Take a box for the train. Priya, for the plane. Sophie, you didn't take any. You never take any."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "01:26:43",
+      "text": "I'm working."
+    },
+    {
+      "speaker": "Laurent Lefèvre",
+      "timestamp": "01:27:00",
+      "text": "You see? This is my procurement. Even my chocolate cannot corrupt her. Okay. Thank you, thank you both. Gabriela, you take them to the station?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "01:27:50",
+      "text": "Ines takes them, I have Bart at twelve. Thank you, Priya, Daniel. Precise, like I like it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:28:29",
+      "text": "Thank you all. And thank you for the tour, and the pralines, and the rule about the empty mouth."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:29:10",
+      "text": "Thank you. I'll send the gold version next week."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-09-25T12:40:00+02:00",
+    "recordedBy": "tm-daniel",
+    "durationSeconds": 236,
+    "transcript": "Maison Lefèvre, Ghent, Friday. Gent-Sint-Pieters, platform nine, waiting for the train to Brussels-Midi, Priya's gone to the airport with a box of pralines the size of a laptop. Right. On paper this was a site visit and a demo. In reality it was an audition for Laurent, and we passed. Gabriela ran it like a Swiss watch. An Italian Swiss watch: printed agenda, ten minutes for the CEO, actions read back with owners, but with feeling. She's the real decision-maker, by the way. On paper Laurent signs, Vincent pays, Sophie buys. In reality Gabriela decides, Vincent paces, Sophie prices, and Laurent blesses. Laurent. Charming, theatrical, brought a tray of pralines before anyone had sat down, house rule, you can't talk about chocolate with an empty mouth. And he asked the question Gabriela warned us about, does the AI understand the magic of Valentine's. Priya was superb. Didn't say AI once. Said no, it doesn't understand the magic, it remembers what the magic did, and then showed him his own raspberry heart. Forty thousand six hundred forecast, thirty-eight nine sold, fifty-two thousand made because of the Laurent factor. Silence for about three seconds, which for Laurent is a long time, and then he laughed and said it was thirty-nine thousand boxes of magic, not fifty-two. That was the moment. Showing him where the model was wrong, London and the gold, helped more than showing him where it was right. Note to self, always show the miss. Then he told Gabriela to buy the machine and Sophie to make it cheaper. Which is the whole deal in two sentences, really. Sophie. Sat at the end of the table, took notes the entire time, didn't touch a single praline. Not one. In a chocolate factory. That's the tell. Asked for the contract, the DPA and the SLA in Word, not PDF, which means she's going to redline them, and one-year and three-year prices separately, which means she's building a negotiation, not a comparison. She'll be the tough one later. I'd put money on an opening ask somewhere around fifteen to twenty percent and something on payment terms, because Vincent has already told us March is sacred. Need to keep something in the drawer for her and not give it to Gabriela early. Timeline's the best thing we have. Easter's on the twenty-eighth of March and it doesn't negotiate. If they sign by early November we're comfortable; every week after that comes out of their Easter, not ours. I said that in the room and Laurent called it elegant pressure, which I'll take. Bart the production manager wasn't in the meeting and Laurent made it a condition that nobody takes Bart's pen. Fine. Do not take Bart's pen. Score, sixty percent today, seventy if the proposal review on the twenty-third goes clean. And I've eaten far too much chocolate. Five in the meeting, two on the tour, one in the car. Eight. That's a forecast with a very narrow band and a strong bias. Right, train's in. Proposal by the ninth."
+  },
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Proposal by 9 October with one-year and three-year prices; Tideline MSA, DPA and SLA schedule in Word for Sophie; payment terms for Vincent",
+      "due": "2026-10-09"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Rerun the Cœur Framboise backtest with packaging finish (gold) as an attribute and send the result to Laurent and Gabriela",
+      "due": "2026-10-02"
+    },
+    {
+      "owner": "Ines Peeters",
+      "description": "Send packaging finish for all seasonal products to Priya",
+      "due": "2026-09-30"
+    },
+    {
+      "owner": "Gabriela Rossi",
+      "description": "Organise the proposal review on 23 October with Vincent and Sophie",
+      "due": "2026-10-09"
+    }
+  ]
+}

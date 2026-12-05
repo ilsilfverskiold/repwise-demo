@@ -1,0 +1,20 @@
+{
+  "id": "a-08-002",
+  "leadId": "lead-08",
+  "type": "email",
+  "date": "2026-10-09T08:41:00+02:00",
+  "title": "Marcus follows up: \"great chatting over the reindeer stew\"",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus thanks Karin for the lunch conversation, recaps the 18% season leftovers, and suggests a short call.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-08-nrd",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Karin Holmqvist", "email": "karin.holmqvist@fjallvind.example" }],
+  "cc": [],
+  "subject": "Great chatting over the reindeer stew",
+  "body": "Hej Karin,\n\nGreat chatting over the reindeer stew yesterday! I'm still laughing about the ski wax. I hope your husband gets it right for number ten.\n\nWhat stuck with me was the 18% of the season left at the end and sold at 40-50% off, with buys locked in six to nine months ahead. That's exactly the kind of problem we work on at Tideline: forecasting per product, size and store, and helping buyers plan the pre-season buy and the allocation, while the buyer still makes the call. You said you want things that buyers actually use, and honestly that's the part we care most about too.\n\nWould you be up for a 30-minute call in the next couple of weeks? No slides, just your season and whether there's anything useful for you there.\n\nHälsningar,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": []
+}

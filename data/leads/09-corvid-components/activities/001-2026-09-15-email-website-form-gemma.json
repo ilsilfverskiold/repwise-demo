@@ -1,0 +1,20 @@
+{
+  "id": "a-09-001",
+  "leadId": "lead-09",
+  "type": "email",
+  "date": "2026-09-15T08:04:00+01:00",
+  "title": "Gemma follows up her website form with more context",
+  "ownerId": "tm-daniel",
+  "summary": "The morning after submitting the website demo request, Gemma Clarke emails Daniel with context: 60,000 SKUs, 14 planners, D365 F&O, GBP 3.4M of end-of-life stock written down. She warns that nothing can be bought before FY27 (April) and that Head of IT Rahul Mehta will run any evaluation.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-case-ekberg"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-09-inbound",
+  "direction": "inbound",
+  "from": { "name": "Gemma Clarke", "email": "gemma.clarke@corvidcomponents.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [],
+  "subject": "Demo request from Corvid Components: a bit more context",
+  "body": "Hi Daniel,\n\nI filled in your website form last night (Corvid Components, Reading). The confirmation said you'd be the one in touch, so I thought I'd save us a step and give you more than the 300 characters the form allowed.\n\nWe're an electronic components distributor: about 60,000 live SKUs with a very long tail, 14 planners, two DCs. Dynamics 365 Finance & Operations since 2022. Planning is master planning with min/max coverage groups that were set at go-live and that nobody has dared touch since, plus a great deal of Excel.\n\nThe short version of the problem: during the shortages we bought everything we could get our hands on, and now we're sitting on a lot of it. We wrote down £3.4M of end-of-life stock last year and there's more to come. At the same time we're short on the boring parts customers actually want same-day. I read your Ekberg Industri case study last night and it could have been written about us, minus the Swedish.\n\nTwo things you should know up front, to save us both time:\n1. I'm not buying anything this financial year. If anything happens it would be in our FY27, which starts in April.\n2. Our Head of IT, Rahul Mehta, runs any evaluation of software here. He's thorough. Very thorough. That's a compliment, mostly.\n\nWould you have 45 minutes in the next couple of weeks for me to explain where we are, and for you to tell me honestly whether you're a fit? Teams is easiest for me.\n\nThanks,\nGemma\n\nGemma Clarke\nSupply Chain Director\nCorvid Components Ltd\n+44 7700 900 231",
+  "attachments": []
+}

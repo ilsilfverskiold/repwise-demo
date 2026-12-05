@@ -1,0 +1,23 @@
+{
+  "id": "a-01-014",
+  "leadId": "lead-01",
+  "type": "email",
+  "date": "2026-12-03T17:48:00+01:00",
+  "title": "Henrik: commercial terms accepted, lawyer reviewing the DPA",
+  "ownerId": "tm-sofia",
+  "summary": "Henrik confirms that Peter and Annika accept the commercial terms in proposal v2. Their external lawyer, Karolina Wester, is reviewing the DPA and wants a call next week; signature is expected mid-December.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-01-proposal-v2"],
+  "threadId": "thr-01-proposal-v2",
+  "direction": "inbound",
+  "from": { "name": "Henrik Dahl", "email": "henrik.dahl@fjallgardlivs.example" },
+  "to": [{ "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }],
+  "cc": [
+    { "name": "Peter Svensson", "email": "peter.svensson@fjallgardlivs.example" },
+    { "name": "Karolina Wester", "email": "karolina.wester@westeradvokat.example" }
+  ],
+  "subject": "Re: Updated proposal: Fjällgård Livs × Tideline (v2, three-year term)",
+  "body": "Hej Sofia,\n\nCommercial terms in v2 are OK. Peter and Annika have both signed off.\n\nKarolina Wester (cc, Wester Advokatbyrå) is going through the DPA and the agreement. She has a few questions on sub-processors and the deletion period and would like a call next week. Thursday 10 December works for her.\n\nAim is signature mid-December, Annika signs.\n\n/Henrik\n\nHenrik Dahl\nCOO, Fjällgård Livs AB\n+46 70 174 06 14",
+  "attachments": []
+}

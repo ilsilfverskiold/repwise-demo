@@ -1,0 +1,446 @@
+{
+  "id": "a-09-003",
+  "leadId": "lead-09",
+  "type": "online_meeting",
+  "date": "2026-09-24T14:00:00+01:00",
+  "title": "Discovery with Gemma Clarke (Supply Chain Director)",
+  "ownerId": "tm-daniel",
+  "summary": "Gemma describes GBP 46M of inventory with GBP 6M flagged as excess after the shortage years, GBP 3.4M of end-of-life write-downs, 93.8% same-day availability against 97%, and 14 planners for 60,000 SKUs on untouched D365 coverage groups. Finance Director Andrew Fenwick owns a GBP 5M working-capital target; Head of IT Rahul Mehta will run any evaluation. No budget before FY27 (April). Daniel flags that SSO/SCIM and the SKU count point to the Enterprise tier.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-case-ekberg"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 45,
+  "participants": [
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Gemma Clarke",
+      "title": "Supply Chain Director",
+      "side": "prospect",
+      "personId": "s-09-1"
+    }
+  ],
+  "agenda": [
+    "How planning works at Corvid today",
+    "Where the money goes: excess, end-of-life, availability",
+    "Who is involved and how decisions are made",
+    "Fit, rough cost and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:00:04",
+      "text": "Hiya. Can you hear me? I've got a new headset and it's, uh, it's got opinions."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:25",
+      "text": "Loud and clear. The headset's opinions seem fine from here. Thanks for making the time, Gemma."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:00:45",
+      "text": "No, thank you. Sorry, let me just, I've got a brew going. I'd offer you a coffee if you were here but honestly, you'd be having a lucky escape. Our coffee machine is a health and safety matter."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:23",
+      "text": "[laughs] I'll take that as a warning for when I visit. Shall I say how I'd like to use the time and you tell me if it's wrong?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:01:53",
+      "text": "Go on."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:03",
+      "text": "Mostly questions from me. How planning works today, where the money's going, who's involved in a decision like this. Then five minutes at the end where I tell you honestly whether I think we fit and roughly what it would cost. No demo, no slides."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:02:46",
+      "text": "Perfect. I've had enough slides this month to tile a bathroom. Right. Where do you want to start?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:03:09",
+      "text": "With you, actually. How long have you been at Corvid, and what does your team look like?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:03:30",
+      "text": "Twelve years. I started as a planner, actually, so I've done the job I'm complaining about. I'm from Sheffield originally, came down for the job and never went back, which my mum hasn't forgiven. The team, so I've got fourteen planners, a purchasing team of six who place and chase the orders, and the two warehouse managers report to me as well, Reading and Daventry."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:29",
+      "text": "And the fourteen planners, how are they split?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:04:44",
+      "text": "By manufacturer line, mostly. So one planner might have, say, three big passive manufacturers, another has connectors, two of them share the semiconductor lines because that's where the allocation chaos was. Roughly four thousand three hundred SKUs each, if you divide it out. Which is a mad number. Nobody looks at four thousand three hundred anything."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:05:36",
+      "text": "So what do they actually look at?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:05:49",
+      "text": "The top few hundred each. The A items, the things key accounts shout about. And whatever turns red. The rest, the long tail, is master planning. D365 runs overnight with the coverage groups, min-max mostly, it spits out planned orders, and for the long tail, honestly, they mostly just firm them. Or they don't, if it looks weird. It's a bit of a coin toss."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:49",
+      "text": "When were the coverage groups last reviewed?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:07:02",
+      "text": "[laughs] You've done this before. Go-live. Twenty twenty-two. The implementation partner set them up, we tweaked a few in the first months, and then the shortages hit and nobody had time. So we've got min-max levels on sixty thousand items that were set for a world that doesn't exist anymore."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:50",
+      "text": "Tell me about the shortage years. What actually happened to the stock?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:08:07",
+      "text": "Oh, God. Okay. So twenty-one, twenty-two, into twenty-three, the manufacturers put everything on allocation. If you ordered a hundred you got thirty, if you were lucky, in nine months. So everybody did the same thing. You order three hundred to get a hundred. Then lead times came down in twenty-three and suddenly you got the three hundred. All of it. And the customers who'd been double-ordering with us and two other distributors cancelled the extras."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:09:15",
+      "text": "The bullwhip in its natural habitat."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:09:27",
+      "text": "Exactly that. And then on top, a lot of what we bought has gone end-of-life since. Manufacturers discontinue parts, they send a notice, a PCN or an EOL notice, and if you're holding two years of a part that's been discontinued, you're holding it until someone needs a spare for a ten-year-old machine. Which might be never."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:10:20",
+      "text": "Can you put numbers on it? Even rough ones."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:10:35",
+      "text": "I looked them up for you, after your email. Total stock about forty-six million, pounds. We wrote down three point four million of end-of-life and excess last year, that's the financial year to March. And there's another six million or so that's flagged as more than twenty-four months of cover. That's our definition of excess. Some of it will sell, a lot of it won't."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:35",
+      "text": "And the other side, availability?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:11:47",
+      "text": "Same-day dispatch availability on stocked lines, ninety-three point eight this year. Target's ninety-seven. That's the thing that keeps me up, actually, more than the write-offs, because the OEM customers have all learned to dual-source during the shortages. So if we haven't got it, they don't wait, they go to the other distributor. And sometimes they don't come back."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:12:41",
+      "text": "So you've got forty-six million in the building and you're short on the parts people want same-day."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:13:02",
+      "text": "Yes. That's my life summarised. Thanks."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:15",
+      "text": "[laughs] Sorry. It's a common shape, if that helps. The end-of-life notices, how are they handled today?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:13:36",
+      "text": "Email. They go to a shared mailbox, product management reads them, sometimes, and forwards the important ones to the planner. The planner decides whether to do a last-time buy and how much. Which is basically a guess. How many of this part will anyone want for the next ten years? I don't know, Daniel, I'm not a fortune teller."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:14:31",
+      "text": "That's one of the harder forecasting problems, to be fair. Long tail, intermittent demand, then a cliff. Do you have the history of what you did on past last-time buys? Whether they were right?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:15:06",
+      "text": "In theory it's all in F and O. In practice nobody's ever looked. Which is probably why it's three point four million."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:31",
+      "text": "Okay. Let me ask about the business side. Who feels this most, apart from you?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:15:51",
+      "text": "Andrew. Andrew Fenwick, our finance director. So, we're part of the Halberd Group, there's three distribution businesses in it, and the group announced a working-capital programme in April. Eight million across the group by March twenty-eight. Five million of that is ours. Andrew owns that number. He mentions it in every meeting. He's got it on a sticky note on his monitor, I'm not even joking."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:51",
+      "text": "Five million, pounds, by March twenty-eight. And is the plan to get that from stock?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:17:11",
+      "text": "Mostly. Some from debtors, there's a project on payment terms. But stock is the big one. And the way he's getting it at the moment is, uh, by asking me every month why stock hasn't gone down."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:17:48",
+      "text": "Which is a great motivational technique."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:18:01",
+      "text": "Oh, it's wonderful. I feel very motivated. [laughs] No, Andrew's fine, he's fair. He's just a finance person. If you talk to him about forecast accuracy his eyes glaze over. If you talk to him about cash, he's all yours."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:18:40",
+      "text": "Noted. That's useful. And Rahul. You mentioned he runs any software evaluation. How does that work here?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:19:02",
+      "text": "So since the D365 project, every software purchase goes through IT. Every single one. Rahul owns the application portfolio, he does the security assessment, he writes the RFI, the scoring, all of it. And IT reports to Andrew, so between the two of them they hold the budget for anything like this. I'm the one with the problem, but they're the ones with the pen."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:01",
+      "text": "And what's Rahul like? Beyond thorough."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:20:14",
+      "text": "[laughs] He's clever. Dry. He's actually very funny once you get past the, the security questionnaire. He reads everything, and I mean everything, he'll find the footnote on page forty. He hates buzzwords. If you say 'AI-powered' in front of him he'll physically wince. I've seen it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:59",
+      "text": "I'll leave 'AI-powered' at the door. Does he have a view on this already? A preferred approach, a vendor he knows?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:21:23",
+      "text": "He likes things that fit with Microsoft. Everything's Entra ID, SSO for everything, he's very strict on that. And he's mentioned Kinetiq once or twice. I think their account manager took him to the cricket. Whether that means anything, I don't know. With Rahul you never quite know until the scoring comes out."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:22:13",
+      "text": "Kinetiq's a serious product. Bigger than us, broader, does production planning you probably don't need. We'd be the one built for planners and for getting live quickly. But let's not get ahead of ourselves. Can I ask what you've tried already? Anything before this?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:22:56",
+      "text": "We tried to fix master planning ourselves last year. Got a contractor in for three months to redo the coverage groups using some, uh, ABC-XYZ thing. He did about eight thousand items, then his contract ended, and the others are still on the old settings. And Excel. Lots of Excel. Every planner has their own."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:48",
+      "text": "Did the eight thousand get better?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:24:00",
+      "text": "Honestly? A bit. Availability went up on those, stock didn't go down. Which, you know. That's not what Andrew's sticky note says."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:24:26",
+      "text": "That's interesting, because it's usually the trade-off with rule-based approaches: you can buy availability with stock. The aim is to get both by putting the buffer where the uncertainty actually is, item by item. Can I ask about data? What else is there apart from F and O?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:25:12",
+      "text": "There's Snowflake. Rahul's team built it last year, everything from F and O lands there overnight, and all the Power BI runs off it. That's actually quite good. I can see sales by customer, by line, by day. It's just that nobody does anything with it except make charts."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:58",
+      "text": "Charts are where data goes to retire. [laughs] That's actually very helpful, though. Clean history in a warehouse makes everything faster. How about customers' forecasts? Do the OEMs give you any visibility?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:26:32",
+      "text": "Some do. The big contract manufacturers send us schedules, some monthly, some when they feel like it. They're in Excel, the key-account managers keep them. They're not in the system at all. They're about as reliable as a weather forecast in April, but they're something."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:27:15",
+      "text": "That's a good one to note. We can take customer schedules in as a signal and the model learns how much to trust each customer. Some customers' forecasts are useful, some are fiction, and the history tells you which. What does success look like for you, in, say, eighteen months?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:28:03",
+      "text": "Availability at ninety-seven. Andrew's sticky note in the bin because we hit it. And my planners working on the things that matter, not firming planned orders they don't understand. I'd also love to stop doing last-time buys with a wet finger in the air. If I could get, I don't know, a recommendation with a reason, that'd be a start."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:28:58",
+      "text": "That's clear. Budget-wise, you said nothing this financial year. What does the FY27 process look like?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:29:19",
+      "text": "Budget round runs December to February. Anything new has to be in Andrew's draft by end of January, really. So if this is going to happen, I need to get a number into the draft, and I need Rahul to not hate it. And I need a story for Andrew that's about cash, not about planning."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:30:11",
+      "text": "Do you have a feel for what number would be credible? Not a commitment, just the order of magnitude you'd be comfortable writing down."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:30:38",
+      "text": "I genuinely don't know yet. Let me hear what you cost first. [laughs] Go on then, what's your five minutes?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:31:02",
+      "text": "Right. Honest view. On the problem, I think you're a good fit. Long-tail distributor, intermittent demand, end-of-life cliffs, too many SKUs per planner. That's close to what Ekberg had, which is why that case read like it was about you. What we'd do: forecast every item from the history, including the long tail, with models built for lumpy demand. Every forecast shows why it is what it is, so a planner can trust or challenge it. Then turn it into purchase proposals with the buffer set per item for a service-level target, and show planners the exceptions first, so out of four thousand three hundred they see the forty that need a human."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:32:39",
+      "text": "And the end-of-life stuff?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:32:50",
+      "text": "When a part is flagged as end-of-life, the forecast for it runs down to the last order date, and for a last-time buy it gives you a quantity with a range, based on how that kind of part has behaved, plus the reason. It won't make you a fortune teller. It'll give you a better-informed guess and a record of why."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:33:47",
+      "text": "A better-informed guess would be a massive improvement on the current guess."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:34:04",
+      "text": "Now the less comfortable bit. With sixty thousand SKUs and Rahul requiring SSO and user provisioning, you'd be on our Enterprise tier. That starts at a hundred and forty thousand euro a year, and implementation is typically forty-five to ninety thousand depending on integrations. For you I'd guess somewhere in the upper half of both. I'd rather you hear that today than in January."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:35:03",
+      "text": "Ouch. [pause] Okay. In pounds that's, what, a hundred and twenty-odd a year before the implementation."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:35:23",
+      "text": "Roughly. Against five million of working capital it's a small number, but I appreciate it's a real number in a budget round."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:35:49",
+      "text": "It is a real number. But you're right, against five million, if it gets us even a chunk of that, Andrew will listen. It's Rahul who'll want to know what he's getting for it."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:36:23",
+      "text": "Then let's make sure Rahul gets what he needs early. What would be the most useful next step from your side? I could send you something short for Andrew and Rahul, or we could get Rahul into a session with our solutions engineer straight away."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:37:07",
+      "text": "Honestly, I think I need to brief Rahul first. If you contact him directly he'll feel ambushed. He'll want to do it properly, which means an RFI, and probably his security questionnaire, which is, um, let's call it comprehensive."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:37:46",
+      "text": "How comprehensive are we talking?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:37:58",
+      "text": "Last vendor said it took them three weeks. [laughs] It's a hundred and something questions. The group made it standard after an audit."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:38:24",
+      "text": "That's fine. We'd rather answer a hundred precise questions than one vague one. We're ISO 27001 and SOC 2 Type Two, EU-only hosting, so most of it will be familiar. Would it help if I sent you a one-page summary you can forward to Rahul, so he has something before you talk?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:39:13",
+      "text": "Yes please. Short. And no adjectives. He counts them."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:39:28",
+      "text": "No adjectives. I'll even remove 'short' from the subject line. And who else should eventually see this? Planners?"
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:39:50",
+      "text": "Two of my planners, definitely. Priti, who does semiconductors, and Marcus, who does connectors and has the best Excel on the team. If they like it, the others will. If they don't, it's dead regardless of what IT thinks. And procurement, Louise Grant, will run the paperwork if it gets that far."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:40:39",
+      "text": "That's really helpful. Let me play back what I've got, and correct me. Forty-six million of stock, six flagged as excess, three point four written down last year, availability ninety-three point eight against ninety-seven, OEMs dual-sourcing. Fourteen planners at four thousand three hundred SKUs each, master planning on 2022 coverage groups, end-of-life buys by gut. Clean history in Snowflake. Andrew owns a five million working-capital target by March twenty-eight. Rahul runs the evaluation and holds the budget with Andrew. FY27 budget round closes end of January. Kinetiq is somewhere in Rahul's head."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:42:00",
+      "text": "That's, yeah, that's all of it. You missed the coffee machine."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:42:17",
+      "text": "The coffee machine is in my notes, underlined. Next steps then: I send the one-pager for Rahul and the Ekberg case for you to share. You brief Rahul, and if he wants an RFI and the questionnaire, we're ready. I'll also check whether Ekberg's supply chain director would take a call with you at some point, distributor to distributor."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:43:11",
+      "text": "Oh, that'd be good. Later, though. Let's get past Rahul first. [laughs] Can I say, this was useful. You asked better questions than the last two vendors put together. One of them demoed for forty minutes before asking what we sell."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:43:52",
+      "text": "That's a low bar, but I'll take it. Thanks, Gemma. Enjoy the brew."
+    },
+    {
+      "speaker": "Gemma Clarke",
+      "timestamp": "00:44:10",
+      "text": "It's gone cold. It always goes cold. Speak soon, Daniel."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send Gemma a one-page summary for Rahul (no adjectives) and the Ekberg Industri case study",
+      "due": "2026-09-25"
+    },
+    {
+      "owner": "Gemma Clarke",
+      "description": "Brief Rahul Mehta and Andrew Fenwick; confirm whether Rahul will issue an RFI and security questionnaire",
+      "due": "2026-10-09"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Ask Patrik Sandell (Ekberg Industri) about a reference call with Gemma later in the process",
+      "due": "2026-10-16"
+    }
+  ],
+  "repNotes": "Gemma: great. Ex-planner, honest, numbers ready. Real pain: GBP 46M stock, 6M excess, 3.4M written down, availability 93.8 vs 97.\nPower is NOT with her: Rahul (IT) runs every software buy, IT reports to Andrew (FD), they hold the pen together.\nAndrew = cash only. GBP 5M working-capital target by Mar-28, on a sticky note. Talk cash or nothing.\nRahul: SSO/SCIM mandatory -> Enterprise. 'AI-powered' = instant wince. Kinetiq took him to the cricket.\nNo budget before FY27 (April); must be in Andrew's draft by end Jan. Expect RFI + 100+ question security questionnaire."
+}

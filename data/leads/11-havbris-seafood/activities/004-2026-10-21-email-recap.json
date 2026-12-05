@@ -1,0 +1,26 @@
+{
+  "id": "a-11-004",
+  "leadId": "lead-11",
+  "type": "email",
+  "date": "2026-10-21T09:34:00+02:00",
+  "title": "Recap of the discovery session and Ålesund visit confirmed",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia recaps the 20 October session (weekly cycle, data in NAV and Excel, about NOK 31M a year in air-freight mismatch, frozen stock), restates what Tideline does and does not forecast, confirms the Ålesund visit on 10 November and attaches an NDA for the export order extract and the one-pager.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": ["mat-one-pager"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-11-recap-1020",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [
+    { "name": "Ole Martin Strand", "email": "olemartin.strand@havbris.example" },
+    { "name": "Kjetil Brekke", "email": "kjetil.brekke@havbris.example" }
+  ],
+  "cc": [],
+  "subject": "Recap 20 Oct + Ålesund 10 Nov",
+  "body": "Hei Ole Martin and Kjetil,\n\nThank you for yesterday, and well done on beating the machine.\n\nWhat I took away:\n- The week: harvest requests Monday, air-freight bookings Tuesday (cancellation inside 72 hours costs the full price), prices Monday and Tuesday, importer orders Wednesday and Thursday, freeze-or-fly decisions every afternoon.\n- 2025: about 11,100 tonnes of air capacity booked, about 1,200 tonnes flown empty (around NOK 22M) and about 900 tonnes bought at spot or premium rates (around NOK 9M). Fresh downgrading about 3% of volume. Frozen stock around NOK 380M on average.\n- Data: order lines with price and destination in NAV since 2019; harvest plans and freight bookings in Excel.\n- Good in a year: half the empty kilos, one plan instead of five files, and a Tuesday booking Kjetil can make with a range rather than a nose.\n\nTo repeat what I said on the call so it is in writing: Tideline forecasts what your customers will order and helps with the decisions that follow (bookings, frozen stock, what-if on price). It does not forecast harvests or catches; at best it can take the farms' harvest plan as an input. We also have no seafood processor among our customers yet, so the honest next step is to test it on your own orders.\n\nVisit: Tuesday 10 November. I land at Vigra at 09:15 and would be with you around 10:00; my flight back is at 15:10. A look at the plant and the harbour, and if Silje can join for half an hour, even better.\n\nKjetil, attached is our standard NDA. Once it is signed, a 12-month extract of export orders (customer, product, kilos, price, destination, date; anonymised customers are fine) would let our solutions engineer, Priya Raman, build a demo on your own data. No rush before the visit.\n\nI have also attached a one-page overview, mostly so Silje has something short to read.\n\nHa det bra,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_Mutual_NDA_Havbris_Seafood.pdf" },
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "a-06-007",
+  "leadId": "lead-06",
+  "type": "email",
+  "date": "2026-09-03T13:16:00+02:00",
+  "title": "Freja replies to the pricing: \"Oof\"",
+  "ownerId": "tm-marcus",
+  "summary": "Freja replies the same day that the price is far above her ceiling of DKK 100,000 a year (about DKK 284,000 in year one with implementation) and that Mads 'made his face', but she still wants to meet for coffee on 15 September.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-06-pricing",
+  "direction": "inbound",
+  "from": { "name": "Freja Kjær", "email": "freja@kjaerbotanicals.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [{ "name": "Mads Kjær", "email": "mads@kjaerbotanicals.example" }],
+  "subject": "Re: Tideline pricing for Kjær Botanicals",
+  "body": "Hej Marcus,\n\nOof.\n\nOkay, I'm going to be honest, because I like you. That's a lot more than I hoped. Like I said on our first call, we're thinking max 100,000 kroner a year for something like this, and with the implementation this is closer to 280,000 in the first year. I showed Mads and he made his face (you'll meet the face).\n\nI still loved what Priya showed us. The balm thing really got me. So I don't want to say no, I just don't know how we'd do it.\n\nAre you still coming on the 15th? Please come for coffee anyway. 14:00, Rantzausgade 41, the door in the back courtyard (baghuset), ring \"Kjær\". Pebber will announce you.\n\nKh,\nFreja\n\nFreja Kjær\nFounder & CEO, Kjær Botanicals ApS\n+45 2000 0147",
+  "attachments": []
+}

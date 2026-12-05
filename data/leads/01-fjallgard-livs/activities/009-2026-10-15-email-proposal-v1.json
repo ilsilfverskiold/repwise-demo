@@ -1,0 +1,26 @@
+{
+  "id": "a-01-009",
+  "leadId": "lead-01",
+  "type": "email",
+  "date": "2026-10-15T15:30:00+02:00",
+  "title": "Proposal v1 sent: Growth + Fresh, one year",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia sends the first proposal: Growth plus Fresh at EUR 84,000 a year on a one-year term, fixed implementation fee EUR 28,000, kickoff 11 January and go-live 5 April 2027. Includes the implementation playbook and confirms the walkthrough with Annika and Peter on 29 October.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": ["mat-implementation"],
+  "relatedDocumentIds": ["doc-01-proposal-v1"],
+  "threadId": "thr-01-proposal-v1",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [{ "name": "Henrik Dahl", "email": "henrik.dahl@fjallgardlivs.example" }],
+  "cc": [
+    { "name": "Peter Svensson", "email": "peter.svensson@fjallgardlivs.example" },
+    { "name": "Lina Karlsson", "email": "lina.karlsson@fjallgardlivs.example" }
+  ],
+  "subject": "Proposal: Tideline Growth with Fresh for Fjällgård Livs",
+  "body": "Hej Henrik,\n\nAs promised, here is our proposal. The short version:\n\n- Tideline Growth (EUR 72,000/year) plus the Fresh add-on (EUR 12,000/year): EUR 84,000 a year for both warehouses, all SKUs and unlimited users.\n- Implementation: EUR 28,000, fixed fee, half at kickoff and half at go-live. That covers the Business Central connector, the import of the WMS batch file and training for all eight buyers.\n- Term: one year at list price, as in the ROI analysis. Multi-year options are possible if that is of interest.\n- Plan: kickoff 11 January 2027, go-live in both warehouses 5 April 2027, hypercare until the end of April. Well clear of the summer.\n\nLina, the plan in section 6 has Gunnel and one more buyer running dairy and fruit & veg in parallel with Excel in weeks 6 to 8. We have also written in a short buyer briefing before anyone sees a screen, along the lines of what Maria did at Norrlands. Change anything that does not fit your team.\n\nI have attached our implementation playbook as well, so Ali can see exactly what we expect from his side week by week.\n\nThe walkthrough with Annika and Peter is in the calendar for Thursday 29 October at 10:00 on Teams. I will keep it to 45 minutes.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Fjallgard_Livs_v1.pdf", "documentId": "doc-01-proposal-v1" },
+    { "fileName": "Tideline_Implementation_Playbook.pdf", "materialId": "mat-implementation" }
+  ]
+}

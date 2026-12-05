@@ -1,0 +1,27 @@
+{
+  "id": "a-02-007",
+  "leadId": "lead-02",
+  "type": "email",
+  "date": "2026-11-09T10:41:00+01:00",
+  "title": "Sofia sends Kristin the security overview and written data-residency answers",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia sends Kristin Aas the security and compliance overview and numbered written answers on hosting location, Norway as an EEA country, data scope (no customer or prescription data), sub-processors, support access and certifications, plus the DPA template. She asks Kristin to say early if Linnea needs processing inside Norway, which Tideline cannot offer.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": ["mat-security", "mat-integrations"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-02-security",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [{ "name": "Kristin Aas", "email": "kristin.aas@linneaapotek.example" }],
+  "cc": [
+    { "name": "Amira Haddad", "email": "amira.haddad@linneaapotek.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Data residency and security: written answers for Linnea",
+  "body": "Hei Kristin,\n\nAs promised on Friday, and later than it should have been (my fault, not Priya's): our written answers on data residency and security. They are written so you can forward them to your CISO and, if needed, to the board.\n\n1. Where the data is stored\nAll customer data is stored and processed in the EU only. Primary region is Sweden; disaster-recovery region is the Netherlands. Backups stay in the same two regions. No customer data is stored or processed outside the EU/EEA.\n\n2. Norway\nNorway is an EEA country, so GDPR applies in Norway in the same way as in the EU, and moving data from Norway to Sweden is a transfer within the EEA, not a transfer to a third country. No Standard Contractual Clauses or transfer impact assessment are needed for the hosting itself. We have Norwegian customers on this basis today.\n\n3. What data we would receive\nOnly what is on the data specification Priya sends you, field by field: sales per item per pharmacy per day, stock per item per pharmacy, open orders and goods receipts, item master data (pack sizes, shelf life, prices, suppliers). No customer data, no loyalty IDs, no prescription data, no employee data. You build the extract. If a field arrives that is not on the specification, we delete it and tell you in writing. For order-approval users we would hold names and work email addresses only (Enterprise uses your SSO).\n\n4. Sub-processors\nThe full list is in the attached DPA template (Annex 3). In short: our cloud infrastructure provider (EU regions in Sweden and the Netherlands only), our weather-data provider (receives no Linnea data; we send it postcode areas only), and our support ticketing tool (EU-hosted; tickets should not contain business data, and we can agree that in writing).\n\n5. Who can access your data, and from where\nAccess is role-based and logged. Day to day, only your named Customer Success Manager, the Solutions Architect on your project and our platform operations team, all employed by Tideline in Stockholm, plus Berlin and London for support. Access from the UK is covered by the EU adequacy decision for the UK. If you want access limited to staff in the EU/EEA only, we can contractually restrict it; tell us and I will confirm the operational impact.\n\n6. Security\nISO/IEC 27001:2022 certified. SOC 2 Type II report available under NDA (I can send it as soon as the NDA is signed). Encryption in transit (TLS 1.2+) and at rest (AES-256). Annual third-party penetration test; summary available under NDA. SSO and SCIM are included in Enterprise.\n\n7. Model training\nYour data is never used to train models for other customers. Models for Linnea are trained on Linnea data only.\n\n8. Deletion\nOn termination we return your data in a standard export and delete it within 30 days, confirmed in writing.\n\nOne direct question back, because I'd rather hear it now than in March: if Linnea's policy or your board requires data to be processed inside Norway specifically (not just the EEA), we cannot offer that today. If that is a requirement, please tell me and we will discuss it openly before anyone spends more time.\n\nPriya will send the S/4HANA connector interface list and authorisation objects for the technical user separately by Wednesday. I've attached our integration guide as background.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11\nsofia.lindgren@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Security_Compliance_Overview.pdf", "materialId": "mat-security" },
+    { "fileName": "Tideline_Integration_Guide.pdf", "materialId": "mat-integrations" },
+    { "fileName": "Tideline_DPA_Template_2026.docx" }
+  ]
+}

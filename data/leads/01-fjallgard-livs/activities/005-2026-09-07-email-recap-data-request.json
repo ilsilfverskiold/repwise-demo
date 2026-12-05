@@ -1,0 +1,30 @@
+{
+  "id": "a-01-005",
+  "leadId": "lead-01",
+  "type": "email",
+  "date": "2026-09-07T14:20:00+02:00",
+  "title": "Recap of the deep-dive, Norrlands case study and backtest data request",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia recaps the 4 September session, attaches the Norrlands Dagligvaror case study, lists the exact data needed for the backtest (18 months, CSV over SFTP) with the NDA and DPA, and confirms the warehouse visit on 23 September.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": ["mat-case-norrlands"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-01-recap-0904",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [
+    { "name": "Henrik Dahl", "email": "henrik.dahl@fjallgardlivs.example" },
+    { "name": "Lina Karlsson", "email": "lina.karlsson@fjallgardlivs.example" }
+  ],
+  "cc": [
+    { "name": "Ali Rezaei", "email": "ali.rezaei@fjallgardlivs.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Recap 4 Sept + data for the backtest + visit 23 Sept",
+  "body": "Hej Henrik and Lina,\n\nThank you for Friday. Ali, welcome to the thread; Henrik said you would rather have an exact list than a guess, so it is below.\n\nWhat I heard\n- 3,800 fresh and chilled SKUs ordered daily by eight buyers in Excel, with supplier cut-offs at 10:00 (dairy), 11:00 (fruit & veg) and 14:00 (bread).\n- Fresh waste 6.8% of fresh purchases, about SEK 41M a year, driven mostly by understandable caution ('nobody gets shouted at for too much yoghurt').\n- Stockouts on about 4% of order lines, worst on Fridays and before holidays.\n- Two senior buyers retire in 2027; buyers must stay in control and should help shape the setup.\n- Budget of about SEK 1.0-1.2M a year in the 2027 proposal; Annika signs above SEK 1M, Peter reviews terms.\n- Goal: live before the summer season, which means a decision by mid-December and a start in January.\n\nData for the backtest (Ali)\nPeriod March 2025 to August 2026, CSV files over SFTP (Priya will send credentials):\n1. Sales per SKU, warehouse and day (quantity and value).\n2. Purchase orders and goods receipts, with order date, expected and actual delivery date.\n3. Waste and write-offs per SKU, warehouse and day with reason codes (including 'other', Lina).\n4. Item master: category, supplier, pack size, shelf life on arrival.\n5. Supplier master: lead times, order days, cut-off times, minimum order quantities.\n6. Anything you have on promotions or customer campaigns, even if incomplete.\nThe NDA and our standard DPA are attached; once signed, Priya needs about two weeks from receiving the files.\n\nAttached is also the Norrlands Dagligvaror case study. The most relevant page for you is page 3, on how their buyers' work changed in the first six months.\n\nVisit: Wednesday 23 September, 10:00 to about 12:30, Exportgatan 61. Priya and I would love a short look at the cold rooms as well as a meeting room with a screen. Henrik, I hope Peter can join, even for part of it.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_Case_Norrlands_Dagligvaror.pdf", "materialId": "mat-case-norrlands" },
+    { "fileName": "Tideline_Mutual_NDA_Fjallgard_Livs.pdf" },
+    { "fileName": "Tideline_Data_Processing_Agreement_2026.pdf" }
+  ]
+}

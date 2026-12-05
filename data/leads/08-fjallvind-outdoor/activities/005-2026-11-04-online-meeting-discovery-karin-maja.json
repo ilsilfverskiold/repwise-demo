@@ -1,0 +1,470 @@
+{
+  "id": "a-08-005",
+  "leadId": "lead-08",
+  "type": "online_meeting",
+  "date": "2026-11-04T09:00:00+01:00",
+  "title": "Discovery with Karin Holmqvist and Maja Eriksson",
+  "ownerId": "tm-marcus",
+  "summary": "Karin and Maja describe pre-season buying 6-9 months ahead, 18% season leftovers at 40-50% off, allocation by A/B/C store grade regardless of when snow arrives, size-curve mismatches and the web shop getting leftovers. Karin is cautious, stresses the buyers' gut feeling, cuts off a mention of 'the old platform', says budget is set in February-March for a May fiscal year and that the CEO is not yet involved. She asks for a comparable Nordic seasonal reference; Marcus is vague.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-case-wildfern",
+    "mat-health-check"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 45,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Karin Holmqvist",
+      "title": "Head of Purchasing",
+      "side": "prospect",
+      "personId": "p-08",
+      "joinedLateMinutes": 3
+    },
+    {
+      "name": "Maja Eriksson",
+      "title": "E-commerce Manager",
+      "side": "prospect",
+      "personId": "s-08-2"
+    }
+  ],
+  "agenda": [
+    "Introductions",
+    "The season at Fjällvind: buying, allocation and leftovers",
+    "Web shop and stores",
+    "How Tideline approaches seasonal buying",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:00:37",
+      "text": "Hi! Hello. Maja here. Karin is coming, she's getting tea. She's always getting tea. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:01",
+      "text": "Hi Maja! Nice to meet you. Marcus. No stress at all. How's Umeå this morning?"
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:01:21",
+      "text": "Minus eight and dark. [laughter] It's November. It's dark until Easter."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:42",
+      "text": "[laughter] Stockholm is plus four and grey, so, honestly, I don't know what's worse."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:02:02",
+      "text": "Minus eight is better. At least the snow is white. [laughter] Oh, here she is."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:03:02",
+      "text": "Hej. Sorry. Tea. Can you hear me?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:12",
+      "text": "Hej Karin! Yes, perfectly. Good to see you again. Without the reindeer stew this time. [laughter]"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:03:36",
+      "text": "Yes. Hej. [laughter] Maja runs our web shop. I asked her to join because you said the web is where the season shows up first. She agreed with you. Which is annoying."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:04:14",
+      "text": "[laughter] I've been saying it for two years."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:28",
+      "text": "[laughter] Great, I already have an ally. So, thanks both for the time. I put a short agenda in the invite. I'd love to just understand your season properly, how the buying works, the stores, the web, and then I can tell you a bit about how we approach it, and we see if there's anything there. No slides, I promise. Does that sound okay?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:05:33",
+      "text": "Okay. Yes."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:05:40",
+      "text": "Cool. Karin, maybe start with the basics. Who buys what, and when?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:06:01",
+      "text": "We have twelve buyers. By category. Ski and winter, outdoor clothing, footwear, hiking and camping, kids, and then sport and fitness. Two seasons, winter and summer. The winter range we buy in January, February, March, at the trade fairs and with the brand reps, for delivery in September and October. Summer we buy in August to October for March and April."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:30",
+      "text": "And how much of the season is locked in at that point?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:07:44",
+      "text": "Sixty, seventy percent of the volume. The Asian factories need ninety to a hundred and twenty days, so what you buy in February is what you get. Some European brands let us reorder in season, maybe twenty, thirty percent. But the big jackets, the ski boots, that's one shot. And the brands want the orders at the fair, in Munich in January, or in their showrooms in Stockholm. So the buyer sits there with the rep and a laptop and decides maybe three thousand lines in two days. With last year's Excel open next to her."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:45",
+      "text": "One shot. And how does a buyer decide the quantity? Like, for a jacket?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:09:06",
+      "text": "Last season's sell-through, per store, in Excel. The brand rep tells us what's hot. And then the buyer's gut feeling. Which is worth a lot, by the way. My ski buyer has been doing this for twenty-two years. She knows that Kiruna buys black and Sälen buys colours. No system knows that."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:11",
+      "text": "No, a hundred percent. I mean, the system could learn that Kiruna buys black from the data, but she knows why, which is different."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:10:39",
+      "text": "Hmm. Maybe."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:49",
+      "text": "And at the end of the season, you said at lunch it's about eighteen percent left over?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:11:06",
+      "text": "About eighteen percent of the range. Winter we start the sale in February, summer in August. Forty percent off, then fifty. Some goes to the outlet corner in the big stores. Our finance director says the markdowns cost us forty-five to fifty-five million kronor a year. Depending on how you count."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:22",
+      "text": "Wow. Okay. That's, that's a big number."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:12:35",
+      "text": "It is a big number. And last winter was worse. The snow came late in the south. Falun, Gävle, nothing until January. So all the winter boots sat there. Meanwhile Kiruna had sold out in November."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:27",
+      "text": "And how do you decide what goes to which store in the first place? The allocation?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:13:44",
+      "text": "Store grades. A, B, C. A stores get the most, C the least. The big Umeå store, Luleå, Östersund, Åre now, they're A. Then the warehouse replenishes from the min and max in Business Central."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:35",
+      "text": "So Kiruna and Falun, if they're both B, get the same winter boots in September?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:14:56",
+      "text": "Roughly. Yes. Even if the snow comes two months apart. [pause] When you say it like that it sounds stupid. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:27",
+      "text": "[laughter] No, honestly, everyone does it, it's the only way when you're doing it by hand. Maja, where does the web come in?"
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:15:51",
+      "text": "Last. [laughter] Sorry, but it's true. The web is about twenty-four percent of sales now, and we ship from the Umeå warehouse. But the allocation is stores first, and the web gets what's left in the warehouse. So in week two of the season, I'm out of medium and large in the men's shell jackets online, and the same jackets are hanging in Falun and Gävle where it's still autumn."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:17:24",
+      "text": "Ouch. And you can't pull them back from the stores?"
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:17:37",
+      "text": "We can, in theory. Store transfers. But it's manual and the stores don't like giving things back. And then in February those same jackets go on sale in Falun. In medium and large. [laughter] It drives me crazy."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:18:29",
+      "text": "Maja has a spreadsheet of this. She sends it to me every Monday. [laughter]"
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:18:46",
+      "text": "Every Monday! Because the web sees it first. When it snows in Luleå, the web orders from Luleå go up the same evening. Two weeks before the stores in the south feel anything."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:19:27",
+      "text": "That's, honestly, that's really interesting. So the web is like an early warning system for the stores."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:19:48",
+      "text": "Exactly! That's what I keep saying. Last year the first snow in Luleå was the twelfth of October, and that same evening we had forty orders for winter boots to Norrbotten postcodes. Forty. On a normal October evening it's five. The store in Luleå felt it on the Saturday."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:19:58",
+      "text": "And the sizes, you mentioned medium and large. Is the size split something the buyers decide too?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:20:19",
+      "text": "Size curves per category. Same for all stores. The brand suggests one, we adjust a little. Kids is the worst, because kids grow. [laughter] And then the XS and the XXL are the ones on sale in February."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:21:10",
+      "text": "Yeah, that's very similar to what Wild Fern had, the case study I sent. Did you get a chance to look at it?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:21:34",
+      "text": "I read it. It was interesting. It's fashion. In England. [pause] Different customers. But the size part, yes, I recognised that."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:22:12",
+      "text": "Totally fair, it's not outdoor. But the mechanics are similar. They plan the pre-season buy with the forecast per style and size and store, and the buyers adjust, and then in season the system suggests moving stock between stores before it's too late. Markdowns went down twenty-four percent."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:23:17",
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:23:28",
+      "text": "Can I ask about systems? You're on Business Central, right?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:23:45",
+      "text": "Business Central since 2021. So five winters of clean data, almost six. Sales per store per day, the receipts, the purchase orders to the brands, the transfers. Before that an old system, we have some history from it but it's messy, the article numbers changed when we moved. Maja has Shopify."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:24:12",
+      "text": "Shopify Plus. And Power BI, but that's only finance. Before, there was the old platform, the one we had for the buyers, but that was before my time, I don't know much about it, I heard it was, um..."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:24:53",
+      "text": "Let's not go there today."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:25:04",
+      "text": "Sorry. Yes."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:25:21",
+      "text": "No problem. Um. So, so let me tell you a little about how we'd look at this, and Karin, you tell me if it's nonsense. [laughter]"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:25:52",
+      "text": "I will."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:25:59",
+      "text": "[laughter] Good. So, Tideline forecasts demand per product, per size, per store, per day. It learns from your history, the season, the weather, and also things like Maja's point, that the web in Luleå moves before the store in Falun. And then for the pre-season buy, we have a module called Scenario, where the buyers plan the quantities with the forecast in front of them. The buyer still decides. If your ski buyer says Kiruna needs more black, she changes it, and we keep her number and the system's number, and after the season you see which was closer."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:28:19",
+      "text": "And if she's closer every time?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:28:30",
+      "text": "Then she's better than the model on that, and that's great, honestly. Usually what happens is the experienced buyers are better on some things, like new products or the brand trends, and the model is better on the boring stuff, like how many medium jackets Falun needs in week three. The point is the buyers spend their gut feeling where it matters."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:29:45",
+      "text": "Where it matters. Hmm. I like that sentence better than most of what I've heard from software people."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:30:09",
+      "text": "[laughter] I'll take it. And then in season, it looks at the snow, so to speak, it sees Kiruna selling and Falun not, and suggests moving boots north, or sending the web its medium jackets first. The warehouse replenishment comes from the same forecast."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:31:11",
+      "text": "Can it use the web as a signal for the stores? Like what I do with my Monday spreadsheet?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:31:32",
+      "text": "Yeah, so, um, the web orders by delivery postcode are a really strong signal, and the model can use them per region. I'd have Priya, our solutions engineer, explain exactly how, she'll get much more nerdy than me. [laughter]"
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:32:20",
+      "text": "I like nerdy. [laughter]"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:32:30",
+      "text": "Marcus, I want to say something. We have had, let's say, experiences with systems that were supposed to help the buyers. So I'm careful. I'm not saying no. I'm saying I'm careful."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:33:18",
+      "text": "That's completely fair. And honestly, I'd rather you're careful now than disappointed later. Can I ask what would make you less careful? Like, what would you need to see?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:33:56",
+      "text": "[pause] That the buyers use it. Really use it, every day, not open it once for a meeting. That it doesn't take a year. And that someone like us, a seasonal retailer, up here, has done it and is happy. Do you have customers like us? Seasonal, outdoor, in the Nordics?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:35:05",
+      "text": "So, um, we have Wild Fern, which you've seen. And in the Nordics we have quite a lot of retail and wholesale, food, builders' merchants, um, let me get back to you with the best match for you. I want to give you the right one, not just any one."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:35:59",
+      "text": "Okay. Please do."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:36:10",
+      "text": "Will do. And, um, just so I understand how things work at Fjällvind. If this went somewhere, how would a decision like this be made? Who'd be involved?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:36:48",
+      "text": "Gustav, our CEO, for anything like this. He came from the owner's side in 2022, he's very focused on margin now, the new chair wants two points more gross margin. And the budget for next year is set in February and March, our year starts on the first of May. Nothing new gets in unless Gustav sees a case."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:37:32",
+      "text": "Got it. And does Gustav know you're looking at this?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:37:49",
+      "text": "No. Not yet. I want to understand it myself first. I'm not going to Gustav with something half-baked. Not again."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:38:20",
+      "text": "Understood. And is there, um, is there a rough budget range you'd have in mind, or is it too early?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:38:44",
+      "text": "Too early. I don't know what it costs, and I don't know what it's worth. First I want to know if it works."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:39:12",
+      "text": "Fair enough. Just so you're not surprised later, for a business your size we'd usually be in our Growth tier with the Scenario module for the season planning, which is in the region of ninety thousand euro a year, plus a one-off implementation. But let's figure out if it works first, like you said."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:40:14",
+      "text": "Ninety thousand euro. Okay. Noted."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:40:27",
+      "text": "Can we test it somehow? On our data? I saw on your website there's a free check thing."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:40:48",
+      "text": "Yes! The Forecast Health Check. You send us two years of sales, and Priya's team backtests our forecast against what you actually did and sends back a report, accuracy, overstock, stockout risk. It's free, two weeks. It might be a nice way to see if it works before anyone talks to Gustav."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:41:50",
+      "text": "I could get the Shopify data in a day. Karin?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:42:03",
+      "text": "Maybe. Later. Not so fast. [laughter] Maja, you're as fast as him."
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:42:24",
+      "text": "[laughter] Sorry."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:42:31",
+      "text": "[laughter] Okay, okay, no rush. Honestly. What would be a good next step for you, Karin?"
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:42:55",
+      "text": "Send me a summary of what we said. And the reference. Then I'll think. I'm not a quick person, Marcus. But when I decide, I decide."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:43:29",
+      "text": "I like that. I'll send a summary tomorrow. And, um, the Health Check is there whenever you want it, no pressure."
+    },
+    {
+      "speaker": "Karin Holmqvist",
+      "timestamp": "00:43:53",
+      "text": "Good. And Marcus, the stew at lunch. It was fine. For Stockholm. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:44:14",
+      "text": "[laughter] I'll never live that down. Thank you both! Maja, great to meet you. Ha det bra!"
+    },
+    {
+      "speaker": "Maja Eriksson",
+      "timestamp": "00:44:31",
+      "text": "Hej hej!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Send a written summary of the discovery",
+      "due": "2026-11-05"
+    },
+    {
+      "owner": "Marcus Ek",
+      "description": "Find the best-matching seasonal retail reference in the Nordics",
+      "due": "2026-11-13"
+    },
+    {
+      "owner": "Karin Holmqvist",
+      "description": "Decide whether to run a Forecast Health Check on Fjällvind's data",
+      "due": "2026-11-30"
+    }
+  ],
+  "repNotes": "Karin warmed up after 10 min. Maja = keen, data person, wants the Health Check now.\n18% leftovers, markdowns SEK 45-55M/yr (!!). A/B/C grades ignore snow timing. Web gets leftovers.\nMaja mentioned 'the old platform' - Karin: 'Let's not go there today.' BI scar confirmed.\nCEO Gustav doesn't know. Budget Feb-Mar, FY starts 1 May. Said 90k EUR out loud, 'Noted.'\nShe asked for Nordic seasonal outdoor ref. We don't have one. Need an answer."
+}

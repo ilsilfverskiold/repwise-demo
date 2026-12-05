@@ -1,0 +1,260 @@
+{
+  "id": "a-05-004",
+  "leadId": "lead-05",
+  "type": "call",
+  "date": "2026-09-24T10:00:00+03:00",
+  "title": "Discovery call: Marcus and Mikko",
+  "ownerId": "tm-marcus",
+  "summary": "Twenty-minute discovery call with long silences. Mikko confirms EUR 95M of inventory and a board-approved target of releasing EUR 10-15M by the end of 2027, describes AX 2012 reorder points plus Excel, the D365 migration in Q3 2027 and a Kinetiq pitch from the ERP partner. Budget depends on the business case. A deeper session with Riikka Salo is booked for 7 October.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-one-pager",
+    "mat-roi"
+  ],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 20,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Mikko Lahtinen",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "p-05"
+    }
+  ],
+  "outcome": "Pain confirmed and roughly quantified (EUR 95M inventory, target EUR 10-15M released by end of 2027). Budget: 'If you can show me ten million released, budget is not the problem.' Decision roles outlined (Mikko the money, Riikka the fit, Antti the feasibility). Follow-up with Riikka on Teams on 2026-10-07.",
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:04",
+      "text": "Moi Mikko! Marcus here, from Tideline, Elin's colleague. Uh, did I say that right, moi? I've been practising. So how are you, how's, how's Tampere this morning?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:00:21",
+      "text": "Busy. Next question."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:24",
+      "text": "[laughter] Okay. Fair. Fair enough. Um, so first, thanks for taking the time. Elin sent over the one-pager and the ROI workbook, I don't know if you had a chance to, like, look at them at all."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:00:41",
+      "text": "I read it. Ten percent of ninety-five is nine and a half. Your spreadsheet can multiply."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:50",
+      "text": "[laughter] Yeah, no, that part's not rocket science. The hard part is whether the ten percent is real for you, right, and that's what I'd love to understand. So maybe, if you could just walk me through, um, where the inventory sits today and what, what's bothering you about it."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:01:31",
+      "text": "Ninety-five million in inventory. Revenue three hundred and ten. Too much inventory. Garden, in July. Winter goods, in March. And always some of it in the wrong store."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:06",
+      "text": "And how, how do you plan it today? Like who decides how many snow shovels go to which store?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:02:38",
+      "text": "Reorder points in the ERP. AX 2012. Somebody sets them once a year. The seasonal buy is in Excel, Riikka's team. Riikka Salo, supply chain and purchasing, twelve buyers. She is good. Then store managers change the orders when they feel like it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:01",
+      "text": "Got it. And so, so when you say ten to fifteen million, is that, like, a formal target, or is that a, a CFO feeling? Sorry, that sounded, I mean is it written down somewhere."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:03:39",
+      "text": "It is a programme. Kassavirta 2027. Cash flow. The board approved it in March. Ten to fifteen million out of inventory by end of next year. I own it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:54",
+      "text": "Okay, wow, so that's real. And, um, what happens if, like, if nothing changes? If you're still at ninety-five a year from now?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:04:31",
+      "text": "Then I explain to the family why we pay four percent interest on snow shovels in June."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:37",
+      "text": "[laughter] Okay. Yeah, I wouldn't want that meeting. Um. So, last November, I think I read something, the first snow, were you out of stock on stuff, or was that someone else?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:05:09",
+      "text": "Nine stores had no shovels on the Saturday. The DC had four thousand. Same week we had pallets of garden furniture in Lempäälä nobody wanted. So. Too much and too little. Same time."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:05:27",
+      "text": "That's, honestly, that's the classic one, that's exactly what we fix. So the way Tideline works is, we forecast every SKU in every store, every day, with weather and seasonality and promotions in the model, and then we turn that into purchase proposals and transfer proposals. So in your case the DC would have pushed those shovels out on the Thursday because the forecast sees the cold coming, and the buyers see why, there's a little, uh, explanation on every number so they're not just trusting a black box. And customers usually see, like, fifteen to thirty percent lower inventory at the same service level, and the markdowns go down a lot. Sorry, that was a lot."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:06:31",
+      "text": "Ok."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:52",
+      "text": "Hello? Are you, are you still there?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:06:55",
+      "text": "Yes. I am thinking. Everyone promises twenty percent. Our ERP partner also promises twenty percent. I want to see it on our data. Not on a slide."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:08",
+      "text": "A hundred percent. And we can do that, we backtest on your own sales history, like two years, and show you what the model would have ordered versus what actually happened. Um, you mentioned the ERP partner, are they selling you a planning tool as well?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:07:41",
+      "text": "They implement Dynamics 365 for us. Go-live next year, third quarter. They also showed Kinetiq. Very big. Very nice slides. Antti liked it. Antti is our CIO. He is busy. The migration."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:02",
+      "text": "Yeah, I can imagine. And, um, did anyone look at anything else? Riikka, maybe?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:08:29",
+      "text": "Riikka saw Averly in the spring. Swedish. Cheap. She did not love it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:37",
+      "text": "Okay, yeah, we know them, they're nice for smaller setups. Thirty-eight stores is a different game. And, um, on the data side, what do you actually have? Like, sales per store per day, is that in AX?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:09:10",
+      "text": "Receipts per store per day, yes. Since 2019. The webshop is separate. Trade customers are invoices, also in AX. Ask Riikka for details. I know where the money is, not where the tables are."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:09:24",
+      "text": "[laughter] That's fair. And AX 2012, I mean we have customers on AX, we have a file-based connector for it, so honestly the integration is the easy part, we'd just pull the files every night."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:09:50",
+      "text": "Antti will decide what is easy."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:09:53",
+      "text": "Yeah. No. Of course. Um, so if this went somewhere, Mikko, how would a decision like this get made at Rautakulma? Who's involved?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:10:24",
+      "text": "I decide on the money. Riikka decides if it works. Antti decides if it is possible."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:31",
+      "text": "Love that. Super clear. And on the money side, um, I have to ask, is there budget for something like this, or would it, like, need to be created?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:11:02",
+      "text": "If you can show me ten million released, budget is not the problem."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:08",
+      "text": "Okay. Okay, I like that. That's a challenge I'll take. [laughter] Um, and just so I'm not surprising you later, for a business your size we'd be talking our Enterprise level, so from about a hundred and forty thousand euro a year, plus implementation. I'd rather say that now than in three months."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:11:41",
+      "text": "Against ten million, that is a small number. If the ten million is true."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:49",
+      "text": "If it's true, exactly. And timing-wise, um, is there a moment when this would need to be working? Like a season you'd want to hit?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:12:27",
+      "text": "The programme ends December 2027. Winter is where the money is. So before next winter. Can you do that?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:35",
+      "text": "Absolutely. Enterprise go-lives are usually twelve to twenty weeks, so if we started in the spring you'd be well, well in time for winter. Easy. So, um, here's what I'd suggest. I'd love to sit down with you and Riikka, an hour on Teams maybe, go into the data, the stores, the DC, how the seasonal buying works, and then we see if a backtest makes sense. Maybe Antti too, if he has time? Like, um, Wednesday the seventh of October, ten your time?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:14:02",
+      "text": "Antti does not have time. Riikka, yes. The seventh is probably ok, I will ask her. Send the invitation to both."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:47",
+      "text": "Perfect, will do. Anything you'd want us to prepare for that one?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:15:26",
+      "text": "How you count the ten percent. Not the result. The method. Where does the money come from, which SKUs, which stores. If it is all safety stock on screws, I do not believe it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:41",
+      "text": "The method, got it, broken down by category and store. I'll bring that, and I'll ask Priya, she's our solutions engineer, she's, like, the backtest wizard, to help me make it properly, not marketing numbers. Um, anything else from your side? Questions for me?"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:16:33",
+      "text": "How many people are you? Finnish customers?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:16:36",
+      "text": "Tideline? About a hundred and forty. Stockholm head office, plus London and Berlin. Series B last year, so, um, we're not going anywhere. Two hundred-ish customers in the Nordics, UK, Germany, Benelux. And Finnish customers, a handful, yeah. Not in hardware yet. You'd be the first one, which, um, I'd say is a good thing, you'd get a lot of love from us. [laughter]"
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:17:44",
+      "text": "Ok. We will see about the love. Marcus. You talk fast."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:23",
+      "text": "Sorry, yeah, I get a bit excited. My partner says the same thing."
+    },
+    {
+      "speaker": "Mikko Lahtinen",
+      "timestamp": "00:18:41",
+      "text": "It is fine. In Finland we listen first. Then we answer. Sometimes the next day."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:50",
+      "text": "[laughter] Noted. I'll work on the silences. Thanks Mikko, have a good rest of the week. Hei hei!"
+    }
+  ],
+  "repNotes": "Mikko = ice. Pauses of 20-30 sec, I filled most of them (fail).\n'Show me 10M released, budget is not the problem' !!! Kassavirta 2027, board-approved, he owns it.\nAX 2012 -> D365 go-live Q3 2027. CIO Antti 'busy', liked Kinetiq (via ERP partner). Need Antti early.\nSaid Enterprise 140k+ out loud, no flinch. Said live before winter 2027 'easy' - check w Priya.\nRiikka = the person to win. Teams 7 Oct."
+}

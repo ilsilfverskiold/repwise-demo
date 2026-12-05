@@ -1,0 +1,22 @@
+{
+  "id": "a-08-006",
+  "leadId": "lead-08",
+  "type": "email",
+  "date": "2026-11-05T09:18:00+01:00",
+  "title": "Marcus sends the discovery recap",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus summarises the discovery (18% leftovers, SEK 45-55M markdowns, allocation by store grade, web getting leftovers, buyers deciding), repeats the free Forecast Health Check offer with no pressure, and promises to come back on a reference.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": ["mat-health-check"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-08-discovery",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Karin Holmqvist", "email": "karin.holmqvist@fjallvind.example" }],
+  "cc": [{ "name": "Maja Eriksson", "email": "maja.eriksson@fjallvind.example" }],
+  "subject": "Summary of our call: the season at Fjällvind",
+  "body": "Hej Karin, hej Maja,\n\nThanks for yesterday. As promised, a short summary. Please correct anything I got wrong.\n\nHow the season works today\n- Twelve buyers by category; winter bought January-March (at the fair in Munich and in showrooms) for September-October delivery, summer bought August-October for March-April\n- 60-70% of the season's volume locked in pre-season; Asian lead times of 90-120 days; some European brands allow 20-30% in-season reorders\n- Quantities from last season's sell-through per store in Excel, the brand reps' input and the buyers' judgement\n- Initial allocation by A/B/C store grade, then warehouse replenishment from min/max in Business Central\n\nWhere it hurts\n- About 18% of the range left at season end, sold at 40-50% off; markdowns estimated at SEK 45-55M a year\n- Snow arrives in Kiruna in October and in Falun in December, or last winter not until January, but both get the same allocation\n- Size curves are the same for all stores; XS and XXL end up on sale\n- The web shop (about 24% of sales) gets what is left after store allocation, even though it sees demand first (Maja's 40 boot orders to Norrbotten the evening of the first snow)\n\nWhat matters to you\n- The buyers actually use it, every day, and keep their judgement where it matters\n- It doesn't take a year\n- A comparable seasonal retailer who has done it\n\nTiming: budget for next year is set in February-March, with the fiscal year starting 1 May.\n\nOn the reference: I'm looking for the best match for you and will come back to you, rather than send you just anyone.\n\nAnd Maja, the Forecast Health Check offer stands whenever you both want it: two years of sales, a backtest against what you actually did, and a report two weeks later. Free, and no proposal attached. The product sheet is attached so you can see exactly what's in it.\n\nHälsningar,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Forecast_Health_Check.pdf", "materialId": "mat-health-check" }
+  ]
+}

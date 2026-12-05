@@ -1,0 +1,28 @@
+{
+  "id": "a-14-008",
+  "leadId": "lead-14",
+  "type": "email",
+  "date": "2026-11-06T16:42:00+01:00",
+  "title": "Sophie sends Maison Lefèvre's commercial position and contract redlines",
+  "ownerId": "tm-daniel",
+  "summary": "On the day proposal v1 expires, Sophie Claes sends Maison Lefèvre's position for the three-year option: 18% off the subscription, CPI cap 3%, SLA service credits of 10% per 0.5 point without a cap and a termination right, liability of 3x annual fees and uncapped for data protection, quarterly billing in arrears without uplift, implementation 30/70, a change-of-control termination right and validity extended to 31 December. She cites an alternative offer and asks for an answer by 13 November.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-14-proposal-v1"],
+  "threadId": "thr-14-negotiation",
+  "direction": "inbound",
+  "from": { "name": "Sophie Claes", "email": "sophie.claes@maisonlefevre.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [
+    { "name": "Gabriela Rossi", "email": "gabriela.rossi@maisonlefevre.example" },
+    { "name": "Vincent Dubois", "email": "vincent.dubois@maisonlefevre.example" }
+  ],
+  "subject": "Maison Lefèvre / Tideline: commercial position and contract redlines",
+  "body": "Dear Mr Okafor,\n\nFurther to your proposal of 9 October and our meeting of 23 October, please find attached our redlines on your MSA, SLA schedule and DPA, and below Maison Lefèvre's commercial position. Thank you also for arranging the reference call with Mrs Öhman, which was useful.\n\nOur position is based on Option B (three-year term):\n\n1. Price. A discount of 18% on the annual subscription for the full term. This is in line with the terms we obtain from comparable software suppliers and with the alternative offer we hold.\n\n2. Indexation. CPI-linked, capped at 3% per year.\n\n3. Service level. Availability of 99.5% per calendar month with service credits of 10% of the monthly fee for each 0.5 percentage point below target, without a cap. A right to terminate without penalty if availability is below 98% in two consecutive months.\n\n4. Liability. General cap of three times the annual fees. No cap for breaches of data protection and confidentiality obligations.\n\n5. Payment. Subscription invoiced quarterly in arrears, without uplift. Implementation 30% at kickoff and 70% at acceptance after go-live. Payment term 30 days end of month.\n\n6. Change of control. A right to terminate without penalty if Tideline is acquired, as discussed on 23 October.\n\n7. Validity. Your offer expires today. Please confirm it remains valid until 31 December 2026.\n\nThe detailed wording is in the attached documents (tracked changes). I would appreciate your written response by Friday 13 November. I am available for a call that day.\n\nMet vriendelijke groeten,\nKind regards,\n\nSophie Claes\nProcurement Manager\nMaison Lefèvre Chocolatier SA\nAvenue Pasteur 14, 1300 Wavre\n+32 470 000 527",
+  "attachments": [
+    { "fileName": "Maison_Lefevre_Commercial_Position_Tideline_2026-11-06.pdf" },
+    { "fileName": "Tideline_MSA_2026_ML_redlines_v1.docx" },
+    { "fileName": "Tideline_SLA_Schedule_Growth_ML_redlines_v1.docx" },
+    { "fileName": "Tideline_DPA_2026_ML_redlines_v1.docx" }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "id": "a-06-003",
+  "leadId": "lead-06",
+  "type": "online_meeting",
+  "date": "2026-08-18T10:00:00+02:00",
+  "title": "Discovery with Freja Kjær on Google Meet",
+  "ownerId": "tm-marcus",
+  "summary": "Freja describes 380 SKUs made in batches of at least 2,000 units with 8-10 week lead times, a 12-month shelf life, 1,900 expired jars of balm in 2025 and the five-week serum stockout. She states a ceiling of 'max 100,000 kroner a year' and mentions a board for bigger spend; Marcus parks both and books a demo with Priya on their Shopify data for 2 September.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Google Meet",
+  "scheduledMinutes": 30,
+  "durationMinutes": 35,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Freja Kjær",
+      "title": "Founder & CEO",
+      "side": "prospect",
+      "personId": "p-06"
+    }
+  ],
+  "agenda": [
+    "Introductions",
+    "Kjær Botanicals today: products, channels, production",
+    "Waste and stockouts",
+    "How planning works today",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Google Meet (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:00:22",
+      "text": "Hi! Hi, sorry, can you see me? I'm, the camera is, there. Okay. Hi Marcus!"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:39",
+      "text": "Hi Freja! Yes, I can see you. Is that, are you in a kitchen? It looks so cosy."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:00:53",
+      "text": "[laughter] It's my kitchen. I work from home on Tuesdays, it's the only day I get anything done. The office is total chaos today, we have a delivery from the manufacturer, there are pallets everywhere."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:27",
+      "text": "Oh, I love that. Honestly, my kitchen is where I do my best calls as well."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:01:39",
+      "text": "Pebber, nej! Nej! Sorry, sorry. That's my dog. The postman. Every day, the same drama. [dog barking] Okay. He's, okay, he's stopped. I'm so sorry."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:13",
+      "text": "[laughter] Don't be sorry, what kind of dog is he?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:02:23",
+      "text": "A wire-haired dachshund. Very small, very loud, thinks he's a wolf. He's the head of security."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:42",
+      "text": "[laughter] Every company needs one. Okay, well, thanks so much for making time, Freja. I loved your message. I've got about thirty minutes, so maybe I can tell you thirty seconds about us, and then I'd really just like to hear about you. Does that work?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:03:13",
+      "text": "Perfect. Yes."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:18",
+      "text": "So, Tideline, we're a Stockholm company, about a hundred and forty people, and we do demand forecasting and inventory planning. So basically, we look at what you've sold, per product, per day, plus things like seasonality and campaigns, and we tell you what to order and when, so you have less of what doesn't sell and enough of what does. And the planners can see why the number is what it is, so it's not a black box. That's it, that's the thirty seconds. [laughter] So tell me about Kjær Botanicals!"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:04:52",
+      "text": "Okay! So. I'm a chemist, I started in 2018 in this kitchen actually, with three products. A balm, a cleanser and a serum. My parents had a herb farm on Bornholm, lavender, rosehip, so it was kind of, it was in my blood. And now we're forty-five people, we have the office and the packing room in Nørrebro, and we make about, if you count all the sizes and the gift sets, three hundred and eighty products. Skincare, all natural, Nordic plants."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:22",
+      "text": "Wow. From three to three hundred and eighty. That's amazing. And you sell, mostly online?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:06:39",
+      "text": "About sixty percent online, our own Shopify shop, Denmark, Sweden and now Germany. And then about a hundred and twenty shops. Concept stores, health-food shops, a couple of department stores. They order through Shopify too, the B2B part."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:20",
+      "text": "Okay, cool. And you make everything yourselves, or?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:07:32",
+      "text": "No, no. I develop the formulas, but the production is a contract manufacturer in Kolding. They're good, but they're slow. Eight to ten weeks from order to delivery. And the minimum is two thousand units per batch. Per product. So if I want a new batch of a serum that sells three hundred a month, I get two thousand. That's almost seven months."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:30",
+      "text": "Oof. And the shelf life is?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:08:37",
+      "text": "Twelve months from production. Because it's natural, no nasty preservatives. And here's the thing that kills me. The shops want at least nine months left when they receive it. So for the shops, I actually have three months to sell it. After that, it's only online, and online it's sixty percent of the business, but not for every product."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:09:35",
+      "text": "Wait, so a batch is basically, like, dead for wholesale after three months?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:09:47",
+      "text": "Yes! Exactly! And that's how we ended up throwing away nineteen hundred jars of our winter balm last year. Nineteen hundred. I cried. I really, I'm not joking, I sat in the storage room in Valby and cried. They were perfect. Nothing wrong with them. Just old."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:10:33",
+      "text": "That's, honestly, that's heartbreaking. What was that worth, roughly?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:10:45",
+      "text": "At cost, about three hundred and ten thousand kroner. At retail, I don't even want to calculate. And it's not only the money. We're a sustainability brand. Our whole thing is nothing wasted. And then I'm putting jars in a container. [dog barking] Pebber! Sorry. A van."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:11:31",
+      "text": "[laughter] Head of security is on it. Okay, so that's the, the too-much problem. And then the serum, the too-little problem?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:11:50",
+      "text": "The Havtorn Serum. Sea buckthorn and rosehip. In May a skincare creator, quite a big one, made a video about it, just because she liked it, we didn't pay her. And it went crazy. We sold everything in thirty-six hours. Then we had four thousand people on a waiting list, and the next batch was eight weeks away. We were out for five weeks in total. Mads calculated we lost about one point two million kroner in sales."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:05",
+      "text": "One point two million. Wow. And Mads is?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:13:15",
+      "text": "My little brother. He's the COO. He does everything that isn't product or marketing. Operations, the stockists, the manufacturer, the money. He and Sofie, she's our ops coordinator. That's the whole ops team. Two people."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:13:51",
+      "text": "Two people for three hundred and eighty products and a hundred and twenty shops. Respect. So how does the planning work today? You said Google Sheet?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:14:13",
+      "text": "Mads's Google Sheet. [laughter] It's famous. Every Sunday evening he downloads the sales from Shopify, puts them in the sheet, and the sheet tells him what's running low. Then he looks at it and decides what to order from Kolding. It's, he built it himself, it has colours, it's actually quite clever. But it doesn't know about expiry, and it doesn't know when something's about to go viral. And Mads's girlfriend hates Sunday evenings."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:15:28",
+      "text": "[laughter] Poor Mads. And poor girlfriend. Okay, and how far back do you have data? Like, Shopify since when?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:15:47",
+      "text": "Shopify since 2019. The shops, the B2B, since 2021. Before that it was invoices in our accounting system and a lot of email."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:16:16",
+      "text": "Okay, that's actually plenty for us. Two years is usually enough. And, um, do you do campaigns? Like, sales, Black Friday, that kind of thing?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:16:38",
+      "text": "We don't do Black Friday, it's against our values. [laughter] But we do a Christmas gift set, that's huge, maybe twenty percent of the year in six weeks. And we do launches. And a spring campaign. And then random things like the video."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:17:19",
+      "text": "Got it. The gift sets, do those go to the shops too?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:17:29",
+      "text": "Yes, the shops order them in September and October. And then they want to send back what they don't sell, which, we don't really allow, but some of the big ones, you know. And then in January we have gift sets in the storage room that nobody wants."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:10",
+      "text": "The January gift set graveyard. [laughter] We see that everywhere, honestly, every retailer has one."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:18:27",
+      "text": "The graveyard! Yes. I'm going to call it that. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:36",
+      "text": "So, if you imagine, like, a year from now, and this is solved, what does that look like for you?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:18:56",
+      "text": "Hmm. Zero jars in the container. That's the first thing. We have a goal, nothing destroyed by 2028, it's on our website, so I kind of have to. [laughter] Second, if something goes viral again, we have a plan, not panic. And third, Mads gets his Sundays back. And maybe we can grow into Germany without having pallets in every corner."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:19:56",
+      "text": "I love that. Zero jars, a plan not panic, Sundays back. That's a great list. Can I ask about the expiry part, because that's really interesting. When you order a batch, do you know, like, which batch is in which shop?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:20:35",
+      "text": "We know the batch number and the date when it leaves us. In the shops, no idea. In our own storage, Sofie does first in, first out, mostly. Mostly. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:21:04",
+      "text": "Okay. So we actually have a module for shelf life, it's called Fresh, it was built for food and grocery, where everything expires, and it plans orders around the remaining shelf life and flags stuff that's about to expire so you can, like, push it or discount it. So, um, that sounds super relevant for you."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:21:57",
+      "text": "Oh, that's exactly what I want! The balm would have been flagged in, like, September, and we could have done something. Given it to a shelter, or done a campaign, anything."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:22:23",
+      "text": "Exactly. Exactly that. And on the serum, honestly, nobody can predict a video, but what the system does is it sees the spike the same day and recalculates, so you'd know on day one, not day thirty-six, that you need the next batch now."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:23:05",
+      "text": "Day one. That would have been something. Although, with eight weeks from Kolding, hmm. Still eight weeks."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:23:21",
+      "text": "Still eight weeks, true. But maybe with a better safety stock on your hero products you'd have had more buffer. Priya, our solutions engineer, she can show you that much better than me."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:23:48",
+      "text": "Okay. I'd love that. Can I ask, um, I should ask now, because I don't want to waste your time. What does something like this cost? Roughly?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:24:12",
+      "text": "Yeah, of course, totally fair question. It depends quite a lot on the setup, like how many products, which modules, what integrations."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:24:34",
+      "text": "Because I should be honest with you. We're small. For something like this, I'm thinking max a hundred thousand kroner a year. That's already a lot for us. Our investors look at every krone, and Mads looks at every øre. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:25:10",
+      "text": "Totally, totally hear you. Honestly, let's not worry about that yet. Let's first see what you actually need, and then we'll find something that works. We're pretty flexible."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:25:34",
+      "text": "Okay! Flexible is good. I like flexible. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:25:44",
+      "text": "[laughter] And, um, if it went well, is it you who decides? Like, you and Mads?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:26:01",
+      "text": "Me and Mads, mostly. Well, and the board, if it's big. We have angel investors since March and they have a seat on the board. But it won't be big, right? [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:26:25",
+      "text": "[laughter] We'll make it work. Okay, and have you looked at anything else? Other tools?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:26:42",
+      "text": "A friend of mine has a candle brand, she uses a Shopify app, Forecastly. She says it's cheap and okay but quite basic. I looked at the website. It doesn't do the shops, I think, only online. And nothing about expiry."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:27:23",
+      "text": "Yeah, we know them. They're fine for, like, a pure Shopify store, but you've got the wholesale side and the manufacturer and the shelf life, so that's, I think that's where we're really different."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:27:52",
+      "text": "Mm. Yes. That's what I thought."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:27:59",
+      "text": "Can I ask, how many people would use it? Like, Mads and Sofie?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:28:14",
+      "text": "Mads and Sofie. And me, I want to look at it. I'm a nerd, I like dashboards. [laughter] And maybe our wholesale person, Line, for the shops."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:28:40",
+      "text": "Cool. And we don't charge per user anyway, so everyone can look. [dog barking] Oh, is that, is that the postman again?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:29:00",
+      "text": "That's the neighbour's cat. He hates the cat even more. Pebber, kom her. Kom. Good boy. Sorry!"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:29:21",
+      "text": "[laughter] Honestly, it's the best meeting I've had all week. Okay, so what I'd love to suggest, Freja, is a proper demo with Priya. She's amazing. And if you could send us an export from Shopify, like the last eighteen months or two years of orders, she can actually put your products in, so you see your own serum and your own balm in the system, not some made-up demo company."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:30:19",
+      "text": "Oh, with our own data? Yes! That would be amazing. How long does that take?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:30:34",
+      "text": "If you can send the export this week, we could do it in two weeks. Like, Wednesday the second of September?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:30:53",
+      "text": "Let me look. My calendar is a disaster. [laughter] Second of September. I have the photographer in the morning. Afternoon? One o'clock?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:31:20",
+      "text": "One o'clock works. And maybe bring Mads, if he can? Since he's the one living in the Google Sheet."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:31:37",
+      "text": "I'll ask him. He's very skeptical of software people. No offence. [laughter] He thinks everyone wants to sell us something."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:31:56",
+      "text": "[laughter] None taken. I mean, he's not wrong, I do want to sell you something. But only if it actually helps."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:32:13",
+      "text": "[laughter] Okay, that's honest. I'll tell him that."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:32:23",
+      "text": "Great. So I'll send you a short recap, and a one-pager about us you can show Mads, and Priya will send you a little guide for the export, what columns we need. It's like five minutes in Shopify."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:32:54",
+      "text": "Perfect. Oh, and can I show you something? Wait. I'm holding it up. This is the serum. The Havtorn. Can you see it? It's orange because of the sea buckthorn."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:33:21",
+      "text": "Oh, that's beautiful. The bottle's gorgeous. Is that glass?"
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:33:30",
+      "text": "Glass, and the pipette is from recycled plastic. We just did refill pouches as well. We entered them for a packaging award in September, fingers crossed. I'll send you one. The serum, I mean, not the award. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:34:04",
+      "text": "[laughter] I'll take either. My partner will be thrilled. Okay, Freja, this was so lovely. Thank you."
+    },
+    {
+      "speaker": "Freja Kjær",
+      "timestamp": "00:34:21",
+      "text": "Thank you Marcus! You're very easy to talk to. I'm so excited. Okay. Pebber says bye. [dog barking]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:34:38",
+      "text": "[laughter] Bye Pebber! Talk soon, Freja. Hej hej."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Send recap and the one-pager for Mads",
+      "due": "2026-08-19"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send Freja the guide for the Shopify order export",
+      "due": "2026-08-20"
+    },
+    {
+      "owner": "Freja Kjær",
+      "description": "Send 18-24 months of Shopify order data (D2C and B2B)",
+      "due": "2026-08-25"
+    },
+    {
+      "owner": "Freja Kjær",
+      "description": "Invite Mads to the demo on 2 September",
+      "due": "2026-08-25"
+    }
+  ],
+  "repNotes": "LOVE her. Super warm, dog barking the whole time (Pebber the dachshund, ha).\nReal pain: 1,900 jars balm in the bin (DKK 310k), serum out 5 wks (DKK 1.2M lost). MOQ 2,000, 8-10 wk lead time, 12 mo shelf life, shops want 9 mo left.\nBudget: 'max 100k DKK/yr'. Hmm. Will figure out pricing later, startup-ish deal.\nBoard has angels since March, 'won't be big'.\nDemo w Priya 2 Sep 13:00 on their Shopify data. Bring Mads (skeptical of software ppl)."
+}

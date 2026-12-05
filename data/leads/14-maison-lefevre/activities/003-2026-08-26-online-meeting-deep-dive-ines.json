@@ -1,0 +1,512 @@
+{
+  "id": "a-14-003",
+  "leadId": "lead-14",
+  "type": "online_meeting",
+  "date": "2026-08-26T10:00:00+02:00",
+  "title": "Deep-dive on the seasonal workbook with Ines; Gabriela confirms the budget",
+  "ownerId": "tm-daniel",
+  "summary": "Before leaving early, Gabriela confirms an approved budget ('We have 110,000 a year for this', implementation from Vincent's project budget) and a timeline: demo in September, Ghent visit with Laurent, decision in October. Ines Peeters walks Daniel through her 41-tab workbook: seven boutique clusters, the hand-shifted Easter weeks, a 'Laurent factor' column on new launches, sale-or-return department stores and a foil supplier whose ten-week lead time is really twelve to fourteen. Ines worries about a black box; agrees to export three years of Valentine's and Easter data for Priya.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Zoom",
+  "scheduledMinutes": 60,
+  "durationMinutes": 62,
+  "participants": [
+    {
+      "name": "Gabriela Rossi",
+      "title": "Operations Director",
+      "side": "prospect",
+      "personId": "p-14",
+      "leftEarly": true
+    },
+    {
+      "name": "Ines Peeters",
+      "title": "Supply Planner",
+      "side": "prospect",
+      "personId": "s-14-4"
+    },
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    }
+  ],
+  "agenda": [
+    "Budget and timeline (Gabriela, first 25 minutes)",
+    "How a season is planned today: the workbook (Ines)",
+    "New launches, shelf life, packaging",
+    "Data available for a tailored demo",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Zoom (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:00:03",
+      "text": "Morning, Gabriela. You look like someone who's been in Liguria."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:00:23",
+      "text": "Three weeks. I ate focaccia every day and I did not open my laptop once. Okay, twice. Good morning, Daniel. Ines is joining, she's in Ghent today. Ines? Ines, you're there?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:01:03",
+      "text": "Yes. Sorry. Goedemorgen. I had the wrong link, there were two links."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:24",
+      "text": "That's my fault, I sent an update. Good morning, Ines, nice to meet you. Thank you for giving up an hour."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:01:54",
+      "text": "It's okay. It's quiet now. In three weeks it's not quiet."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:02:15",
+      "text": "Okay. I have until twenty-five past and then I'm with the auditors, so I do my part first. Two things, Daniel. First, the budget. I presented to Laurent and Vincent before the summer and we finished it last week. We have one hundred ten thousand a year for this. That's the subscription, in my operations budget for twenty twenty-seven. The implementation is a project budget, that's Vincent's, separately."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:03:31",
+      "text": "That's very clear, thank you. A hundred and ten a year for the subscription, implementation from Vincent's project budget."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:03:59",
+      "text": "And please don't tell Sophie I told you a number. [laughter] I'm joking. Half joking. She will ask you for a discount anyway, that's her job, it's not about the money we have."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:04:41",
+      "text": "I'll have forgotten it completely the moment procurement walks in."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:05:01",
+      "text": "Good. Second, the timeline. I want a decision in October. So: a demo in September, with your colleague, on seasonal products. Then Laurent wants to meet you. Come to Ghent, see the atelier, meet him, he will feed you. Then a proposal beginning of October, decision end of October, signature beginning of November, and you start in the middle of November like you said."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:06:13",
+      "text": "That works. For the demo, Priya Raman, our solutions engineer, is free on the ninth or the tenth of September. And for Ghent, the end of September?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:06:49",
+      "text": "Ninth, Wednesday, Teams please, our IT prefers Teams. Ghent the twenty-fifth, it's a Friday, Laurent is in Ghent on Fridays. I'll send both. Who else should come to the demo?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:07:28",
+      "text": "Ines, obviously. And if Vincent could join for twenty minutes at the end, Priya can show the money side of the seasons. You said he only speaks euros."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:08:05",
+      "text": "Only euros. Okay, I'll ask him. And Sophie comes to Ghent, not to the demo. She doesn't need to see the software. She needs to see you."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:08:41",
+      "text": "I'll wear a tie. Ines, over to you? Gabriela told me you'd bring the real workbook, not a cleaned-up one."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:09:10",
+      "text": "It's the real one. I'll share. Can you see? Ah, no, that's my, that's my mail. Wait. Now?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:09:38",
+      "text": "Now I can see a spreadsheet with a lot of tabs. Very nice colours."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:10:01",
+      "text": "The colours are the seasons. Green is Easter, red is Christmas, pink is Valentine's. Blue is the normal assortment, the pralines. So I start here. Tab one is the export from SAP, the sales per SKU per week per channel, three years. Every Monday I paste the new week. Tab two is the boutiques. I don't plan forty boutiques one by one, I group them in seven clusters. Brussels, Antwerp-Ghent, Wallonia, Netherlands, Paris, rest of France, and London."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:11:27",
+      "text": "Seven clusters. How did you choose them?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:11:44",
+      "text": "By how they sell, more or less. Brussels sells to tourists, so it's different. Wallonia buys bigger boxes. London is, eh, London buys everything with gold on it. [laughter] It's true. And the clusters are how the trucks go."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:12:31",
+      "text": "It's true about London."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:12:45",
+      "text": "Then the seasons. For Easter, tab eighteen is last year per SKU, and tab nineteen is the Easter shift. Easter twenty twenty-six was the fifth of April, next year the twenty-eighth of March, so I move every week, by hand, eight days. And not everything moves. The pralines don't move. The bunnies move. The eggs for the department stores move less, because they buy earlier."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:13:58",
+      "text": "So you have a rule in your head about what moves with Easter and what doesn't."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:14:24",
+      "text": "In my head and in the comments. There are a lot of comments. Then tab twenty-two is the department-store pre-orders. They order in November for wave one. Two of them have sale or return on the seasonal range. So what they buy is not what they sell. In April some of it comes back."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:15:26",
+      "text": "Which ones, if I may ask? Not names, just how much of the department-store volume."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:15:50",
+      "text": "Two of the twenty-five accounts, but they're big. Maybe a third of the department-store Easter volume. And what comes back after Easter, it's already, eh, close to the eight weeks. So it goes to the outlet."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:16:35",
+      "text": "That's in the two point three million, Daniel. The returns."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:16:55",
+      "text": "So for those two accounts the real demand signal is their sell-out, not their orders. Do they share sell-out?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:17:23",
+      "text": "One does, by email, every week. The other one, no. We see it when it comes back."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:17:49",
+      "text": "Okay. And the new products? Gabriela mentioned the Easter range has about a hundred and forty SKUs and a lot of them are new every year."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:18:25",
+      "text": "Yes. So for a new product I take the most similar product from last year. Same size, same price, more or less. And I take its curve. Then I put a factor. Tab twenty-five. And then there is this column."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:19:13",
+      "text": "The column called 'LF'?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:19:27",
+      "text": "Yes. [pause] Gabriela, can I say it?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:19:44",
+      "text": "[laughter] You can say it. Don't put it in writing, Daniel."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:20:04",
+      "text": "LF is the Laurent factor. When Laurent loves a launch, he adds. Usually twenty-five percent. Sometimes more. He comes to Ghent and he holds it and he says, this one will fly. And then I add the factor."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:20:51",
+      "text": "And does it fly?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:21:05",
+      "text": "Sometimes. The Valentine's heart last year, the raspberry one, he said it will fly. It flew, but not twenty-five percent. We had, eh, a lot left."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:21:40",
+      "text": "To be fair to Laurent, sometimes he is right and Ines is too careful. He was right about the gin pralines for London."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:22:12",
+      "text": "That's true. I was wrong on the gin."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:22:29",
+      "text": "This is exactly the conversation I want the software to have, actually. Not 'Laurent is wrong', but 'here's what the look-alike launches did, here's the range, and here's what your factor did to the result last time'. Laurent can still add twenty-five percent. He just does it knowing what it cost the last three times."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:23:33",
+      "text": "If you say it like that to Laurent, he will like you. If you say 'the machine knows better', he will throw a praline at you. Okay, I have to go to my auditors. Ines, show him wave three. Daniel, I'll send the invitations for the ninth and the twenty-fifth today."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:24:32",
+      "text": "Thank you, Gabriela. Good luck with the auditors."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:24:50",
+      "text": "They need the luck, not me. Ciao."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:25:15",
+      "text": "Okay. So. Wave three. You know about the waves?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:25:38",
+      "text": "Gabriela explained: wave one from mid-January for the department stores and wholesale, wave two from mid-February for the boutiques and airports, wave three in March as the top-up."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:26:24",
+      "text": "Yes. For wave three I look at the first three weeks of the boutiques, how fast the bunnies are going, tab thirty. I compare with last year at the same distance from Easter. And then I make a number, and Bart in Ghent says how much he can make with the line he has free, and Laurent says a number, and Gabriela decides. It's one meeting, on a Thursday, and it's a bit, eh, loud."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:28:07",
+      "text": "How many decisions are in that meeting? SKUs, I mean."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:28:31",
+      "text": "For wave three maybe forty SKUs. The big ones. The small ones I just do."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:29:02",
+      "text": "And then after Easter, do you look back at what wave three should have been?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:29:32",
+      "text": "I try. Tab thirty-eight. But after Easter it's already Christmas packaging, so honestly, not so much. I write a note for next year. Next year I read the note and I do the same thing."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:30:27",
+      "text": "[laughter] That's very honest. Can we talk about shelf life for a minute? Gabriela said six to nine months and the boutiques pull at eight weeks before best-before."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:31:13",
+      "text": "Yes. The pralines with fresh cream are shorter, but those are not seasonal, we make them every week. The seasonal figures are solid chocolate or hollow, so six to nine months. In SAP we have the batches with the best-before. The problem is not the date, the problem is what goes first. Wavre sometimes sends the new batch before the old batch because the new one is in front. And London, the stock in Dartford, it's two days in the truck and sometimes a week in customs, so I send older batches to Belgium and newer to London. If I remember."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:33:27",
+      "text": "That's the first-expiry-first-out piece in Fresh, and the sellable-life idea: the model plans on the date the product stops being sellable in a boutique, so best-before minus your eight weeks, and minus the transit for London."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:34:23",
+      "text": "Minus the customs. Customs is not, eh, plannable."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:34:45",
+      "text": "Nothing about customs is plannable. But we can plan on a distribution of transit times rather than a single number, same as for suppliers. Speaking of which: packaging. Gabriela said ten to fourteen weeks."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:35:38",
+      "text": "The foil supplier in Italy says ten weeks. It's twelve. In summer it's fourteen because, eh, Italy closes in August. Gabriela will say it's not true but it's true. The boxes from the printer are eight to ten weeks. So for Easter I order foil in October and boxes in November. I order for the plan plus fifteen percent, because if I don't have foil I can't sell a bunny, and foil is cheap compared to chocolate."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:37:24",
+      "text": "So you buffer the cheap thing to protect the expensive thing. That's rational. Does the leftover foil get used the next year?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:38:02",
+      "text": "If the design doesn't change. Laurent changes the design. [laughter] So, no, mostly."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:38:30",
+      "text": "Of course he does. How much time does all this take you? A season, start to finish."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:39:03",
+      "text": "In pre-season, three days a week. For Christmas that's October, November. For Easter and Valentine's, December and January. Together. And Tom helps, but Tom does the pralines and the normal orders. The seasons are me."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:39:57",
+      "text": "Can I ask you something directly, Ines? What would make you not want a tool like ours?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:40:30",
+      "text": "[pause] If it decides for me. If it's a black box, and it gives a number, and then I have to explain to Laurent a number I don't understand. Laurent is already a black box. [laughter] Sorry. I don't need two."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:41:32",
+      "text": "That's a very fair worry and I'd rather you said it now. Two things. Every forecast has a view we call 'Why this number?'. It breaks the number into the baseline, the seasonality, the holiday effect, promotions, price, so you can see what's driving it and disagree with a specific part. And nothing gets ordered without a planner approving it. You work a queue, exceptions first, so the forty big decisions come to the top and the four hundred boring ones you approve in bulk."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:43:27",
+      "text": "And if I change the number?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:43:47",
+      "text": "Then it's your number, and the system remembers that you changed it. Over time it tells you whether your changes made the forecast better or worse. We call it forecast value added. It's reported per team, and per person can be switched off, because nobody wants a league table."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:44:58",
+      "text": "Can we keep it on for Laurent?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:45:19",
+      "text": "[laughter] I'm going to pretend I didn't hear that, for both our sakes."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:45:47",
+      "text": "It's okay. He would think it's funny. Maybe."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:46:08",
+      "text": "Let me ask about data, because that decides what Priya can show you. For the demo on the ninth she'll use our demo environment, set up with a seasonal confectionery category, so you'll see the mechanics. For Ghent, with Laurent, I'd like her to show something on your own products. Would you be able to export, say, three years of weekly sales for the Valentine's and Easter ranges, by SKU and by cluster, plus a few attributes per product?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:47:56",
+      "text": "Which attributes?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:48:11",
+      "text": "Price, weight or pack size, the range family, whether it's new that year, the launch date. And if you're willing, the Laurent factor column. Anonymised is fine. We'll sign an NDA first."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:49:02",
+      "text": "I can do that. Three years is twenty twenty-four to twenty twenty-six. The product names I can replace with codes. Do you want the production quantities also? What we made?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:49:50",
+      "text": "Yes, please. What you made, what you sold, what came back or went to the outlet. That's what lets Priya say: here's what the model would have forecast for a launch, as if it were the first of December, and here's what actually happened."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:50:56",
+      "text": "Like a test. Pretend you don't know."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:51:16",
+      "text": "Exactly like a test. Priya calls it pretending it's a Monday a year ago. Which Valentine's launch would be the most interesting? The raspberry heart?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:51:59",
+      "text": "The Cœur Framboise, yes. Twenty twenty-six. That's the one Laurent loves most. And where we had the most left. If your machine gets that one right, Laurent will listen. If it gets it wrong, eh, he will also listen, but differently."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:53:01",
+      "text": "No pressure, then. I'll tell Priya. When could you send the export?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:53:27",
+      "text": "Next Friday? The fourth. I need to ask Gabriela for the NDA first, she signs those."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:53:59",
+      "text": "I'll send the NDA today. One more question about the tills, because it matters for the daily data. Gabriela said a boutique sometimes doesn't post its sales for two days."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:54:47",
+      "text": "Yes. Mostly the small ones in France. The internet. Then I see zero on Tuesday and double on Wednesday. I know it, so I correct it in my head."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:55:35",
+      "text": "The model can learn that too, if we flag missing days rather than reading them as zero sales. Worth doing properly at the start. Is there anything you'd want Priya to show you on the ninth that I haven't mentioned?"
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:56:35",
+      "text": "The suppliers. The foil. If I can see how late they really are, not what they say. And wave three. How would I do wave three in your system."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:57:22",
+      "text": "Lead time per supplier as a distribution, and wave three as a scenario. Both noted. I'll make sure Priya has seen your clusters and the sale-or-return accounts before she builds anything."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "00:58:12",
+      "text": "Okay. Thank you. It was, eh, less painful than I thought."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:58:38",
+      "text": "That's the nicest thing anyone's said to me this month. Let me read back the actions, because I suspect Gabriela will ask whether I did. I send the NDA today. You send the export by Friday the fourth: three years of Valentine's and Easter by SKU and cluster, attributes, produced, sold, returned, and the LF column if you're brave. Gabriela sends invitations for the demo on the ninth on Teams and for Ghent on the twenty-fifth. Priya prepares a seasonal demo, with the suppliers and wave three."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "01:00:35",
+      "text": "Yes. I'm brave. I'll send the LF column."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "01:00:57",
+      "text": "Thank you, Ines. Enjoy the quiet while it lasts."
+    },
+    {
+      "speaker": "Ines Peeters",
+      "timestamp": "01:01:20",
+      "text": "Three weeks. Dag."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send mutual NDA to Gabriela so Ines can share data",
+      "due": "2026-08-26"
+    },
+    {
+      "owner": "Ines Peeters",
+      "description": "Export three years (2024-2026) of weekly Valentine's and Easter sales by SKU and boutique cluster, with product attributes, production quantities, returns and outlet volumes, and the 'LF' column",
+      "due": "2026-09-04"
+    },
+    {
+      "owner": "Gabriela Rossi",
+      "description": "Send invitations for the Teams demo on 9 September (ask Vincent to join for the last 20 minutes) and the Ghent visit on 25 September with Laurent and Sophie",
+      "due": "2026-08-26"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Prepare the seasonal demo: Easter shift, sellable life and FEFO, supplier lead-time distributions (foil), wave-three scenario in euros; then the look-alike backtest of the 2026 Cœur Framboise launch on Maison Lefèvre data for Ghent",
+      "due": "2026-09-08"
+    }
+  ],
+  "repNotes": "BUDGET: 'We have 110,000 a year for this' (Gabriela). Subscription only; impl from Vincent's project budget. Approved. Don't wave it at Sophie.\nTimeline: demo 9 Sep (Teams), Ghent 25 Sep w/ Laurent + Sophie, proposal early Oct, sign early Nov. Qualified.\nInes: the real planner, precise, funny once she relaxes. Fears black box. 'Laurent is already a black box.'\nLF column = Laurent factor, +25% on launches he loves. Cœur Framboise 2026 = test case for Ghent. Handle with care.\nSale-or-return at 2 dept stores (~1/3 of dept-store Easter volume). Foil supplier: says 10 wks, is 12-14."
+}

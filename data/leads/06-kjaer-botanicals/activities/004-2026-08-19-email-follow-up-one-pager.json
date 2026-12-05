@@ -1,0 +1,22 @@
+{
+  "id": "a-06-004",
+  "leadId": "lead-06",
+  "type": "email",
+  "date": "2026-08-19T09:05:00+02:00",
+  "title": "Marcus follows up with a recap and the one-pager",
+  "ownerId": "tm-marcus",
+  "summary": "Marcus recaps the discovery meeting (expiry waste, serum stockout, Mads's Google Sheet), attaches the one-pager for Mads and confirms the demo with Priya on 2 September. The budget ceiling Freja mentioned is not in the recap.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": ["mat-one-pager"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-06-demo-request",
+  "direction": "outbound",
+  "from": { "name": "Marcus Ek", "email": "marcus.ek@tideline.example" },
+  "to": [{ "name": "Freja Kjær", "email": "freja@kjaerbotanicals.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Re: Your demo request: let's talk!",
+  "body": "Hej Freja,\n\nThank you for yesterday, and say hi to Pebber (head of security) from me!\n\nHere's what I took away:\n\n- 380 products, about 60% online (DK, SE, DE) and about 120 stockists through Shopify B2B\n- Batches of minimum 2,000 units from Kolding, 8-10 weeks lead time, 12-month shelf life, and stockists want 9 months left, so the wholesale window is short\n- 1,900 jars of winter balm thrown away last year (about DKK 310,000 at cost), and the Havtorn Serum out of stock for five weeks after the video (about DKK 1.2M in lost sales)\n- Planning is Mads's Google Sheet on Sunday evenings\n- Your goals: zero jars in the container, a plan instead of panic when something goes viral, and Mads gets his Sundays back\n\nAs promised, attached is our one-pager, \"Tideline at a Glance\", for Mads. It's short, I promise.\n\nPriya (cc) will send you a little guide for the Shopify export today. If you can get it to us by Tuesday next week, she'll load your own products for the demo on Wednesday 2 September at 13:00. Invite is on its way, and Mads is very welcome!\n\nHave a lovely week,\nMarcus\n\nMarcus Ek\nAccount Executive, Tideline\n+46 70 174 06 23\nmarcus.ek@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "id": "a-13-004",
+  "leadId": "lead-13",
+  "type": "online_meeting",
+  "date": "2026-08-20T13:00:00+02:00",
+  "title": "Discovery with Erik Nyström and Fredrik Åberg",
+  "ownerId": "tm-sofia",
+  "summary": "Elin hands over to Sofia. Fredrik shares his Power BI dashboards: about 1,400 inter-branch transfers a month (roughly SEK 3.5M a year), SEK 28M of stock unsold for 12 months, service around 94% on top-500 items. Erik confirms budget ('we have the money, the question is whether it works'), says he decides with Camilla checking the numbers, and wants a decision in September. A demo in Västerås on 3 September, on 24 months of data from two branches, is agreed.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 44,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Elin Sjöberg",
+      "title": "Sales Development Representative",
+      "side": "seller",
+      "personId": "tm-elin",
+      "leftEarly": true
+    },
+    {
+      "name": "Erik Nyström",
+      "title": "CEO and co-owner",
+      "side": "prospect",
+      "personId": "p-13"
+    },
+    {
+      "name": "Fredrik Åberg",
+      "title": "Logistics Manager",
+      "side": "prospect",
+      "personId": "s-13-2"
+    }
+  ],
+  "agenda": [
+    "Introductions (Elin hands over)",
+    "The six branches: how ordering and transfers work today",
+    "Fredrik's numbers",
+    "What good looks like by spring 2027",
+    "Budget, decision and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:00:03",
+      "text": "Hi everyone! Erik, Fredrik, welcome. This is Sofia Lindgren, who I told you about. I'll just say hello and then leave you to it."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:00:32",
+      "text": "The persistent one. [laughter] Hej Elin. Hej Sofia. Fredrik is here next to me, we're in my office. You'll see two heads."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:00:59",
+      "text": "Hi. Fredrik."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:03",
+      "text": "Hi both, nice to meet you. Erik, I hear Elin had to call you four times."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:01:22",
+      "text": "Four. I told my sales team about it on Monday. If they followed up like that we'd have twice the revenue. [laughter]"
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:01:49",
+      "text": "I'll take that and leave on a high. Good luck, Sofia. Bye!"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:04",
+      "text": "Thanks Elin. Okay. Erik, I know you like short meetings, so I'll keep this to forty-five minutes or less. Is it okay if I record it, just for my notes? Then I'd like to understand how the branches work today, look at Fredrik's numbers, talk about what good would look like by spring, and then how you'd make a decision. Sound right?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:03:17",
+      "text": "Record. Sounds right. Short is good."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:26",
+      "text": "Then give me the two-minute version of Nyström Bygghandel."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:03:37",
+      "text": "My grandfather started it in 1952 with a horse, a cart and a sawmill contract. My father grew it, I'm the third. Six branches in Mälardalen: Västerås, that's here, with the big timber yard, then Eskilstuna, Enköping, Köping, Sala and Strängnäs. Two hundred and ten people. Last year nine hundred and eighty million kronor. About two thirds to professional builders, one third private customers. Sixteen thousand items, from timber and plasterboard to screws and drill bits. The building market is slow, housing starts are down, so the builders are doing smaller jobs and they want everything yesterday. And our margins are, uh, let's say they're thinner than my father's."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:44",
+      "text": "And on the phone with Elin you said every branch manager is a king."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:06:02",
+      "text": "[laughter] She wrote that down? Yes. Each branch manager orders his own stock. Or her own, we have two women. They know their customers, that's good. But they don't look at the other branches. So you get Köping out of plasterboard on a Friday and Enköping with a full pallet. And then they call each other, or they call Fredrik, and a truck goes. Fredrik, show her."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:07:20",
+      "text": "Okay, I'll share my screen. [pause] Do you see a Power BI dashboard?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:36",
+      "text": "I see it. That's a very nice dashboard."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:07:47",
+      "text": "Thanks. I built it in the evenings. [laughter] So this is transfers between branches. Last twelve months, about fourteen hundred a month on average. Most of them are small, a few bags, a few boards. I calculated the cost with driver hours, truck kilometres and handling at both ends, it's about three and a half million kronor a year. And this is the part that annoys me: about a third of the transfers go one way one week and the other way two weeks later."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:26",
+      "text": "The same item going back and forth?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:09:36",
+      "text": "Same item, same two branches. Because the first branch over-ordered, sent the surplus, and then ran out. It's, uh, it's a bit embarrassing."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:10:04",
+      "text": "It's very embarrassing. Show her the dead stock."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:10:14",
+      "text": "This page. Stock with no sale in twelve months, per branch. Total about twenty-eight million kronor. Some of it is fine, seasonal things, special doors that someone ordered and never picked up. But most of it is just, people ordered it because the min-max said so, and the min-max was set years ago."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:17",
+      "text": "How old are the min-max levels, roughly?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:11:26",
+      "text": "In some branches 2021. In Sala, uh, I don't think anyone has touched them since we opened. They're in BYGGA, that's our ERP, from Mälarsoft. You can change them, but nobody has time to change sixteen thousand items times six branches."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:15",
+      "text": "Ninety-six thousand min-max pairs. Nobody has time for that. And the other side, stockouts?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:12:32",
+      "text": "Here. Service level on the top five hundred items for trade customers, about ninety-four percent across the branches. Strängnäs worst, Västerås best, because Västerås has the yard. The ones that hurt are the basics. Plasterboard, insulation, 45 by 95, screws. When a builder comes at seven and we don't have it, he drives to the competitor, and next time he goes there first."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:13:46",
+      "text": "That's the thing that keeps me awake. Not the twenty-eight million. The builder who drives to the competitor. You lose him for a year."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:15",
+      "text": "That's an important distinction. So the dead stock is the cost you can see, and the lost builder is the one you can't."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:14:43",
+      "text": "Exactly. Camilla, my sister, she's CFO, she sees the twenty-eight million. I see the builder."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:02",
+      "text": "Fredrik, these dashboards are honestly better than what most companies three times your size have. What's missing? Why isn't this enough?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:15:27",
+      "text": "Because it shows the problem afterwards. I can see that Köping ran out on Friday. I can't see on Tuesday that Köping will run out on Friday. And I can't tell the branch manager how much to order or where to take it from. I can see the problem in Power BI, I can't fix it in Power BI. I don't have, uh, an engine."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:43",
+      "text": "'I don't have an engine' is about the best description of what we do that I've heard. Can I explain in two minutes what the engine would be, and then you tell me where it doesn't fit?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:17:27",
+      "text": "Two minutes."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:31",
+      "text": "Every night, Tideline takes sales, stock and orders from BYGGA and forecasts, per item and per branch, what will sell in the coming days and weeks. Building season, holidays, the weather where it matters, trends. For the slow items, the long tail, there are separate models built for items that sell twice a month, because normal forecasting falls apart on those. Then it makes proposals. First it looks at whether another branch has stock that won't sell, and proposes a transfer. Then it proposes purchases from suppliers, with lead times, pack sizes and pallet sizes. The branch manager sees a queue, the unusual lines first, and approves or changes. Nothing is ordered without a person approving it. And Fredrik, all of it can go straight into Power BI, so your dashboards get an engine underneath instead of being replaced."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:20:12",
+      "text": "So my dashboards stay?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:20:18",
+      "text": "Your dashboards stay. They'd get better data."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:20:28",
+      "text": "Okay. Then I like it already. [laughter]"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:20:37",
+      "text": "A technical question, sorry Erik. The long tail. More than half of our sixteen thousand items sell less than once a week per branch. Drill bits, special hinges, door handles. When I tried a simple forecast in Excel on those, it said zero point three every day, which is useless. How do you handle that?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:21:42",
+      "text": "That's exactly the right question. For items like that we don't try to forecast the day, we forecast the probability that someone buys one in the next lead time, and how many when they do. Then the question becomes: should Sala hold one or two of this hinge, or none and get it from Västerås when someone asks? Our solutions engineer, Priya, can show you that on your own items. It's the part of the system I'd say is most underrated, and for a builders' merchant it's half the inventory."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:23:27",
+      "text": "And for those, maybe the answer is that only Västerås should stock it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:23:43",
+      "text": "Very often, yes. One branch holds the slow item for the region and the others get it as a transfer on request. That's a decision you make per item group, and the system then plans it that way. It's usually where a good chunk of the dead stock goes away."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:24:42",
+      "text": "Twenty-eight million worth of hinges in six places instead of one. [laughter] Camilla will love that slide."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:25:03",
+      "text": "And the kings? The branch managers. They'll say my customers are different."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:25:18",
+      "text": "They'll be partly right. Every branch has its own pattern, and the forecast is per branch, so it learns that Sala sells more garden timber and Strängnäs more renovation. Where they know something the system doesn't, a builder starting a big job next week, they change the proposal and say why. We track whether those changes improve things. Usually the branch managers turn out to be very good at exactly the things a system can't know, and the system takes over the boring ninety percent."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:26:57",
+      "text": "The boring ninety percent. Hm. They'd like that. Some of them. Anders in Köping won't like anything. [laughter]"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:27:20",
+      "text": "Anders still writes orders on paper first."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:27:29",
+      "text": "Then Anders is a very important person in the project. The ones who resist the most are usually the ones who care the most. How do the suppliers work, Fredrik? Are purchasing agreements central or per branch?"
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:28:13",
+      "text": "Central agreements for the big things, timber, boards, insulation. Erik did that when he was head of purchasing. But each branch places its own orders. Lead times, plasterboard three to five days, insulation about a week, fixings two to three days from the wholesaler. Tools from abroad, eight to twelve weeks. And timber, the other branches mostly get it from the yard in Västerås, as transfers, and the yard orders from the sawmills."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:38",
+      "text": "So the Västerås yard is a bit like a central warehouse for timber. That's important, we'd model it as a supplying location for the other five. Okay. What would good look like by spring? You said plasterboard at seven in the morning."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:30:28",
+      "text": "Plasterboard at seven, every branch. Half the transfers, the stupid ones at least. And the twenty-eight million down, Camilla will want a number, let's say a third. And I want it working before the spring season. March, April, that's when the builders start again properly. If it's not working by then, it's a year lost."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:31:33",
+      "text": "And for me, one picture. Today I have six branches and six truths."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:49",
+      "text": "Six branches and six truths. You two should write our marketing. [laughter] Can I ask about budget and how you'd decide? I know it's a bit early."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:32:22",
+      "text": "Let me save you the dance. We have the money. The question is whether it works. Elin said seventy-two thousand euros a year for something our size. That's fine, if it works. If it doesn't work, it's too expensive at any price."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:33:11",
+      "text": "That's the clearest answer to that question I've had this year. And yes, for six branches and sixteen thousand items it would be our Growth tier, seventy-two thousand euros a year, plus a one-off implementation, probably around the lower-middle of twenty to thirty-five thousand euros, since BYGGA would be a file integration. No per-user fees. So the question is whether it works. How would you like to find out?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:34:32",
+      "text": "Show me. On our data. Not on a, a pretend shop."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:34:46",
+      "text": "That's what I'd suggest too. Fredrik, could you send us a data extract for two branches? Say Västerås and Eskilstuna, twenty-four months, sales per item per day, stock, purchase orders and transfers. Then our solutions engineer, Priya, builds the demo on your own items. And we come to Västerås and show it."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:35:47",
+      "text": "I can send it tomorrow morning. I have the queries already, for my dashboards."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:36:05",
+      "text": "Tomorrow morning. [laughter] Okay. I'll send an NDA this afternoon and Priya will send you an SFTP link. And who decides, Erik, when you've seen it?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:36:36",
+      "text": "I decide. Camilla checks the numbers. If Camilla says the numbers are wrong, I don't decide. [laughter] So Camilla should come to the demo. She'll ask about money. She asks good questions, annoying ones."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:37:17",
+      "text": "Annoying questions are the best ones to get early. When could we do the demo? Priya would need about a week and a half with the data."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:37:49",
+      "text": "Thursday the third of September. Morning. Here in Västerås. I'll show you the yard. Bring boots, it always rains when someone visits."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:38:16",
+      "text": "The third, morning, Västerås, boots. Half past nine?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:38:27",
+      "text": "Half past nine. Fredrik, book Camilla. And if the demo is good, we decide in September. I don't do long processes. My father did a computer project in 2004 that took two years and when it was done nobody used it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:39:15",
+      "text": "Then let's make sure that doesn't happen twice. I'll be honest about the timing so we plan it properly: from signature, our implementation is about twelve weeks for a setup like yours. So if you decided in September or early October, you'd be live in January or February, before the spring."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:40:15",
+      "text": "Good. That's what I wanted to hear. Anything else?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:40:27",
+      "text": "Two quick ones. Is anyone else looking at this for you, another vendor, a consultant?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:40:46",
+      "text": "No. Fredrik thought about building something himself in Power BI, but he has a day job."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:41:06",
+      "text": "And I'd need a forecasting engine. Which I don't have. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:41:20",
+      "text": "And the second: is there anything that could stop this, even if the demo is great? Something in the business, an ERP change, an acquisition?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:41:50",
+      "text": "No ERP change. BYGGA stays, we're too small to change ERP for fun. No acquisitions, unless someone wants to buy us, and nobody can afford us. [laughter] What could stop it is if it doesn't work. And if Camilla says no."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:42:38",
+      "text": "Then we'll make sure it works and Camilla has her numbers. I'll send a short summary today, the NDA, and an invitation for the third. Thank you both, that was the most efficient discovery meeting I've had in a long time."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:43:27",
+      "text": "Forty-four minutes. You promised forty-five. I like that. Hej då."
+    },
+    {
+      "speaker": "Fredrik Åberg",
+      "timestamp": "00:43:40",
+      "text": "Thanks, bye. I'll send the data tomorrow."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send summary, NDA and invitation for the demo in Västerås on 3 September at 09:30",
+      "due": "2026-08-20"
+    },
+    {
+      "owner": "Fredrik Åberg",
+      "description": "Send 24 months of data for Västerås and Eskilstuna (sales per item per day, stock, purchase orders, transfers)",
+      "due": "2026-08-21"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send SFTP link to Fredrik and build the demo on Nyström data",
+      "due": "2026-09-02"
+    },
+    {
+      "owner": "Fredrik Åberg",
+      "description": "Invite Camilla Nyström to the demo",
+      "due": "2026-08-21"
+    }
+  ],
+  "repNotes": "Budget: 'We have the money, the question is whether it works.' Erik decides, Camilla checks numbers. Discovery AND qualified in one meeting.\nFredrik = rock star. Power BI on transfers (~1,400/mo, SEK 3.5M/yr, 1/3 go back and forth!), dead stock SEK 28M, service 94% top-500.\n'I can see the problem in Power BI, I can't fix it.' 'Six branches, six truths.'\nRisk: branch managers ('kings'). Anders in Köping writes orders on paper.\nDemo 3 Sep 09:30 Västerås, on THEIR data (2 branches). Camilla must be there. Bring boots."
+}

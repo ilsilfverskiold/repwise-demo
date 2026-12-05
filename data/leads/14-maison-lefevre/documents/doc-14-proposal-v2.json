@@ -1,0 +1,53 @@
+{
+  "id": "doc-14-proposal-v2",
+  "leadId": "lead-14",
+  "type": "proposal",
+  "title": "Tideline for Maison Lefèvre: revised proposal with agreed commercial terms",
+  "version": "2.0",
+  "date": "2026-11-24",
+  "authorId": "tm-daniel",
+  "status": "sent",
+  "summary": "Revised proposal reflecting the terms agreed on 20 November with Johan Berg: Growth + Fresh + Scenario for three years at 12% off (EUR 89,760/yr, EUR 269,280 subscription), implementation EUR 32,000 (50/50), TCV EUR 301,280. CPI cap 4%, 99.5% monthly availability with service credits, semi-annual billing without uplift in year one, reference and case study six months after go-live. Signature by 17 December; kickoff 5 January 2027; Easter fast lane live 12 February; full go-live 16 April. Liability for data-protection breaches open for legal.",
+  "sections": [
+    {
+      "heading": "What has changed since version 1",
+      "body": "Version 1 of 9 October assumed a signature by 6 November and a go-live on 12 February 2027 for the full scope. Following Sophie Claes's redlines of 6 November, the call of 13 November and the meeting of 20 November with Johan Berg (VP Sales, Tideline), Gabriela Rossi and Sophie Claes, this version records the agreed commercial terms and a revised plan for a signature by 17 December.\n\nBecause the kickoff moves from 16 November to 5 January, the plan now has two phases. An Easter fast lane puts forecasts and allocation for the Easter range in the planners' hands on 12 February, the same date as before, ahead of production wave 2. The rest of the scope (Replenish across the full range, Fresh rules for all channels and the first S&OP cycle in Scenario) goes live on 16 April 2027, after the Easter peak, so nothing changes in the middle of it."
+    },
+    {
+      "heading": "Objectives",
+      "body": "Unchanged from version 1: reduce seasonal write-offs (EUR 2.3M in 2025) by 20-25% in the first year after go-live; raise core praline availability in boutiques in peak weeks from 92% towards 97% and department-store fill rate from 94% towards 98%; forecast new seasonal launches from look-alike items; take the planners out of the 41-tab workbook; give Finance a view of each production wave in euros."
+    },
+    {
+      "heading": "Solution and scope",
+      "body": "Tideline Growth (Forecast, Replenish, Connect) with the Fresh and Scenario add-ons, as described in version 1. All 1,200 SKUs including seasonal one-offs; up to 10 planning locations (Ghent finished goods, the Wavre hub, the Dartford 3PL and seven boutique clusters); connectors for SAP Business One and Shopify; travel-retail sell-out by SFTP file. Replenishment to individual boutiques remains a phase-2 option at EUR 6,000 per year per additional 5 locations. Production scheduling at line level and raw-material MRP stay in Ghent and SAP Business One."
+    },
+    {
+      "heading": "Commercial terms (as agreed on 20 November 2026)",
+      "body": "Term: three years from 1 January 2027.\n\nSubscription at list: Growth EUR 72,000, Fresh EUR 12,000, Scenario EUR 18,000, total EUR 102,000 per year.\n\nDiscount: 12% on the subscription for the full three-year term, approved by Johan Berg, VP Sales, in exchange for a signature by 17 December 2026, the three-year commitment and the reference terms below. Subscription after discount: EUR 89,760 per year, EUR 269,280 over three years.\n\nImplementation: EUR 32,000 fixed, not discounted. 50% (EUR 16,000) at kickoff on 5 January 2027 and 50% (EUR 16,000) at full go-live.\n\nTotal contract value: EUR 301,280 excluding VAT and before indexation.\n\nIndexation: annual adjustment from 1 January 2028 linked to the Belgian consumer price index, capped at 4% per year.\n\nReference: Maison Lefèvre agrees to act as a reference customer and to work with Tideline on a case study six months after full go-live. Maison Lefèvre approves all published text and figures."
+    },
+    {
+      "heading": "Billing and payment schedule",
+      "body": "Year one (2027): subscription invoiced semi-annually in advance without the usual 3% uplift for phased billing: EUR 44,880 on 1 January 2027 and EUR 44,880 on 1 July 2027.\nYears two and three: subscription invoiced annually in advance on 1 January, EUR 89,760 plus indexation of at most 4%.\nImplementation: EUR 16,000 invoiced at kickoff, EUR 16,000 at full go-live.\nPayment terms: net 30 from invoice date. Invoices quote Maison Lefèvre's purchase-order number once supplier registration is complete."
+    },
+    {
+      "heading": "Service level and service credits",
+      "body": "Availability target: 99.5% per calendar month, excluding planned maintenance announced at least five working days in advance and carried out outside 07:00-20:00 CET.\nService credits: 5% of the monthly subscription fee for each 0.5 percentage point (or part of one) below 99.5%, capped at 20% of the monthly fee in any month. Credits are applied to the next invoice.\nTermination right: Maison Lefèvre may terminate for cause if availability falls below 98% in three consecutive months.\nSupport: business hours (08:00-18:00 CET) with a 4-hour response, a named Customer Success Manager and quarterly business reviews. During the Easter, Christmas and Valentine's production weeks of 2027, Tideline adds a named contact for the planners."
+    },
+    {
+      "heading": "Implementation plan",
+      "body": "5 January 2027: kickoff in Ghent with Gabriela, Ines Peeters, Bart Willems and the Tideline team.\nBy 22 January: SAP Business One and Shopify connectors live; three years of history loaded; data-quality report on boutique till data.\nBy 5 February: Easter range models built and backtested on Easter 2025 and 2026 with Ines; look-alike set-up for the new Easter launches; boutique clusters and sellable-life rules for the Easter range.\n12 February: Easter fast lane live for the planners (forecasts, P10-P90 ranges and allocation proposals for about 140 Easter SKUs), ahead of production wave 2 from 15 February and wave 3 from 8 March.\n28 March: Easter. Daily check-ins with the planners in the last three weeks.\n16 April: full go-live: Replenish for the full range, Fresh rules for all channels, Scenario.\nMay 2027: first monthly S&OP cycle in Scenario, starting with the Christmas 2027 pre-season and the packaging orders.\nJune 2027: post-Easter review of leftovers and availability against 2026."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "1. Contract signed by 17 December 2026.\n2. Ines Peeters is available two days a week from 5 January to 12 February; Bart Willems attends the S&OP design workshops in March and April.\n3. Read access to SAP Business One and Shopify by 8 January; the travel-retail operator supplies its weekly sell-out as a CSV file.\n4. Easter production wave 1 (from mid-January) is planned with the current process; Tideline supports waves 2 and 3 and allocation.\n5. Prices exclude VAT. Travel for workshops in Ghent and Wavre is included."
+    },
+    {
+      "heading": "Open item for legal review",
+      "body": "Limitation of liability for data-protection breaches. Tideline's position: general cap of 12 months' fees, and 2x annual fees for breaches of the DPA and confidentiality. Maison Lefèvre's position (6 November): general cap of 3x annual fees and no cap for data-protection breaches. To be settled between counsel; all other contract terms are as above."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "Maison Lefèvre's counsel to review the final MSA, SLA schedule and DPA. Legal call on the liability clause in the week of 7 December. Signature by Laurent Lefèvre and Vincent Dubois by 17 December 2026. Kickoff in Ghent on 5 January 2027.\n\nThe terms in this proposal are valid for a signature on or before 17 December 2026.\n\nDaniel Okafor, Senior Account Executive, Tideline. daniel.okafor@tideline.example, +44 7700 900 412."
+    }
+  ]
+}

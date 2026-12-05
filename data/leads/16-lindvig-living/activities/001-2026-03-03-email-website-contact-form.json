@@ -1,0 +1,20 @@
+{
+  "id": "a-16-001",
+  "leadId": "lead-16",
+  "type": "email",
+  "date": "2026-03-03T09:47:00+01:00",
+  "title": "Website contact form from Mette Kragh (Lindvig Living)",
+  "ownerId": "tm-marcus",
+  "summary": "System notification of a contact request through the website. Mette describes a bestselling sofa sold out for 11 weeks, long lead times from Poland and Vietnam and planning in one Excel, and asks roughly what Tideline costs for a company their size.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-16-web-form",
+  "direction": "inbound",
+  "from": { "name": "Tideline Website", "email": "no-reply@tideline.example" },
+  "to": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "cc": [],
+  "subject": "New contact request: Lindvig Living ApS (Denmark)",
+  "body": "A new contact request was submitted on tideline.example.\n\nName: Mette Kragh\nTitle: E-commerce & Operations Manager\nCompany: Lindvig Living ApS\nEmail: mette.kragh@lindvigliving.example\nPhone: +45 2000 0163\nCountry: Denmark\nCompany size: 51-200 employees\nAnnual revenue: EUR 10-25M\nNumber of active SKUs: 2,400\nLocations / warehouses: 2 (showroom and warehouse)\nCurrent tools: Shopify, Excel\nHow did you hear about us: Google search\nPreferred contact: Video call\n\nMessage:\nHi, we are a Danish furniture and home-goods webshop (plus one showroom in Aarhus). Our bestselling sofa was sold out for 11 weeks last autumn, right through Black Friday, and at the same time our warehouse is full of chairs nobody wants. Sofas come from Poland (6-8 weeks), wood and rattan from Vietnam (14-16 weeks by container), and all our planning is one Excel with a tab per supplier that me and our purchaser update every Monday. I would like to know if Tideline could help us, and roughly what something like this would cost for a company our size. Thanks, Mette\n\nRouting: Marcus Ek (Denmark, SMB)\nFit check (automatic): SKU count within ICP. Revenue band: low.\n\nThis message was generated automatically. Do not reply to this address.",
+  "attachments": []
+}

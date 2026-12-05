@@ -1,0 +1,157 @@
+{
+  "id": "mat-demo-deck",
+  "title": "Tideline Platform Demo Walkthrough",
+  "type": "demo_deck",
+  "format": "pptx",
+  "fileName": "Tideline_Demo_Walkthrough.pptx",
+  "version": "2.4",
+  "lastUpdated": "2026-08-17",
+  "ownerTeam": "Sales Engineering",
+  "audience": "Prospects at demo stage: planners, buyers, supply-chain and S&OP leads, often joined by IT and finance.",
+  "description": "The slides that frame and follow the live product demo in the Nordic Grocers Demo tenant: the forecast view, driver explanations, planner overrides, how backtests measure accuracy, the replenishment approval queue, a proposal in detail, Fresh and Scenario. Each slide matches a step in the standard click-path, with the talk track and the usual questions in the speaker notes.",
+  "whenToUse": "First product demos and tailored demos before the prospect's own data is loaded. Run the live product for the core of the session; use the slides to open, to bridge if the environment is slow, and as a leave-behind afterwards. When demoing on a prospect's own data, replace slide 2 with that tenant's figures and keep the click-path the same.",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Tideline Platform demo",
+      "content": [
+        "Agenda: the forecast and why it says what it says; from forecast to approved order; Fresh and Scenario; questions and next steps",
+        "Demo environment: Nordic Grocers Demo tenant (synthetic data)",
+        "[Prospect name] · [Date] · [Solutions Engineer] and [Account Executive]"
+      ],
+      "visual": "Title slide with a muted screenshot of the Tideline home screen in the background and the agenda as four numbered steps.",
+      "speakerNotes": "Before you share your screen, confirm who is in the room and what each person wants to see. Ask the planner or buyer which kinds of items they would check first, so they can test the demo against their own intuition. Say once that the tenant uses synthetic data shaped like a Nordic grocery wholesaler: the patterns are realistic, the numbers are nobody's real figures."
+    },
+    {
+      "number": 2,
+      "title": "Meet Nordic Grocers",
+      "content": [
+        "A grocery wholesaler and retailer with 3 distribution centres (Stockholm, Gothenburg, Malmö) and 48 stores",
+        "12,400 active SKUs, of which 3,900 fresh and chilled",
+        "140 suppliers, with lead times from 1 day (dairy, bread) to 9 weeks (imported dry goods)",
+        "Three years of daily sales, stock, orders and promotions, fed nightly from a demo ERP through Connect",
+        "Three personas: the fresh dairy buyer, the dry-goods planner and the S&OP lead"
+      ],
+      "visual": "Map of Sweden with three DC icons and 48 store dots, a panel with the tenant's key figures and three persona cards.",
+      "speakerNotes": "Choose the persona closest to the person you are demoing to and stay in that role. For food, be the fresh dairy buyer; for distributors, the dry-goods planner working with imported items on 9-week lead times; for finance and S&OP, the S&OP lead. The tenant is loaded through the same Connect pipeline a customer uses, which is a useful answer when IT asks whether the demo is 'real'."
+    },
+    {
+      "number": 3,
+      "title": "The forecast view",
+      "content": [
+        "One item, one location, one day, or any roll-up: category, supplier, region, week or month",
+        "Actuals, forecast and the P10-P90 range shown together",
+        "Daily granularity for the ordering horizon, weekly and monthly further out",
+        "Accuracy tile: 1 − WMAPE over the last 13 weeks, next to the previous method",
+        "Filter for the items where the forecast is least certain"
+      ],
+      "visual": "Screenshot: Greek yoghurt 10% 1 kg (SKU 104771) at DC Gothenburg, weekly view. Actuals in dark grey, forecast in teal, shaded uncertainty band and a vertical marker on Midsummer week. Accuracy tile: '1 − WMAPE (13 weeks): 82%, previous method 66%'.",
+      "speakerNotes": "Click path: Forecast > Explorer > Category 'Dairy: yoghurt' > SKU 104771 Greek yoghurt 10% 1 kg > Location DC Gothenburg. Start at category level for the leaders in the room, then drill down to the item for the planners. Point at the band: 'this is how sure the model is: narrow for yoghurt in a normal week, wide around Midsummer'. Planning uses the band, not just the line; safety stock comes from the uncertainty."
+    },
+    {
+      "number": 4,
+      "title": "Why is this number what it is?",
+      "content": [
+        "A driver breakdown behind every forecast: baseline, seasonality, promotion, holiday, weather, price",
+        "Example: Greek yoghurt 10% 1 kg, DC Gothenburg, week 25",
+        "Baseline 1,200 units; seasonality +70; promotion (2 for 1 in 18 stores) +520; Midsummer −90; weather +60",
+        "Forecast: 1,760 units",
+        "Cannibalisation shown on the 500 g variant: −140 units in the same week"
+      ],
+      "visual": "Waterfall chart from the baseline of 1,200 to the forecast of 1,760 through the four drivers, with a linked mini-chart of the 500 g variant dipping by 140 units during the promotion.",
+      "speakerNotes": "This is the moment of the demo. Click 'Why this number?' on week 25 and let the room read the waterfall before you speak. Then click through to the 500 g yoghurt to show cannibalisation. Usual question: 'where does the weather come from?' We bring in public weather forecasts per location, and the model learns how sensitive each item is to temperature: ice cream reacts strongly, crispbread hardly at all. If a planner says the promotion uplift looks too high, perfect: go to the next step and override it."
+    },
+    {
+      "number": 5,
+      "title": "Overrides that are measured",
+      "content": [
+        "Planners can override any forecast at any level; the override is spread down to SKU-location-day",
+        "Every override carries a reason code and a comment",
+        "Forecast value added: the system tracks whether each override made the forecast better or worse",
+        "Override accuracy reported by category, reason code or planner team; per-person reporting can be switched off",
+        "Recurring override reasons are reviewed with Customer Success and turned into model inputs where possible"
+      ],
+      "visual": "Override dialog on the week 25 promotion: the planner lowers the uplift from +520 to +400 with the reason 'Display: end-cap in 6 stores only'. Below, a forecast-value-added chart: promotion overrides improved accuracy by 3 points last quarter, overrides on ordinary weeks reduced it by 1 point.",
+      "speakerNotes": "If the screen share allows it, let the planner in the room make the override. The forecast-value-added chart is popular with managers and sensitive for planners, so frame it as learning rather than policing: it shows where human knowledge adds value (promotions, local events) and where it does not (ordinary weeks). For customers with works councils, mention that reporting can be aggregated at team level and per-person views switched off."
+    },
+    {
+      "number": 6,
+      "title": "How we measure accuracy: backtests",
+      "content": [
+        "Rolling-origin backtest: for each week of the last 12 months, forecast using only the data available at that time",
+        "Compare with what actually sold, at the level you order: SKU-location-week, or SKU-location-day for fresh",
+        "Accuracy = 1 − WMAPE, where WMAPE = sum of absolute errors ÷ sum of actual sales",
+        "Bias reported separately: are we systematically over or under?",
+        "The current method is tested on the same data in the same way, so the comparison is fair",
+        "Nordic Grocers fresh dairy: current method 64%, Tideline 80%"
+      ],
+      "visual": "Timeline diagram with sliding forecast origins (week 1, week 2, week 3 and so on) and the forecast window after each; a table comparing current method and Tideline by segment: fast movers, slow movers, promotional weeks and fresh.",
+      "speakerNotes": "Explain it the same way every time: 'we pretend it is a Monday a year ago, forecast the coming weeks with only what we would have known then, check against what really happened, move one week forward and repeat, 52 times'. Weighted MAPE means high-volume items count more than slow movers, which tracks money better than averaging percentages. Always show bias as well: a forecast can look accurate on average and still be consistently high, and that is what fills warehouses. This is exactly what the Health Check and the Proof of Value do on the prospect's own data."
+    },
+    {
+      "number": 7,
+      "title": "Replenishment approval queue: exceptions first",
+      "content": [
+        "Monday 07:00: 1,912 proposals across 41 suppliers are ready",
+        "1,836 are within tolerance and can be approved in bulk",
+        "76 exceptions, sorted by value at risk: promotion starting, lead time slipped, stock near expiry, unusual demand",
+        "Each proposal shows the forecast, stock, open orders, safety stock and constraints behind it",
+        "Approved orders go back to the ERP as purchase orders or transfer orders"
+      ],
+      "visual": "Screenshot of the approval queue with tabs 'Exceptions (76)' and 'Within tolerance (1,836)'. Top exception highlighted in amber: 'Greek yoghurt 10% 1 kg, DC Gothenburg: promotion starts in 5 days'.",
+      "speakerNotes": "Click path: Replenish > Approval queue > Exceptions. Describe the buyer's Monday today (usually one spreadsheet per supplier) and here: 76 decisions instead of 1,912. That is where 'around 40% less planner time on routine ordering' comes from. Tolerance rules are set per category during implementation. Nothing goes to a supplier without human approval unless the customer deliberately switches on auto-approval for a category."
+    },
+    {
+      "number": 8,
+      "title": "Inside a proposal",
+      "content": [
+        "Forecast for lead time plus review period (4 days): 1,010 units",
+        "Safety stock for a 98% service-level target: 310 units, from demand and lead-time variability",
+        "Stock on hand 540, of which 120 expire before they can be sold: usable stock 420",
+        "Net requirement 1,010 + 310 − 420 = 900 units, rounded up to 2 pallets of 480: proposal 960 units",
+        "Supplier lead time 2 days, standard deviation 0.4 days, 96% on time over the last 26 weeks"
+      ],
+      "visual": "Proposal detail card with the calculation stacked step by step, the shelf-life adjustment in amber and the pallet rounding in grey; a small histogram of the supplier's actual lead times on the right.",
+      "speakerNotes": "Walk through the arithmetic once, slowly; buyers relax when they see their own logic in the system. Then change the service-level target from 98% to 95% and show safety stock and the proposal drop. For distributors, switch to an imported item with a 9-week lead time and a wide lead-time histogram: lead-time variability per supplier is often the moment the sceptical planner leans in. The shelf-life line comes from Fresh, which leads into the next section."
+    },
+    {
+      "number": 9,
+      "title": "Fresh: shelf-life aware planning",
+      "content": [
+        "Remaining shelf life considered in every order; FEFO when allocating from DC to store",
+        "Customer-specific minimum remaining shelf life at delivery",
+        "Daily ordering cycles for fresh categories",
+        "Near-expiry list with suggested markdowns, ranked by value",
+        "Waste dashboard: waste as a share of fresh purchases by category, location and cause"
+      ],
+      "visual": "Fresh workspace: today's near-expiry list (strawberries 400 g, chicken fillets 1 kg, Greek yoghurt) with suggested markdowns; a trend chart showing Nordic Grocers' fresh waste at 4.6% of fresh purchases, down from 6.2% a year earlier.",
+      "speakerNotes": "Click path: Fresh > Near expiry > Today. Show one markdown suggestion and the expected sell-through with and without it. Then open the waste dashboard and filter on one store: waste reasons (expired, damaged, recalled) are recorded, so CSRD or food-waste reporting comes from the same data planners use. Fresh is an add-on on Growth and included in Enterprise; it is not available on Starter."
+    },
+    {
+      "number": 10,
+      "title": "Scenario: what if?",
+      "content": [
+        "Copy the current plan into a scenario and change the assumptions",
+        "Example: a heatwave in weeks 27-29 while a dairy supplier's lead time doubles for six weeks",
+        "Impact in units, revenue, margin and inventory value, by week and category",
+        "Monthly S&OP cycle with demand review, supply review and executive sign-off",
+        "Pre-season buy planning for seasonal ranges"
+      ],
+      "visual": "Side-by-side comparison of 'Base plan' and 'Heatwave + supplier delay': revenue +2.1%, gross margin +EUR 0.3M, inventory value +EUR 0.4M at peak, and three categories flagged for capacity risk. An S&OP cycle tracker along the bottom with completed steps ticked.",
+      "speakerNotes": "This is the bridge to finance: the same forecast, now in money. Build the scenario live: duplicate the base plan, apply the weather uplift to ice cream, soft drinks and barbecue categories, set the supplier delay and run. It recalculates in about a minute on the demo tenant. For S&OP leads, open the cycle tracker and show the sign-off steps. Scenario is an add-on on Growth and included in Enterprise."
+    },
+    {
+      "number": 11,
+      "title": "What we saw today, and next steps",
+      "content": [
+        "Forecasts you can explain, and overrides that are measured",
+        "Proposals that respect lead times, MOQs and shelf life, with exceptions first",
+        "Fresh and Scenario where they matter for you",
+        "Next step: a Forecast Health Check (free, two weeks) or a Proof of Value on your data (3-4 weeks)",
+        "What we need: 24 months of sales history, the item master, a stock snapshot and open orders"
+      ],
+      "visual": "Recap with three ticks and a two-path next-step box: 'Health Check: 2 weeks' and 'Proof of Value: 3-4 weeks', each listing the data needed.",
+      "speakerNotes": "Ask each stakeholder what they would need to see to be confident: planners usually want their own items, IT wants the integration path, finance wants the business case. Agree the next step and a date before the call ends, and send the data request the same day. Note the questions you could not answer and reply in writing within 48 hours."
+    }
+  ]
+}

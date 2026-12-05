@@ -1,0 +1,20 @@
+{
+  "id": "a-05-001",
+  "leadId": "lead-05",
+  "type": "email",
+  "date": "2026-09-08T09:14:00+02:00",
+  "title": "Elin reaches out after Mikko's LinkedIn comment on working capital",
+  "ownerId": "tm-elin",
+  "summary": "Elin writes to Mikko referencing his LinkedIn comment that working capital is 'a forecasting problem that shows up in the balance sheet' and asks for 20 minutes with Marcus Ek.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-05-outreach",
+  "direction": "outbound",
+  "from": { "name": "Elin Sjöberg", "email": "elin.sjoberg@tideline.example" },
+  "to": [{ "name": "Mikko Lahtinen", "email": "mikko.lahtinen@rautakulma.example" }],
+  "cc": [],
+  "subject": "A forecasting problem that shows up in the balance sheet",
+  "body": "Hi Mikko,\n\nI saw your comment last week under the post on working capital: \"Most companies do not have a working capital problem. They have a forecasting problem that shows up in the balance sheet.\" That is pretty much why Tideline exists, so I had to write.\n\nWe help retailers and distributors forecast demand per SKU and store and turn that into purchase and transfer proposals that buyers can trust. For multi-store retailers with seasonal ranges, customers typically take 15-30% out of inventory value at the same or better availability.\n\nWith 38 stores and garden and winter seasons that move with the weather, I would guess Rautakulma has a fair amount of cash sitting in the wrong store at the wrong time. Would you be open to a 20-minute call with my colleague Marcus Ek, who works with our Finnish customers? No slides, just your situation and whether there is anything for us there.\n\nKind regards,\nElin\n\nElin Sjöberg\nSales Development Representative, Tideline\n+46 70 174 06 48\nelin.sjoberg@tideline.example",
+  "attachments": []
+}

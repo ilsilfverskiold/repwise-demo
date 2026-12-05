@@ -1,0 +1,195 @@
+{
+  "id": "a-13-008",
+  "leadId": "lead-13",
+  "type": "call",
+  "date": "2026-10-07T08:30:00+02:00",
+  "title": "Johan Berg and Erik settle the price: 8% for three years",
+  "ownerId": "tm-johan",
+  "summary": "Johan Berg calls Erik with Sofia on the line. Erik asks for 15% off for a three-year term; Johan explains where three-year Growth deals land and holds at 8%, tied to signature by the end of October so the mid-February go-live holds. Erik tries 10%; Johan keeps 8% and instead puts the success baseline and the seventh-branch terms into the order form. Erik agrees to 8% subject to the family board on 29 October.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-13-proposal"
+  ],
+  "direction": "outbound",
+  "durationMinutes": 18,
+  "participants": [
+    {
+      "name": "Johan Berg",
+      "title": "VP Sales",
+      "side": "seller",
+      "personId": "tm-johan"
+    },
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Erik Nyström",
+      "title": "CEO and co-owner",
+      "side": "prospect",
+      "personId": "p-13"
+    }
+  ],
+  "outcome": "Agreed: 8% off for a three-year term (EUR 66,240 a year), implementation EUR 22,000 unchanged, success baseline and seventh-branch terms written into the order form. Erik takes it to the family board on 29 October and signs after; Sofia sends the order form by 9 October.",
+  "transcript": [
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:00:02",
+      "text": "Nyström. [road noise]"
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:00:06",
+      "text": "Good morning Erik, Johan Berg from Tideline. I have Sofia with me on the line. Is this still a good time? It sounds like you're driving."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:00:33",
+      "text": "I'm on the way to Sala. Forty minutes of nothing but forest. It's the best time. Hello, Sofia."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:51",
+      "text": "Good morning, Erik. How was Finland?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:00:58",
+      "text": "Cold, and the sawmills want more money. Everybody wants more money. [laughter] Which brings us to you. Johan, Sofia says you're the one who decides."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:01:24",
+      "text": "On price, yes. And I'll say first that I've heard a lot about you this autumn. Sofia came back from Västerås soaking wet and happier than I've seen her all year. She tells me you coach bandy."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:02:00",
+      "text": "The under-fourteens. Twice a week from November, when the ice is in. Good kids. Terrible at defending. [laughter] Okay, Johan. I'll be quick, because you're busy and I'm driving. We want this. Camilla has read everything twice. We sign for three years. But fifteen percent. With fifteen, we sign this month."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:02:50",
+      "text": "I appreciate you being straight. Can I ask where fifteen comes from? Is that a number Camilla calculated, or a number that feels right?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:03:15",
+      "text": "Camilla said twenty. I said fifteen, so we meet in the middle at fifteen. [laughter] No, honestly. It's the market. Construction in Mälardalen is down almost twenty percent from 2022. Our margin is down with it. Seven hundred and ninety thousand kronor a year is two people in the warehouse. Every krona I don't spend, I don't have to explain to my father."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:04:16",
+      "text": "That's fair, and I won't pretend the market's easy for you. Let me tell you how I think about it, and you can tell me if it's unreasonable. For a three-year commitment on Growth, our deals land between eight and twelve percent. The upper end is for customers who bring something extra: a much bigger scope, quarterly billing we don't have to chase, a public reference. You've told Sofia, quite rightly, that you don't want to be a reference yet. So for a three-year term, billed annually, I'd offer eight percent. That takes you from seventy-two thousand to sixty-six thousand two hundred and forty euros a year."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:05:59",
+      "text": "Eight. [pause] That's not fifteen, Johan."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:06:07",
+      "text": "It's not. And I'd rather tell you eight now and mean it than say twelve and make it up on the implementation or somewhere you won't notice until next year. Sofia's business case for Camilla was built at the list price, without the stockout money, and it still paid back well inside the first year. At eight percent it pays back faster. I'm not asking you to take a risk to make my number."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:07:18",
+      "text": "Hm. [road noise] Ten. Meet me at ten and I'll stop arguing."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:07:31",
+      "text": "I'll be honest with you about ten as well. If I give you ten, I'm giving it for nothing, and the next builders' merchant who asks me will get ten too, because these things get around. You know that from your own trade customers. What I'd rather do is keep the percentage at eight and give you things that are worth more to you than two percent. May I?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:08:38",
+      "text": "Go on. I have thirty kilometres."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:08:46",
+      "text": "Two things, both in the order form, not in an email. One: the seventh branch you talked about, or the separate warehouse for the yard. No extra subscription fee as long as you're inside the Growth limits, written into the contract. Sofia promised Camilla she'd write that down, and I'm confirming it. Two: a success baseline. At kickoff we record your inventory value per branch, your service level on the top five hundred items, the transfers per month and the stock that hasn't sold in a year. Nora, your customer success manager, reports against that baseline every quarter. If we're not delivering, Camilla sees it in black and white, and she can hold us to it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:37",
+      "text": "Camilla asked me in Västerås what happens if the system is wrong. The baseline is the answer to that question, in the contract."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:11:01",
+      "text": "She'll like that. She likes things in black and white. [pause] And the price adjustment? The CPI. Can you drop that for the three years?"
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:11:26",
+      "text": "No, I'm afraid not. It stays capped at five percent a year and it starts only in the second year, on the subscription, never on the implementation. That's the same for every customer. What I need from my side for the eight is simple: three years, billed annually, and the order form signed by the end of October. Not because I have a quarter to close. Because Sofia tells me that's the last date where you're live in all six branches by mid-February, before the spring, and I don't want to sell you something that starts in the middle of your busiest season."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:13:06",
+      "text": "Mid-February. Yes. That's my limit. After that nobody has time for anything."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:18",
+      "text": "If you sign by the thirtieth, Nora can do the kickoff on the seventeenth of November and go-live is the fifteenth of February. I've pencilled it in already."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:13:47",
+      "text": "[pause] Okay. Eight percent. Three years. The seventh branch and the baseline in the contract. I'll take that."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:14:05",
+      "text": "Thank you, Erik. I mean that. I think you'll be one of the customers I point to in two years, with your permission."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:14:29",
+      "text": "With Camilla's permission. Not mine. [laughter] One thing, so you're not surprised. I can't sign until the board has seen it. It's a family board, my father is the chairman. He signed a computer project in 2004 that nobody used, so he will ask questions. The meeting is on the twenty-ninth. I sign after that."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:15:22",
+      "text": "That's completely fine. Would it help if Sofia prepared one page for your father? What it costs, what it releases, and what's different from 2004?"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:15:48",
+      "text": "One page. Yes. He reads one page. He reads it with a pen, like Camilla. [laughter] Where do you think she learned it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:11",
+      "text": "I'll send the order form by Friday, the ninth, with the eight percent, the seventh-branch clause, the baseline and the reference clause Camilla asked for. And the one page for the board by the twentieth, so Camilla has time to put her pen through it first."
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:16:56",
+      "text": "Good. Johan, Camilla will say I should have got ten."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:17:07",
+      "text": "Tell her ten was available. For a reference. [laughter]"
+    },
+    {
+      "speaker": "Erik Nyström",
+      "timestamp": "00:17:17",
+      "text": "Then she'll be happy with eight. Okay, I'm at the roundabout in Sala. Thank you both. Hej."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:17:35",
+      "text": "Hej, Erik. Drive safely."
+    }
+  ],
+  "repNotes": "Erik opened at 15% (Camilla's 20, 'meet in the middle'). Held at 8% for 3 yrs, annual billing; he tried 10, I kept 8 and traded non-price: 7th branch/separate yard warehouse at no extra subscription (inside Growth limits anyway) and a success baseline in the order form with Nora reporting quarterly. CPI cap stays. Condition: signed by 30 Oct so go-live 15 Feb holds. Family board 29 Oct, father chairs; Sofia to send a one-pager by 20 Oct. Order form to Erik and Camilla by 9 Oct. Good guy. Keep him."
+}

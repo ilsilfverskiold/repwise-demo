@@ -1,0 +1,26 @@
+{
+  "id": "a-17-002",
+  "leadId": "lead-17",
+  "type": "email",
+  "date": "2026-05-12T10:14:00+02:00",
+  "title": "Elin's follow-up email after the cold call",
+  "ownerId": "tm-elin",
+  "summary": "Elin confirms the Teams meeting on 20 May at 08:00 with Marcus, Annelie and Tobias, gives a three-line agenda and attaches the one-pager and the Fresh product sheet. No reply; the invite is accepted.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager", "mat-fresh-module"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-17-first-contact",
+  "direction": "outbound",
+  "from": { "name": "Elin Sjöberg", "email": "elin.sjoberg@tideline.example" },
+  "to": [
+    { "name": "Annelie Forsberg", "email": "annelie.forsberg@gronskog.example" },
+    { "name": "Tobias Lund", "email": "tobias.lund@gronskog.example" }
+  ],
+  "cc": [{ "name": "Marcus Ek", "email": "marcus.ek@tideline.example" }],
+  "subject": "Wednesday 20 May, 08:00: Grönskog x Tideline",
+  "body": "Hej Annelie, hej Tobias,\n\nThank you for taking my call between the geraniums, Annelie!\n\nAs promised, short:\n- When: Wednesday 20 May, 08:00-08:45 on Teams (invite sent to you both)\n- Who: my colleague Marcus Ek (cc), who works with Swedish retailers\n- What: how you plan plants today, the write-offs and the Saturday stockouts, and whether Tideline is a fit\n\nTobias, if you have last spring's write-offs per centre at hand, bring them, but no homework needed.\n\nTwo short PDFs attached: Tideline at a glance, and our Fresh sheet on planning products with a short shelf life (plants count).\n\nGood luck with the season,\nElin\n\nElin Sjöberg\nSales Development Representative, Tideline\n+46 70 174 06 48",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" },
+    { "fileName": "Tideline_Fresh_Product_Sheet.pdf", "materialId": "mat-fresh-module" }
+  ]
+}

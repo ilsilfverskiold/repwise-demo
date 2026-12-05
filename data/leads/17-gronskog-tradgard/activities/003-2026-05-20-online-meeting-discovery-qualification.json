@@ -1,0 +1,282 @@
+{
+  "id": "a-17-003",
+  "leadId": "lead-17",
+  "type": "online_meeting",
+  "date": "2026-05-20T08:00:00+02:00",
+  "title": "Discovery and qualification with Annelie Forsberg and Tobias Lund on Teams",
+  "ownerId": "tm-marcus",
+  "summary": "Annelie (joining from the car) and Tobias describe nine centres, 45% of revenue in April-June, SEK 5.4M of plant write-offs in 2025 and peak-weekend stockouts while other centres have stock. Annelie confirms about SEK 1M a year set aside in the approved investment plan, implementation from the IT budget, and that she signs. Target: live before the October pre-season booking, decision before the July holidays. Visit and demo in Enköping booked for 4 June.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 48,
+  "participants": [
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    },
+    {
+      "name": "Tobias Lund",
+      "title": "Purchasing Manager",
+      "side": "prospect",
+      "personId": "s-17-1"
+    },
+    {
+      "name": "Annelie Forsberg",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-17",
+      "joinedLateMinutes": 5
+    }
+  ],
+  "agenda": [
+    "Introductions",
+    "Grönskog today: centres, season, purchasing",
+    "Write-offs and peak-weekend stockouts",
+    "Goals, timing, budget and decision",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:09",
+      "text": "Good morning! Tobias, hi! I think Annelie is, um, joining in a second?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:00:43",
+      "text": "Morning. Yes, she's driving in from Uppsala, she'll join on her phone. Hi Marcus."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:24",
+      "text": "Great. How's the season going? Elin said it's, like, all hands on deck."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:01:59",
+      "text": "[laughter] These are the busiest weeks. Ascension weekend was crazy, we sold, I think, eleven thousand pelargoniums in four days. And then on Monday it rained."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:01",
+      "text": "Eleven thousand pelargoniums. That's a lot of pelargoniums. And Elin said you're the Excel king?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:03:39",
+      "text": "Something like that. I have four buyers, perennials and shrubs, bedding plants, garden hard goods, and the shop and Christmas. And I buy the plants myself, together with the bedding plant buyer."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:04:58",
+      "text": "Hello? Hello, can you hear me? Sorry, I'm in the car."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:05:30",
+      "text": "Hi Annelie! Yes, we can hear you, a bit of road noise but totally fine."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:06:08",
+      "text": "Good. I'm on the E18, I'll be at the office in fifteen minutes and then I'll turn on the camera. Start, start. Tobias, have you told them about Saturday?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:07:17",
+      "text": "Not yet. We did the pelargoniums."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:37",
+      "text": "[laughter] We did the pelargoniums. So, super quick from my side: tide line, Stockholm, we do demand forecasting and inventory planning. We forecast per item, per store, per day, with weather and holidays and campaigns, and turn that into order proposals that your people approve. And for perishable stuff we have a module called Fresh that knows how long things last on the shelf. But I'd much rather hear about you. Annelie, how would you describe Grönskog?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:10:26",
+      "text": "Nine garden centres around Mälaren and Uppsala. Enköping, that's us, the head office and the warehouse. Västerås, Köping, Eskilstuna, Strängnäs, Bålsta, Sigtuna and two in Uppsala. Two hundred and sixty people, but in May we're four hundred with the seasonal staff. Six hundred and forty million kronor last year. Family-owned, the Wallin family. I'm not family, I just work here. [laughter] Twenty-two years."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:12:48",
+      "text": "And forty-five percent of the year in three months, Elin said?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:13:21",
+      "text": "April to June. Forty-five percent. If May is cold, the whole year is bad. If May is good and then June is dry, also bad, because people stop planting. It's farming, basically. Farming with a till."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:14:42",
+      "text": "Farming with a till, I love that. Tobias, how does the planning actually work today?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:15:26",
+      "text": "Two parts. Pre-season: in October and November we book with the growers, Dutch and Swedish nurseries. About sixty percent of the spring volume is booked then, in my Excel, per category. Then in season, every Monday and Thursday, the centres order top-ups, from the growers directly and from our warehouse here in Enköping. In Business Central. Every centre manager orders for his own centre. Based on, honestly, the feeling and what they sold the same week last year."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:18:15",
+      "text": "And the write-offs? Elin mentioned five million."
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:18:38",
+      "text": "Five point four million kronor in write-offs on plants in 2025. That's about eight percent of what we buy in plants. Bedding plants are the worst. A tray of petunias looks fantastic for maybe two, three weeks on the bench. Then it gets leggy, nobody wants it, we sell it at half price, and then it goes in the compost."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:20:52",
+      "text": "And on Saturday, Uppsala Nord is out of strawberry plants by eleven and Strängnäs has two full trolleys. Two trolleys! It's the same company. The trucks drive past each other on the E18."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:22:15",
+      "text": "[laughter] Okay, that's a great picture. Do you measure that, like how often you're out of something?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:22:58",
+      "text": "Not properly. I did a check on Mother's Day weekend last year, the top two hundred plant items. About one in nine was sold out at some centre by Saturday lunch. And on Sunday some of the same items were on the half-price bench somewhere else."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:24:43",
+      "text": "So, that's exactly the kind of thing we do. Per centre, per day, it would say, Uppsala needs more strawberry plants on Thursday, Strängnäs needs fewer, and maybe move some from Strängnäs before Saturday. And with Fresh it knows a petunia has, what, two weeks, and stops ordering more when there's already too much on the bench."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:26:50",
+      "text": "Now I'm at the office. Camera, there. Hi! Sorry. [laughter] I'm in the car park, I'll stay in the car, it's quieter."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:27:41",
+      "text": "Hi! Nice to see you! So, Annelie, if we fast-forward a year, what would good look like?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:28:27",
+      "text": "Good is: write-offs down by a third. The top plants on the bench on Saturday at every centre. And the centre managers stop looking at the weather app on Sunday night and panicking. And I want it before we book next spring. So live by the end of October, when Tobias books with the growers."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:30:32",
+      "text": "End of October. Okay. So, working backwards, a project like yours is eight to twelve weeks, and nobody wants to start in July, so you'd need to decide around, like, the end of June."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:31:49",
+      "text": "Before the holidays, yes. In July nobody is here. Sweden closes. [laughter]"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:32:28",
+      "text": "And budget, have you thought about that? Elin said something about an investment plan."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:33:02",
+      "text": "Yes. So, we've set aside about a million kronor. The owners approved it in March, in the investment plan for this year. Solar roofs, a new greenhouse, and digital tools. This is the digital tools."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:34:21",
+      "text": "A million kronor, is that per year, or for the whole project?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:34:58",
+      "text": "Per year, for the system. The start-up, the consultants, the integration, that comes from the IT project budget, that's separate. And I decide this one. It's in the plan, I don't need to go back to the board. Per, our CEO, knows about it."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:36:35",
+      "text": "Okay, perfect. Honestly, that's really clear. So it's you who signs?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:37:11",
+      "text": "I sign. Tobias tells me if it's good. [laughter]"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:37:36",
+      "text": "And I tell her if the centre managers will use it. That's the real question."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:38:16",
+      "text": "That's the right question. What does Business Central look like on your side, is it standard, or lots of customisation?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:39:06",
+      "text": "Fairly standard. We moved to it in 2022. The tills post sales into it every night. We have a consultant for Power BI, but no developers. Our IT is two people."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:40:20",
+      "text": "That's fine, we have a standard Business Central connector. So, next step: I'd love to come out with Priya, our solutions engineer, she's brilliant, and show you Tideline on your own data. Tobias, could you send twenty-four months of sales per item, per centre, and the write-offs?"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:42:05",
+      "text": "From Business Central, yes. Per day? I can do per day. Give me a week."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:42:44",
+      "text": "Come to Enköping! Come and see the centre, it's beautiful in June. The fourth of June, that's a Thursday. Ten o'clock. We have a café, you get fika."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:43:56",
+      "text": "Thursday the fourth, ten o'clock, Enköping. I'll bring Priya. And I will definitely take the fika."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:44:35",
+      "text": "Good. Tobias, book the room above the café. I have to go, the Västerås manager is calling me, he has a problem with a truck. Thank you, Marcus! Bye!"
+    },
+    {
+      "speaker": "Tobias Lund",
+      "timestamp": "00:45:47",
+      "text": "I'll send the data by next Wednesday. And Marcus, do you want the pre-season booking file as well? From last October?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:46:38",
+      "text": "Yes, please, that would be amazing. Thanks Tobias, have a great day, and good luck this weekend!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Marcus Ek",
+      "description": "Send a recap and the invite for the visit and demo in Enköping on 4 June, 10:00",
+      "due": "2026-05-21"
+    },
+    {
+      "owner": "Tobias Lund",
+      "description": "Send 24 months of sales per item, centre and day, the 2025 write-offs and the pre-season booking file from Business Central",
+      "due": "2026-05-27"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Set up a demo workspace on Grönskog's data and run a backtest on spring 2025",
+      "due": "2026-06-03"
+    }
+  ],
+  "repNotes": "Annelie = COO + EB, decides, signs. 'About a million kronor' PER YEAR, approved in March investment plan. Implementation from IT project budget.\nPain: SEK 5.4M plant write-offs (8%). 1 in 9 top-200 sold out by Sat lunch on Mother's Day wknd. Uppsala Nord vs Strängnäs strawberries.\nWants live by end Oct (pre-season booking). Decide by end June, 'Sweden closes' in July.\nTobias = data, keen. Visit + demo Enköping Thu 4 June 10:00 w Priya. Fika!!\nReally good one. Growth + Fresh = 84k, fits."
+}

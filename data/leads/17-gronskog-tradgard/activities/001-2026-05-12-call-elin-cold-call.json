@@ -1,0 +1,97 @@
+{
+  "id": "a-17-001",
+  "leadId": "lead-17",
+  "type": "call",
+  "date": "2026-05-12T09:30:00+02:00",
+  "title": "Elin's cold call to Annelie Forsberg",
+  "ownerId": "tm-elin",
+  "summary": "Elin reaches Annelie Forsberg on the first try, between trolleys of geraniums in the Västerås centre. In five minutes she learns about SEK 5M of plants thrown away and Saturday stockouts at some centres while others have stock left. Annelie books a Teams meeting with Marcus and her purchasing manager Tobias for 20 May and says there is money in this year's investment plan.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "outbound",
+  "durationMinutes": 5,
+  "participants": [
+    {
+      "name": "Elin Sjöberg",
+      "title": "Sales Development Representative",
+      "side": "seller",
+      "personId": "tm-elin"
+    },
+    {
+      "name": "Annelie Forsberg",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-17"
+    }
+  ],
+  "outcome": "Meeting booked: Wednesday 20 May, 08:00, Teams, with Marcus, Annelie and Tobias Lund (purchasing manager). Budget in this year's investment plan; Annelie decides. Warned she is terrible with email.",
+  "transcript": [
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:00:02",
+      "text": "Annelie. [background noise] Hello?"
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:00:06",
+      "text": "Hi Annelie, this is Elin Sjöberg from Tideline in Stockholm. Have I caught you at a terrible moment?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:00:24",
+      "text": "It's May. Every moment is terrible. [laughter] I'm standing between two trolleys of geraniums in Västerås. What is it?"
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:00:39",
+      "text": "I'll be quick. We help retailers with perishable and seasonal products forecast what each store will sell and order the right amount, so you throw away less and run out less. Garden centres in May seemed like a good fit. Is planning the plants something that keeps you busy?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:01:17",
+      "text": "Busy. [laughter] Last year we threw away plants for over five million kronor. And on Saturday Uppsala Nord ran out of strawberry plants by eleven o'clock, while Strängnäs had two full trolleys left on Sunday. Two trolleys. Same company. So, yes."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:01:43",
+      "text": "Five million. And the Saturday thing, does that happen every weekend in May?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:01:55",
+      "text": "Every weekend from Easter to midsummer. Forty-five percent of our year happens in three months. Nine centres, and every centre manager orders for his own centre, Mondays and Thursdays. My purchasing manager, Tobias Lund, he has all the numbers, he lives in Excel."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:02:27",
+      "text": "Then I'd love to get you and Tobias together with my colleague Marcus Ek for forty-five minutes. He works with Swedish retailers. Could next week work, even in May?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:02:50",
+      "text": "Next week. Hmm. [pause] Early in the morning works, before the centres get busy. Wednesday? Eight o'clock, on Teams. But I warn you, I'm terrible with email. Send the invite to me and Tobias and I'll be there, but don't expect me to answer anything."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:03:26",
+      "text": "[laughter] Noted. Wednesday the twentieth at eight, Teams, you and Tobias. I'll send it within the hour with a short note. Can I ask one more thing: is there a budget for something like this, or is it more exploring?"
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:03:53",
+      "text": "We put money aside in this year's investment plan for a planning system. The owners approved it in March. It's my decision. But tell Marcus to ask me on Wednesday, the geraniums are waiting. [laughter] Tobias is tobias dot lund, same as mine, at gronskog."
+    },
+    {
+      "speaker": "Elin Sjöberg",
+      "timestamp": "00:04:29",
+      "text": "Perfect. Thank you so much, Annelie. Good luck with the geraniums, and with Saturday."
+    },
+    {
+      "speaker": "Annelie Forsberg",
+      "timestamp": "00:04:41",
+      "text": "Thanks. If it's warm on Saturday we'll need it. Hej hej!"
+    }
+  ],
+  "repNotes": "Picked up on the 1st try! Annelie in Västerås between geranium trolleys.\nPlants thrown away >SEK 5M last yr. Uppsala Nord out of strawberry plants by 11 on Sat, Strängnäs 2 trolleys left.\n45% of the year Apr-Jun. 9 centres, each manager orders. Tobias Lund (purchasing) = the numbers.\nBudget in this year's investment plan (approved March), SHE decides. Terrible with email (her words)!\nBooked: Wed 20 May 08:00 Teams w Marcus, Annelie + Tobias."
+}

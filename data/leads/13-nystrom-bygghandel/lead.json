@@ -1,0 +1,454 @@
+{
+  "id": "lead-13",
+  "slug": "13-nystrom-bygghandel",
+  "person": {
+    "id": "p-13",
+    "firstName": "Erik",
+    "lastName": "Nyström",
+    "fullName": "Erik Nyström",
+    "pronouns": "he/him",
+    "title": "CEO and co-owner",
+    "department": "Executive management",
+    "seniority": "C-level",
+    "email": "erik.nystrom@nystrombygghandel.example",
+    "phone": "+46 70 174 06 81",
+    "location": "Västerås, Sweden",
+    "timezone": "Europe/Stockholm",
+    "languages": [
+      "Swedish (native)",
+      "English (good)"
+    ],
+    "ageRange": "45-50",
+    "buyingRole": "economic_buyer",
+    "budgetAuthority": "Full. CEO and co-owner with his sister Camilla (CFO); decides on investments of this size himself, with Camilla's sign-off on the numbers.",
+    "reportsTo": "Board of Nyström Bygghandel AB (family board, chaired by his mother)",
+    "communicationStyle": "Hands-on and decisive; decides things on the spot and hates long processes. Answers email late at night in one or two lines and signs '/Erik'. Prefers to see things for real (the yard, the branches) rather than slides. Blunt, funny, impatient with jargon.",
+    "preferredChannel": "phone",
+    "motivations": [
+      "Stop branches running out of builders' basics (plasterboard, insulation, screws, 45x95 timber) while slow items gather dust",
+      "Get control of inter-branch transfers, which today run on phone calls and a shared Excel",
+      "Free working capital while the construction slowdown squeezes margins",
+      "Make the six branches behave like one company without taking away the branch managers' pride",
+      "Be live before the spring building season 2027"
+    ],
+    "concerns": [
+      "Long IT projects ('if it takes a year, forget it')",
+      "Branch managers who see themselves as kings of their own stock",
+      "Whether the forecasts work for a long tail of slow-moving items",
+      "Paying for something Fredrik could half-build in Power BI"
+    ],
+    "rapportNotes": [
+      "Third generation: his grandfather Gösta founded the company in 1952 with a horse, a cart and a sawmill contract. The company turns 75 in 2027.",
+      "Plays bandy in a veterans' team and coaches his son's under-14 team in Västerås. Season starts in November; 'don't book me on Saturday mornings'.",
+      "Answers email after 23:00. Replied to Elin's first email at 23:14 with 'OK. Thursday next week.'",
+      "Liked Elin's persistence: she called four times before he picked up.",
+      "Walked Sofia through the timber yard in the rain on 2026-09-03 without an umbrella and did not seem to notice.",
+      "Runs the business with his sister Camilla (CFO); they argue openly and agree quickly.",
+      "Drives an old Volvo pickup with the company logo; 'a builders' merchant in a Tesla loses customers'."
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/erik-nystrom",
+      "headline": "CEO, Nyström Bygghandel | Third generation builders' merchant in Mälardalen | Bandy coach",
+      "about": "I run Nyström Bygghandel with my sister Camilla, the third generation of Nyströms to sell timber and building materials in Mälardalen. Six branches, 210 colleagues and a lot of builders who expect the plasterboard to be there at seven in the morning. I like short meetings, honest numbers and people who call back. Weekends I am usually on the ice.",
+      "location": "Västerås, Västmanland, Sweden",
+      "connections": 1630,
+      "followers": 1985,
+      "experience": [
+        {
+          "title": "CEO",
+          "company": "Nyström Bygghandel AB",
+          "location": "Västerås, Sweden",
+          "start": "2014-01",
+          "end": null,
+          "description": "Took over from my father. Grew from four to six branches (Strängnäs 2017, Sala 2021) and launched the trade webshop for professional customers."
+        },
+        {
+          "title": "Deputy CEO and Head of Purchasing",
+          "company": "Nyström Bygghandel AB",
+          "location": "Västerås, Sweden",
+          "start": "2008-03",
+          "end": "2013-12",
+          "description": "Centralised supplier agreements for timber, boards and insulation."
+        },
+        {
+          "title": "Branch Manager, Eskilstuna",
+          "company": "Nyström Bygghandel AB",
+          "location": "Eskilstuna, Sweden",
+          "start": "2003-08",
+          "end": "2008-02",
+          "description": "Ran the Eskilstuna branch, 28 staff and a trade counter that opened at 06:30."
+        },
+        {
+          "title": "Sales Representative",
+          "company": "Mälarträ AB",
+          "location": "Köping, Sweden",
+          "start": "2000-06",
+          "end": "2003-07",
+          "description": "Sold sawn timber and planed goods to builders' merchants in Mälardalen."
+        }
+      ],
+      "education": [
+        {
+          "school": "Mälardalen University",
+          "degree": "BSc",
+          "field": "Business Administration",
+          "startYear": 1997,
+          "endYear": 2000
+        }
+      ],
+      "skills": [
+        "Retail Management",
+        "Building Materials",
+        "Purchasing",
+        "Leadership",
+        "Negotiation",
+        "B2B Sales",
+        "Timber Trade",
+        "Family Business",
+        "Inventory Management"
+      ],
+      "certifications": [],
+      "languages": [
+        "Swedish",
+        "English"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-12",
+          "type": "post",
+          "text": "Housing starts in Mälardalen down again. Our professional customers are still building, just smaller and with sharper pencils. So are we.",
+          "reactions": 176,
+          "comments": 28
+        },
+        {
+          "date": "2026-06-22",
+          "type": "post",
+          "text": "Three of six branches out of 45x95 on the same Friday while a fourth had two full packs in the yard. We are a family company, not six. Working on it.",
+          "reactions": 241,
+          "comments": 39
+        },
+        {
+          "date": "2026-08-26",
+          "type": "comment",
+          "text": "Best sales call I had this year was from someone who rang four times before I picked up. Persistence beats a perfect pitch.",
+          "reactions": 92,
+          "comments": 14
+        },
+        {
+          "date": "2026-11-07",
+          "type": "post",
+          "text": "Bandy season is open. Under-14s lost 4-3 in the last minute. Coach (me) has learned more than the players.",
+          "reactions": 308,
+          "comments": 41
+        },
+        {
+          "date": "2026-11-18",
+          "type": "post",
+          "text": "Kicked off a new planning project yesterday: one stock picture for six branches, before the spring season. Fredrik Åberg and his Power BI dashboards finally get a proper engine underneath.",
+          "reactions": 205,
+          "comments": 22
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "SDR cold call 2026-08-12 (Elin Sjöberg)",
+      "Discovery meeting (Teams) 2026-08-20",
+      "Västerås visit and demo 2026-09-03 (transcript and voice memo)",
+      "Negotiation call 2026-10-07",
+      "Kickoff 2026-11-17"
+    ]
+  },
+  "company": {
+    "id": "c-13",
+    "name": "Nyström Bygghandel AB",
+    "legalName": "Nyström Bygghandel AB",
+    "domain": "nystrombygghandel.example",
+    "website": "https://www.nystrombygghandel.example",
+    "industry": "Builders' merchant",
+    "subIndustry": "Timber, building materials and tools for professional builders and private customers",
+    "description": "Family-owned builders' merchant with six branches in the Mälardalen region. Sells timber, boards, insulation, building materials, fixings and tools to professional builders (about two thirds of revenue) and private customers. The Västerås branch has the main timber yard, which also supplies the other branches.",
+    "founded": 1952,
+    "hq": {
+      "address": "Sågverksgatan 7",
+      "city": "Västerås",
+      "country": "Sweden"
+    },
+    "locations": [
+      "Västerås (HQ, main branch and timber yard)",
+      "Eskilstuna",
+      "Enköping",
+      "Köping",
+      "Sala",
+      "Strängnäs"
+    ],
+    "employees": 210,
+    "employeeGrowthYoY": -2,
+    "revenue": {
+      "amount": 980000000,
+      "currency": "SEK",
+      "year": 2025
+    },
+    "ownership": "Family-owned, third generation; Erik Nyström and Camilla Nyström own the majority, their mother chairs the board.",
+    "fiscalYearEnd": "December 31",
+    "customers": "About 4,000 professional customers with trade accounts (small and mid-sized builders, carpenters, installers) and private customers at the branches.",
+    "salesChannels": [
+      "Six branches with trade counters",
+      "B2B webshop for trade customers",
+      "Phone orders",
+      "Delivery to building sites"
+    ],
+    "skuCount": 16000,
+    "warehouses": 6,
+    "stores": 6,
+    "techStack": {
+      "erp": "BYGGA, a Swedish builders'-merchant ERP from Mälarsoft AB (on-premise)",
+      "ecommerce": "B2B webshop connected to BYGGA",
+      "bi": "Power BI (dashboards built by Fredrik Åberg)",
+      "planning": "Each branch orders independently using BYGGA min/max levels and the branch manager's judgment; transfers by phone and a shared Excel",
+      "other": [
+        "Delivery planning in a separate tool"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 165000000,
+        "currency": "SEK"
+      },
+      "turnsPerYear": 4.5,
+      "serviceLevel": "About 94% on the top-500 items for trade customers; stockouts on builders' basics on Fridays and in the spring season",
+      "wasteOrObsolescence": "About SEK 28M of stock with no sale in the last 12 months"
+    },
+    "painPoints": [
+      "Branches order independently: the same item is out of stock in one branch and overstocked in the next",
+      "About 1,400 inter-branch transfers a month arranged by phone and a shared Excel, costing roughly SEK 3.5M a year in extra transport and handling",
+      "About SEK 28M of slow-moving stock with no sale in 12 months",
+      "Stockouts on builders' basics (plasterboard, insulation, screws, 45x95 timber) cost trade customers, who go to a competitor down the road",
+      "Construction slowdown squeezes margins; working capital matters more",
+      "Min/max levels in BYGGA set years ago and rarely updated"
+    ],
+    "strategicInitiatives": [
+      "One stock picture across six branches before the spring 2027 season",
+      "Reduce working capital by SEK 20-30M",
+      "Grow the trade webshop",
+      "75th anniversary in 2027"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-04",
+        "headline": "Nyström Bygghandel's Sala branch doubles its timber yard",
+        "summary": "The extension lets the branch stock full packs of construction timber instead of relying on daily transfers from Västerås.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-06-30",
+        "headline": "Builders' merchants in Mälardalen report flat sales as housing starts fall",
+        "summary": "Regional merchants, including Nyström Bygghandel, say renovation and small projects have partly replaced new-build volumes.",
+        "source": "Trade press"
+      },
+      {
+        "date": "2026-11-18",
+        "headline": "Nyström Bygghandel starts planning project ahead of its 75th year",
+        "summary": "The family-owned merchant is introducing a common forecasting and replenishment system for its six branches.",
+        "source": "Company LinkedIn page"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/nystrom-bygghandel",
+      "followers": 2760,
+      "employeesOnLinkedIn": 88,
+      "tagline": "Timber and building materials in Mälardalen since 1952"
+    },
+    "dataSources": [
+      "Company website",
+      "Company annual report 2025",
+      "Regional business press",
+      "Discovery meeting 2026-08-20",
+      "Fredrik Åberg's Power BI dashboards (shared 2026-08-20)",
+      "Data extract for two branches (24 months) received 2026-08-21"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-13-1",
+      "fullName": "Camilla Nyström",
+      "pronouns": "she/her",
+      "title": "CFO",
+      "email": "camilla.nystrom@nystrombygghandel.example",
+      "buyingRole": "influencer",
+      "attitude": "supportive",
+      "influence": "high",
+      "notes": "Erik's sister and co-owner. Careful with numbers; the person to convince on the business case. Pushed for a discount at the proposal review and wanted success metrics and a baseline agreed at kickoff. Supportive since signature."
+    },
+    {
+      "id": "s-13-2",
+      "fullName": "Fredrik Åberg",
+      "pronouns": "he/him",
+      "title": "Logistics Manager",
+      "email": "fredrik.aberg@nystrombygghandel.example",
+      "buyingRole": "champion",
+      "attitude": "champion",
+      "influence": "medium",
+      "notes": "Built his own Power BI dashboards on stockouts and transfers; sent a 24-month extract for two branches the morning after discovery. Project lead for the implementation; delivered the first nightly BYGGA integration on 2026-11-30."
+    }
+  ],
+  "deal": {
+    "id": "deal-13",
+    "name": "Nyström Bygghandel: Growth",
+    "ownerId": "tm-sofia",
+    "supportingTeam": [
+      "tm-elin",
+      "tm-priya",
+      "tm-johan",
+      "tm-nora"
+    ],
+    "stage": "closed_won",
+    "probability": 100,
+    "forecastCategory": "closed",
+    "createdAt": "2026-08-12",
+    "expectedCloseDate": "2026-10-30",
+    "closedAt": "2026-10-30",
+    "source": "outbound_sdr",
+    "sourceDetail": "Elin Sjöberg cold-called Erik Nyström on 2026-08-12 after three earlier attempts; he picked up in the timber yard, asked for an email and replied the next night.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 72000,
+      "implementation": 22000,
+      "termYears": 3,
+      "discountPercent": 8,
+      "tcv": 220720
+    },
+    "budget": {
+      "status": "approved",
+      "statedAmount": "We have the money, the question is whether it works",
+      "maxAnnualEur": null,
+      "statedBy": "Erik Nyström",
+      "fiscalTiming": "Calendar year; funded from the 2026 operating budget with Camilla's approval.",
+      "notes": "Signed at EUR 66,240 a year (EUR 72,000 less 8% for a three-year term), billed annually in advance, plus EUR 22,000 implementation (50% at kickoff, 50% at go-live). Erik asked for 15%; Johan Berg settled on 8% in return for the three-year commitment."
+    },
+    "meddic": {
+      "metrics": [
+        "About 1,400 inter-branch transfers a month, roughly SEK 3.5M a year in extra transport and handling",
+        "About SEK 28M of stock with no sale in 12 months; total inventory SEK 165M",
+        "Service level about 94% on the top-500 trade items",
+        "Business case in the proposal: inventory down 15% (about SEK 25M released), transfer costs down a third"
+      ],
+      "economicBuyer": "Erik Nyström (CEO and co-owner), with Camilla Nyström (CFO) signing off on the numbers",
+      "decisionCriteria": [
+        "Branch-to-branch transfer proposals",
+        "Works for both builders' basics and a long tail of slow items",
+        "Live before the spring 2027 building season",
+        "A business case Camilla accepts",
+        "Simple for branch managers"
+      ],
+      "decisionProcess": "Erik decides on the spot once Camilla accepts the numbers. Discovery and qualification in one meeting (2026-08-20), demo 2026-09-03, proposal 2026-09-10, negotiation with Johan 2026-10-07, signed 2026-10-30.",
+      "paperProcess": "Tideline order form and subscription agreement with standard DPA, e-signed by Erik Nyström on 2026-10-30.",
+      "identifiedPain": [
+        "Branches ordering independently",
+        "Messy inter-branch transfers",
+        "Slow-moving overstock alongside stockouts of basics",
+        "Margin pressure from the construction slowdown"
+      ],
+      "champion": "Fredrik Åberg (Logistics Manager)",
+      "competition": [
+        "Status quo (BYGGA min/max plus branch managers' judgment, Fredrik's Power BI)"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (BYGGA min/max and branch judgment)",
+        "status": "eliminated",
+        "notes": "Erik: 'six kings with six warehouses'. Fredrik's dashboards showed the problem but could not propose orders or transfers."
+      }
+    ],
+    "risks": [
+      "Branch managers' adoption: they are used to ordering independently and see stock as theirs",
+      "BYGGA data quality: units of measure for timber (metres versus pieces) and duplicated items between branches",
+      "Go-live before the spring season leaves little slack over Christmas",
+      "Camilla expects the business-case numbers to show up in the 2027 accounts; baseline agreed at kickoff must be tracked",
+      "Not referenceable until after go-live; Marcus Ek has already mentioned the account to a prospect (lead 08)"
+    ],
+    "nextStep": {
+      "date": "2026-12-15",
+      "description": "Data validation workshop in Västerås with Fredrik Åberg and branch representatives: units of measure, item duplicates, min/max history, transfer lanes.",
+      "ownerId": "tm-nora"
+    },
+    "outcome": {
+      "result": "won",
+      "date": "2026-10-30",
+      "reason": "Fast executive decision, the branch-transfer capability and Fredrik Åberg's championing.",
+      "details": "From cold call to signature in 79 days. Erik confirmed budget in the first meeting and decided on the spot after the Västerås demo; Camilla's push on price was resolved by Johan Berg trading a three-year term for 8% (Erik asked for 15%). Signed EUR 66,240 a year for three years plus EUR 22,000 implementation; TCV EUR 220,720. Kickoff with Nora Lind on 2026-11-17.",
+      "lessons": [
+        "An executive sponsor who confirms budget and decides in the room, plus a hands-on champion with his own data, compresses every stage",
+        "Demo on the prospect's own data (two branches, sent the day after discovery) made the demo the decision meeting",
+        "Bring the CFO into the demo, not only the proposal: Camilla's questions were answered before price came up",
+        "Trade discount for term: 8% for three years held against a 15% ask",
+        "SDR persistence matters: four call attempts before Erik picked up"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-08-12",
+      "exitedAt": "2026-08-20",
+      "triggerActivityId": "a-13-001",
+      "changedBy": "tm-elin",
+      "note": "Engaged on Elin's cold call; asked for an email and agreed to a meeting the next night."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-08-20",
+      "exitedAt": "2026-08-20",
+      "triggerActivityId": "a-13-004",
+      "changedBy": "tm-sofia",
+      "note": "Discovery with Erik and Fredrik."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-08-20",
+      "exitedAt": "2026-09-03",
+      "triggerActivityId": "a-13-004",
+      "changedBy": "tm-sofia",
+      "note": "Budget confirmed in the same meeting ('we have the money'), Erik as decision-maker, Fredrik as champion, demo in Västerås booked."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-09-03",
+      "exitedAt": "2026-09-10",
+      "triggerActivityId": "a-13-005",
+      "changedBy": "tm-sofia",
+      "note": "Demo on two branches' own data in Västerås; Erik asked for a proposal on the spot."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-09-10",
+      "exitedAt": "2026-09-24",
+      "triggerActivityId": "a-13-006",
+      "changedBy": "tm-sofia",
+      "note": "Proposal sent: Growth, EUR 72,000 a year, EUR 22,000 implementation, 1-year or 3-year options."
+    },
+    {
+      "stage": "negotiation",
+      "enteredAt": "2026-09-24",
+      "exitedAt": "2026-10-30",
+      "triggerActivityId": "a-13-007",
+      "changedBy": "tm-sofia",
+      "note": "Proposal review; Camilla asks for a discount, Erik wants to close."
+    },
+    {
+      "stage": "closed_won",
+      "enteredAt": "2026-10-30",
+      "exitedAt": null,
+      "triggerActivityId": "a-13-009",
+      "changedBy": "tm-sofia",
+      "note": "Order form e-signed by Erik Nyström: 3 years, 8% discount, TCV EUR 220,720."
+    }
+  ]
+}

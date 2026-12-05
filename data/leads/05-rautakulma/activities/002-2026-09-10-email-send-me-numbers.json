@@ -1,0 +1,20 @@
+{
+  "id": "a-05-002",
+  "leadId": "lead-05",
+  "type": "email",
+  "date": "2026-09-10T07:41:00+03:00",
+  "title": "Mikko replies: \"Send me something with numbers\"",
+  "ownerId": "tm-elin",
+  "summary": "Mikko replies in one line asking for material with numbers before he agrees to a call.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-05-outreach",
+  "direction": "inbound",
+  "from": { "name": "Mikko Lahtinen", "email": "mikko.lahtinen@rautakulma.example" },
+  "to": [{ "name": "Elin Sjöberg", "email": "elin.sjoberg@tideline.example" }],
+  "cc": [],
+  "subject": "Re: A forecasting problem that shows up in the balance sheet",
+  "body": "Send me something with numbers.\n\nMikko Lahtinen\nCFO, Rautakulma Oy\n+358 40 000 0517",
+  "attachments": []
+}

@@ -1,0 +1,520 @@
+{
+  "id": "a-14-010",
+  "leadId": "lead-14",
+  "type": "online_meeting",
+  "date": "2026-11-20T10:00:00+01:00",
+  "title": "Negotiation with Johan Berg: 12% for three years, CPI cap 4%, SLA credits, semi-annual billing in year one",
+  "ownerId": "tm-daniel",
+  "summary": "Johan Berg joins to close. Sophie restates 18% and her other demands; Gabriela states what matters to her (kickoff 5 January, Easter, Vincent's first quarter). Johan approves 12% for three years in exchange for a signature by 17 December and a reference and case study six months after go-live, and refuses 15%. They agree a CPI cap of 4%, service credits of 5% of the monthly fee per 0.5 point below 99.5% (capped at 20%, automatic) with a termination right after three consecutive months below 98%, semi-annual billing in advance without uplift in year one, payment 30 days end of month, and implementation at EUR 32,000 fixed, not discounted, 50/50. Sophie notes Tideline's quarter ends in December. Liability goes to counsel. Daniel to send proposal v2 on 24 November.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-14-proposal-v1"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 56,
+  "participants": [
+    {
+      "name": "Johan Berg",
+      "title": "VP Sales",
+      "side": "seller",
+      "personId": "tm-johan",
+      "leftEarly": true
+    },
+    {
+      "name": "Daniel Okafor",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-daniel"
+    },
+    {
+      "name": "Gabriela Rossi",
+      "title": "Operations Director",
+      "side": "prospect",
+      "personId": "p-14"
+    },
+    {
+      "name": "Sophie Claes",
+      "title": "Procurement Manager",
+      "side": "prospect",
+      "personId": "s-14-2"
+    }
+  ],
+  "agenda": [
+    "Open points from Maison Lefèvre's position of 6 November",
+    "Price and term",
+    "Indexation, service level and payment terms",
+    "Implementation and liability",
+    "Timeline to signature and kickoff"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:00:03",
+      "text": "Good morning! Can you hear me? I'm in Stockholm, we had the first snow last night, so if I look happy, that's why. Johan Berg."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:00:41",
+      "text": "Good morning, Johan. We hear you. In Wavre it's raining, so we are less happy. Sophie is here with me."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:01:14",
+      "text": "Good morning."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:01:27",
+      "text": "Morning, all. London, also raining, for the full set."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:01:48",
+      "text": "So, I've had two months of Daniel describing your pralines to me, and not one has reached Stockholm. I'm starting to think he ate them all."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:02:27",
+      "text": "[laughter] He ate eight. Laurent counted."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:02:45",
+      "text": "In my defence, it was a house rule."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:03:04",
+      "text": "Then I'm glad I'm the one who has to be strict today. Sophie, Daniel tells me you read before you talk. So do I, just slower. I've read your seven points from the sixth and Daniel's answers from the thirteenth. I'd like to use this hour to finish, not to start again. Is that okay with you?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:04:18",
+      "text": "That's why I'm here. But I want to be clear where we are. Our position is eighteen percent for three years. Indexation capped at three. Service credits without a cap. Liability as in our redlines. Quarterly billing in arrears. Implementation thirty-seventy. And we hold an alternative offer, which is more flexible than Daniel's."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:05:26",
+      "text": "Understood. Very clear. Before I answer, can I ask Gabriela one question? Not about price. I won't negotiate with you, Gabriela, I promise, Sophie would never forgive me."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:06:08",
+      "text": "Ask."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:06:20",
+      "text": "What matters to you? If you could only keep three things from this whole negotiation, what are they?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:06:51",
+      "text": "One, the kickoff on the fifth of January, in Ghent. Two, Ines has the Easter forecast in her hands before wave two, so before the fifteenth of February. Three, Vincent's first quarter. He cannot pay a full year in January. That's all. The price is Sophie's."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:07:52",
+      "text": "Gabriela."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:08:04",
+      "text": "I'm only saying the dates, Sophie. The price is yours. I said it."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:08:29",
+      "text": "And Sophie, the same question to you, if you'll allow me. Three things."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:08:54",
+      "text": "Everything matters to me, Mr Berg. That's my job. [pause] But if you want three: the price, the SLA with real money behind it, and that Vincent can pay. The liability is for Charlotte."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:09:42",
+      "text": "Thank you, that's helpful, and Sophie, I heard that the price is yours. So let me make you one offer, as a package, and then we can take it apart if you want. On price: twelve percent on the subscription, for the full three years. Not eighteen. Twelve."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:10:45",
+      "text": "Twelve."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:10:57",
+      "text": "Twelve. And I'll tell you what I want for it, because a discount without a reason is just a lower price, and then next year everybody asks for the lower price. I want the signature by the seventeenth of December, which Daniel has explained is also the date your Easter needs. I want the three years. And I want Maison Lefèvre as a reference: a case study and a couple of reference calls, six months after you're live. You'd be our first chocolatier. I'd like to be able to say so. You approve every word, of course."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:12:54",
+      "text": "Fifteen."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:13:06",
+      "text": "[laughter] I knew you'd say fifteen. Honestly? Fifteen I'm allowed to approve. I'm not going to. Not because you're not worth it. Because twelve is what a three-year partner gets from us when they commit early, and if I give you fifteen, the next chocolatier gets fifteen, and so does the next fish company in Norway. I'd rather give you things that cost me less and are worth more to you. Which I'm about to do."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:14:40",
+      "text": "We know your quarter ends in December, Mr Berg."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:15:01",
+      "text": "[laughter] Everyone's quarter ends sometime, Sophie. Mine just has more snow. Yes. I'd like this signed in December, I won't pretend otherwise. That's why I'm offering twelve and not ten. It's also why I'm not offering fifteen, because I think you'd like it signed in December as well. Gabriela explained why in thirty seconds."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:16:11",
+      "text": "Gabriela explains a lot of things."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:16:28",
+      "text": "Only dates."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:16:42",
+      "text": "The alternative offer includes the first three months free. You should know that."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:17:07",
+      "text": "Then they've put the cost of those three months somewhere else, probably in a long implementation, and I'd guess they'll still be implementing when your three free months are over. I'd rather be cheaper on the day you go live than on the day you sign. With us you're live for Easter and paying for something that works."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:18:21",
+      "text": "That's your interpretation."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:18:35",
+      "text": "It is. I've had twenty years to practise it. [laughter] Shall I go on with the package? Indexation. You asked for three, we have five. I'll do four. Not three and a half; I don't split halves, because then we spend the next hour splitting halves and nobody enjoys it."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:19:41",
+      "text": "Four is what we accepted from our ERP partner last year. Continue."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:20:05",
+      "text": "Ah. You should have kept that to yourself. [laughter] Service level. Ninety-nine point five percent per month, as you asked. Service credits of five percent of the monthly fee for each half point below, or part of one, capped at twenty percent of the monthly fee. And a right to terminate for cause if we're below ninety-eight percent three months in a row."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:21:25",
+      "text": "Two months. And without a cap."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:21:42",
+      "text": "Three months, and capped. If we're below ninety-eight for two months, you'll want to leave and I'll want to fire somebody, but three months protects both of us from one bad incident. And the cap, Daniel told you already: an uncapped credit is liability through the back door, and liability is for the lawyers."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:22:52",
+      "text": "Then the credits are automatic. Not on request. I don't want to write a letter every month to ask for money you owe us."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:23:29",
+      "text": "Automatic. Credited on the next invoice. Daniel, write that down, please."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:23:52",
+      "text": "Written. Automatic, on the next invoice."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:24:10",
+      "text": "Three consecutive months. Okay. I accept the structure. Payment."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:24:30",
+      "text": "Payment. I understand from Daniel that March is sacred at Maison Lefèvre and that Vincent would not pay the Pope in advance. I'm told that's a direct quote from your CEO."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:25:15",
+      "text": "[laughter] It's a direct quote."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:25:31",
+      "text": "So, year one: semi-annual billing, in advance, January and July, with no uplift. Normally that costs three percent, I'm waiving it. July is after Easter, so Vincent pays half before the cocoa and half after the bunnies. From year two, annually in advance, as standard. By then you'll have had one Easter with us and I hope Vincent will feel differently."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:26:49",
+      "text": "Quarterly. In arrears."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:27:03",
+      "text": "Semi-annual, in advance. In arrears is a loan, and Vincent told Daniel he can borrow cheaper than from us. I believe him."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:27:38",
+      "text": "[pause] Semi-annual in year one. And the payment term, thirty days end of month. That's our standard for every supplier."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:28:11",
+      "text": "Thirty days end of month is fine."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:28:30",
+      "text": "For the record, so the numbers are in the transcript: a hundred and two thousand list, less twelve percent, is eighty-nine thousand seven hundred and sixty a year. Year one in two invoices of forty-four thousand eight hundred and eighty, January and July."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:29:27",
+      "text": "Thank you. I calculated the same. Implementation. Thirty-two thousand. We asked for thirty-seventy. And I would also like a discount on the implementation. Twenty percent."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:30:06",
+      "text": "No and no, I'm afraid. Implementation is our people in your atelier in January, Priya and a consultant in hairnets, during your busiest weeks. I don't discount people's time; it's the one thing I'm stubborn about. Fifty percent at kickoff, fifty at go-live, as standard."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:31:06",
+      "text": "Then Daniel's sentence from October goes in the contract. Fixed means fixed. If it takes you longer, it's your problem."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:31:39",
+      "text": "That sentence I'm happy to write in capital letters."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:31:59",
+      "text": "And go-live, with the fifth of January? Which go-live is the second fifty percent? Because Daniel talked about the Easter range first."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:32:34",
+      "text": "Good question. With a kickoff on the fifth of January, the plan is in two steps. The Easter fast lane: forecasts, ranges and allocation for the hundred and forty Easter SKUs, live for Ines on the twelfth of February. Then nothing changes during the Easter peak. Full go-live, Replenish for everything, Fresh for all channels and Scenario, on the sixteenth of April, after Easter. The second fifty percent is at full go-live, the sixteenth of April."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:34:08",
+      "text": "April is better for Vincent anyway. Okay."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:34:27",
+      "text": "Liability."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:34:39",
+      "text": "Lawyers. Our counsel will call Mrs Wauters as soon as she's had the final draft. Daniel told me she's not fast but she's right, which is the opposite of most lawyers I know."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:35:26",
+      "text": "She will send comments on the final draft. The data protection cap is important for us. I tell you now so it's not a surprise."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:36:04",
+      "text": "Thank you. Not a surprise. We'll find wording that our insurers and your counsel can both live with. Anything else from the seven points? Change of control, Daniel already agreed. Validity?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:36:49",
+      "text": "The seventeenth of December. Daniel confirmed in writing."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:37:09",
+      "text": "Then the seventeenth is the condition for the twelve. I'm not being difficult; the twelve is the price of starting on the fifth. If we start in February, it's a different conversation and frankly a worse Easter for Gabriela."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:38:02",
+      "text": "And the reference. Only after six months live, only if the results are good, and Laurent approves the text. No logo on your website before that. No press release on signature."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:38:47",
+      "text": "Agreed on all of it. If the results are bad, you won't want to be a reference and I won't want you to be one. [laughter] Six months after full go-live, so roughly October next year, after one Easter and before your Christmas."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:39:45",
+      "text": "If we are a case study, I want the write-off number in it. Easter twenty twenty-seven against Easter twenty twenty-six. Montclair will read it and so will I."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:40:26",
+      "text": "Then we both have a reason to make that number good. Daniel will hold Priya to it, and Priya will hold the model to it."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:41:05",
+      "text": "I understand. Let me say back what I have, so there are no misunderstandings later. Twelve percent on the subscription for three years. Indexation capped at four. Availability ninety-nine point five per month, credits five percent per half point, capped at twenty percent, automatic. Termination for cause after three consecutive months below ninety-eight. Year one semi-annual in advance without uplift, then annual. Thirty days end of month. Implementation thirty-two thousand, fixed, fifty-fifty, second half at full go-live. Change of control. Reference and case study six months after go-live, we approve the text. Signature by the seventeenth of December. Liability to counsel."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:43:06",
+      "text": "That's exactly it. You'd make a very good VP Sales, Sophie."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:43:29",
+      "text": "I would make a very bad one. I don't like to give things. [laughter] I need to confirm with Vincent and with Laurent. I don't decide alone."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:44:09",
+      "text": "Of course. When will you know?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:44:27",
+      "text": "Vincent today. Laurent on Monday, he's in London this weekend. I will confirm in writing after the revised proposal."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:44:58",
+      "text": "Perfect. And for your board, if it helps: from the first written offer, it's four points on the price, a point off the indexation cap, the credits, and the billing uplift we're waiving. You can show more than four points."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:45:53",
+      "text": "I know how to present it, Mr Berg."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:46:13",
+      "text": "[laughter] I'm sure you do. I withdraw the advice."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:46:33",
+      "text": "Daniel, the revised proposal. When?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:46:50",
+      "text": "Tuesday, the twenty-fourth. Version two, with everything Sophie just read back, the two-step plan with dates, and the liability clause marked as open for counsel. The contract documents in Word with our responses to the redlines the same day."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:47:43",
+      "text": "Good. And the kickoff in Ghent on the fifth, I book the room now. Who comes from Tideline?"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:48:14",
+      "text": "Priya, our implementation consultant, and me. And Bart, if you can get him away from the whiteboard for a morning."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:48:47",
+      "text": "For a morning, yes. With his whiteboard. Laurent made it a condition."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:49:11",
+      "text": "I've heard about the whiteboard condition. We'll respect the whiteboard. One practical question before I go, Gabriela, because it's the thing that usually goes wrong in a plan like this and it's never the software. The fast lane depends on Ines in January. Is she really free?"
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:50:13",
+      "text": "Two days a week from the fifth until the twelfth of February. I already blocked it. Tom takes the normal orders. And Valentine's production is finished by the middle of January, so she is less crazy than in December."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:51:07",
+      "text": "And on our side the risk is data, not people. We need read access to Business One by the eighth of January, and the travel-retail file. If those slip, the twelfth of February slips, so I'll chase them before Christmas rather than after."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:52:04",
+      "text": "I'll tell IT today. They are three people, they will need a week."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:52:30",
+      "text": "Good. Gabriela, Sophie, thank you, really. This was a good negotiation. Hard, but straight, which is my favourite kind. I'll leave you with Daniel, I have another call."
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:53:11",
+      "text": "Thank you, Mr Berg."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:53:26",
+      "text": "Thank you, Johan. I'll send you pralines. Directly. Not through Daniel."
+    },
+    {
+      "speaker": "Johan Berg",
+      "timestamp": "00:53:49",
+      "text": "[laughter] That's the best term in the whole contract. Hej då!"
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:54:12",
+      "text": "Sophie, Gabriela, anything you need from me before Tuesday?"
+    },
+    {
+      "speaker": "Sophie Claes",
+      "timestamp": "00:54:33",
+      "text": "The responses to the redlines in tracked changes. Not a clean version. I want to see what you changed."
+    },
+    {
+      "speaker": "Daniel Okafor",
+      "timestamp": "00:55:05",
+      "text": "Tracked changes. Of course."
+    },
+    {
+      "speaker": "Gabriela Rossi",
+      "timestamp": "00:55:20",
+      "text": "Nothing from me. Only the fifth of January. Thank you, Daniel. Ciao."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Daniel Okafor",
+      "description": "Send proposal v2 with the agreed terms, the two-step plan (Easter fast lane 12 February, full go-live 16 April) and liability marked open; MSA, SLA schedule and DPA responses in tracked changes",
+      "due": "2026-11-24"
+    },
+    {
+      "owner": "Sophie Claes",
+      "description": "Confirm the agreed terms with Vincent Dubois and Laurent Lefèvre and confirm in writing after proposal v2",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Daniel Okafor",
+      "description": "Connect Tideline's counsel with Charlotte Wauters (Maison Lefèvre's counsel) on the liability clause",
+      "due": "2026-11-27"
+    },
+    {
+      "owner": "Gabriela Rossi",
+      "description": "Book the kickoff in Ghent on 5 January 2027 with Ines Peeters and Bart Willems",
+      "due": "2026-11-27"
+    }
+  ],
+  "repNotes": "Johan approved 12% / 3 yrs. Traded for: signature by 17 Dec, 3-yr term, reference + case study 6 mths after go-live. Good trade this time.\nGave: CPI 4 (Sophie let slip they accepted 4 from their ERP partner, ha), SLA credits 5%/0.5pt cap 20%, automatic, termination 3 months <98%, semi-annual Y1 no uplift, 30 days EOM.\nHeld: impl EUR 32k no discount, 50/50 (2nd half at full go-live 16 Apr). Liability to lawyers – open, DP cap is her last hill.\nSophie: 'We know your quarter ends in December.' She does her homework.\nSophie read back the whole deal unprompted = she's done. Needs Vincent + Laurent (Mon).\nNew numbers: 89,760/yr; Y1 2 x 44,880; TCV 301,280. v2 Tue 24 Nov."
+}

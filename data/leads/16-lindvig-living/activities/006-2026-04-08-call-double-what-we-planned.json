@@ -1,0 +1,137 @@
+{
+  "id": "a-16-006",
+  "leadId": "lead-16",
+  "type": "call",
+  "date": "2026-04-08T10:30:00+02:00",
+  "title": "Mette calls: Anders says it's double what they planned",
+  "ownerId": "tm-marcus",
+  "summary": "Mette calls after showing Anders the proposal over Easter. He liked the Bølge example but says the price is double what they planned (EUR 38,000 in year one against about EUR 15,000). Averly Planning has quoted about EUR 14,000 a year with a May start. Marcus asks to meet Anders and offers to check options with Johan Berg; Mette doubts it will close the gap and expects a decision within two weeks.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "direction": "inbound",
+  "durationMinutes": 9,
+  "participants": [
+    {
+      "name": "Mette Kragh",
+      "title": "E-commerce & Operations Manager",
+      "side": "prospect",
+      "personId": "p-16"
+    },
+    {
+      "name": "Marcus Ek",
+      "title": "Account Executive",
+      "side": "seller",
+      "personId": "tm-marcus"
+    }
+  ],
+  "outcome": "Anders finds Starter 'double what we planned'. Averly Planning quoted about EUR 14,000 a year with a May start. Decision within two weeks. Marcus will check options with Johan Berg and asked again to meet Anders; Mette will ask but doubts he will take the meeting.",
+  "transcript": [
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:03",
+      "text": "Marcus Ek."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:00:08",
+      "text": "Hi Marcus, it's Mette. From Lindvig. Do you have ten minutes?"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:00:21",
+      "text": "Mette! Of course, hi! How was Easter? Did you get any time off at all?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:00:40",
+      "text": "A bit. We were at my parents' in Skanderborg, the kids found about forty eggs, so now nobody sleeps. [laughter] Okay. So. I showed Anders the proposal. Before Easter, and then again yesterday."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:01:09",
+      "text": "Okay! And?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:01:14",
+      "text": "He liked the Bølge page. He really did, he looked at it for a long time. But, um. He says it's double what we planned. He said, Mette, we said fifteen, and this is thirty, and then eight on top the first year. So it's almost three hundred thousand kroner the first year. And we planned, like, a hundred."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:02:09",
+      "text": "Okay. Yeah. Um. I hear you. But if you look at the Bølge alone, his own number was one and a half million, so even if we get a fraction of that back..."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:02:38",
+      "text": "I know. I said that. He says that's a guess, not money in the bank. He says if he spends three hundred thousand on software, he wants to see it in the bank, not in a backtest. That's how he is."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:03:19",
+      "text": "That's fair. Could I talk to him? Thirty minutes. I'd bring Priya, we could go through the numbers with him properly, on his terms."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:03:43",
+      "text": "I can ask. But honestly, Marcus, I don't think he'll do it. He doesn't really do meetings with suppliers, he sends me. And there's something else. We also talked to Averly. The Swedish one? Kasper found them. They quoted about fourteen thousand euros a year. And they can start in May."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:04:31",
+      "text": "Averly. Okay. Yeah, they're, um, they're simpler. Did they show you forecasts on your own data, like Priya did? The backtest?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:04:49",
+      "text": "No. It's more like a smarter Excel. Kasper liked it because it looks like his Excel. [laughter] It's not as good as what Priya showed us, I know that. But it's in the budget."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:05:23",
+      "text": "What if I talk to my boss? I can't promise anything, but maybe there's something we can do on the price, or on the implementation."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:05:46",
+      "text": "You can try. But I don't think ten percent changes it, Marcus. It's double. Anders said, if it was eighteen, nineteen, maybe, maybe. Thirty-eight the first year is, it's not our size right now."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:06:23",
+      "text": "Yeah. Okay. Um, I'm going to be honest, I should probably have said the price on our first call, when you told me your number."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:06:47",
+      "text": "[laughter] Maybe. I was a bit surprised when the email came, yes. But it's okay. I wanted to see it anyway. And I learned a lot from Priya, we already moved the Bølge order to June."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:18",
+      "text": "Oh, that's great, honestly, I'll tell her. When are you deciding?"
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:07:36",
+      "text": "Anders wants it decided before May, so in the next two weeks. I'll tell you either way, I promise. I won't just disappear."
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:07:59",
+      "text": "Okay. I'll talk to Johan and get back to you by Friday. And if Anders wants thirty minutes, any time, I'll move things. Even early morning."
+    },
+    {
+      "speaker": "Mette Kragh",
+      "timestamp": "00:08:23",
+      "text": "Thanks Marcus. And thanks for being nice about it. Okay, I have a container to chase. [laughter] Bye!"
+    },
+    {
+      "speaker": "Marcus Ek",
+      "timestamp": "00:08:41",
+      "text": "Bye Mette, hej hej. Good luck with the container."
+    }
+  ],
+  "repNotes": "Anders: 'double what we planned'. Planned 15, we're 30 + 8 impl.\nAverly quoted ~14k EUR/yr, can start May. Kasper likes it (looks like his Excel).\nAsked to meet Anders: 'I can ask'. He doesn't meet suppliers. Won't happen I think.\nShe told me 10-15 on day one. I parked it. Ugh, lesson.\nTalk to Johan re options by Fri. Prob 20%, maybe less."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a-14-011",
+  "leadId": "lead-14",
+  "type": "email",
+  "date": "2026-12-04T11:20:00+01:00",
+  "title": "Sophie: terms approved, contract with legal, signature expected by 17 December, kickoff 5 January",
+  "ownerId": "tm-daniel",
+  "summary": "Sophie confirms that Vincent and Laurent approved the commercial terms in proposal v2. The final contract is with external counsel Charlotte Wauters, who accepts everything except the liability cap for data-protection breaches (Maison Lefèvre wants no cap, Tideline offers 2x annual fees) and proposes a call on 10 December at 10:00. Signature by Laurent and Vincent is expected by 17 December by e-signature; Gabriela wants the 5 January kickoff in Ghent confirmed. Tideline must complete supplier registration.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-14-proposal-v2"],
+  "threadId": "thr-14-negotiation",
+  "direction": "inbound",
+  "from": { "name": "Sophie Claes", "email": "sophie.claes@maisonlefevre.example" },
+  "to": [{ "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" }],
+  "cc": [
+    { "name": "Gabriela Rossi", "email": "gabriela.rossi@maisonlefevre.example" },
+    { "name": "Vincent Dubois", "email": "vincent.dubois@maisonlefevre.example" }
+  ],
+  "subject": "Re: Maison Lefèvre / Tideline: commercial position and contract redlines",
+  "body": "Dear Daniel,\n\nFollowing your revised proposal of 24 November (version 2) and the contract documents in tracked changes, I can confirm that Vincent Dubois and Laurent Lefèvre have approved the commercial terms as set out in version 2.\n\n1. Contract. The final MSA, SLA schedule, DPA and order form are with our external counsel, Me Charlotte Wauters. She accepts your responses on all points except one: the limitation of liability for breaches of data-protection obligations. Our position remains that this should not be capped; your proposal is two times the annual fees. Me Wauters proposes a call with your counsel on Thursday 10 December at 10:00 to agree the wording. Please confirm the time and who will attend.\n\n2. Signature. Subject to point 1, we expect signature by Laurent Lefèvre and Vincent Dubois by 17 December, by electronic signature. Laurent travels in the days before, so please send the envelope no later than Tuesday 15 December.\n\n3. Kickoff. Gabriela asks me to confirm that the kickoff in Ghent on Tuesday 5 January 2027 stands. She has booked the room, Ines Peeters and Bart Willems.\n\n4. Supplier registration. Please complete the attached form and return it with a letter confirming your bank details on Tideline letterhead. Our purchase-order number follows on signature. Invoices without a PO number are returned unpaid.\n\nThe pralines for Mr Berg were sent yesterday. They are not part of the contract.\n\nMet vriendelijke groeten,\nKind regards,\n\nSophie Claes\nProcurement Manager\nMaison Lefèvre Chocolatier SA\nAvenue Pasteur 14, 1300 Wavre\n+32 470 000 527",
+  "attachments": [
+    { "fileName": "Tideline_MSA_2026_ML_final_draft_counsel_comments.docx" },
+    { "fileName": "Maison_Lefevre_Supplier_Registration_Form.pdf" }
+  ]
+}

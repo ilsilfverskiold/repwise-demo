@@ -1,0 +1,608 @@
+{
+  "id": "a-01-006",
+  "leadId": "lead-01",
+  "type": "in_person_meeting",
+  "date": "2026-09-23T10:00:00+02:00",
+  "title": "Warehouse visit and demo at Fjällgård Livs, Gothenburg",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia and Priya visit Hisings Backa. Priya demos forecasting, shelf-life aware proposals and overrides on a demo wholesaler; Lina engages once overrides are shown; Ali covers the Business Central and WMS integration. Peter joins 25 minutes late and asks only about payback; the Business Central overrun comes up in passing. After a cold-room tour (not recorded) the group agrees on backtest results on 1 October and an ROI analysis by 8 October.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck",
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Fjällgård Livs HQ and warehouse",
+    "address": "Exportgatan 61",
+    "city": "Gothenburg",
+    "country": "Sweden"
+  },
+  "durationMinutes": 120,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Henrik Dahl",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "p-01"
+    },
+    {
+      "name": "Lina Karlsson",
+      "title": "Head of Purchasing",
+      "side": "prospect",
+      "personId": "s-01-3"
+    },
+    {
+      "name": "Ali Rezaei",
+      "title": "IT Manager",
+      "side": "prospect",
+      "personId": "s-01-4"
+    },
+    {
+      "name": "Peter Svensson",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "s-01-2",
+      "joinedLateMinutes": 25
+    }
+  ],
+  "agenda": [
+    "Introductions and goals for the day",
+    "Demo: forecasting, shelf-life aware purchase proposals, buyer overrides",
+    "Integration: Business Central, WMS batch data, SFTP",
+    "Walk through the cold rooms and the buyers' area",
+    "Backtest status and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Sofia's phone with everyone's consent; the cold-room tour was not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:04",
+      "text": "...and that screen is Borås, it shows the trucks. Okay. Sit wherever you like. Coffee is there. I apologise for the coffee in advance."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:32",
+      "text": "We've had worse. Probably. [laughter] Thank you for having us, Henrik. And for waiting downstairs, we thought we were early."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:00:56",
+      "text": "You were early. I was earlier. Lina you know. This is Ali, our IT manager, he's the one who sent you the CSV files. Peter is on his way, he had a, a board pack to finish."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:39",
+      "text": "Hi Ali, I'm Priya. Thank you for the files, they were really clean, I mean that. The column names were even in English."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:02:06",
+      "text": "That was the hard part. [laughter] The item master is another story, but you'll see that."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:25",
+      "text": "Before we start, is it okay if I record this on my phone? Only for our notes, it's transcribed automatically. When we go into the cold rooms I'll stop it, nobody wants to hear compressors for half an hour."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:03:10",
+      "text": "Fine with all of us, I think. Yes. Go ahead."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:22",
+      "text": "Thanks. So the plan for today. Priya shows you the system on a demo setup that looks like a food wholesaler, not your data yet, that comes next week. Then we'd love to see the cold rooms and where the buyers sit. Then Ali's integration questions, and we finish with the backtest status and next steps. Henrik, on the phone you gave me three things: waste under five percent, buyers done by nine, and dairy surviving Gunnel's retirement. I'd like us to judge everything today against those three, and if something doesn't serve one of them, tell us to skip it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:05:16",
+      "text": "Okay. So what you see here is our demo tenant, Nordic Grocers. It's made up, a grocery wholesaler with synthetic data, but for today I've set it up with two warehouses, about nine thousand SKUs, restaurants and schools and grocers as customers, so, uh, it should look a bit familiar. Everything in it is fake, including the yoghurt."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:06:08",
+      "text": "Fake yoghurt is the best yoghurt. No waste."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:18",
+      "text": "[laughter] Exactly. So this first screen is what a buyer sees in the morning. It's not a forecast, it's a queue. These are today's purchase proposals for dairy, grouped by supplier, with the supplier's cut-off time here on the right. The ones at the top are the exceptions, where something unusual is going on, and the ones further down are routine and can be approved in bulk. For a fresh category the exceptions are usually ten to twenty percent of the lines on a normal day. Before a holiday it can be half. So if I click into this SKU, Greek yoghurt ten percent, one kilo, warehouse North. You see the forecast per day for the next fourteen days, the stock on hand, and here, split by batch, how many days of shelf life each batch has left."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:08:53",
+      "text": "By batch. From the WMS?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:00",
+      "text": "From the WMS, yes, that's the file Ali would send every night. So here we have forty units with three days left and sixty with nine days. The proposal knows the forty will probably not all sell before they expire, so it doesn't count them as fully available. That's the main difference between Fresh and a normal reorder point. A normal reorder point sees a hundred units and relaxes."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:10:18",
+      "text": "And the forecast itself. Where does the number come from?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:31",
+      "text": "Good question, and this is the part I like. Every forecast has this panel, the drivers. So Thursday here is up twelve percent versus a normal Thursday, and you can see why: plus eight from the weekday pattern, plus six from the temperature forecast, it's going to be warm, minus two because it's the autumn school break in one of the municipalities. You don't have to trust a black box. You can disagree with a driver, and you can see when a driver is new, so nobody is surprised."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:12:11",
+      "text": "Weather from where?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:16",
+      "text": "From a weather data provider, per region. For you we'd use Gothenburg and Borås separately. To be honest, weather matters a lot for some things, ice cream, salads, grill meat, and almost nothing for others, flour doesn't care if it's sunny. The model learns that per item, we don't force it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:14",
+      "text": "Priya, maybe show how accuracy is measured, since that's what the backtest will be about next week."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:35",
+      "text": "Yes. So we measure with MAPE, mean absolute percentage error. It's simply how wrong we are on average, in percent. And we show accuracy as one minus MAPE, so higher is better. If we say seventy-eight percent accuracy, it means on average we miss by twenty-two percent at the level we measure, which for you would be SKU, warehouse and week. That sounds like a lot, but for fresh at SKU level it's actually very good. And it's weighted by volume, otherwise one strange truffle oil that sells twice a year ruins the average."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:15:21",
+      "text": "We have a lot of strange truffle oil. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:32",
+      "text": "Everyone does. And the backtest works like this: we freeze the clock at a date in the past, the model only sees data up to that day, it forecasts the next weeks, and we compare with what actually happened. Then we move the clock a week and do it again. No peeking. Okay, now the approval. If I go back to the queue, the buyer can approve this line as is, or change it. Let's say the buyer knows something the system doesn't. A hotel has a, I don't know, a conference."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:17:16",
+      "text": "A wedding fair in Lysekil."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:23",
+      "text": "A wedding fair in Lysekil. [laughter] So she changes it from sixty to ninety, and she picks a reason. Event, here. She can even add the event to the calendar so it's there next year. And then we track it. Two weeks later you can see: was ninety better than sixty, or worse?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:18:23",
+      "text": "And who sees that? If she was wrong?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:34",
+      "text": "You decide. By default the buyer sees her own overrides, and the head of purchasing sees them per category. Most customers use it to find patterns. If one buyer always adds twenty percent on Fridays and is always right, that's not a buyer problem, that's a model problem, and we make Friday a stronger driver. Then she doesn't need to do it anymore."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:19:45",
+      "text": "So the system learns from her. It doesn't just, uh, complain about her."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:20:01",
+      "text": "That's exactly the idea. The good overrides become part of the model. The bad ones, the habits, she gets to see for herself, quietly."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:20:30",
+      "text": "Hmm. Gunnel would hate to see she was wrong. And she'd love to see she was right. [laughter] Can you show the reasons list? Can we make our own reasons?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:04",
+      "text": "Yes, you configure them. Customers usually have six to ten. Event, supplier issue, quality, customer called, campaign, gut feeling. We actually recommend keeping gut feeling as a reason, it's honest, and it's surprisingly often right."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:21:45",
+      "text": "Gut feeling as a reason code. I like that. What happens if she ignores the queue completely? If she's sick, or she just, uh, doesn't trust it that day?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:19",
+      "text": "Then nothing is sent. Nothing goes to Business Central until a person approves it. If she's sick, a colleague can open her queue and see exactly what she would have seen, with the reasons. Some customers later turn on auto-approve for the boring lines, toilet paper, canned tomatoes, but that's your decision, and most don't do it in the first year."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:23:28",
+      "text": "And that's a decision for Lina, not for us and not for Henrik. I want to be clear about that."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:52",
+      "text": "Next thing, the near-expiry view. This is the list of batches that won't sell before their date at the current rate. Here, two pallets of flavoured yoghurt, best before Friday. The system suggests either a markdown to the customers who usually buy it, or moving it to the other warehouse if demand there is higher, and it shows the value at risk so you can decide which is worth the truck."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:25:12",
+      "text": "Sorry. Sorry. The board pack. Morning. Peter."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:25:31",
+      "text": "Good morning, Peter, Sofia. And this is Priya. Welcome, there's coffee, at your own risk according to Henrik."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:26:19",
+      "text": "I'm fine. So where are we, have you shown the, the payback?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:26:51",
+      "text": "Not yet, and I'd rather not guess it. Priya is running a backtest on your own eighteen months right now. When that's done, we'll put the result into a business case with conservative assumptions, and you can attack every line of it. What I can tell you today is how we'll calculate it, if that's useful."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:29:15",
+      "text": "The method. Yes."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:24",
+      "text": "Three parts. Waste, which is the big one, six point eight percent of fresh purchases. Stockouts, the lost margin on short order lines. And inventory, working capital. We don't put buyer time in as a saving, because nobody's being replaced, it covers the retirements. And we'll show you the break-even, how much waste has to fall just to pay for the subscription. For comparison, at Norrlands the result after a year was thirty-one percent less fresh waste."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:32:41",
+      "text": "Thirty-one. [pause] Noted. And how long until you're live? Everyone says twelve weeks."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:33:16",
+      "text": "We say eight to twelve for most customers your size. For you I'd plan twelve because of the WMS file."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:34:08",
+      "text": "The Business Central partner also had a twelve-week plan. For phase one. [laughter] We know how that ended."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:34:55",
+      "text": "Forty percent over, Peter, you can say it."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:35:17",
+      "text": "I didn't say it. You did."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:35:34",
+      "text": "I'd be skeptical too. Two differences, and then I'll stop selling. Our implementation is a fixed fee, not hours. If we take longer, that's our cost, not yours. And we don't change your ERP. We read from it and write approved orders back, Business Central stays exactly as it is. Ali can tell me if I'm wrong."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:38:00",
+      "text": "If it's read and write through the standard API, it's fine. If it's custom fields, we talk again. We have, uh, some custom fields. From last time."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:39:11",
+      "text": "Fixed fee. In writing."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:39:22",
+      "text": "In writing, in the proposal. Priya, sorry, back to you."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:39:49",
+      "text": "No problem. Peter, we were just at the near-expiry list, so this is relevant for you actually. These are batches that, at the current rate of sales, won't sell before their best-before date. The value column here is what's at risk this week. On the demo data, about eighty thousand kronor for dairy alone."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:42:08",
+      "text": "Is that a real number for us?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:42:27",
+      "text": "On your data, we'll know next week. I don't want to give you a number from fake yoghurt."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "00:43:15",
+      "text": "Hm. Good answer."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:24",
+      "text": "Let me show the last part, the reports. Waste by category, by warehouse, by reason, over time. This is what would feed the CSRD reporting, and you can export it straight to Power BI. And here, the forecast accuracy, and the override accuracy per category, Lina, that's the view we talked about."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:45:37",
+      "text": "Can I see it without names? Just per category?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:46:02",
+      "text": "Yes, that's a setting. Per category, per buyer, or only visible to the buyer herself. I'll show you where."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:46:52",
+      "text": "Per category to start with. I don't want my people to feel, uh, watched. Some of them will already think this is about replacing them."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "00:47:57",
+      "text": "It isn't."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "00:48:03",
+      "text": "I know it isn't. They don't know it isn't."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:48:28",
+      "text": "That's worth writing into the plan, Lina. How we talk to the buyers, when, who says what. At Norrlands, Maria did it in week one, before anyone saw a screen, and she said the thing out loud that everyone was thinking. I'll ask her to share what she said."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:50:34",
+      "text": "Can I ask the boring questions now? Business Central. You read sales, items, purchase orders. Through the standard API or do you install an extension?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:51:39",
+      "text": "Those are my favourite questions. Standard connector, through the API, nightly. We'd need an app registration with read access, and write access for purchase orders only, so approved orders can go back as drafts. No extension in your tenant. And the custom fields, send me the list, most of the time we just ignore them or map them."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:54:08",
+      "text": "Drafts. Good. So the buyer still releases them in Business Central?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:54:37",
+      "text": "Either way works. Most customers release from Tideline after a few weeks, but you can start with drafts, it's a good way to build trust."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:55:43",
+      "text": "And the WMS. They don't have an API. They have, uh, they can do a file. They will charge us for it, I can promise you that."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:56:53",
+      "text": "A file is fine. Stock per batch with best-before date, once a night, CSV, to an SFTP folder. We've done that with a few local WMS vendors. If they can do it twice a day, even better for fresh, but once is enough to start."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "00:58:49",
+      "text": "How much of my time? I'm three people and one of them is on parental leave from November."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:59:36",
+      "text": "Honestly, about thirty percent of one person for the first six weeks, then a few hours a week. Most of it is in weeks one and two, the connector and the file."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:00:59",
+      "text": "And we'll put that in the plan with names and weeks, so it doesn't turn into, uh, 'a few hours' that becomes three months."
+    },
+    {
+      "speaker": "Ali Rezaei",
+      "timestamp": "01:02:01",
+      "text": "Thank you. That's what happened last time."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "01:02:21",
+      "text": "Everyone keeps saying 'last time'. [laughter]"
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "01:02:37",
+      "text": "Because it was memorable. Shall we go and look at the cold rooms before the dairy truck comes in? Hairnets are by the door."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:03:40",
+      "text": "Yes please. I'll stop the recording here."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "01:35:20",
+      "text": "...so that's why the Borås cold store matters, we're out of space every summer. Okay. Sit down, warm up. Your hands are blue, Priya."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:36:15",
+      "text": "Two degrees is not a temperature, it's a lifestyle. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:36:38",
+      "text": "Recording again. Before we lose it, those yoghurt pallets by the door, with the orange labels. Lina, what happens to them?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "01:37:26",
+      "text": "Flavoured yoghurt, best before Friday. They go to the discount buyer at thirty percent tomorrow, or to the container on Saturday. Two pallets."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "01:38:19",
+      "text": "What's that worth? At cost?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "01:38:31",
+      "text": "Two pallets, uh, maybe twelve, thirteen thousand kronor. If we sell them at thirty percent we get back four or so."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "01:39:19",
+      "text": "And that's every week?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "01:39:30",
+      "text": "Not yoghurt every week. But something every week. Yoghurt, ready meals, salads in summer. Bread we donate, that's at least, uh, that's something."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "01:40:22",
+      "text": "[pause] Hm."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "01:40:28",
+      "text": "That was the most expensive 'hm' I've heard this year, Peter."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "01:40:54",
+      "text": "I'm just doing the multiplication."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:41:06",
+      "text": "That's exactly the multiplication the business case will do, with your real numbers. And the buyers' area was useful too, Lina, seeing the cut-off times on the whiteboard and three screens per desk. That's the morning we want to shorten. Which brings me to the backtest. Priya, where are we?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:42:59",
+      "text": "Ali's files came in on the seventeenth, eighteen months, March 2025 to August 2026. I've loaded everything and the first runs are done. A few things I need from you. The shelf life is missing for about two hundred items, mostly bakery. And the Borås waste codes are, uh, creative, as Lina warned me, half of them are 'other'. It's fine, we can still measure waste in total, just not the reason. I'll send the two hundred items to Ali and Lina today. Then I'd like to present the results next Thursday, the first, on Teams. An hour."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "01:46:37",
+      "text": "Thursday the first. Afternoon? One o'clock works for me. Lina, Ali?"
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "01:47:03",
+      "text": "Both of us, yes."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:47:13",
+      "text": "Peter, would you like to join that, or would you prefer the business case in writing afterwards?"
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "01:47:53",
+      "text": "In writing. With the assumptions. I don't need to watch the model, I need to see the payback and what has to be true for it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:48:52",
+      "text": "Then you'll have it in writing a week after the backtest, by the eighth of October, with a conservative case and a break-even. If something in it is wrong for Fjällgård, your margins, your carrying cost, tell me and we'll rerun it."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "01:50:26",
+      "text": "And the price?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:50:34",
+      "text": "Henrik has the range: Growth plus Fresh, eighty-four thousand euros a year at list, plus a fixed implementation fee, likely around twenty-eight thousand. The proposal comes after the business case, so you see the value before the invoice."
+    },
+    {
+      "speaker": "Peter Svensson",
+      "timestamp": "01:52:00",
+      "text": "Hm. Fine."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:52:06",
+      "text": "Two more things from my side. Lina, I'll send you what Maria told her buyers in week one. And when we get to a proposal, I'd like a short walkthrough with Annika, since she signs. End of October, maybe."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "01:53:34",
+      "text": "I'll arrange it. She's asked about you already. She likes that we're not doing a, a big tender with forty pages of requirements."
+    },
+    {
+      "speaker": "Lina Karlsson",
+      "timestamp": "01:54:26",
+      "text": "Can I bring Gunnel to the backtest meeting? If dairy looks good, I'd like her to hear it from you. If it looks bad, I'd like her to hear that too."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:55:36",
+      "text": "Please do. I'd much rather Gunnel tells me where the model is wrong than find out in April."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:56:18",
+      "text": "Okay. Recap: backtest on Thursday the first at one, Priya sends the missing items today, business case to Peter and Henrik by the eighth, proposal after that, walkthrough with Annika end of October. Live before the summer. Thank you all, this was really useful. And thank you for the hairnets."
+    },
+    {
+      "speaker": "Henrik Dahl",
+      "timestamp": "01:58:10",
+      "text": "Keep them. Souvenir. I'll walk you down."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-09-23T12:24:00+02:00",
+    "recordedBy": "tm-sofia",
+    "durationSeconds": 268,
+    "transcript": "Okay, notes on Fjällgård, the warehouse visit, I'm in the taxi to Central so this might be bumpy. One. Henrik was waiting in the lobby at nine fifty-five, before us, and we were early. That's the champion, that's the whole profile, he's prepared, he's punctual, he wants this, he basically ran the meeting for me. Two. Peter. Arrived twenty-five minutes late with the board pack excuse, sat down, arms crossed, and the first thing he said was have you shown the payback. Only thing he asked about all morning, payback and how long until we're live. And then, this is the important bit, he made a joke about the Business Central partner having a twelve week plan too and Henrik said forty percent over, Peter, you can say it. So. I don't think his problem is our price. I think his problem is that he signed off on an ERP project that went forty percent over and he's not going to be the CFO who does that twice. Which means the ROI has to be boringly conservative, half the backtest, a contingency line, fixed fee in bold. Make it CFO-proof, not exciting. Three. Lina said nothing for, uh, the first forty minutes, nothing, arms on the table, polite. Then Priya got to overrides and the wedding fair in Lysekil and she just switched on, asked who sees it, can we make our own reasons, can it be per category without names. Her real worry isn't the software, it's her buyers thinking they're being replaced, she said it herself, they don't know it isn't. That's the adoption risk on this deal and it's not going to show up in any email, so, note to self, change plan in the proposal, and get Maria to share what she told her buyers in week one. Four. Ali is fine, practical, three people, one on parental leave from November, the WMS vendor will charge them for the export file, put thirty percent of Ali for six weeks in the plan with names. Five. The cold room. Two pallets of flavoured yoghurt by the door, best before Friday, orange markdown labels, going to the discount buyer, and Peter stood and looked at them for a long time and then asked what they were worth. Twelve, thirteen thousand kronor, and something like it every week. Best moment of the day, better than anything on Priya's screen, and we didn't even plan it. Six. The coffee was genuinely terrible, Henrik apologised for it himself, twice, which tells you everything. Seven, my mistake. I said thirty-one percent from Norrlands in front of Peter and I watched him write it down. That's now a promise in his head whether I like it or not, so the business case has to say very clearly that we plan on half the backtest, not on Norrlands. Never say a number in front of a CFO you don't want quoted back. Verdict: real deal, real pain, real budget. Henrik makes it a sixty, Peter makes it a forty, I'm putting forty in the CRM until the backtest is in. Next: backtest on the first, ROI to Peter by the eighth, walkthrough with Annika end of October. Okay. Done."
+  },
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the list of about 200 items with missing shelf life to Ali and Lina",
+      "due": "2026-09-23"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Present backtest results on Teams",
+      "due": "2026-10-01"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send ROI analysis with conservative case and break-even to Peter and Henrik",
+      "due": "2026-10-08"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Ask Maria Öhman to share how she introduced Tideline to her buyers; pass to Lina",
+      "due": "2026-09-30"
+    },
+    {
+      "owner": "Henrik Dahl",
+      "description": "Arrange a proposal walkthrough with Annika Fjällgård at the end of October",
+      "due": "2026-10-16"
+    },
+    {
+      "owner": "Lina Karlsson",
+      "description": "Invite Gunnel (dairy buyer) to the backtest results meeting",
+      "due": "2026-09-30"
+    }
+  ]
+}

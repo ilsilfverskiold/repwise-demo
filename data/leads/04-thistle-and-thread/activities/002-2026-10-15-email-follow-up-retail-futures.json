@@ -1,0 +1,22 @@
+{
+  "id": "a-04-002",
+  "leadId": "lead-04",
+  "type": "email",
+  "date": "2026-10-15T08:47:00+01:00",
+  "title": "Daniel follows up on the Retail Futures conversation",
+  "ownerId": "tm-daniel",
+  "summary": "Daniel recaps the stand conversation (markdowns, size splits, 3PL storage), attaches the one-pager and sends a calendar hold for a 45-minute call on 21 October.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-04-followup",
+  "direction": "outbound",
+  "from": { "name": "Daniel Okafor", "email": "daniel.okafor@tideline.example" },
+  "to": [{ "name": "Charlotte Hughes", "email": "charlotte.hughes@thistleandthread.example" }],
+  "cc": [],
+  "subject": "Retail Futures: markdowns, size curves and a QR code",
+  "body": "Hi Charlotte,\n\nGood to meet you at the stand yesterday, even at the speed we covered it.\n\nWhat I took away:\n- Two drops a month, 6 to 18. The 10s and 12s go in week one; the 6s and 18s end up in the sale.\n- About a third of units sold at a discount last season, and six points of gross margin gone in a year.\n- A 3PL storage bill that has grown with it. Same problem, different hats, as you put it.\n\nI've attached a one-page overview so you have something other than a QR code in your camera roll.\n\nWhen we speak properly I'd like to understand how Nisha builds the depth and size splits today, and what Tom would need to see before he'd take it seriously. No slides from me; mostly questions.\n\nYou asked for something in the diary next week, so I've sent a hold for Wednesday 21 October, 10:00-10:45 on Zoom. Move it or bin it freely.\n\nBest,\nDaniel\n\nDaniel Okafor\nSenior Account Executive, Tideline\n+44 7700 900 412",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" }
+  ]
+}
