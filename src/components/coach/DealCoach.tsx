@@ -5,6 +5,7 @@ import Link from "next/link";
 import type { CoachData } from "@/lib/coach-types";
 import { BAD, BAD_T, GOOD, WARN, WARN_T, buildCoachView, type CoachState, type CoachView } from "./coach-view";
 import { Impact, Mistakes, NextRound, Postmortems, Reps } from "./sections";
+import { Wins } from "./Wins";
 import s from "./coach.module.css";
 
 const NAV = [
@@ -12,6 +13,7 @@ const NAV = [
   ["#act", "Act now"],
   ["#mistakes", "Mistakes"],
   ["#postmortems", "Where deals failed"],
+  ["#wins", "Why deals won"],
   ["#impact", "Impact"],
   ["#reps", "Reps"],
   ["#nextround", "Next round"],
@@ -87,6 +89,7 @@ export default function DealCoach({ data }: { data: CoachData }) {
         <ActNow view={view} onToggle={toggleDone} />
         <Mistakes view={view} onOpenPm={openPm} />
         <Postmortems view={view} pmOpen={state.pmOpen} onOpenPm={openPm} />
+        <Wins view={view} />
         <Impact view={view} />
         <Reps view={view} />
         <NextRound view={view} onToggleRule={toggleRule} />

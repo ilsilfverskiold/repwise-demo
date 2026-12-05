@@ -68,6 +68,7 @@ function toCoachDeal(lead: Lead): CoachDeal {
     activityCount: lead.activities.length,
     nextStep: deal.nextStep ? { date: deal.nextStep.date, description: deal.nextStep.description } : null,
     closedAt: deal.closedAt ?? deal.outcome?.date ?? null,
+    discountPct: deal.amount.discountPercent,
     source: deal.source,
     createdAt: deal.createdAt,
     lastActivity: last ? { date: last.date.slice(0, 10), type: last.type } : null,

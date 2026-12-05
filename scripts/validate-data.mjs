@@ -252,6 +252,7 @@ if (!onlySlugs.length && fs.existsSync(coachDir)) {
       if (!l) err(W, `${what}: unknown lead ${id}`);
       else if (stage === "lost" && l.deal.stage !== "closed_lost") err(W, `${what}: ${id} is ${l.deal.stage}, not lost`);
       else if (stage === "open" && l.deal.stage.startsWith("closed")) err(W, `${what}: ${id} is ${l.deal.stage}, not open`);
+      else if (stage === "won" && l.deal.stage !== "closed_won") err(W, `${what}: ${id} is ${l.deal.stage}, not won`);
     };
     const evidence = (ev, what) => {
       if (!ev) return;
@@ -271,6 +272,12 @@ if (!onlySlugs.length && fs.existsSync(coachDir)) {
       evidence(pm.evidence, `postmortem ${id}`);
     }
     for (const l of leads) if (l.deal.stage === "closed_lost" && !r.postmortems?.[l.id]) warn(W, `no postmortem for lost ${l.id}`);
+    for (const [id, wn] of Object.entries(r.wins ?? {})) {
+      lead(id, `win ${id}`, "won");
+      if (!mistakeIds.has(wn.avoided)) err(W, `win ${id}: unknown mistake ${wn.avoided}`);
+      evidence(wn.evidence, `win ${id}`);
+    }
+    for (const l of leads) if (l.deal.stage === "closed_won" && !r.wins?.[l.id]) warn(W, `no win analysis for won ${l.id}`);
     for (const a of r.actNow ?? []) {
       lead(a.leadId, `actNow ${a.leadId}`, "open");
       for (const m of a.mistakes) if (!mistakeIds.has(m)) err(W, `actNow ${a.leadId}: unknown mistake ${m}`);

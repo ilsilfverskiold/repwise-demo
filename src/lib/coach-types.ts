@@ -25,6 +25,7 @@ export interface CoachDeal {
   activityCount: number;
   nextStep: { date: string; description: string } | null;
   closedAt: string | null;
+  discountPct: number;
   source: string; // how the lead came in (referral, inbound_website, ...)
   createdAt: string;
   lastActivity: { date: string; type: string } | null;
@@ -70,6 +71,15 @@ export interface CoachPostmortem {
   evidence?: CoachEvidence;
 }
 
+/** Why a won deal was won: the move to repeat, and the recurring mistake it is the opposite of. */
+export interface CoachWin {
+  pattern: string; // what made it work, as a short title
+  avoided: string; // mistake id
+  story: string;
+  move: string; // the move to repeat on open deals
+  evidence?: CoachEvidence;
+}
+
 export interface CoachAction {
   leadId: string;
   urgency: "Urgent" | "Watch" | "Check";
@@ -109,6 +119,7 @@ export interface CoachReport {
   reportDate: string; // YYYY-MM-DD
   mistakes: CoachMistake[];
   postmortems: Record<string, CoachPostmortem>;
+  wins: Record<string, CoachWin>;
   actNow: CoachAction[];
   reps: Record<string, { pattern: string; focus: string }>;
   rules: CoachRule[];

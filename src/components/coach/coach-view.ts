@@ -224,7 +224,43 @@ export function buildCoachView(data: CoachData, state: CoachState) {
     { value: String(Math.round(caughtDeals.reduce((t, d) => t + warnGap(d), 0))), label: "deal stages of wasted work avoided" },
   ];
 
-  return { scopeLabel, headline, lede, stats, causeBar, actNow, mistakes: mistakesOut, postmortems, loop: data.loop, reps, profile, rules, ruleOut };
+  // A rep with no wins of their own learns from the team's.
+  const winDeals = (won.length ? won : data.deals.filter((d) => d.status === "won")).filter((d) => report.wins[d.id]);
+  const wins = {
+    note: won.length || !winDeals.length ? null : `${scopeLabel} has no won deals yet. These are the team's wins.`,
+    items: winDeals
+      .slice()
+      .sort((a, b) => (b.closedAt ?? "").localeCompare(a.closedAt ?? ""))
+      .map((d) => {
+        const w = report.wins[d.id];
+        const avoided = mistakeOf(w.avoided);
+        const days = d.closedAt ? Math.round((Date.parse(d.closedAt) - Date.parse(d.createdAt)) / 86_400_000) : null;
+        return {
+          id: d.id,
+          name: d.name,
+          company: `${d.role} · ${d.company}`,
+          rep: repName.get(d.repId) ?? d.repId,
+          value: money(d.valueK),
+          pattern: w.pattern,
+          story: w.story,
+          move: w.move,
+          evidence: w.evidence,
+          avoided: avoided?.title ?? "",
+          facts: [
+            ...(days === null ? [] : [{ value: String(days), label: "days to signature" }]),
+            { value: String(d.contacts), label: "customer contacts" },
+            { value: d.ebEngaged ? "Yes" : "No", label: "economic buyer in a meeting" },
+            { value: d.discountPct ? `${d.discountPct}%` : "None", label: "discount" },
+          ],
+          repeatOn: (avoided?.open ?? [])
+            .map((id) => byId.get(id))
+            .filter(inRep)
+            .map((o) => ({ key: o.id, label: `${o.company} · open`, dot: WARN })),
+        };
+      }),
+  };
+
+  return { scopeLabel, headline, lede, stats, causeBar, actNow, mistakes: mistakesOut, postmortems, wins, loop: data.loop, reps, profile, rules, ruleOut };
 }
 
 export type CoachView = ReturnType<typeof buildCoachView>;

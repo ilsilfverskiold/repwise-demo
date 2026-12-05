@@ -5,7 +5,7 @@ import s from "./coach.module.css";
 
 const SPLIT_COLORS = ["var(--color-accent-600)", "var(--color-accent-300)", "var(--color-neutral-300)"];
 
-function Head({ title, sub }: { title: string; sub: string }) {
+export function Head({ title, sub }: { title: string; sub: string }) {
   return (
     <div className={s.sectionHead}>
       <h2 className={s.h2}>{title}</h2>
@@ -14,7 +14,7 @@ function Head({ title, sub }: { title: string; sub: string }) {
   );
 }
 
-function Quote({ evidence }: { evidence: CoachEvidence }) {
+export function Quote({ evidence }: { evidence: CoachEvidence }) {
   return (
     <figure className={s.quote}>
       <blockquote className={s.quoteText} style={{ margin: 0 }}>
