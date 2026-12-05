@@ -1,0 +1,661 @@
+{
+  "week": 49,
+  "year": 2026,
+  "reportDate": "2026-12-05",
+  "mistakes": [
+    {
+      "id": "m1",
+      "title": "Qualifying too late",
+      "type": "Personal data",
+      "rubric": "Qualification",
+      "lost": [
+        "lead-06",
+        "lead-16"
+      ],
+      "open": [
+        "lead-04",
+        "lead-08",
+        "lead-12"
+      ],
+      "detect": "Discovery",
+      "desc": "The prospect stated a budget ceiling below our price in the first meeting, and the deal went on to a demo and a proposal anyway. The board or budget holder only surfaced after most of the work was done.",
+      "evidence": {
+        "leadId": "lead-06",
+        "activityId": "a-06-003",
+        "quote": "For something like this, I'm thinking max a hundred thousand kroner a year.",
+        "label": "Freja Kjær, Founder & CEO, in the discovery meeting · Kjær Botanicals · 18 Aug"
+      },
+      "fixNow": "On every open deal past discovery, write down the stated budget, who holds it and when it is set, and compare it with our quote before the next meeting.",
+      "fixNext": "Make qualified a gate: budget at or above our quote, a named economic buyer and a known approval step."
+    },
+    {
+      "id": "m6",
+      "title": "Quote not sized to the company",
+      "type": "Personal data",
+      "rubric": "Lead fit",
+      "lost": [
+        "lead-21"
+      ],
+      "open": [
+        "lead-08",
+        "lead-12"
+      ],
+      "detect": "New",
+      "desc": "The first price was given on a tier too small for the company's stores and SKUs. When the real quote came, it was well above what the prospect had planned for.",
+      "fixNow": "Re-check SKU and location counts against the tier on every open deal and send a corrected price before the next meeting.",
+      "fixNext": "No price is mentioned until store and SKU counts are checked against the tier limits."
+    },
+    {
+      "id": "m2",
+      "title": "Deal carried by one contact",
+      "type": "Process",
+      "rubric": "Multi-threading",
+      "lost": [
+        "lead-18"
+      ],
+      "open": [
+        "lead-02"
+      ],
+      "detect": "Qualified",
+      "desc": "One person carried the deal and kept us away from the economic buyer. When the decision was made, nobody who decided had met us.",
+      "fixNow": "Ask the champion for a meeting with the economic buyer before the next milestone, and move the milestone if the buyer cannot attend.",
+      "fixNext": "Require two engaged contacts, one of them the economic buyer, before the demo."
+    },
+    {
+      "id": "m4",
+      "title": "Approval step left to the champion",
+      "type": "Process",
+      "rubric": "Decision process",
+      "lost": [
+        "lead-19"
+      ],
+      "open": [
+        "lead-10",
+        "lead-07"
+      ],
+      "detect": "Proposal",
+      "desc": "The champion offered to handle the paperwork, procurement or board approval alone. The deal stalled in a process we never saw.",
+      "fixNow": "Map every remaining approval step with dates on open deals at proposal or later, and ask to meet whoever signs or approves.",
+      "fixNext": "Before the proposal, write down the paper process with the champion and meet procurement or the approver once."
+    },
+    {
+      "id": "m5",
+      "title": "IT brought in too late",
+      "type": "Process",
+      "rubric": "Technical validation",
+      "lost": [
+        "lead-20"
+      ],
+      "open": [
+        "lead-03",
+        "lead-05",
+        "lead-15"
+      ],
+      "detect": "Demo",
+      "desc": "The champion kept IT out of the evaluation. IT raised its objections after the proposal, when there was no time left to answer them.",
+      "fixNow": "Book a technical session with the IT owner on every open deal where they have not attended a meeting yet.",
+      "fixNext": "The technical evaluator attends at least one meeting before the demo."
+    },
+    {
+      "id": "m3",
+      "title": "Proposal sent without a next step",
+      "type": "Process",
+      "rubric": "Next step control",
+      "lost": [
+        "lead-17"
+      ],
+      "open": [
+        "lead-11"
+      ],
+      "detect": "Proposal",
+      "desc": "The proposal went out by email with no meeting booked to go through it. The prospect said they would look at it later, and the deal went quiet.",
+      "fixNow": "Book a walk-through before sending any open proposal.",
+      "fixNext": "Walk through every proposal live and book the next meeting before the call ends.",
+      "evidence": {
+        "leadId": "lead-17",
+        "activityId": "a-17-004",
+        "quote": "honestly this is basically done, I'd say eighty percent",
+        "label": "Marcus Ek, voice memo after the demo · Grönskog Trädgård · 4 Jun"
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Concessions given without a trade",
+      "type": "Process",
+      "rubric": "Negotiation discipline",
+      "lost": [],
+      "open": [
+        "lead-01"
+      ],
+      "detect": "Negotiation",
+      "atStakeK": 10,
+      "desc": "Quarterly billing and the waived 3% uplift were given away early in the negotiation lunch, before the customer had argued for them, with nothing asked in return.",
+      "evidence": {
+        "leadId": "lead-01",
+        "activityId": "a-01-012",
+        "quote": "he gave the quarterly billing and the waived uplift away in the first twenty minutes, between the soup and the main course, before Peter had even made his case, and got nothing back.",
+        "label": "Sofia Lindgren, voice memo after the negotiation lunch · Fjällgård Livs · 19 Nov"
+      },
+      "fixNow": "Tie any further change on Fjällgård to a signature date before 18 December.",
+      "fixNext": "Before joint meetings, agree out loud who speaks first on terms and what each concession is traded for."
+    },
+    {
+      "id": "m8",
+      "title": "Promises the product can't keep",
+      "type": "Process",
+      "rubric": "Accuracy of claims",
+      "lost": [],
+      "open": [
+        "lead-05",
+        "lead-08",
+        "lead-15",
+        "lead-07"
+      ],
+      "detect": "Discovery",
+      "atStakeK": 393,
+      "desc": "Claims made in early meetings that the product, the references or the solutions team can't back: a PoV before Christmas, a Nordic seasonal-retail reference base, a sandbox on Growth, a savings figure above the conservative ROI.",
+      "fixNow": "Correct each claim in writing with the contact before the next meeting, with the real alternative.",
+      "fixNext": "Check product, reference and timeline claims with Priya before making them."
+    }
+  ],
+  "postmortems": {
+    "lead-06": {
+      "cause": "m1",
+      "warnStage": 2,
+      "reason": "Freja's board rejected the €18k 'startup' proposal in October. On 13 November she chose Forecastly, a self-serve Shopify app at about DKK 30,000 a year.",
+      "signal": "Freja stated a ceiling of DKK 100,000 a year (about €13k) in the first meeting and repeated it after the price list was sent. Our lowest list price is €30k.",
+      "lesson": "Test the stated budget against our price before the demo. Below Starter, offer the free Health Check and part ways kindly.",
+      "evidence": {
+        "leadId": "lead-06",
+        "activityId": "a-06-003",
+        "quote": "For something like this, I'm thinking max a hundred thousand kroner a year.",
+        "label": "Freja Kjær in the discovery meeting · 18 Aug"
+      }
+    },
+    "lead-16": {
+      "cause": "m1",
+      "warnStage": 2,
+      "reason": "Mette loved the demo, and the Starter proposal at €30k a year went out the next day. Anders, the owner, had never been met and called it double what they had planned to spend.",
+      "signal": "At discovery Mette named a budget of €10–15k a year, half our lowest tier. Marcus answered 'let's look at the value first and talk numbers after'.",
+      "lesson": "When the stated budget is below Starter, test it before booking a demo, and meet whoever owns the money.",
+      "evidence": {
+        "leadId": "lead-16",
+        "activityId": "a-16-003",
+        "quote": "we were thinking something like ten to fifteen thousand euros a year",
+        "label": "Mette Kragh, E-commerce & Operations Manager, in the discovery meeting · Lindvig Living · 10 Mar"
+      }
+    },
+    "lead-17": {
+      "cause": "m3",
+      "warnStage": 4,
+      "reason": "The proposal was emailed on 12 June with 'let me know when suits after midsummer'. Check-ins on 1 July and 17 August got no reply, and in September Annelie said they would revisit next year.",
+      "signal": "At the end of the on-site demo Annelie asked for the proposal by email and Marcus left without a meeting in the calendar. His voice memo put the deal at eighty percent.",
+      "lesson": "Never leave a demo without the proposal walk-through booked. 'Send it over' is not a buying signal.",
+      "evidence": {
+        "leadId": "lead-17",
+        "activityId": "a-17-004",
+        "quote": "send it over and we'll look at it after midsummer",
+        "label": "Annelie Forsberg, COO, at the end of the on-site demo · Grönskog Trädgård · 4 Jun"
+      }
+    },
+    "lead-18": {
+      "cause": "m2",
+      "warnStage": 3,
+      "reason": "Lost at demo. The champion kept the decision-maker to himself, and the decision was made without us.",
+      "signal": "'Leave Graham to me': the champion declined an introduction to the economic buyer.",
+      "lesson": "Make a meeting with the economic buyer a condition for the demo."
+    },
+    "lead-19": {
+      "cause": "m4",
+      "warnStage": 5,
+      "reason": "Lost at negotiation. The paperwork stalled in a procurement process we never saw.",
+      "signal": "'I'll sort the paperwork, don't worry about procurement': the champion took the approval step on alone.",
+      "lesson": "Write down the paper process before the proposal and meet procurement once."
+    },
+    "lead-20": {
+      "cause": "m5",
+      "warnStage": 4,
+      "reason": "Lost at proposal. IT raised objections after the proposal and the project was stopped.",
+      "signal": "'Let's not bother them yet': the champion kept IT out of the evaluation.",
+      "lesson": "Get the technical evaluator into a meeting before the demo, even when the champion says not yet."
+    },
+    "lead-21": {
+      "cause": "m6",
+      "warnStage": 2,
+      "reason": "Lost at proposal. The first indication was on Growth, but 34 stores needed more capacity, and the quote went from €72k to €102k against a €68k budget.",
+      "signal": "34 stores against Growth's 10-location limit was visible from the first meeting.",
+      "lesson": "Check store and SKU counts against the tier before any price is mentioned."
+    }
+  },
+  "actNow": [
+    {
+      "leadId": "lead-03",
+      "urgency": "Urgent",
+      "due": "by 9 Dec",
+      "mistakes": [
+        "m5"
+      ],
+      "pattern": "Same pattern as Kaltenbach Getränke, lost at proposal when IT objected late",
+      "issues": [
+        {
+          "text": "Head of IT Yusuf Demir keeps postponing the technical session and told the MD to wait for S/4",
+          "level": "bad"
+        },
+        {
+          "text": "Supplier questionnaire due 11 Dec, in a busy December",
+          "level": "warn"
+        },
+        {
+          "text": "A single decision meeting on 20 Jan: if it slips, the deal slips a month",
+          "level": "warn"
+        },
+        {
+          "text": "Champion strong; budget of about €100k earmarked",
+          "level": "good"
+        }
+      ],
+      "action": "Book the technical session with Yusuf before the questionnaire goes in on 11 Dec. Bring Priya and an answer to 'wait for S/4', so his objection is raised now and not after the decision meeting."
+    },
+    {
+      "leadId": "lead-08",
+      "urgency": "Urgent",
+      "due": "by 12 Dec",
+      "mistakes": [
+        "m6",
+        "m1",
+        "m8"
+      ],
+      "pattern": "Same sizing gap as Fjordbygg AS, lost at proposal when the quote jumped",
+      "issues": [
+        {
+          "text": "22 stores against Growth's 10-location limit: the €90k estimate will rise",
+          "level": "bad"
+        },
+        {
+          "text": "Karin was told we have 'loads of seasonal retail customers in the Nordics', which is not true",
+          "level": "bad"
+        },
+        {
+          "text": "CEO Gustav Nordin is not aware of the evaluation; budget is set in Feb–Mar",
+          "level": "warn"
+        },
+        {
+          "text": "Visit to Umeå offered for 14, 15 or 20 Jan",
+          "level": "good"
+        }
+      ],
+      "action": "Before the January visit, send Karin a corrected price for 22 stores and a straight answer on seasonal references. Ask her to invite Gustav Nordin for the business-case part of the visit."
+    },
+    {
+      "leadId": "lead-02",
+      "urgency": "Urgent",
+      "due": "by 10 Dec",
+      "mistakes": [
+        "m2"
+      ],
+      "pattern": "Same pattern as Brackenridge Foodservice, lost at demo with the decision-maker never met",
+      "issues": [
+        {
+          "text": "CFO and economic buyer Torbjørn Lie has never met Tideline",
+          "level": "bad"
+        },
+        {
+          "text": "He wants an SAP comparison before any budget, which could push the decision to Q2",
+          "level": "warn"
+        },
+        {
+          "text": "Indicative price at the top of the stated budget range",
+          "level": "warn"
+        },
+        {
+          "text": "NDA signed and PoV data delivered",
+          "level": "good"
+        }
+      ],
+      "action": "Ask Amira to bring Torbjørn Lie to the 15 Dec PoV results, or book 20 minutes with him straight after. If he can't come, move the presentation rather than run it without him."
+    },
+    {
+      "leadId": "lead-05",
+      "urgency": "Watch",
+      "due": "by 10 Dec",
+      "mistakes": [
+        "m5",
+        "m8"
+      ],
+      "pattern": "Same pattern as Kaltenbach Getränke, lost at proposal when IT objected late",
+      "issues": [
+        {
+          "text": "CIO Antti has skipped two of three meetings and wants to start after the ERP go-live in Q3 2027",
+          "level": "bad"
+        },
+        {
+          "text": "CEO co-signs above €200k and has not been met; year one is €220k",
+          "level": "warn"
+        },
+        {
+          "text": "A PoV before Christmas was promised without Priya's commitment",
+          "level": "warn"
+        },
+        {
+          "text": "The CFO is the contact and the economic buyer",
+          "level": "good"
+        }
+      ],
+      "action": "Ask Mikko to bring Antti to the 11 Dec demo and put the IT timeline on the agenda. Correct the PoV promise with Riikka in writing this week."
+    },
+    {
+      "leadId": "lead-01",
+      "urgency": "Watch",
+      "due": "before the 10 Dec call",
+      "mistakes": [
+        "m7"
+      ],
+      "pattern": "Concession pattern seen for the first time. A legal review this close to signature is where Huisman Wonen was lost.",
+      "issues": [
+        {
+          "text": "Terms accepted 3 Dec; external lawyer reviewing the DPA, call on 10 Dec",
+          "level": "warn"
+        },
+        {
+          "text": "Signature needed by 18 Dec to keep the 11 Jan kickoff",
+          "level": "warn"
+        },
+        {
+          "text": "Quarterly billing and uplift given away with nothing in return",
+          "level": "bad"
+        },
+        {
+          "text": "Champion strong, CEO ready to sign, CFO won over at the lunch",
+          "level": "good"
+        }
+      ],
+      "action": "On the call with Karolina Wester, agree a written close plan with dates for DPA sign-off and signature. If Fjällgård asks for anything more, trade it for signature before 18 December or a case study after go-live."
+    },
+    {
+      "leadId": "lead-10",
+      "urgency": "Watch",
+      "due": "on the 9 Dec call",
+      "mistakes": [
+        "m4"
+      ],
+      "pattern": "Same pattern as Huisman Wonen: the approval step was left to the champion",
+      "issues": [
+        {
+          "text": "The supervisory board decides on 22 Jan and Tideline has not met it",
+          "level": "bad"
+        },
+        {
+          "text": "Year one €207.6k against a €200k budget line",
+          "level": "warn"
+        },
+        {
+          "text": "The CFO's 3-year price lock needs VP Sales approval",
+          "level": "warn"
+        },
+        {
+          "text": "Champion and CEO sponsor the proposal to the board",
+          "level": "good"
+        }
+      ],
+      "action": "On the deck call, ask Lena for a pre-read with Georg Huber or 15 minutes with the board chair. Settle the price-lock answer with VP Sales before the call."
+    },
+    {
+      "leadId": "lead-07",
+      "urgency": "Watch",
+      "due": "on 10 Dec",
+      "mistakes": [
+        "m4",
+        "m8"
+      ],
+      "pattern": "Same pattern as Huisman Wonen: the decision happens in a room we are not in",
+      "issues": [
+        {
+          "text": "Everything hangs on the Lindenhoeve board on 17 Dec",
+          "level": "warn"
+        },
+        {
+          "text": "'Two to two and a half million' in savings was given verbally; the conservative ROI shows less",
+          "level": "bad"
+        },
+        {
+          "text": "Year one €111k against an earmark of about €100k",
+          "level": "warn"
+        },
+        {
+          "text": "COO Marloes joins the ROI review on 10 Dec",
+          "level": "good"
+        }
+      ],
+      "action": "Lead the ROI review with the conservative number and correct the verbal savings figure yourself, before it reaches the board paper."
+    },
+    {
+      "leadId": "lead-12",
+      "urgency": "Watch",
+      "due": "before 8 Jan",
+      "mistakes": [
+        "m6",
+        "m1"
+      ],
+      "pattern": "Same sizing gap as Fjordbygg AS, lost at proposal when the quote jumped",
+      "issues": [
+        {
+          "text": "Placeholder is Starter at €30k, but 9,000 SKUs and 14 stores need Growth",
+          "level": "bad"
+        },
+        {
+          "text": "The COO was effectively told 'from 30k'",
+          "level": "warn"
+        },
+        {
+          "text": "Budget holder Petri Mäkinen not involved yet",
+          "level": "warn"
+        }
+      ],
+      "action": "Re-quote on Growth before the 8 Jan discovery and tell Sanna why, so Petri hears the real number from us first."
+    },
+    {
+      "leadId": "lead-15",
+      "urgency": "Check",
+      "due": "before 16 Dec",
+      "mistakes": [
+        "m5",
+        "m8"
+      ],
+      "pattern": "Same pattern as Kaltenbach Getränke: the technical owner was left out until it was too late",
+      "issues": [
+        {
+          "text": "CTO Jakob prefers to build and effectively has a veto",
+          "level": "bad"
+        },
+        {
+          "text": "A sandbox was promised; it is Enterprise-only. Correction sent 4 Dec",
+          "level": "warn"
+        },
+        {
+          "text": "CEO Sara not met; the Q1 plan is set mid-December",
+          "level": "warn"
+        }
+      ],
+      "action": "Give Jakob a technical session of his own before the 16 Dec meeting with Sara, so the build-versus-buy case is answered engineer to engineer."
+    },
+    {
+      "leadId": "lead-11",
+      "urgency": "Check",
+      "due": "by 11 Dec",
+      "mistakes": [
+        "m3"
+      ],
+      "pattern": "Same pattern as Grönskog Trädgård, lost after the proposal was emailed without a next step",
+      "issues": [
+        {
+          "text": "The paid pilot proposal is planned as an email to the CEO, who is wary of AI claims",
+          "level": "warn"
+        },
+        {
+          "text": "A paid pilot is outside policy and needs VP Sales approval",
+          "level": "warn"
+        },
+        {
+          "text": "Champion Ole Martin is enthusiastic",
+          "level": "good"
+        }
+      ],
+      "action": "Book 30 minutes with Silje to walk through the pilot proposal instead of only emailing it, and agree the success measure in that call."
+    },
+    {
+      "leadId": "lead-04",
+      "urgency": "Check",
+      "due": "on 11 Dec",
+      "mistakes": [
+        "m1"
+      ],
+      "pattern": "Same pattern as Lindvig Living, where the budget gap was visible at discovery",
+      "issues": [
+        {
+          "text": "Budget unknown while the FY2027 budget is being set",
+          "level": "warn"
+        },
+        {
+          "text": "The real user, Nisha, is guarded and fears for her role",
+          "level": "warn"
+        },
+        {
+          "text": "CFO Tom Barrett joins the call on 11 Dec",
+          "level": "good"
+        }
+      ],
+      "action": "Use the 11 Dec call to get Tom Barrett's budget range and timing in his own words, and don't promise four points of margin."
+    }
+  ],
+  "reps": {
+    "tm-sofia": {
+      "pattern": "Strong discovery and CFO-proof business cases: two of her deals closed won. Her one loss, Fjordbygg, came from a quote that didn't fit a 34-store chain, and Linnea now depends on Amira alone.",
+      "focus": "Before joint meetings, agree who speaks on terms and what each concession is traded for."
+    },
+    "tm-marcus": {
+      "pattern": "Books meetings and builds rapport fast, but qualifies late: Kjær, Lindvig and Grönskog were lost after the budget or the next step was already in doubt. Four open deals carry a claim we can't back.",
+      "focus": "Confirm budget and size the quote in discovery, and check product claims with Priya before making them."
+    },
+    "tm-daniel": {
+      "pattern": "Thorough in technical evaluations and runs a tidy legal process on Maison Lefèvre. Both losses came from letting one contact own the path to the decision.",
+      "focus": "Meet the economic buyer and procurement yourself before the proposal."
+    },
+    "tm-hannah": {
+      "pattern": "Strong with family-owned firms and their boards: Bergfeld closed won with the CEO. Kaltenbach was lost when IT was kept out, and Bergmann shows the same signs.",
+      "focus": "Get IT into a technical session before the proposal, even when the champion says not yet."
+    }
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "title": "Quote sized before it is said",
+      "desc": "Store and SKU counts checked against the tier before any price",
+      "stage": "New",
+      "catches": [
+        "lead-21"
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Qualification gate",
+      "desc": "Budget at or above quote, named economic buyer, known approval step",
+      "stage": "Qualified",
+      "catches": [
+        "lead-06",
+        "lead-16",
+        "lead-19"
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Two contacts before demo",
+      "desc": "One of them the economic buyer",
+      "stage": "Qualified",
+      "catches": [
+        "lead-18"
+      ]
+    },
+    {
+      "id": "r4",
+      "title": "IT in the room before the demo",
+      "desc": "The technical evaluator attends at least one meeting",
+      "stage": "Demo",
+      "catches": [
+        "lead-20"
+      ]
+    },
+    {
+      "id": "r5",
+      "title": "Proposal walked through live",
+      "desc": "Next meeting booked before the call ends",
+      "stage": "Proposal",
+      "catches": [
+        "lead-17"
+      ]
+    },
+    {
+      "id": "r6",
+      "title": "Every concession traded",
+      "desc": "Agree before the meeting what each concession is exchanged for",
+      "stage": "Negotiation",
+      "catches": [],
+      "note": "New rule from the Fjällgård review."
+    }
+  ],
+  "loop": {
+    "total": 31,
+    "split": [
+      {
+        "label": "Accepted and assigned",
+        "n": 22
+      },
+      {
+        "label": "Corrected by manager",
+        "n": 7
+      },
+      {
+        "label": "Dismissed",
+        "n": 2
+      }
+    ],
+    "behaviors": [
+      {
+        "label": "Second contact engaged before demo",
+        "before": 33,
+        "after": 71,
+        "sample": "n=6 / 7"
+      },
+      {
+        "label": "Economic buyer met by qualified",
+        "before": 40,
+        "after": 75,
+        "sample": "n=5 / 8"
+      },
+      {
+        "label": "Proposal walked through live",
+        "before": 50,
+        "after": 80,
+        "sample": "n=4 / 5"
+      },
+      {
+        "label": "Concession traded for something",
+        "before": 0,
+        "after": 0,
+        "sample": "0 / 1"
+      }
+    ],
+    "conversion": [
+      {
+        "label": "Qualified → demo",
+        "before": "50%",
+        "after": "71%"
+      },
+      {
+        "label": "Demo → proposal",
+        "before": "60%",
+        "after": "67%"
+      }
+    ],
+    "sample": "Early signal: 6–8 deals in each period. Win-rate impact needs a larger sample."
+  }
+}
