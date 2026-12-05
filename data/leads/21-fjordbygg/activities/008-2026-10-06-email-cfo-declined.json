@@ -1,0 +1,20 @@
+{
+  "id": "a-21-008",
+  "leadId": "lead-21",
+  "type": "email",
+  "date": "2026-10-06T16:48:00+02:00",
+  "title": "Kari: the CFO has declined; ERP vendor's planning module in 2027",
+  "ownerId": "tm-sofia",
+  "summary": "Kari writes after the board's budget meeting: Øyvind Rasmussen has declined the proposal and did not put the higher amount into the 2027 budget. Fjordbygg will look at its ERP vendor's planning module in 2027 with its Dynamics partner. Kari thanks Sofia and Priya, and says the hardest part was going back to the CFO with a different number from the one she gave him in May.",
+  "stageAtTime": "closed_lost",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-21-proposal"],
+  "threadId": "thr-21-proposal",
+  "direction": "inbound",
+  "from": { "name": "Kari Solheim", "email": "kari.solheim@fjordbygg.example" },
+  "to": [{ "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }],
+  "cc": [],
+  "subject": "Re: Proposal: Tideline for Fjordbygg (34 stores and Kokstad)",
+  "body": "Hei Sofia,\n\nThe 2027 budget went to the board today, and I promised to let you know straight away.\n\nØyvind has decided not to go ahead with Tideline. He kept the NOK 800,000 line out of the final budget rather than raise it, and he wants us to look at the planning module from our ERP vendor during 2027, together with our Dynamics partner, as part of the Dynamics roadmap. He was clear that the business case was good. His reasons were the price compared with what we had planned, and that he would rather have one supplier for the ERP and planning.\n\nI want to be fair to you: your proposal and your email were honest, and the one-page summary with the ten percent option was exactly what I asked for. Priya's demo was the best I have seen, and Ingrid and Torstein are disappointed. But I should also be honest. The hardest part for me was going back to Øyvind with a different number from the one I gave him in May. After that, every number was a little harder for him to believe, and that was difficult to fix from my side.\n\nThank you to you and Priya for the work. If the ERP route turns out to be the long project I suspect it will be, I may call you in a year, and then I will ask you about the locations first.\n\nVennlig hilsen,\nKari\n\nKari Solheim\nCategory & Purchasing Director, Fjordbygg AS\n+47 400 00 134",
+  "attachments": []
+}

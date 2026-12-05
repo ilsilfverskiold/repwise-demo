@@ -43,7 +43,13 @@
       "detect": "New",
       "desc": "The first price was given on a tier too small for the company's stores and SKUs. When the real quote came, it was well above what the prospect had planned for.",
       "fixNow": "Re-check SKU and location counts against the tier on every open deal and send a corrected price before the next meeting.",
-      "fixNext": "No price is mentioned until store and SKU counts are checked against the tier limits."
+      "fixNext": "No price is mentioned until store and SKU counts are checked against the tier limits.",
+      "evidence": {
+        "leadId": "lead-21",
+        "activityId": "a-21-003",
+        "quote": "Growth starts at seventy-two thousand euros a year",
+        "label": "Sofia Lindgren in the discovery meeting, after Kari described 34 stores · Fjordbygg AS · 13 May"
+      }
     },
     {
       "id": "m2",
@@ -257,10 +263,16 @@
     },
     "lead-21": {
       "cause": "m6",
-      "warnStage": 2,
-      "reason": "Lost at proposal. The first indication was on Growth, but 34 stores needed more capacity, and the quote went from €72k to €102k against a €68k budget.",
-      "signal": "34 stores against Growth's 10-location limit was visible from the first meeting.",
-      "lesson": "Check store and SKU counts against the tier before any price is mentioned."
+      "warnStage": 1,
+      "reason": "Kari took the Growth ballpark to the CFO, who earmarked about €68k a year. The proposal for 35 locations came to €102k, the CFO asked why 72 became 102, and in October Fjordbygg declined. The CFO was never met.",
+      "signal": "The web form already said 34 stores, against Growth's 10 locations. In discovery the price was given straight after Kari described them.",
+      "lesson": "Check store and SKU counts against the tier before any price is said out loud. The first number is the one the CFO budgets for.",
+      "evidence": {
+        "leadId": "lead-21",
+        "activityId": "a-21-003",
+        "quote": "Growth starts at seventy-two thousand euros a year",
+        "label": "Sofia Lindgren in the discovery meeting, after Kari described 34 stores · Fjordbygg AS · 13 May"
+      }
     }
   },
   "actNow": [

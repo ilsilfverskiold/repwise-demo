@@ -1,0 +1,154 @@
+{
+  "id": "a-21-007",
+  "leadId": "lead-21",
+  "type": "call",
+  "date": "2026-09-16T08:15:00+02:00",
+  "title": "Kari calls: the CFO asks why 72 became 102",
+  "ownerId": "tm-sofia",
+  "summary": "Kari reports on her meeting with the CFO: Øyvind Rasmussen liked the business case but asked why the EUR 72,000 from May became EUR 102,000, and questioned how Fjordbygg would be treated over three years. Sofia apologises and offers three years at 10% (EUR 91,800 a year) and a phased start; Kari notes it is still about a third above the NOK 800,000 earmark and that the stores outside Bergen are the point. The Dynamics partner has offered to scope its planning module for 2027. Kari will take a one-page summary back to the CFO on Friday; a meeting with him is requested again but not agreed.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-21-proposal"
+  ],
+  "direction": "inbound",
+  "durationMinutes": 21,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Kari Solheim",
+      "title": "Category & Purchasing Director",
+      "side": "prospect",
+      "personId": "p-21"
+    }
+  ],
+  "outcome": "Kari takes a one-page summary (three years at 10%, EUR 91,800 a year, and a phased start with Kokstad and the worst-affected stores outside Bergen) to the CFO on Friday 18 September. The budget goes to the cooperative board on 6 October. Meeting with Øyvind Rasmussen requested again; not agreed.",
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:02",
+      "text": "Sofia Lindgren."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:00:20",
+      "text": "Hei Sofia, it's Kari. Do you have twenty minutes? I'd rather say this on the phone than in an email."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:01",
+      "text": "Of course. Good morning. I'm recording for my notes, if that's okay with you."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:01:35",
+      "text": "That's fine. So. I had the meeting with Øyvind yesterday. He read the whole proposal, every page. He liked the business case, actually, he said the method was honest. And then he asked me one question. Why did seventy-two become a hundred and two?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:47",
+      "text": "That's a fair question."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:03:07",
+      "text": "It is. And I didn't have a good answer. Because I'd told him seventy-two, in May. He put eight hundred thousand in the budget because of what I told him. And he said, Kari, you're the most careful person in this building, how did that happen."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:22",
+      "text": "I'm sorry. That's on me, and I'd like Øyvind to hear it from me. Seventy-two is the base price, and I gave it to you without checking it against your locations. You'd told me thirty-four stores just before you asked."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:05:29",
+      "text": "I know. I read your email, it was honest, and I appreciate it. But it doesn't change how it looks from his side. From his side the vendor's number went up forty percent between the first meeting and the paper. He asked me if that's how we'd be treated for three years."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:51",
+      "text": "Can I offer two things? First, I can do ten percent for a three-year term. That's ninety-one thousand eight hundred a year. Second, a phased start: Kokstad and nine stores on the Growth base at seventy-two in 2027, and the rest in 2028 once you've seen the results."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:08:08",
+      "text": "Ninety-one eight is, uh, wait, about one point oh eight million kroner. Against eight hundred thousand. That's still a third more."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:50",
+      "text": "It is."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:09:08",
+      "text": "And the phased start, if it's the Bergen stores, honestly, the stores outside Bergen are the reason we're doing this. Voss, Førde, Florø. If we start in Bergen we fix the stores that don't have the problem. Øyvind would see that in a second. And Ingrid would kill me. [laughs]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:28",
+      "text": "Then we pick the stores differently. Kokstad and the nine worst-affected stores outside Bergen. That's where the paint ran out."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:11:09",
+      "text": "Maybe. [pause] But it's still a different number from May. That's the thing, Sofia. It's not really the money. A hundred and two for this is cheap against the business case, Øyvind said that himself. It's that the number moved, and I was the one who carried it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:26",
+      "text": "Then let me carry it this time. Can I meet him? This week or next, Teams or Bergen, half an hour."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:13:09",
+      "text": "I'll ask. But he said he doesn't like meeting vendors when the number has moved. And, I should tell you, our Dynamics partner was in on Monday about something else, and they offered to scope their planning module for 2027. Øyvind likes that it's the same partner. One contract, one supplier, he said."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:14:32",
+      "text": "Understood. I'd have things to say about the size of that project, but that's not an argument I should make through you. What would help you most this week?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:15:25",
+      "text": "Send me the three-year option at ten percent in writing, and the phased idea with the stores outside Bergen. One page. I'll take it back to him on Friday. The budget goes to the board on the sixth of October."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:32",
+      "text": "I'll send it today. And the offer to meet him stands, any day before the sixth."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:17:08",
+      "text": "Thank you. I'm not angry, Sofia, I want you to know that. I'm just... I should have asked you about the locations too. I'm a purchasing director. I ask suppliers about volumes for a living."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:08",
+      "text": "You asked for a ballpark and I gave you one without the question that mattered. That's my job, not yours."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:18:49",
+      "text": "Well. [pause] Let's see what he says on Friday. Torstein and Ingrid are still asking about the sandbox, by the way. Ingrid has planned next spring's paint in it twice."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:19:43",
+      "text": "Tell her she can keep it until the board meeting. I'll ask Priya. And thank you for calling instead of emailing, Kari. I mean that."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:20:31",
+      "text": "Ha det, Sofia."
+    }
+  ],
+  "repNotes": "Kari burned. Øyvind: 'why did 72 become 102'. Fair question, my fault.\nOffered 3y @10% = 91.8k (~NOK 1.08M) and phased start (Kokstad + worst stores outside Bergen). Still a third over the earmark.\nDynamics partner offered to scope their planning module for 2027. 'One contract, one supplier.'\nStill no Øyvind. Gut 15%."
+}

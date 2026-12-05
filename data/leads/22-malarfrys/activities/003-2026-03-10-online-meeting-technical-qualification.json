@@ -1,0 +1,283 @@
+{
+  "id": "a-22-003",
+  "leadId": "lead-22",
+  "type": "online_meeting",
+  "date": "2026-03-10T13:00:00+01:00",
+  "title": "Technical session with Kenneth Aho and qualification with Johanna",
+  "ownerId": "tm-sofia",
+  "summary": "Priya takes Kenneth Aho through the SAP Business One connector, a nightly WMS batch file for best-before dates (which Kenneth points out live in the WMS), security and hosting, and an estimate of eight to ten days of his team's time. Kenneth, wary after the 2023 WMS overrun, says this is the first vendor to talk to IT before the demo. Johanna joins for the last part and confirms the decision and paper process: IT, supply chain and purchasing sign off, she decides within her mandate and the CEO co-signs; no procurement or tender. A mutual action plan to a decision at the end of May is agreed.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-security",
+    "mat-integrations",
+    "mat-map-template"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 58,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Kenneth Aho",
+      "title": "IT Manager",
+      "side": "prospect",
+      "personId": "s-22-2"
+    },
+    {
+      "name": "Mattias Nord",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "s-22-1"
+    },
+    {
+      "name": "Johanna Berglund",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "p-22",
+      "joinedLateMinutes": 36
+    }
+  ],
+  "agenda": [
+    "Integration: SAP Business One and the WMS",
+    "Security, hosting and data protection",
+    "Effort for the IT team",
+    "Decision and paper process (with Johanna)",
+    "Mutual action plan to the end of May"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:05",
+      "text": "Hi Kenneth, hi Mattias. This is Priya Raman, our solutions engineer. Thank you for making time. Okay if I record?"
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:01:15",
+      "text": "Fine. Before we start, I've read your security overview. I have eleven questions. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:12",
+      "text": "Good. I'd rather have eleven questions now than one in August. Shall I start with how the data flows, and you stop me?"
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:03:29",
+      "text": "Go."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:58",
+      "text": "For SAP Business One we use the standard connector through the Service Layer. Every night we read the item master, sales lines including credit notes, stock per warehouse, open purchase orders and suppliers with lead times. Read only. When the buyers approve proposals, those go back as purchase orders, either automatically or as drafts the buyers release in SAP. You choose."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:06:38",
+      "text": "Drafts. At least at the start. And best-before dates? They're not in SAP. SAP only knows the item. Batches and dates are in the WMS."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:59",
+      "text": "Thank you, that's important, Mattias mentioned it too. Then we take a nightly file from the WMS: item, batch, quantity, location, best-before date. CSV over SFTP is enough. Fresh needs that to plan with remaining shelf life. Can your WMS export that?"
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:09:58",
+      "text": "It has a standard batch export. I'd need to check whether the vendor charges for scheduling it. Last time they charged us for everything."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:11:17",
+      "text": "Including the meeting where they told us what they'd charge. [laughter]"
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:12:07",
+      "text": "Question three. Where is the data?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:47",
+      "text": "EU only. Primary region in Sweden, disaster recovery in the Netherlands. ISO 27001, and a SOC 2 Type II report we share under NDA. Your data is never used to train models for other customers. Encryption at rest and in transit. The data processing agreement is standard and Sofia can send it today."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:15:10",
+      "text": "Single sign-on? We use Microsoft accounts for most things."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:56",
+      "text": "Honest answer: SSO and SCIM come with our Enterprise tier. On Growth, which is what fits Mälarfrys, users have their own accounts with multi-factor authentication. If SSO is a must, I'd rather know now."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:17:37",
+      "text": "It's not a must. Half our systems don't have it. MFA is fine. Who can create users?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:40",
+      "text": "Your admins. Usually Mattias and you. Roles for buyers, planners and read-only for finance. Every approval and change is logged with the user and time."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:20:02",
+      "text": "Okay. Questions six to nine are about the SFTP and IP allow-lists, I'll send those in writing, they're boring. Question ten is the real one. How much of my team's time? I have three people."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:21:45",
+      "text": "For SAP Business One with one WMS file, about eight to ten days of your team's time in the first five weeks: a Service Layer user with read rights and the purchase-order draft rights, the SFTP folder and the scheduled WMS export, and testing with us. After go-live, close to nothing. You get an alert if a file is late."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:24:23",
+      "text": "The WMS upgrade was supposed to be ten days. It was four months."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:25:18",
+      "text": "Then let's write it down. The implementation fee is fixed. The plan will say week by week what's yours and what's ours, and if we're wrong about your days, that's our problem, not yours."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:26:59",
+      "text": "In writing. Yes. Question eleven: what happens when you go bankrupt? [laughter] Sorry. Exit. Can we get our data out?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:09",
+      "text": "Any time, and at the end of the contract as a full export: forecasts, proposals, overrides, history. It's in the agreement. Plus a data share to Power BI if Johanna's team wants to see it there."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:29:55",
+      "text": "Good. [pause] Honestly, this is the first vendor who asked to talk to me before the demo. Usually I meet them when the contract is already on Johanna's desk."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:25",
+      "text": "That's exactly what we wanted to avoid. Mattias, how is the extract going?"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:32:19",
+      "text": "Done on Friday, Kenneth helped. Twenty-four months, both warehouses, all four thousand eight hundred items. I'll send it to Priya this week. It's big."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:38",
+      "text": "Big is good. Kenneth, could you add three months of the WMS batch export, even as a one-off? Then I can show Fresh with real dates at the demo."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:35:09",
+      "text": "I'll do a test export. If the vendor wants money for scheduling it, I'll tell you."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:36:10",
+      "text": "Hi, sorry, the bank ran over. Kenneth, are you happy?"
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:37:06",
+      "text": "Happier than I expected. I have a few questions left on the data processing agreement, I'll send them in writing. And the WMS export I need to check with the vendor."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:38:55",
+      "text": "That's more than I've heard from Kenneth about any vendor in three years. [laughter] Sofia, you wanted the decision steps."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:40:16",
+      "text": "Yes. Let me say back how I understand it, and you correct me. Kenneth signs off on integration and security. Mattias and Nadia on whether it works for the buyers. You decide within your mandate, Claes co-signs. No procurement department, no tender. The board doesn't need to see it again because it's already in the budget. Is that right?"
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:43:16",
+      "text": "That's right. One addition: I want to see the agreement and the DPA two weeks before I sign, not two days. I read them."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:44:47",
+      "text": "You'll have the DPA today and the full agreement well before the proposal. Then I'd like to propose a plan. I've put it in our mutual action plan template, and I'll send it after the call. Demo at your warehouse on Tuesday 31 March, with Nadia. Priya runs the Proof of Value on the full extract over three weeks, and we present the results on 21 April. Proposal on 5 May, built on half of what the PoV shows, as you asked. Decision by the end of May. Kickoff mid-June, live in early September."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:49:10",
+      "text": "Write it down and send it to me. I'll hold you to it, and you can hold us to it."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:50:31",
+      "text": "Thirty-first works for me. I'll book the meeting room and the freezer jackets."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:51:34",
+      "text": "One more thing for the Proof of Value. I want accuracy by volume and by value. And I want to see where you are worse than us, not only where you're better."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:26",
+      "text": "Gladly. There will be items where we're worse, there always are, usually new items with little history. I'll show them on their own slide."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:54:57",
+      "text": "Good. Then I have no more questions today. Which is unusual."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:55:55",
+      "text": "I'll take that. [laughter] Thank you all. DPA and the plan to you this afternoon, field list for the WMS file to Kenneth."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:57:24",
+      "text": "Thanks. Bye."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send the DPA and the mutual action plan (demo 31 March, PoV 21 April, proposal 5 May, decision end of May)",
+      "due": "2026-03-10"
+    },
+    {
+      "owner": "Kenneth Aho",
+      "description": "Send remaining SFTP and DPA questions in writing; check with the WMS vendor about scheduling the batch export",
+      "due": "2026-03-17"
+    },
+    {
+      "owner": "Mattias Nord",
+      "description": "Send the 24-month extract to Priya",
+      "due": "2026-03-13"
+    },
+    {
+      "owner": "Kenneth Aho",
+      "description": "Test export of three months of WMS batch data",
+      "due": "2026-03-27"
+    }
+  ],
+  "repNotes": "Kenneth: 11 questions, all fair. Turned: 'first vendor who asked to talk to me before the demo'.\nBest-before dates live in the WMS, not SAP: nightly SFTP batch file. Glad that came up now.\nSSO = Enterprise only, said it straight; MFA fine for him.\nDecision process mapped and confirmed by Johanna. No procurement. Claes co-signs.\nMAP agreed: demo 31 Mar, PoV 21 Apr, proposal 5 May, decision end May. -> qualified."
+}

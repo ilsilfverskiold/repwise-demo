@@ -1,0 +1,306 @@
+{
+  "id": "a-22-002",
+  "leadId": "lead-22",
+  "type": "online_meeting",
+  "date": "2026-02-24T10:00:00+01:00",
+  "title": "Discovery with Johanna Berglund and Mattias Nord",
+  "ownerId": "tm-sofia",
+  "summary": "Mattias describes 4,800 items (3,300 frozen, 1,500 chilled) in two Södertälje warehouses, a freezer at 97-99% in the peaks with about SEK 4M a year of external storage, chilled waste of 4.1% and SEK 240M of inventory. Before giving a price Sofia checks items and locations, then quotes Growth plus Fresh at EUR 84,000 a year plus implementation. Johanna states the budget: SEK 1.2M a year, approved in December. She wants a downside case and says IT must be comfortable first, so a technical session with Kenneth Aho is booked before any demo.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 46,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Johanna Berglund",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "p-22"
+    },
+    {
+      "name": "Mattias Nord",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "s-22-1"
+    }
+  ],
+  "agenda": [
+    "How Mälarfrys plans today",
+    "Where the freezer fills up, and what it costs",
+    "What good looks like",
+    "Price, budget and how you would decide",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:04",
+      "text": "Good morning! Can you hear me all right?"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:00:33",
+      "text": "Hi Sofia, yes. I'm in the warehouse office, so if you hear beeping, that's a forklift reversing."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:01:15",
+      "text": "And I'm in my office, no forklifts. Good morning. The cold is gone, by the way, before you ask. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:01",
+      "text": "Glad to hear it. Is it okay if I record, just for my notes? And I promise no slides. I'd like to hear how you plan today, where the freezer fills up, what good would look like, and then how you'd make a decision."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:03:22",
+      "text": "Recording is fine. No slides is better."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:03:49",
+      "text": "Okay, the short version. We distribute frozen and chilled food. About two thousand three hundred customers, a bit more than half grocery, the rest restaurants, schools, hospitals, caterers. Thirty-eight trucks of our own. Four thousand eight hundred active items, about thirty-three hundred frozen and fifteen hundred chilled. The frozen warehouse is about fourteen thousand pallet places at minus twenty-five, and the chilled warehouse is next door. Both here in Södertälje."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:48",
+      "text": "And where does the freezer fill up?"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:06:15",
+      "text": "June to August, ice cream and grill products, and then November, December for Christmas. We're at ninety-seven, ninety-nine percent. Above about ninety-four it gets slow, the pickers are moving pallets to reach pallets. Then we rent space at an external cold store and run shuttle trucks. Last December it was about eighteen hundred pallet places. All in, external storage is around four million kronor a year."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:08:08",
+      "text": "Which is why I asked the question in your webinar. I pay for a freezer I own, and then I pay again for one I rent, because we bought ice cream in March for July."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:16",
+      "text": "Who decides what to buy in March?"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:09:43",
+      "text": "Nadia Larsson and her five buyers. They plan in Excel, with reorder points from SAP Business One. A lot of the range is imported: vegetables from Belgium, fish from Norway, bakery from Germany. Four to eight weeks lead time and full containers, so they buy early to be safe. Two of the buyers have done it for twenty years and they're good, but it's in their heads and their spreadsheets."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:42",
+      "text": "And the chilled side?"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:12:05",
+      "text": "Chilled is the waste. Fresh pasta, dairy desserts, ready meals, shelf life from ten days to a few weeks. Waste was four point one percent of chilled purchases last year, about fourteen million kronor. And the best-before dates are in the WMS, not in SAP, so when the buyers order they don't really see how old the stock in the warehouse is."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:52",
+      "text": "Total inventory?"
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:14:12",
+      "text": "Two hundred and forty million kronor at year end. Turns about five. Fill rate about ninety-five and a half percent on order lines. The board has started asking about working capital since interest costs went up. I'd like to give them a better answer than 'it's frozen'. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:39",
+      "text": "What would good look like, say by the end of 2027?"
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:16:12",
+      "text": "Working capital down forty million. No external freezer in summer 2027. Chilled waste halved. And waste numbers I can put in the sustainability report without footnotes."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:17:07",
+      "text": "And a plan that doesn't live in two people's heads. If one of them is off sick in May, I'm the one who gets nervous."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:18:00",
+      "text": "Understood. Very briefly, how we'd approach it. Tideline forecasts every item per warehouse per day, with season, holidays, weather and customer campaigns, and shows why each forecast is what it is. Replenish turns that into purchase proposals with your lead times, container sizes and minimums, and projects your pallet places week by week, so you see in March that week twenty-six will be at a hundred and one percent and can split the July container. Fresh adds shelf life: it plans with the remaining days from the WMS, first expired first out, and suggests what to sell off before it's too late. The buyers approve, change or remove. They stay in charge."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:21:00",
+      "text": "Sorry, Sofia, you froze for a second there. Ironic. [laughter] I got everything up to 'week twenty-six'."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:21:42",
+      "text": "I said you'd see it in March and could split the July container. And Fresh uses the best-before dates from your WMS, so the buyers can see what is already in the chilled warehouse and how old it is."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:22:55",
+      "text": "Okay. That's the bit I want to see."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:23:24",
+      "text": "And what does it cost? I'd like to know now, not in May."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:24:00",
+      "text": "Fair. Before I give you a number, two things decide the tier, so let me check them. Active items, you said four thousand eight hundred. And locations: just the two warehouses in Södertälje? No depots, cross-docks, anything you plan stock in elsewhere?"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:25:18",
+      "text": "Just the two. The trucks leave from here. The external cold store we rent in the peaks, we don't plan it as a location, we just move pallets there."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:26:18",
+      "text": "Then you're comfortably inside our Growth tier, which goes up to twenty-five thousand items and ten locations. Growth is seventy-two thousand euros a year. Fresh for the chilled and short-dated lines is twelve thousand on top, so eighty-four thousand euros a year. Plus a one-time implementation, between twenty and thirty-five thousand; with SAP Business One and one file from the WMS I'd expect the lower half, mid-twenties. No per-user fees."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:28:16",
+      "text": "Eighty-four thousand euros is about nine hundred and sixty thousand kronor. We have 1.2 million kronor a year approved for a planning system in the 2026 budget. The board approved it in December. So that fits."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:25",
+      "text": "That's very helpful to know in February rather than in May. Thank you."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:30:01",
+      "text": "But I'll tell you what I want from you. The downside case. Your webinar said thirty-one percent less waste. If you deliver half of that, does it still pay? I don't take best cases to Claes, our CEO. He co-signs everything with me."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:21",
+      "text": "That's exactly how I'd build it. We'd run a Proof of Value on your own data, a backtest over twelve months, and the business case in the proposal would use half of whatever it shows. If half doesn't pay, we shouldn't be doing this."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:32:42",
+      "text": "Good. Then we agree on the method."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:33:09",
+      "text": "How would a decision get made? You said Claes co-signs."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:33:41",
+      "text": "I decide, within my mandate, that's up to two million kronor a year inside the budget. Claes co-signs, we always have two signatures. Mattias has to want it. And Kenneth Aho, our IT manager, has to say yes, and he will want to meet you before anything else."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:35:08",
+      "text": "Kenneth was burned by the WMS upgrade in 2023. It was supposed to be ten days of his time and it was four months. He has three people."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:36:06",
+      "text": "Then let's meet Kenneth before the demo, not after. A technical session with Priya Raman, our solutions engineer: integration, security, exactly how much of his team's time. If Kenneth isn't comfortable, there's no point in showing you a demo."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:37:19",
+      "text": "I like that order. Most vendors want the demo first and IT last."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:37:55",
+      "text": "And timing. When would you want to be live?"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:38:26",
+      "text": "Before the Christmas build-up. We start filling the freezer for Christmas in September, October."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:39:03",
+      "text": "Implementations are eight to twelve weeks. So a decision by the end of May, kickoff in June, live in early September. Working backwards: the technical session with Kenneth in early March, then a demo at your warehouse on your data, then the Proof of Value."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:40:26",
+      "text": "End of May is realistic. The budget is there, the question is whether it works."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:41:05",
+      "text": "Could we do Tuesday 10 March with Kenneth and Mattias? An hour. Johanna, if you can join the last part, I'd like to go through the decision steps with you."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:42:05",
+      "text": "The tenth at one. I'll join for the last twenty minutes, I have the bank before."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:42:46",
+      "text": "And I'll start on a data extract. Twenty-four months?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:43:16",
+      "text": "Twenty-four months, both warehouses, all items. Priya will send you a field list today. And for the demo, Nadia should be there. If her buyers don't like it, nothing else matters."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:44:18",
+      "text": "Agreed. And bring warm clothes when you come. I'll show you the freezer."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:44:54",
+      "text": "[laughter] I'll bring a hat. Thank you both, this was a very good start."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:45:32",
+      "text": "Thank you. Send me a short summary, with the numbers, please. Hej då."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send a short written summary with the price, budget fit and next steps",
+      "due": "2026-02-24"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Send Mattias the field list for a 24-month extract (both warehouses, all items)",
+      "due": "2026-02-24"
+    },
+    {
+      "owner": "Mattias Nord",
+      "description": "Book Kenneth Aho for the technical session on 10 March, 13:00",
+      "due": "2026-02-26"
+    },
+    {
+      "owner": "Mattias Nord",
+      "description": "Start the 24-month data extract",
+      "due": "2026-03-13"
+    }
+  ],
+  "repNotes": "CFO is the contact AND the economic buyer. Budget SEK 1.2M/yr approved in Dec, on the table in the first meeting.\n4,800 SKUs, 2 warehouses: checked before quoting. Growth + Fresh = 84k. Fits.\nJohanna wants the downside case: PoV, business case on half.\nIT (Kenneth) burned by WMS overrun: tech session BEFORE the demo, 10 Mar.\nMattias = champion. Nadia must be at the demo."
+}

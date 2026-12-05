@@ -1,0 +1,305 @@
+{
+  "id": "a-21-003",
+  "leadId": "lead-21",
+  "type": "online_meeting",
+  "date": "2026-05-13T10:00:00+02:00",
+  "title": "Discovery with Kari Solheim",
+  "ownerId": "tm-sofia",
+  "summary": "Kari describes Fjordbygg: 34 stores from Haugesund to Ørsta plus the Kokstad central warehouse, 21,000 active items, Dynamics 365 with min/max levels inherited from the old system. This spring's eleven warm days emptied paint and decking in the stores outside Bergen (about NOK 9M in lost sales) while NOK 70M of stock has not sold in a year. The CFO, Øyvind Rasmussen, decides; Kari wants to take him the numbers herself. Asked for a ballpark, Sofia says Growth starts at EUR 72,000 a year plus implementation. Qualification and data scoping with Priya booked for 3 June.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 37,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Kari Solheim",
+      "title": "Category & Purchasing Director",
+      "side": "prospect",
+      "personId": "p-21"
+    }
+  ],
+  "agenda": [
+    "How ordering works today between Kokstad and the stores",
+    "This spring in numbers",
+    "What good looks like and what the CFO needs to see",
+    "Decision process",
+    "Price, and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:00:04",
+      "text": "Hello? Can you, uh, can you hear me? The camera is... yes. There."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:28",
+      "text": "Hei Kari! I can hear you and see you. And I think I can hear a dog."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:00:56",
+      "text": "[laughter] That's Tufs. He thinks Teams is a doorbell. Tufs, legg deg. Sorry. I'm working from home today, it's raining sideways, so a normal Wednesday in Bergen."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:33",
+      "text": "It's sunny in Stockholm, and I'll say nothing more about that. I'm recording for my notes, if that's okay. So my suggestion: you tell me how Fjordbygg works today, from the central warehouse out to the stores, what this spring looked like, what you'd need to show your CFO, and then we see if there's a next step. And I promised you a straight answer on price, so we'll get to that."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:02:53",
+      "text": "Yes, fine. Good. So. Fjordbygg is owned by a cooperative, Fjordbygg Samvirke, about fourteen thousand members, builders and ordinary households. Five point eight billion kroner last year, about twelve hundred and fifty people. We have the central warehouse in Kokstad, that's here in Bergen, near the airport, and then thirty-four stores. From Haugesund in the south up to Ørsta and Volda. Nine of them in Bergen, the rest along the fjords. Some of them are, uh, quite far from anything."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:22",
+      "text": "And how many items, roughly?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:04:38",
+      "text": "Twenty-one thousand active. A big store carries maybe twelve, thirteen thousand of them, a small store in Sogn maybe five thousand. Timber, boards, insulation, tools, paint, garden, and then seasonal. Snow shovels and heaters in the autumn."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:25",
+      "text": "And who decides what a store gets?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:05:43",
+      "text": "Most of it, the store managers order from Kokstad, from the proposals in Dynamics. Min and max per item per store. Timber and some heavy things come direct from the supplier to the store. And my category managers, I have six, they plan central buying and the seasonal pre-buys in Excel. Paint in January for the spring, that kind of thing."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:53",
+      "text": "And the min and max levels, who sets those?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:07:13",
+      "text": "[laughs] That's the problem. Nobody, really. We went live on Dynamics last year, it took eighteen months, and the levels came across from the old system. Some of them are from, I don't know, 2015. Nobody wanted to touch them during the migration and afterwards everyone was too tired."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:11",
+      "text": "That's honest. And this spring?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:08:28",
+      "text": "This spring we had eleven days of spring. [laughter] Really. End of April. In those eleven days paint and decking sold six weeks of volume. The Bergen stores were okay, they get a truck every day. Voss, Førde, Florø, Odda, they ran out the first weekend, and they get two trucks a week. And Kokstad was full. Full of exactly the paint they needed."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:40",
+      "text": "Do you have a feel for what that cost?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:10:01",
+      "text": "Ingrid, she's category manager for paint and garden, she estimated about nine million kroner of lost sales in those two weeks, in the stores outside Bergen. Sales, not margin. And at the same time we have about seventy million kroner of stock that hasn't sold for twelve months. Mostly in the smaller stores. So too much of the wrong things and too little of the right things."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:16",
+      "text": "And total inventory, and service level?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:11:33",
+      "text": "About one point oh five billion, turns about four. On the core range, that's about twenty-five hundred items we say must always be on the shelf, about ninety-two percent in the stores. Kokstad is better, ninety-six."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:19",
+      "text": "What would good look like? Say a year after go-live."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:12:40",
+      "text": "Working capital first. The board talks about a hundred million kroner less by the end of 2027. Core range at ninety-six, ninety-seven. The category managers not spending January in Excel. And honestly, that the stores outside Bergen feel like they matter. Right now they feel like they get what is left."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:41",
+      "text": "Okay. Let me tell you briefly how we'd approach it. Tideline forecasts every item in every store, per day, from your sales history, the season, holidays, campaigns and weather. Every forecast shows why it is what it is, so a store manager can see that, uh, Florø is up twenty percent next week because of the season and the temperature, and disagree if he knows better. Then Replenish turns that into proposals: Kokstad to the stores, and suppliers to Kokstad, with your lead times, pack sizes and truck days. So the paint goes to Førde before the warm weekend, not after. The store manager approves, changes or removes lines. They stay in charge, they just start from a better proposal."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:15:47",
+      "text": "And weather? In Bergen the forecast is always rain, that's not very useful. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:16:12",
+      "text": "Priya, our solutions engineer, will love that question. The short version is yes: temperature and dry days per region, and the model learns how much each category reacts. Paint and decking react a lot, screws not at all. She can show it on your own data."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:17:08",
+      "text": "And Dynamics. I'll be honest, I don't want another project like the migration. Nobody here does."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:34",
+      "text": "Dynamics 365 Finance and Operations is one of our standard connectors. Nightly sync of sales, stock, open orders and the item master, and the approved proposals go back as purchase and transfer orders. Your IT or your Dynamics partner would spend days on it, not months. Our implementations are eight to twelve weeks. [dog barking] I think Tufs agrees. [laughter] Which brings me to the next question. How do decisions like this get made at Fjordbygg? Who signs?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:19:01",
+      "text": "Øyvind. Øyvind Rasmussen, our CFO. Anything that's software above half a million kroner a year goes to him, and then it goes into the budget the cooperative board approves in October. So for 2027 I need him in, uh, by September."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:19:51",
+      "text": "Would it make sense to have Øyvind in the next conversation? Even twenty minutes."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:20:16",
+      "text": "Not yet. Øyvind is very careful. He doesn't like vendor meetings with no numbers. I'll take it to him when I have the numbers, that works best with him. If I bring him something solid, he listens."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:21:03",
+      "text": "Understood. Then let's make sure what you bring him is solid. Who else would be involved? IT, the store managers?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:21:34",
+      "text": "IT a little, our Dynamics partner does most things. Two of my category managers, Torstein for building materials and timber, and Ingrid for paint and garden. And the store managers have to like it, otherwise forget it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:22:21",
+      "text": "That matches what we see everywhere. What I'd suggest is a demo on your own data rather than our demo company. Priya would need about twenty-four months of sales and stock for a handful of stores and Kokstad, plus lead times. Some Bergen stores, some far away ones."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:23:18",
+      "text": "Torstein can do the extract. He knows the tables. Voss and Førde, for sure, they were the worst this spring."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:23:49",
+      "text": "Perfect. Can I ask a few more things about the seasonal pre-buys? How far ahead do you commit on paint and garden, and can you move volume between stores once it's out there?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:24:32",
+      "text": "Paint we commit in January for about seventy percent of the season, the rest we call off during the season. Garden, plants we don't do, mostly soil and pots and furniture, that's committed in the autumn before. Moving between stores, we can, but nobody does it. A truck from Florø to Odda is, uh, it's a day trip with a ferry. So in practice once it's in the store, it stays in the store until it's sold or written down."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:26:00",
+      "text": "Which is why the split from Kokstad matters so much. Okay. And the seventy million that hasn't sold, any idea how much of that is seasonal leftovers versus long tail?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:26:40",
+      "text": "Maybe a third seasonal. The rest is long tail. Hinges, fittings, special sizes, things one customer asked for once in 2019 and the store manager kept the max at six. [laughter] I can get you the split. I like having the numbers right before anyone repeats them."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:27:37",
+      "text": "Sorry, I lost you there for a moment. Are you back?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:27:59",
+      "text": "I'm back. The router. The whole street is on one cable, I think. Where were we?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:28:25",
+      "text": "You were telling me about the long tail. Then I think the last thing is timing and price."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:28:54",
+      "text": "Yes. So, to make sure I've explained it right. Thirty-four stores, each ordering on its own from Dynamics, plus Kokstad feeding them. Twenty-one thousand items. And before I go to Øyvind I need a ballpark. I don't want to waste your time or mine if this is a two-million-euro thing."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:29:54",
+      "text": "Fair question, and I said I'd be straight with you. For a business like yours it's our Growth tier. Growth starts at seventy-two thousand euros a year, and then there's a one-time implementation fee, between twenty and thirty-five thousand depending on the integrations. With Dynamics as a standard connector I'd expect the middle of that. Enterprise starts at a hundred and forty and I don't think you need it."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:31:11",
+      "text": "Seventy-two thousand euros. So around, uh, eight hundred and fifty thousand kroner a year. Okay. That's a number I can take to Øyvind."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:31:45",
+      "text": "And no per-user fees, so all the store managers and category managers are included."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:32:09",
+      "text": "Good. I'm writing it down. Seventy-two. [pause] And timing. If the board approves in October, we would want to start in January and be live before the spring. Before the next eleven days. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:32:54",
+      "text": "That works with twelve weeks. So working backwards: a decision in September, a proposal before that, a demo before that. I'd suggest a second meeting in early June where Priya joins, we scope the data with Torstein and go through how you'd take this to Øyvind. Then the demo on your data."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:33:55",
+      "text": "June is fine. July is dead, everyone is on fellesferie, including me. So the demo in August. And I'll talk to Øyvind about a budget before we meet again."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:34:34",
+      "text": "Wednesday 3 June, one o'clock?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:34:50",
+      "text": "Three June at thirteen. I'll invite Torstein. And after this I'm off until Monday: Ascension Day tomorrow, then the seventeenth of May on Sunday. Half of Bergen is already gone."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:35:30",
+      "text": "Hipp hipp hurra. I'll send the invite and a short list of what Priya needs for the data. Thank you, Kari, this was really useful."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:36:05",
+      "text": "Thank you. Sorry for the dog and the router. Ha det!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send invite for 3 June 13:00 and Priya's data checklist",
+      "due": "2026-05-14"
+    },
+    {
+      "owner": "Kari Solheim",
+      "description": "Talk to Øyvind Rasmussen about a 2027 budget line",
+      "due": "2026-06-03"
+    },
+    {
+      "owner": "Kari Solheim",
+      "description": "Split the NOK 70M slow stock into seasonal leftovers and long tail",
+      "due": "2026-06-03"
+    }
+  ],
+  "repNotes": "Kari S.: sharp, careful, does her homework. Bergen rain + dog.\n34 stores + Kokstad, 21k SKUs, D365 F&O. Spring stockouts outside Bergen ~NOK 9M lost sales, NOK 70M dead stock.\nGave her the Growth ballpark (72k + impl). She visibly relaxed.\nCFO Øyvind decides >NOK 500k. Kari wants to 'take it to him'. Push for Øyvind in June.\nDemo after fellesferie."
+}

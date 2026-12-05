@@ -1,0 +1,382 @@
+{
+  "id": "a-22-004",
+  "leadId": "lead-22",
+  "type": "in_person_meeting",
+  "date": "2026-03-31T09:00:00+02:00",
+  "title": "Warehouse visit and demo on Mälarfrys data, Södertälje",
+  "ownerId": "tm-sofia",
+  "summary": "After seven minutes in the freezer, Priya demos Tideline on Mälarfrys's 24-month extract and Kenneth's test WMS file: ice-cream forecasts with weather and midsummer, a week-by-week pallet projection that would have split the July container, Fresh ordering with remaining shelf life, overrides and container building. Nadia arrives wary about her buyers and comes round. Johanna asks about forecast misses in the peak, accuracy by volume and value, items where Tideline is worse, and the all-in cost including their own time, and asks for the business case on half the PoV result. PoV agreed with results on 21 April.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck",
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Mälarfrys HQ and frozen warehouse",
+    "address": "Frysgatan 6",
+    "city": "Södertälje",
+    "country": "Sweden"
+  },
+  "durationMinutes": 140,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Johanna Berglund",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "p-22"
+    },
+    {
+      "name": "Mattias Nord",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "s-22-1"
+    },
+    {
+      "name": "Kenneth Aho",
+      "title": "IT Manager",
+      "side": "prospect",
+      "personId": "s-22-2"
+    },
+    {
+      "name": "Nadia Larsson",
+      "title": "Purchasing Lead",
+      "side": "prospect",
+      "personId": "s-22-3"
+    }
+  ],
+  "agenda": [
+    "Freezer walk (not recorded)",
+    "Demo on Mälarfrys data: summer peak, pallet projection, chilled lines with shelf life",
+    "Buyers' questions: overrides, campaigns, containers",
+    "Johanna's questions: downside case and total cost",
+    "Proof of Value and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Sofia's phone with everyone's consent. The walk through the freezer (seven minutes at minus 25) was not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:00:04",
+      "text": "Okay, jackets back on the hooks. That was seven minutes. Johanna timed it."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:01:33",
+      "text": "Seven minutes at minus twenty-five is a fair price for a demo. [laughter] Sit down, there's coffee, and the kanelbullar are from the bakery on Storgatan."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:47",
+      "text": "Thank you. My fingers are still in the freezer. I'm recording from here on, if that's okay with everyone. Nadia, we haven't met. I'm Sofia."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:05:58",
+      "text": "Nadia, purchasing. I lead the buyers. I'll be honest, I'm here to see whether you want to replace my buyers."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:07:51",
+      "text": "Fair question. No. I want your buyers to stop spending Monday mornings in Excel. They approve, they change, they decide. Priya will show you exactly where."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:10:06",
+      "text": "We'll see. [laughs]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:59",
+      "text": "Everything today is your own data, the twenty-four months Mattias sent, both warehouses, all four thousand eight hundred items. And Kenneth's test file from the WMS, which arrived on Friday, so the chilled part has real best-before dates. Let's start with summer. This is a two-litre vanilla tub, your own brand, from the dairy in Denmark. Grey is what you sold, blue is what Tideline would have forecast, frozen at a date in the past. You see June going up, the spike before midsummer, and July depends on the weather."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:17:00",
+      "text": "July always depends on the weather. That's why we buy too much in March."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:32",
+      "text": "Exactly. So this panel shows why. For week twenty-eight last year: plus forty percent from the season, plus eighteen from the temperature forecast for the Stockholm region, and a small minus because a grocery chain moved its campaign. And the range, not one number. In a cold July you sell this much, in a warm July that much. The question is how much you have to commit in March, and how much you can call off later."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:23:48",
+      "text": "The dairy wants full containers. Twenty-two pallets. Three months ahead."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:25:06",
+      "text": "Then here's the part Johanna asked about in the webinar. This chart is pallet places in the frozen warehouse, per week, projected from stock, open orders and the forecast. With the orders you actually placed last March, you hit ninety-nine percent in week twenty-six and need external space from week twenty-five. Tideline would have proposed splitting the July container in two, half in week twenty-four and half in week twenty-nine."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:29:56",
+      "text": "But splitting a container costs. The dairy charges for half loads."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:31:17",
+      "text": "Right, so the system weighs it: the extra freight against the cost of an external pallet place per week. Mattias gave me that number."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:33:25",
+      "text": "Ninety-two kronor per pallet per week, including the shuttle truck. I worked it out on a Sunday. [laughter]"
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:35:11",
+      "text": "So the cost of my freezer is in the model as a number I can audit."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:50",
+      "text": "Yes. And you can change it. If you decide a pallet place in December is worth two hundred kronor because the pickers slow down, you put in two hundred and the proposals change."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:39:30",
+      "text": "Good. I'll come back to that."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:40:33",
+      "text": "Now chilled. This is a fresh tortellini, 250 grams, twenty-one days of shelf life when it arrives. From Kenneth's file I can see what is in the warehouse right now, batch by batch, and how many days each batch has left. Tideline orders with that in mind, first expired first out, so it doesn't order more when there's a batch with nine days left that will sell. And here, near expiry, it suggests what to offer to foodservice customers before it's too late. Your restaurants will take short-dated pasta at a discount."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:46:42",
+      "text": "The test file worked? I wasn't sure about the date format."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:48:03",
+      "text": "It worked. Day and month were the other way round in about two hundred rows, which I fixed. That's normal."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "00:49:56",
+      "text": "And the WMS vendor said they won't charge for scheduling it. I asked last week."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:51:32",
+      "text": "That's a first. [laughter]"
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:52:29",
+      "text": "Can I ask about campaigns? The chains tell us about a campaign three weeks before. It's not in your data."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:54:22",
+      "text": "You enter it as a planned event: which items, which customer, which weeks, which discount. The model learns from your old campaigns how much each item lifted, and how much of that was just customers buying earlier. For an item it has never seen in a campaign, it borrows from similar items. And your buyer can still say 'I know this chain, it'll be bigger'."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:58:55",
+      "text": "And if my buyer changes the number, does the system fight her?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:00:20",
+      "text": "No. She changes it, picks a reason from a short list, and the system remembers. After three months you see which overrides helped and which didn't. Your two senior buyers will be right a lot of the time. That's the point, it shows it."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "01:03:38",
+      "text": "Okay. That I can live with. The buyers know things the data doesn't."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:05:07",
+      "text": "They do. And this is what a buyer would see on a Monday. The Belgian vegetables: one supplier, seven items, a container proposal of twenty-two pallets, built from what each item needs, with the cheapest mix that fills it. Exceptions at the top. Here: frozen peas, sales running thirty percent above the forecast for two weeks, check it."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "01:09:14",
+      "text": "That's two hours on a Monday, normally. Who fills the container."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "01:10:36",
+      "text": "Can you show December? Summer is ice cream, but December is worse for us. Christmas ham, meatballs, desserts, and every chain wants everything in the same two weeks."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:12:58",
+      "text": "Here's last November and December, replayed. The projection says you'd hit ninety-eight percent in week forty-seven. Tideline would have stopped reordering the slow summer lines in August, so about three hundred pallets of them run down before November, and moved two Christmas containers a week later, because the chains' campaign weeks were known. External storage at the peak drops from about eighteen hundred pallet places to about six hundred in the replay."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "01:17:55",
+      "text": "Six hundred instead of eighteen hundred. In money?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:19:06",
+      "text": "With Mattias's ninety-two kronor and the weeks involved, about two thirds of last December's external storage cost. I'll put the full year in the Proof of Value, not just December."
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "01:21:35",
+      "text": "And the purchase orders. Do they go straight into SAP?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:22:53",
+      "text": "As drafts, as you asked on the tenth. Nadia's buyers release them in SAP like today. When you trust it, you can switch some suppliers to automatic. Or never. Both are fine."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "01:25:28",
+      "text": "Drafts I like. My buyers like pressing the button themselves."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "01:26:46",
+      "text": "Can I ask my questions now? I have four."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:28:01",
+      "text": "Please."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "01:28:47",
+      "text": "One. What happens when your forecast is wrong in the peak? Not a little wrong. Wrong."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:30:26",
+      "text": "It will be, sometimes. Two things protect you. Safety stock per item is set from how wrong the forecast has been for that item, so items that are hard to forecast carry more. And the exceptions list catches it in days, not weeks, when sales run away from the forecast. In the backtest I'll show you the weeks where we were worst, not just the average."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "01:35:02",
+      "text": "Two. You measure accuracy by volume or by value?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:36:16",
+      "text": "Weighted MAPE at item, warehouse and week. Weighted by volume by default, so a slow item can't dominate. As you asked, I'll show it by value too, and bias next to both, whether we're systematically high or low."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "01:39:13",
+      "text": "Three. Where are you worse than us?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:40:21",
+      "text": "From the first look: new items with less than six months of history, and catering items that one customer orders irregularly. For those I'd tell your buyers to keep their own numbers for now. They'll be on their own slide in the PoV."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "01:43:36",
+      "text": "Four. What does it cost us, all in? Not only your fee. Kenneth's time, Mattias's time, the WMS vendor."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:45:25",
+      "text": "Our part: eighty-four thousand euros a year, as in February, and implementation fixed at about twenty-six thousand. Your part: Kenneth's team eight to ten days, Mattias about thirty percent of his time for five weeks, and training for Nadia's buyers, about a day each. The WMS vendor, Kenneth just told us, nothing. After go-live there's no extra cost for support: a named customer success manager and quarterly reviews are included in Growth, and there are no per-user fees, so every buyer and planner can log in."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "01:51:12",
+      "text": "Good. Then I want the Proof of Value business case on half the backtest improvement. Not the full result. Half."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:53:06",
+      "text": "Agreed. Priya shows the full result, and the proposal uses half. If half doesn't pay, I'll tell you."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "01:54:52",
+      "text": "That's what you said in February. I'm checking that you still say it. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:56:24",
+      "text": "For the PoV I'll run twelve months, April to March, all items, both warehouses: accuracy, inventory, fill rate, chilled waste and the pallet projection. Three weeks. Kenneth, could I have the batch history for the full twelve months?"
+    },
+    {
+      "speaker": "Kenneth Aho",
+      "timestamp": "01:59:21",
+      "text": "I'll export it this week. Same format, with the dates the right way round. [laughter]"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "02:00:57",
+      "text": "And the twenty-first of April for the results, as in the plan?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "02:02:22",
+      "text": "The twenty-first, on Teams, two o'clock. Nadia, I'd like you there too, if you can."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "02:03:57",
+      "text": "I'll be there. I want to see the frozen peas. [laughter] And the items where you're worse."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "02:05:40",
+      "text": "This was useful. You answered the questions I asked, not the ones you wanted me to ask. Proposal after the PoV, and I'll read the agreement before I see the price. Mattias, you'll walk them out?"
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "02:08:30",
+      "text": "Through the loading dock. Mind the trucks."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-03-31T11:58:00+02:00",
+    "recordedBy": "tm-sofia",
+    "durationSeconds": 226,
+    "transcript": "Okay, notes on Mälarfrys, Södertälje. I'm on the pendeltåg back to Stockholm and my fingers have only just thawed. One. Four people in the room. Johanna, Mattias, Kenneth, Nadia. CFO, champion, IT, the buyers. Everyone who could say no was at the table, and nobody said no. That's the whole point, really. Two. The CFO asking the right questions. What happens if you're wrong in the peak, volume or value, where are you worse than us, what does it cost us all in, including our own time. Four questions, numbered, out loud. And then business case on half. She said it in February and she said it again today, and she told me she was checking I'd still say it. I love this. If the number holds at half, she signs. Three. Kenneth. Three weeks ago he had eleven questions and a four-month WMS scar. Today he'd already sent a test batch file and asked the WMS vendor about fees before we arrived. That is what meeting IT before the demo buys you. Write that on the wall. Four. Nadia, and that one's my mistake. She came in thinking we were there to replace her buyers, arms crossed for the first fifteen minutes. I met everyone except the person whose team actually uses it. Should have had a call with her before today. Priya rescued it with the overrides and the container, and by the end Nadia was asking about the frozen peas like she owned the system. Five. Numbers. Four thousand eight hundred items, two warehouses, Growth plus Fresh, eighty-four thousand. Said in February, still eighty-four today. Budget one point two million kronor, approved. Nothing has moved, and that's how it should feel. Six. Seven minutes in the freezer in a borrowed jacket, Johanna timed it, and the kanelbullar were excellent. Verdict: a clean deal. Economic buyer in the room, IT on side, users coming round, a PoV with dates. CRM says demo, forty. Gut says seventy. The risk is the PoV coming back weak on chilled, and if it does Johanna will find it before I do. Next: PoV results on the twenty-first. Done."
+  },
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Run the 12-month Proof of Value on all items and both warehouses: accuracy by volume and value, bias, inventory, fill rate, chilled waste, pallet projection, items where Tideline is worse",
+      "due": "2026-04-21"
+    },
+    {
+      "owner": "Kenneth Aho",
+      "description": "Export 12 months of WMS batch history",
+      "due": "2026-04-03"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send the subscription agreement and DPA to Johanna ahead of the proposal",
+      "due": "2026-04-07"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send Teams invite for PoV results on 21 April, 14:00, including Nadia",
+      "due": "2026-04-01"
+    }
+  ]
+}

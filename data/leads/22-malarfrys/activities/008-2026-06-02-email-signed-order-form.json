@@ -1,0 +1,22 @@
+{
+  "id": "a-22-008",
+  "leadId": "lead-22",
+  "type": "email",
+  "date": "2026-06-02T15:42:00+02:00",
+  "title": "Johanna: order form signed by her and the CEO",
+  "ownerId": "tm-sofia",
+  "summary": "Johanna replies in the proposal thread: she and Claes Aronsson have e-signed the order form (three years, 8% off, case study and reference-call terms as agreed). Kenneth approved the DPA the previous week; Mattias is ready for kickoff in the week of 15 June.",
+  "stageAtTime": "closed_won",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": ["doc-22-proposal"],
+  "threadId": "thr-22-proposal",
+  "direction": "inbound",
+  "from": { "name": "Johanna Berglund", "email": "johanna.berglund@malarfrys.example" },
+  "to": [{ "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }],
+  "cc": [{ "name": "Mattias Nord", "email": "mattias.nord@malarfrys.example" }],
+  "subject": "Re: Proposal: Tideline Growth + Fresh for Mälarfrys",
+  "body": "Hej Sofia,\n\nClaes and I signed the order form this afternoon; you should have the e-signature confirmation already. For the record, as agreed on 19 May:\n\n1. Growth + Fresh, three years, 8% off: EUR 77,280 a year, start date at kickoff.\n2. Implementation EUR 26,000, half at kickoff, half at go-live.\n3. Case study after the Christmas peak, with numbers I approve. Two reference calls a year, not in June, July or December.\n\nKenneth approved the DPA last Thursday. Mattias is ready for kickoff on Tuesday 16 June and has already booked the freezer jackets.\n\nThank you for a well-run process. You did what you said you would, on the dates you said.\n\nVänliga hälsningar,\nJohanna\n\nJohanna Berglund\nCFO, Mälarfrys AB\n+46 70 174 06 64",
+  "attachments": [
+    { "fileName": "Tideline_Order_Form_Malarfrys_signed.pdf" }
+  ]
+}

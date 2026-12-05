@@ -1,0 +1,23 @@
+{
+  "id": "a-21-006",
+  "leadId": "lead-21",
+  "type": "email",
+  "date": "2026-09-02T15:12:00+02:00",
+  "title": "Proposal sent: Growth plus extra capacity for 35 locations, EUR 102,000 a year",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia sends the proposal: Growth for 34 stores and Kokstad at EUR 102,000 a year (EUR 72,000 base for 10 locations plus five extra-capacity blocks of EUR 6,000), EUR 30,000 implementation, or three years at 8% off (EUR 93,840 a year). She sets out the location maths, admits she should have done it in May, and offers to explain it to the CFO herself.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": ["mat-implementation"],
+  "relatedDocumentIds": ["doc-21-proposal"],
+  "threadId": "thr-21-proposal",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [{ "name": "Kari Solheim", "email": "kari.solheim@fjordbygg.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Proposal: Tideline for Fjordbygg (34 stores and Kokstad)",
+  "body": "Hei Kari,\n\nThank you again for 19 August, and please thank Ingrid and Torstein. Priya tells me Ingrid has been in the sandbox every day.\n\nThe proposal is attached. I want to be straightforward about the price, because I know it is not the number you have been working with.\n\n1. In May I told you Growth starts at EUR 72,000 a year. That is the base price, and it includes up to 10 locations. Fjordbygg has 35 (34 stores and Kokstad). I should have done that calculation in our first meeting, and I'm sorry I didn't.\n2. Extra capacity on Growth is EUR 6,000 a year per block of 5 locations. Five blocks cover 35 locations: EUR 30,000. The total is EUR 102,000 a year, about NOK 1.2M.\n3. Implementation is EUR 30,000, fixed, half at kickoff and half at go-live.\n4. If Fjordbygg commits to three years, the subscription is 8% lower: EUR 93,840 a year.\n5. The business case uses a 10% inventory reduction, not the 17% from the backtest: about NOK 105M released once and about NOK 11.5M a year in recurring benefit. At half that effect the subscription still pays back within the first year. Section 5 sets out the whole price build-up on one page, so you can use it as it is.\n\nI know you planned to take this to Øyvind yourself. I'd still very much like to explain the price to him directly, so that the change from May is on me and not on you. Thirty minutes, on Teams or in Bergen, any day in the next two weeks.\n\nThe implementation playbook is attached as well, for Torstein.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Fjordbygg.pdf", "documentId": "doc-21-proposal" },
+    { "fileName": "Tideline_Implementation_Playbook.pdf", "materialId": "mat-implementation" }
+  ]
+}

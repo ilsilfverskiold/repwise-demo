@@ -1,0 +1,26 @@
+{
+  "id": "a-22-006",
+  "leadId": "lead-22",
+  "type": "email",
+  "date": "2026-05-05T08:40:00+02:00",
+  "title": "Proposal sent: Growth + Fresh, business case on half the PoV",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia sends the proposal on the date in the mutual action plan: Growth plus Fresh at EUR 84,000 a year, EUR 26,000 implementation, one-year or three-year (5% off) options, with the business case built on half the PoV result and a quarter case included. Confirms the review call on 19 May.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": ["mat-implementation"],
+  "relatedDocumentIds": ["doc-22-proposal"],
+  "threadId": "thr-22-proposal",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [{ "name": "Johanna Berglund", "email": "johanna.berglund@malarfrys.example" }],
+  "cc": [
+    { "name": "Mattias Nord", "email": "mattias.nord@malarfrys.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Proposal: Tideline Growth + Fresh for Mälarfrys",
+  "body": "Hej Johanna,\n\nAs planned, the proposal is attached. In your format:\n\n1. Scope: Tideline Growth (Forecast, Replenish, Connect) with Fresh, for both warehouses and about 4,800 items. SAP Business One with draft purchase orders, the nightly WMS batch file, Power BI.\n2. Price: EUR 84,000 a year (Growth EUR 72,000, Fresh EUR 12,000), the same figure as in February. Implementation EUR 26,000, fixed, half at kickoff and half at go-live.\n3. Options: one year at list, or three years at 5% off (EUR 79,800 a year).\n4. Business case on half the PoV result: about SEK 22.8M released once and about SEK 5.7M a year recurring, against about SEK 960,000 a year. Payback about three months after go-live. The quarter case is there too, for Claes, and the full result is in the appendix.\n5. Your own costs: Kenneth's team 8-10 days, Mattias about 30% in the busy weeks, one training day per buyer. The WMS vendor does not charge.\n6. Timeline: kickoff in the week of 15 June, live in early September, before you start filling the freezer for Christmas.\n\nThe agreement and DPA are unchanged from the versions Kenneth reviewed in April. The implementation playbook is attached for Mattias.\n\nOur review call is booked for Tuesday 19 May at 10:00. I know you will ask about the price; I'm looking forward to it.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Malarfrys.pdf", "documentId": "doc-22-proposal" },
+    { "fileName": "Tideline_Implementation_Playbook.pdf", "materialId": "mat-implementation" }
+  ]
+}

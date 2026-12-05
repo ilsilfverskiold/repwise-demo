@@ -1,0 +1,53 @@
+{
+  "id": "doc-21-proposal",
+  "leadId": "lead-21",
+  "type": "proposal",
+  "title": "Proposal: Tideline Growth for Fjordbygg (34 stores and Kokstad)",
+  "version": "1.0",
+  "date": "2026-09-02",
+  "authorId": "tm-sofia",
+  "status": "sent",
+  "summary": "Tideline Growth (Forecast, Replenish, Connect) for all 34 stores and the Kokstad central warehouse, 35 locations and about 21,000 active items. Growth base EUR 72,000 a year covers 10 locations; five extra-capacity blocks at EUR 6,000 add 25 locations, for EUR 102,000 a year. Implementation EUR 30,000 fixed. Option of three years at 8% off (EUR 93,840 a year). Business case on a 10% inventory reduction. Declined by the CFO on 2026-10-06.",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "body": "Fjordbygg's 34 stores order from min/max levels in Dynamics 365 that were carried over from the old system at the 2025 migration. The result, as Kari Solheim and her category managers described it, is that the stores outside Bergen run out when the weather turns (paint and decking sold six weeks of volume in eleven days this spring, with about NOK 9M in lost sales) while the central warehouse in Kokstad is full, and about NOK 70M of stock has not sold in twelve months. Tideline Growth gives every store a daily forecast per item that explains itself, proposals from Kokstad to the stores and from suppliers to Kokstad and the stores, and a short morning list for each store manager. In the backtest on six stores and Kokstad presented on 19 August, forecast accuracy rose from 58% to 74% and average inventory was about 17% lower, with core-range service up from about 92% to about 95%. This proposal covers all 34 stores and Kokstad from a January 2027 kickoff, live before the spring season."
+    },
+    {
+      "heading": "Objectives",
+      "body": "Agreed with Kari Solheim, Torstein Haugland and Ingrid Mjelde:\n\n1. Core-range service in the stores from about 92% to at least 95%, with the stores outside Bergen on the same footing as Bergen.\n2. Inventory value down at least 10% (about NOK 105M) within 12 months of go-live, starting with the long tail in the smaller stores.\n3. Seasonal categories (paint, decking, garden, snow and heating) planned with weather, and pre-buys planned in Tideline rather than Excel.\n4. Store managers spend minutes, not an hour, on routine ordering, and stay in charge of their stores.\n5. No new large IT project: integration through the existing Dynamics data-lake export and Tideline's standard Dynamics 365 connector."
+    },
+    {
+      "heading": "Proposed solution",
+      "body": "Forecast: daily forecasts per item and location, covering season, holidays, campaigns and weather (temperature and dry days per region). Every forecast shows its drivers, so a store manager can see why Førde is up next week and override it if he knows better. Intermittent-demand models handle the long tail.\n\nReplenish: transfer proposals from Kokstad to each store, built around each store's truck days, and supplier proposals for Kokstad and for items delivered direct to stores (timber, boards, insulation), with minimums, pack sizes and full-truck building. Service-level targets per item class, so the core range is protected on purpose.\n\nMorning list: one screen per store with exceptions first. Overrides are recorded with a reason and tracked against the forecast.\n\nConnect: daily import from the Dynamics data lake; approved proposals returned to Dynamics 365 as transfer and purchase orders; data share to Power BI."
+    },
+    {
+      "heading": "Scope and modules",
+      "body": "- Tideline Growth tier: Forecast, Replenish (full, including Kokstad-to-store transfers and direct store deliveries), Connect, named Customer Success Manager, 99.5% monthly availability, business-hours support with 4-hour response, quarterly business reviews.\n- Locations: 34 stores and the Kokstad central warehouse, 35 locations in total (each is a separate warehouse in Dynamics 365).\n- Items: about 21,000 active items, within the Growth limit of 25,000.\n- Integration: Dynamics 365 Finance & Operations through the existing data-lake export (in) and the standard connector (out), set up with Fjordbygg's Dynamics partner; Power BI data share.\n- Unlimited users: store managers, category managers, Kokstad planners.\n\nNot included: Scenario (S&OP) and Supplier Portal add-ons, which can be added later."
+    },
+    {
+      "heading": "How the price is built",
+      "body": "In our discovery meeting on 13 May I said that Growth starts at EUR 72,000 a year. That is the Growth base price, and it includes up to 25,000 active items and 10 locations. I should have set out the location calculation for Fjordbygg at that point, and I did not. Here it is in full:\n\n- Growth base, up to 10 locations and 25,000 items: EUR 72,000 a year.\n- Fjordbygg has 35 locations (34 stores and Kokstad): 25 locations above the base.\n- Extra capacity is priced at EUR 6,000 a year per block of 5 locations: 5 blocks = EUR 30,000 a year, covering up to 35 locations.\n- Total: EUR 102,000 a year, about NOK 1.2M at EUR 1 = NOK 11.75.\n\nFor comparison, Enterprise (unlimited locations, Scenario and Fresh included) starts at EUR 140,000 a year; Growth with extra capacity is the lower-cost route for Fjordbygg."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "Option A, one-year term:\n- Tideline Growth with 5 extra-capacity blocks (35 locations): EUR 102,000 per year (about NOK 1,198,500).\n- Implementation: EUR 30,000, fixed fee, invoiced 50% (EUR 15,000) at kickoff and 50% (EUR 15,000) at go-live.\n- Year-one total: EUR 132,000.\n\nOption B, three-year term:\n- As Option A less an 8% multi-year discount: EUR 93,840 per year (about NOK 1,102,600).\n- Implementation: EUR 30,000 as above.\n- Total over three years: EUR 311,520.\n\nBoth options: subscription billed annually in advance, net 30 days; annual price adjustment linked to CPI and capped at 5%; prices exclude VAT; no per-user fees. Should Fjordbygg open stores beyond 35 locations, a further block of 5 locations is EUR 6,000 a year."
+    },
+    {
+      "heading": "Business case",
+      "body": "Built on Fjordbygg's 2025 figures and deliberately below the backtest result (17% inventory reduction on six stores and Kokstad).\n\n- Inventory down 10% of NOK 1.05bn: about NOK 105M of working capital released once; carrying cost saving at 10% about NOK 10.5M a year.\n- Seasonal stockouts: recovering a third of this spring's estimated NOK 9M in lost sales, at about 35% gross margin, is about NOK 1.0M a year.\n- Total recurring benefit: about NOK 11.5M a year, against a subscription of about NOK 1.2M a year (Option A).\n- Downside case: at half the inventory effect (5%), about NOK 52M released and NOK 5.2M a year in carrying cost saved; the subscription still pays back within the first year.\n\nThe backtest method (frozen clock, weekly forecasts, volume-weighted MAPE at item-store-week, bias reported) is summarised on one page in the appendix Priya Raman sent on 21 August."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "Twelve weeks from kickoff, following Tideline's implementation playbook, with a January 2027 start:\n\n- Weeks 1-2: kickoff in Bergen; data-lake import and Dynamics connector set up with the Dynamics partner; first daily file.\n- Weeks 3-5: data validation with Torstein Haugland and store representatives: truck days, direct-delivery suppliers, transfer bookings, units and pack sizes.\n- Weeks 6-8: the six demo stores and Kokstad run in parallel with current ordering; store managers compare daily.\n- Weeks 9-11: the remaining 28 stores in three waves; seasonal pre-buy for paint and garden planned in Tideline with Ingrid Mjelde.\n- Week 12: go-live for all 35 locations, before the spring season."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "- Torstein Haugland acts as data owner with about 30% of his time in weeks 1-5.\n- Fjordbygg's Dynamics partner sets up the connector; any partner fees are Fjordbygg's.\n- Each store names one person for testing in its wave.\n- The implementation fee is fixed; additional scope is quoted separately and only with Fjordbygg's written approval."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "1. Kari Solheim reviews the proposal with Øyvind Rasmussen (planned for mid-September). I would be glad to join for 30 minutes, in Bergen or on Teams, to explain the price build-up myself.\n2. Order form and subscription agreement with DPA, reviewed with Fjordbygg's Dynamics partner.\n3. Kickoff in Bergen in January 2027.\n\nThis proposal is valid until 30 October 2026.\n\nSofia Lindgren, Senior Account Executive, Tideline Technologies AB\nsofia.lindgren@tideline.example, +46 70 174 06 11"
+    }
+  ]
+}

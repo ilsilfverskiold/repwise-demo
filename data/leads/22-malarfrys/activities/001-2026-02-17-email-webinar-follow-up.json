@@ -1,0 +1,23 @@
+{
+  "id": "a-22-001",
+  "leadId": "lead-22",
+  "type": "email",
+  "date": "2026-02-17T09:05:00+01:00",
+  "title": "Webinar follow-up to Johanna Berglund on freezer capacity",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia follows up on the 12 February webinar on fresh and frozen planning, answers Johanna's Q&A question on the cost of freezer capacity, attaches the Fresh product sheet and the Norrlands case, and proposes a 45-minute call with Johanna and Mattias that starts with how Mälarfrys plans today.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-fresh-module", "mat-case-norrlands"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-22-webinar",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [{ "name": "Johanna Berglund", "email": "johanna.berglund@malarfrys.example" }],
+  "cc": [{ "name": "Mattias Nord", "email": "mattias.nord@malarfrys.example" }],
+  "subject": "Your question on freezer capacity (Fresh and Frozen webinar)",
+  "body": "Hej Johanna,\n\nThank you for joining our webinar on Thursday, cold and all, and for the best question in the Q&A: how do you put a cost on freezer capacity?\n\nPriya's short answer, which she promised to expand on: treat pallet places as a constraint with a price. Every pallet place in the freezer has a cost per week whether you own it or rent it, and in the peaks the real price is what you pay for external storage. Once that cost is in the plan, the system can weigh ordering earlier (more pallets, fewer stockouts) against ordering later (fewer pallets, more risk), item by item, instead of the buyers guessing in March what July will hold.\n\nTwo attachments that may be useful: the product sheet for Tideline Fresh, which covers shelf-life aware ordering for chilled and short-dated lines, and the Norrlands Dagligvaror case (fresh waste down 31% in the first year).\n\nIf it is of interest, I'd suggest a 45-minute call with you and Mattias. I would rather start with how Mälarfrys plans today, how many items and warehouses, and where the freezer fills up, than with slides. Would Tuesday 24 February at 10:00 or Wednesday 25 February at 13:00 work?\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_Fresh_Product_Sheet.pdf", "materialId": "mat-fresh-module" },
+    { "fileName": "Tideline_Case_Norrlands_Dagligvaror.pdf", "materialId": "mat-case-norrlands" }
+  ]
+}

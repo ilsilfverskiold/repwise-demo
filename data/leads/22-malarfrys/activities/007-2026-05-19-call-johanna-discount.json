@@ -1,0 +1,164 @@
+{
+  "id": "a-22-007",
+  "leadId": "lead-22",
+  "type": "call",
+  "date": "2026-05-19T10:00:00+02:00",
+  "title": "Proposal review: Johanna asks for 12%, agrees 8% for three years",
+  "ownerId": "tm-sofia",
+  "summary": "Johanna has read the proposal and agreement, settles the start date and billing, then asks for 12% on a three-year term and tries 10%. Sofia holds at 8% in exchange for a case study after the first Christmas peak and two reference calls a year, which Johanna accepts with conditions (no calls in June, July or December; she approves the numbers). Signed value EUR 77,280 a year, TCV EUR 257,840. Order form to follow; signature after Kenneth's DPA sign-off.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-22-proposal"
+  ],
+  "direction": "outbound",
+  "durationMinutes": 18,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Johanna Berglund",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "p-22"
+    }
+  ],
+  "outcome": "Agreed: three-year term at 8% off (EUR 77,280 a year, TCV EUR 257,840) in exchange for a case study after the first Christmas peak and two reference calls a year, not in June, July or December. Subscription starts at kickoff. CPI cap unchanged. Order form to Johanna by 22 May; signature by Johanna and Claes Aronsson after Kenneth Aho signs off the DPA. Kickoff in the week of 15 June.",
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:03",
+      "text": "Hej Johanna, it's Sofia. Is now still good?"
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:00:29",
+      "text": "Yes. I have thirty minutes. I've read the proposal twice and the agreement once. And yes, you can record, I assume that's your next question."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:16",
+      "text": "[laughter] It was. Thank you. Where would you like to start?"
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:01:46",
+      "text": "Two small things, then the big one. First, the start date. I want the subscription to start at kickoff, not at signature. I'm not paying for June if we sign on the second."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:43",
+      "text": "That's how we do it anyway. The start date is the kickoff date. I'll write the date into the order form so there's no doubt."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:03:31",
+      "text": "Good. Second, billing. Annual in advance is fine. I looked at quarterly, but the three percent uplift isn't worth it for us."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:04:14",
+      "text": "Agreed, I wouldn't recommend it for you either. And the big one?"
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:04:45",
+      "text": "The price. We'll take three years. And for three years I'd like twelve percent."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:18",
+      "text": "Okay. I can't do twelve. I can do eight, for three years, and I'd like something back for it."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:05:58",
+      "text": "What?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:15",
+      "text": "A case study after your first Christmas peak on Tideline, with your real numbers against the PoV baseline. And two reference calls a year, with you or Mattias, for companies of your size. Mälarfrys is exactly the company other CFOs want to talk to."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:07:27",
+      "text": "Why not twelve? Twelve is a normal number for three years in my world."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:00",
+      "text": "Two reasons. Twelve needs my VP, and I'd have to argue that you need it to make this decision. You don't. Your own half case pays back in about three months. And I'd rather keep the price where it's been since February and trade for something that's worth something to both of us."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:09:23",
+      "text": "Ten."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:40",
+      "text": "Eight, with the case study and the reference calls. That's seventy-seven thousand two hundred and eighty euros a year, about eight hundred and eighty thousand kronor. Over three years, with the implementation, two hundred and fifty-seven thousand eight hundred and forty."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:10:48",
+      "text": "[pause] You had that number ready."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:11:11",
+      "text": "I did. You told me in April you'd ask."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:11:38",
+      "text": "[laughs] Fair. Then my conditions. The case study only after the Christmas peak is over, and only with numbers I've approved. Reference calls not in June, July or December. And no more than two a year."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:12:39",
+      "text": "Agreed on all three. I'll put them in the order form, in those words."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:13:13",
+      "text": "And the CPI cap. Five percent is high."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:13:38",
+      "text": "It's a cap, not a target, and it's in every agreement we have. I'd rather not reopen the agreement for it. The discount is where I've moved."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:14:28",
+      "text": "Fine. So: eight percent, three years, start at kickoff, case study after Christmas, two reference calls a year, not in the peaks. Send me the order form. Claes and I sign when Kenneth has signed off the DPA, which I think he does this week."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:41",
+      "text": "Order form by Friday. And I'll book the kickoff with Mattias for the week of the fifteenth of June."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:16:21",
+      "text": "Good. And Sofia, for what it's worth. The number never moved. February, March, April, today. Except where I moved it. [laughter] That's a large part of why I'm signing."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:17:14",
+      "text": "That was the plan. Thank you, Johanna. I mean it."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:17:42",
+      "text": "Hej då."
+    }
+  ],
+  "repNotes": "Johanna asked 12% (3y), then 10. Held 8, traded: case study after Xmas peak + 2 ref calls/yr (not Jun/Jul/Dec, she approves numbers).\n77,280/yr, TCV 257,840. Start date = kickoff. CPI cap stays at 5%.\nHer words: 'the number never moved'.\nOrder form Fri 22 May; signing after Kenneth's DPA OK. -> negotiation."
+}

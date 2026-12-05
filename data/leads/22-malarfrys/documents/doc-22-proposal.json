@@ -1,0 +1,49 @@
+{
+  "id": "doc-22-proposal",
+  "leadId": "lead-22",
+  "type": "proposal",
+  "title": "Proposal: Tideline Growth + Fresh for Mälarfrys",
+  "version": "1.0",
+  "date": "2026-05-05",
+  "authorId": "tm-sofia",
+  "status": "accepted",
+  "summary": "Tideline Growth (Forecast, Replenish, Connect) with the Fresh add-on for both Södertälje warehouses and about 4,800 active items: EUR 84,000 a year (Growth EUR 72,000 plus Fresh EUR 12,000), implementation EUR 26,000 fixed. Options: one year at list, or three years at 5% off. Business case built on half the Proof of Value result, as the CFO asked: about SEK 22.8M released and SEK 5.7M a year recurring. Accepted as the basis for the order form e-signed on 2026-06-02, with a three-year term at 8% off traded for a case study and reference calls.",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "body": "Mälarfrys plans about 4,800 frozen and chilled items in Excel from SAP Business One reorder points. The frozen warehouse runs at 97-99% in the summer and Christmas peaks, external cold storage costs about SEK 4M a year, chilled waste was 4.1% of chilled purchases in 2025 (about SEK 14M), and SEK 240M is tied up in stock. Tideline Growth with Fresh gives Nadia Larsson's buyers daily forecasts that explain themselves, purchase proposals built around containers, minimums and freezer capacity, and ordering that uses the remaining shelf life from the WMS. In the Proof of Value presented on 21 April (12 months, all items, both warehouses, against Mälarfrys's actual orders), accuracy rose from 64% to 80%, inventory was 19% lower at a higher fill rate, chilled waste fell 29% and peak freezer utilisation fell from 99% to 92%. As agreed with Johanna Berglund, the business case below uses half of those results."
+    },
+    {
+      "heading": "Objectives",
+      "body": "Agreed with Johanna Berglund, Mattias Nord, Kenneth Aho and Nadia Larsson:\n\n1. Working capital down SEK 40M by the end of 2027.\n2. No external freezer storage in summer 2027, and less in the 2026 Christmas peak.\n3. Chilled waste halved, with figures fit for the sustainability report.\n4. Buyers start the week with exceptions and container proposals instead of spreadsheets, and stay in control through drafts and overrides.\n5. Live in early September 2026, before the Christmas build-up."
+    },
+    {
+      "heading": "Proposed solution",
+      "body": "Forecast: daily forecasts per item and warehouse with season, holidays (midsummer, Christmas), weather and customer campaigns entered as planned events. Every forecast shows its drivers. Items with little history are flagged so the buyers keep their own numbers where they are better (about 210 items in the Proof of Value).\n\nReplenish: purchase proposals with supplier lead times, minimums and container building, and a week-by-week projection of pallet places in the frozen warehouse. The cost of an external pallet place (SEK 92 per week today, set by Mälarfrys) is part of the plan, so the system can weigh splitting a container against renting space.\n\nFresh: ordering with the remaining shelf life of each batch from the WMS, first expired first out, near-expiry suggestions for foodservice customers and waste reporting.\n\nConnect: SAP Business One standard connector (read nightly; approved proposals returned as draft purchase orders), nightly WMS batch file over SFTP, Power BI data share."
+    },
+    {
+      "heading": "Scope and modules",
+      "body": "- Tideline Growth tier: Forecast, Replenish (full), Connect, named Customer Success Manager, 99.5% monthly availability, business-hours support with 4-hour response, quarterly business reviews.\n- Fresh add-on for chilled and short-dated frozen lines.\n- Locations: the frozen and chilled warehouses in Södertälje (2 of the 10 locations included in Growth).\n- Items: about 4,800 active items (Growth includes up to 25,000).\n- Integrations: SAP Business One (Service Layer), WMS batch export over SFTP, Power BI.\n- Unlimited users with multi-factor authentication; single sign-on is not included in Growth.\n\nNot included: Scenario (S&OP) and Supplier Portal add-ons."
+    },
+    {
+      "heading": "Commercial terms",
+      "body": "Option A, one-year term:\n- Tideline Growth: EUR 72,000 per year.\n- Fresh add-on: EUR 12,000 per year.\n- Subscription total: EUR 84,000 per year (about SEK 957,600 at EUR 1 = SEK 11.40).\n- Implementation: EUR 26,000, fixed fee, invoiced 50% (EUR 13,000) at kickoff and 50% (EUR 13,000) at go-live.\n- Year-one total: EUR 110,000.\n\nOption B, three-year term:\n- Subscription as Option A less a 5% multi-year discount: EUR 79,800 per year.\n- Implementation: EUR 26,000 as above.\n- Total over three years: EUR 265,400.\n\nBoth options: subscription billed annually in advance, net 30 days; annual price adjustment linked to CPI and capped at 5%; prices exclude VAT; no per-user fees. Both are within the SEK 1.2M a year approved in the 2026 budget."
+    },
+    {
+      "heading": "Business case",
+      "body": "Base case: half the Proof of Value result, as requested by Johanna Berglund. 2025 figures; carrying cost 10% a year.\n\n- Inventory down 9.5% of SEK 240M: about SEK 22.8M released once; carrying cost saving about SEK 2.3M a year.\n- Chilled waste down 14.5% of SEK 14M: about SEK 2.0M a year.\n- External freezer storage down 35% of SEK 4M: about SEK 1.4M a year.\n- Total recurring benefit: about SEK 5.7M a year, against a subscription of about SEK 960,000 a year (Option A).\n- Payback on year-one cost including implementation (about SEK 1.25M): about three months after go-live.\n\nQuarter case: about SEK 11.4M released and SEK 2.9M a year; the subscription and implementation still pay back within the first year.\n\nFull Proof of Value result (appendix): about SEK 45.6M released and SEK 11.4M a year. Method, worst weeks and the 210 items where the buyers beat the forecast are in the appendix sent on 21 April."
+    },
+    {
+      "heading": "Implementation timeline",
+      "body": "Twelve weeks from a kickoff in the week of 15 June, following Tideline's implementation playbook:\n\n- Weeks 1-2 (June): kickoff in Södertälje; SAP Business One Service Layer user and SFTP folder set up by Kenneth Aho's team; WMS batch export scheduled. Kenneth's tasks complete before July.\n- Week 3 (June): data validation with Mattias Nord and Nadia Larsson: suppliers, lead times, containers, minimums, shelf-life rules.\n- Weeks 4-6 (July): Tideline trains and tunes the models; Mälarfrys time limited to a weekly 15-minute check-in during the holidays.\n- Weeks 7-10 (August): parallel run; buyers see Tideline's proposals next to their own every morning.\n- Weeks 11-12: training, go-live in early September, before the Christmas build-up.\n\nEstimated Mälarfrys effort: Kenneth's team 8-10 days; Mattias about 30% of his time in weeks 1-3 and 7-10; about one training day per buyer."
+    },
+    {
+      "heading": "Assumptions",
+      "body": "- Mattias Nord is project lead; Nadia Larsson names two buyers for the parallel run.\n- The WMS vendor schedules the batch export without charge (confirmed by Kenneth Aho on 31 March).\n- Purchase orders are returned to SAP Business One as drafts until Mälarfrys decides otherwise.\n- The implementation fee is fixed; additional scope is quoted separately and only with Mälarfrys's written approval."
+    },
+    {
+      "heading": "Next steps and validity",
+      "body": "1. Proposal review call with Johanna Berglund on 19 May, 10:00.\n2. Subscription agreement and DPA: sent on 7 April; Kenneth Aho's DPA questions answered on 14 April.\n3. Signature by Johanna Berglund and Claes Aronsson by early June.\n4. Kickoff in Södertälje in the week of 15 June.\n\nThis proposal is valid until 15 June 2026.\n\nSofia Lindgren, Senior Account Executive, Tideline Technologies AB\nsofia.lindgren@tideline.example, +46 70 174 06 11"
+    }
+  ]
+}

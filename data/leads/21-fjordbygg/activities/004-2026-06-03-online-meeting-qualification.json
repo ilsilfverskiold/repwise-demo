@@ -1,0 +1,327 @@
+{
+  "id": "a-21-004",
+  "leadId": "lead-21",
+  "type": "online_meeting",
+  "date": "2026-06-03T13:00:00+02:00",
+  "title": "Qualification and data scoping with Kari Solheim and Torstein Haugland",
+  "ownerId": "tm-sofia",
+  "summary": "Kari reports back from the CFO: 'we've talked about 800,000 kroner a year', earmarked for 2027 on the basis of the Growth figure from discovery; Sofia calls it close enough with a multi-year term. Øyvind Rasmussen will not join a demo; Kari will take the proposal to him. The Dynamics partner has pitched its own planning module. With Torstein, Priya scopes a demo extract for six stores and Kokstad and notes that production would be 35 locations. Demo set for 19 August in Bergen.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 52,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Kari Solheim",
+      "title": "Category & Purchasing Director",
+      "side": "prospect",
+      "personId": "p-21"
+    },
+    {
+      "name": "Torstein Haugland",
+      "title": "Category Manager, Building Materials and Timber",
+      "side": "prospect",
+      "personId": "s-21-2",
+      "joinedLateMinutes": 14
+    }
+  ],
+  "agenda": [
+    "Budget and the CFO's view",
+    "Decision and paper process",
+    "Data for the demo (with Torstein)",
+    "Timeline to the October board"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:06",
+      "text": "Hei Kari. And this is Priya, who I told you about. Is Torstein joining?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:00:34",
+      "text": "Hei both. Torstein is in a store meeting in Åsane, he'll be ten, fifteen minutes late. Let's start without him."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:08",
+      "text": "Hi Kari. Sofia told me about your eleven days of spring. I've been looking forward to that one."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:01:40",
+      "text": "[laughter] Then you'll like our data. It has a lot of weather in it."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:08",
+      "text": "I'm recording again, if that's fine. I thought we'd do the business side first, budget and how you'll take this to Øyvind, and then the data part when Torstein is here. You promised me the split on the seventy million."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:03:04",
+      "text": "Yes. About twenty-three million is seasonal leftovers, mostly garden furniture and heating from last winter. The rest, about forty-seven, is long tail. Fittings, special sizes. I checked it twice."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:03:47",
+      "text": "That's useful, the long tail is where the intermittent models earn their money. And did you get to talk to Øyvind?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:04:23",
+      "text": "I did, last Thursday. I told him what you told me, Growth from seventy-two thousand euros, plus implementation once. We've talked about 800,000 kroner a year. He's put it in as a line for 2027. Earmarked, not approved, the board approves in October. But it's there."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:05:25",
+      "text": "Eight hundred thousand is about sixty-eight thousand euros. So a little under seventy-two, but we're in the same area. With a multi-year term there's usually some room, so I'm not worried about that gap."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:06:14",
+      "text": "Good. Because I don't want to go back to him with a different number. He remembers numbers. Øyvind is like an elephant with numbers. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:06:54",
+      "text": "Then let's not give him a different one. Could I meet him, though? Even half an hour at the demo in August."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:07:30",
+      "text": "He doesn't come to demos. If I bring him a proposal that's inside what we discussed, he'll sign it. That's how it works with him. He's careful, but he trusts me if my numbers hold."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:08:20",
+      "text": "Okay. Then I want to help you build the case for him. What does he care about most?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:08:52",
+      "text": "Working capital. Payback inside the year. And that it's not another Dynamics. He signed the invoices for that one."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:09:26",
+      "text": "Is your Dynamics partner involved in any of this?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:09:48",
+      "text": "They keep mentioning their planning module. They showed us slides in, uh, March. But that's another big project, maybe eighteen months again. Nobody here wants that. They'd help with the data extract and they'd review the data agreement, that's all. They don't decide."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:10:47",
+      "text": "And on the paper side, once Øyvind says yes, who signs, and is there a standard supplier agreement?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:11:19",
+      "text": "Øyvind signs. We have a standard IT supplier agreement, and the partner reviews the data processing agreement. It's not complicated. The difficult part is getting it into the budget."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:03",
+      "text": "Kari, while we wait for Torstein, can I ask how the stores order on a normal day? Is it every day, or fixed days?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:12:41",
+      "text": "Bergen stores every day. Outside Bergen it depends on the truck, two or three days a week. Florø twice. Ørsta and Volda share a truck. And the store manager can always order extra, and they do, especially on a Friday when they panic."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:40",
+      "text": "That's important for the model. The proposal has to cover until the next truck, not until tomorrow. So Florø on a Monday has to think about Thursday."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:14:22",
+      "text": "Hei, sorry, Torstein here. The store meeting went long. Can you, uh, can you hear me? I'm in the car."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:15:41",
+      "text": "We can hear you, Torstein. Hi, I'm Sofia, and this is Priya. Don't drive and share a screen. [laughter]"
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:16:58",
+      "text": "[laughter] I'm parked. Kari said you need data."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:47",
+      "text": "Yes please. For the demo I'd like twenty-four months of daily sales per item per store, stock levels, open purchase orders, supplier lead times, and the transfers from Kokstad to the stores. For six stores and Kokstad. And the item master with the category and the supplier."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:20:13",
+      "text": "Which stores?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:20:47",
+      "text": "Voss and Førde for sure. They were the worst this spring."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:21:44",
+      "text": "Then Åsane and Lagunen from Bergen, they're big. Haugesund. And Florø, it's the far end of everything. That's six."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:00",
+      "text": "Six stores plus Kokstad, a good mix. And in production that would be all thirty-four stores plus Kokstad, so thirty-five locations. Are they all separate locations in Dynamics, or do any of the stores share stock?"
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:24:59",
+      "text": "All separate. Each store is its own warehouse in Dynamics, and Kokstad is one more. So thirty-five, yes."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:26:13",
+      "text": "Okay. And the extract, Torstein, how do you get data out today?"
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:27:12",
+      "text": "The partner set up an export to a data lake when we went live. I can pull CSV files from there. Sales lines, on-hand per day, purchase orders. Transfers are in there too but they're, uh, a bit messy. Some stores book a transfer as a sale and a purchase."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:45",
+      "text": "That's very normal, I'll clean it. Can you also mark which items come direct from the supplier to the store? Timber, I guess?"
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:31:12",
+      "text": "Timber, boards, insulation, some cement. About eleven percent of items but a big part of the value. The sawmills deliver straight to the stores, Kokstad never sees them."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:51",
+      "text": "Then those get their own supply route in the model. And I'll pull temperature and dry days per region for the two years, so we can show what the eleven days did."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:34:39",
+      "text": "Ingrid will want to see that. She has a theory that the first warm Saturday after the seventeenth of May is the whole season."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:08",
+      "text": "I'll test her theory. [laughter] Torstein, when could you send it?"
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:37:05",
+      "text": "Before I go on holiday. Nineteenth of June?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:37:54",
+      "text": "Nineteenth of June works. Then Priya prepares in August, and we do the demo in Bergen. Kari, you said July is dead. Wednesday 19 August, at Kokstad, with you, Torstein and Ingrid?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:39:43",
+      "text": "Nineteenth of August is good. Ten o'clock. I'll book the big room and the skillingsboller."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:40:50",
+      "text": "Then the proposal goes to you at the start of September, you take it to Øyvind in the middle of September, and it's in the budget before the board in October. Does that hold?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:42:43",
+      "text": "That holds. As long as the proposal is what we talked about."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:43:42",
+      "text": "Understood. One more time, and then I'll stop asking: if Øyvind ever wants to hear it from us directly, I'll fly over for half an hour. Any day."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:45:21",
+      "text": "I'll tell him. [pause] But I know him. He'll want to see the paper first."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:46:28",
+      "text": "Torstein, I'll send you a list of the exact fields and a sample file format tonight, so you don't have to guess."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:47:52",
+      "text": "Great. Anyone going somewhere nice in July?"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:48:39",
+      "text": "The cabin in Sunnfjord. No internet, a boat, and the dog. Three weeks."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:49:40",
+      "text": "Croatia. Somewhere it doesn't rain. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:50:25",
+      "text": "That sounds like a plan. Thank you both, and see you in Bergen. Ha det bra!"
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:51:34",
+      "text": "Ha det! Thank you."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send Torstein the field list and sample file format for the extract",
+      "due": "2026-06-03"
+    },
+    {
+      "owner": "Torstein Haugland",
+      "description": "Send 24 months of data for Åsane, Lagunen, Voss, Førde, Haugesund, Florø and Kokstad",
+      "due": "2026-06-19"
+    },
+    {
+      "owner": "Kari Solheim",
+      "description": "Book the Kokstad meeting room for the demo with Torstein and Ingrid",
+      "due": "2026-06-12"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send calendar invite for the Bergen demo on 19 August, 10:00",
+      "due": "2026-06-04"
+    }
+  ],
+  "repNotes": "Budget: 'we've talked about 800,000 kroner a year' = ~68k EUR, earmarked for 2027. A bit under Growth list, fine with a term.\nStill no CFO access: 'he trusts me if my numbers hold'.\nTorstein solid, extract by 19 Jun. Dynamics partner floating their own planning module.\nDemo Bergen 19 Aug 10:00. Kari, Torstein, Ingrid."
+}

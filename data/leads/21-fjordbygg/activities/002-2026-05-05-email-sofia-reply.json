@@ -1,0 +1,22 @@
+{
+  "id": "a-21-002",
+  "leadId": "lead-21",
+  "type": "email",
+  "date": "2026-05-05T11:26:00+02:00",
+  "title": "Sofia replies to Kari and proposes a discovery meeting",
+  "ownerId": "tm-sofia",
+  "summary": "Sofia thanks Kari for the request, picks up the paint and decking problem and the min/max levels inherited from the old system, and proposes a 45-minute Teams meeting on 13 May. On price she promises a straight answer in the meeting once she understands the set-up. Attaches the one-pager.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": ["mat-one-pager"],
+  "relatedDocumentIds": [],
+  "threadId": "thr-21-intro",
+  "direction": "outbound",
+  "from": { "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" },
+  "to": [{ "name": "Kari Solheim", "email": "kari.solheim@fjordbygg.example" }],
+  "cc": [],
+  "subject": "Your demo request: Tideline for Fjordbygg",
+  "body": "Hei Kari,\n\nThank you for getting in touch. Paint and decking running out in the stores while the central warehouse is full is a very familiar picture, and min/max levels that survived an ERP migration untouched usually explain a good part of it. They were right for someone, once.\n\nI'd suggest a 45-minute Teams meeting where you tell me how ordering works today between Kokstad and the stores, what this spring looked like in numbers, and what you need to show your CFO. I can do Tuesday 12 May at 09:00, or Wednesday 13 May at 10:00 or 14:00.\n\nOn price: I'll give you a straight answer in the meeting. I'd rather understand your set-up first than send a price list that doesn't fit. In the meantime, a one-page overview of Tideline is attached.\n\nBest regards,\nSofia\n\nSofia Lindgren\nSenior Account Executive, Tideline\n+46 70 174 06 11",
+  "attachments": [
+    { "fileName": "Tideline_at_a_Glance.pdf", "materialId": "mat-one-pager" }
+  ]
+}

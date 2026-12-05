@@ -1,0 +1,375 @@
+{
+  "id": "a-21-005",
+  "leadId": "lead-21",
+  "type": "in_person_meeting",
+  "date": "2026-08-19T10:00:00+02:00",
+  "title": "Demo on Fjordbygg data at Kokstad, Bergen",
+  "ownerId": "tm-sofia",
+  "summary": "Priya demos Tideline on 24 months of data for six stores and the Kokstad warehouse: a replay of the April paint rush in Førde, weather drivers, direct timber deliveries, long-tail stocking and the store manager's morning list. Backtest: accuracy (1-MAPE) 58% to 74%, inventory about 17% lower with core-range service around 95%. The category managers are enthusiastic. When Torstein asks whether it covers all 34 stores, Kari asks whether 35 locations is inside the EUR 72,000 she gave the CFO; Sofia explains Growth covers 10 locations and promises the full calculation in the proposal. Kari again prefers to take the proposal to the CFO herself.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Fjordbygg HQ and central warehouse, Kokstad",
+    "address": "Kokstadflaten 22",
+    "city": "Bergen",
+    "country": "Norway"
+  },
+  "durationMinutes": 110,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Kari Solheim",
+      "title": "Category & Purchasing Director",
+      "side": "prospect",
+      "personId": "p-21"
+    },
+    {
+      "name": "Torstein Haugland",
+      "title": "Category Manager, Building Materials and Timber",
+      "side": "prospect",
+      "personId": "s-21-2"
+    },
+    {
+      "name": "Ingrid Mjelde",
+      "title": "Category Manager, Paint, Garden and Seasonal",
+      "side": "prospect",
+      "personId": "s-21-3"
+    }
+  ],
+  "agenda": [
+    "Replay of spring 2026: paint and decking in Førde and Voss",
+    "Timber direct deliveries and the long tail",
+    "Backtest results for six stores and Kokstad",
+    "The store manager's morning list",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Sofia's phone with everyone's consent. The short walk through the Kokstad warehouse afterwards was not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:00:05",
+      "text": "Velkommen to Kokstad. Coffee is there, and skillingsboller from the bakery downstairs. Sofia, did you bring the sun? [laughter] No."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:01:36",
+      "text": "I brought rain from Flesland, I think it followed me. Thank you, Kari. I'm recording on my phone, if everyone is okay with that, so I don't have to take notes."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "00:03:39",
+      "text": "Fine with me. I'm Ingrid, paint, garden and seasonal. The eleven days of spring are mine. [laughter]"
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:05:02",
+      "text": "Torstein, timber and building materials. And the data. Sorry about the transfers."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:06:11",
+      "text": "Your data was good, Torstein. The transfers took me a day, that's all. So, everything you'll see today is your own: Åsane, Lagunen, Voss, Førde, Haugesund, Florø and Kokstad, twenty-four months. No pretend shop. And I thought we'd start where it hurt. Let me take you back to the twentieth of April this year."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "00:09:20",
+      "text": "Oh no. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:10:02",
+      "text": "This is a white exterior paint, ten litres, in Førde. Grey line is what actually sold, blue is what Tideline would have forecast on the morning of the twentieth, without knowing what came after. You see the normal April level, about four buckets a day, and then the forecast for the week of the twenty-seventh goes to about eleven a day."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "00:13:31",
+      "text": "That is my May. That's exactly what happened. Why did it know?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:40",
+      "text": "This panel. The drivers. Plus a hundred and twenty percent from the weather, because the forecast for Sogn og Fjordane showed six dry days above fifteen degrees, and your data says exterior paint in Førde reacts very strongly to the first dry week. Plus some season. And minus a little because Easter was early. So it's not magic, it's your own history plus the weather forecast."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "00:18:23",
+      "text": "And what would Førde have had on the shelf?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:23",
+      "text": "In the replay, Førde gets a proposal from Kokstad on the Monday truck, so on Thursday the thirtieth of April, before the long weekend, they have sixty-four buckets instead of eighteen. And Kokstad would have been about thirty percent lower on that paint by mid-May, because it went out to the stores instead of sitting here."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:22:26",
+      "text": "Ingrid has a theory about the first warm Saturday after the seventeenth of May."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:40",
+      "text": "I tested it. [laughter] It's partly right. The first warm weekend matters more than the date. In 2025 it came in June and the theory works. This year it came in April and the theory would have been three weeks late."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "00:26:12",
+      "text": "Three weeks late is what we were. Okay. I'm convinced about paint. What about the store managers who order extra on a Friday because they panic?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:00",
+      "text": "They can. Every proposal can be changed, and if they change it they pick a reason from a short list, like a local project or 'I know something'. We track whether the override was better than the forecast. After three months you know which store managers know something. Some do. The one in Voss, from the data, I suspect does."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:31:26",
+      "text": "Leif in Voss. He does. [laughter] He also orders too much decking every year."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:40",
+      "text": "Then the system will tell him both. Torstein, your timber. This is forty-eight by one ninety-eight, C24, in Haugesund. It comes direct from the sawmill, Kokstad never sees it. Lead time eight working days, delivery in full truckloads. So here the proposal is a supplier order, not a transfer, and it's built to fill the truck. You see it bundles the forty-eight by one ninety-eight with the thirty-six by forty-eight so the truck goes full."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "00:36:49",
+      "text": "That's what I do in Excel on a Thursday evening. Can it take the sawmill's minimum per length?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:15",
+      "text": "Yes, minimums, pack sizes and lengths per supplier. You'd maintain them once. And then the long tail. Kari said forty-seven million kroner. Here's an example from Florø, a special roof ridge tile, sells about one a quarter. Florø has twelve. For an item like this we don't forecast the day, we forecast the chance that someone asks for it before the next delivery. For Florø that chance is low, and Kokstad has them. So the system would keep one or two in Florø and the rest in Kokstad."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:43:01",
+      "text": "And across the long tail in the six stores?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:44:01",
+      "text": "Long-tail stock in the six stores is about twenty-six percent lower in the simulation, and most of it moves back to Kokstad, where it can serve all stores. Which brings me to the backtest. How it works: we freeze the clock at a date in the past, the model only sees data up to that day, it forecasts forward, and we compare with what really sold. Then we move the clock a week and do it again. No peeking. Twelve months, August to July."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:48:35",
+      "text": "And you measure accuracy how?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:49:24",
+      "text": "Weighted MAPE, at item, store and week. Weighted by volume, so a slow ridge tile that sells four a year can't dominate the number. We show it as one minus MAPE, so higher is better, and we show bias next to it, whether we're systematically high or low. Your current ordering, the min-max levels, comes out at fifty-eight percent. Tideline at seventy-four."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:52:55",
+      "text": "Sixteen points."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:35",
+      "text": "Sixteen points. And when we replay the twelve months with Tideline's proposals, same suppliers, same trucks, same lead times, average inventory in the six stores and Kokstad is about seventeen percent lower, and service on the core range goes from about ninety-two to about ninety-five."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:56:18",
+      "text": "Seventeen percent of what? Øyvind will ask me that before I've finished the sentence."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:57:33",
+      "text": "Of the average stock value in the six stores and Kokstad over the twelve months. About a hundred and ninety million kroner in this sample. So about thirty-two million less. I'll give you the method on one page."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "00:59:56",
+      "text": "If I extrapolate that to the whole company it's, uh, more than a hundred and seventy million. Nobody will believe that."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:01:30",
+      "text": "Then don't extrapolate it. In the business case we'll use ten percent, not seventeen, and say why. Øyvind should be able to cut our number in half and still like it."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:03:33",
+      "text": "Good. He will cut it in half. [laughter] He cuts everything in half."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "01:04:44",
+      "text": "Can I ask about snow? Last winter we sent snow shovels to Haugesund. It never snows in Haugesund. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:06:13",
+      "text": "It snowed twice in Haugesund in your data. [laughter] Seasonal items get a pre-season plan, how much in total and how much per store, and then in season the weather decides who gets the next delivery. So the shovels go to Voss first. Haugesund gets a few, for the optimists."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "01:09:10",
+      "text": "That's the part I need for January. The pre-buy."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:10:10",
+      "text": "Then let me show you the morning list, because that's what the stores will actually live with. This is Voss, the morning of the fourth of May. Thirty-one lines from Kokstad, four from suppliers. Each line says the item, the quantity and one sentence on why. Exceptions at the top: here, decking, sales running forty percent above the forecast, check it. Leif approves, changes or removes. That's it. Five minutes, not an hour."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:14:13",
+      "text": "And how does it get into Dynamics? I don't want the store managers logging into two systems all day."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:15:42",
+      "text": "They open Tideline in the browser, or on the tablet in the store. When Leif approves, the lines go back to Dynamics as transfer orders or purchase orders, overnight or straight away, whichever you prefer. Torstein's data-lake export is the way in, and our standard Dynamics connector is the way out. Your partner would set up the connection. A few days of work."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "01:19:16",
+      "text": "A few days. The partner will say a few weeks. [laughter]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:20:22",
+      "text": "Then we'll write down who does what, with days per task, in the implementation plan, so nobody can stretch it. Twelve weeks from kickoff. If you start in January, you're live before the spring."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:22:33",
+      "text": "Before the next eleven days. [laughter] That's the only deadline Ingrid cares about."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "01:23:45",
+      "text": "It's the only deadline the customers care about."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "01:24:42",
+      "text": "And this is for all thirty-four stores? The store list, all of that?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:25:54",
+      "text": "Yes. Every store gets its own list, and Kokstad gets the supplier proposals. Thirty-four stores and Kokstad, so thirty-five locations."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:27:25",
+      "text": "And that is inside what we discussed in May? The seventy-two? Because that's what Øyvind has in the budget. Eight hundred thousand."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:29:02",
+      "text": "Let me come back with the exact numbers in the proposal. With thirty-five locations there's a capacity element I need to put together properly."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:30:45",
+      "text": "A capacity element. [pause]"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:31:31",
+      "text": "Growth includes ten locations. Above that it's priced in blocks of five. I should have walked you through that in May, and I didn't. I'll put the full calculation in writing, with options, by the second of September."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:33:54",
+      "text": "How much is a block?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:34:42",
+      "text": "Six thousand euros a year per five locations. I'd rather give you the whole picture in the proposal, with the options, than throw another number across the table that moves again."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:36:45",
+      "text": "[pause] Okay. Please make it as close to what I told Øyvind as you can. I don't want to go back to him with a different number."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:38:37",
+      "text": "Understood. And honestly, this is the moment I'd like to meet him. I can explain the pricing myself, so it's not on you."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:40:17",
+      "text": "Send me the proposal first. I'll take it to him. He'll want to see the paper."
+    },
+    {
+      "speaker": "Torstein Haugland",
+      "timestamp": "01:41:37",
+      "text": "Can we keep the demo until then? Ingrid wants to play with her paint. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:42:54",
+      "text": "I'll leave the sandbox open for two weeks, with your six stores. Break it if you can. And I'll send the backtest method on one page, Kari, for Øyvind."
+    },
+    {
+      "speaker": "Ingrid Mjelde",
+      "timestamp": "01:44:51",
+      "text": "Thank you. That's the first demo I've seen where it was my own May on the screen."
+    },
+    {
+      "speaker": "Kari Solheim",
+      "timestamp": "01:46:14",
+      "text": "So. Proposal by the second of September, I take it to Øyvind in the middle of the month, and it goes into the budget before the board. Sofia, do you have time to see the warehouse before your flight?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "01:48:40",
+      "text": "Twenty minutes, yes please. Thank you all, this was a good morning. I'll stop the recording here."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-08-19T12:52:00+02:00",
+    "recordedBy": "tm-sofia",
+    "durationSeconds": 238,
+    "transcript": "Okay, notes on Fjordbygg, Bergen. I'm at Flesland, the flight is delayed forty minutes, which feels fair. One. The demo itself was one of Priya's best this year. The replay of the twentieth of April in Førde, the paint, Ingrid literally said that is my May. Torstein's data was clean, Torstein and Ingrid are sold, the users are done. That part worked. Two. The part that didn't work is mine. Torstein asks is it for all thirty-four stores, Priya says thirty-five locations, Kari asks is that inside the seventy-two. And it isn't. Growth covers ten locations. Thirty-five is ten plus five blocks of five, thirty thousand more, so a hundred and two. I should have done the location maths in May. Thirty-four stores is not Growth at seventy-two. It was in the web form, she said it again in discovery right before she asked for the ballpark, Priya said thirty-five out loud in June, and I sat there and nodded. I did it properly for Mälarfrys in February, two warehouses, asked the question before I said any number, and then with the bigger deal I got, uh, lazy. Three. Kari's face. She went quiet for about five seconds, which for Kari is a long time, and then please make it as close to what I told Øyvind as you can. That's the real problem. Not the money. She took my number upstairs and her name is on it now. Four. Still haven't met Øyvind. Asked again, same answer, send me the proposal first. So a CFO with eight hundred thousand kroner in his budget gets a hundred and two thousand euros on paper from someone he's never met, through a champion who now looks like she didn't check. Not a great sentence to say out loud. Five. Options. Three years, I can go to ten percent myself, that's ninety-one eight. Still a third over. Phasing the stores is possible but Kari won't want to sell half a system. I'll ask Johan if there's anything on the capacity blocks, I doubt it. Six. Skillingsboller excellent, rain as advertised. Verdict: the users love it, the economic buyer has never seen me, and the number is wrong because of me. CRM says demo, gut says thirty, maybe less. Lesson for the wall: SKUs and locations against the tier before you say any number. Boarding. Done."
+  },
+  "actionItems": [
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send proposal with the full price calculation for 35 locations and term options",
+      "due": "2026-09-02"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Keep the sandbox open for two weeks and send Kari a one-page backtest method for the CFO",
+      "due": "2026-08-21"
+    },
+    {
+      "owner": "Torstein Haugland",
+      "description": "Send truck days and direct-delivery suppliers for all 34 stores",
+      "due": "2026-08-28"
+    },
+    {
+      "owner": "Kari Solheim",
+      "description": "Take the proposal to Øyvind Rasmussen",
+      "due": "2026-09-16"
+    }
+  ]
+}

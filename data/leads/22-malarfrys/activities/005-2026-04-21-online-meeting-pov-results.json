@@ -1,0 +1,280 @@
+{
+  "id": "a-22-005",
+  "leadId": "lead-22",
+  "type": "online_meeting",
+  "date": "2026-04-21T14:00:00+02:00",
+  "title": "Proof of Value results",
+  "ownerId": "tm-sofia",
+  "summary": "Priya presents the 12-month backtest on all 4,800 items and both warehouses: accuracy (1-MAPE) 64% to 80% by volume and 66% to 79% by value, bias from +6% to +1%, inventory 19% lower with fill rate from 95.5% to 97.2%, chilled waste 29% lower and peak freezer utilisation from 99% to 92%. About 210 items, mostly new chilled items, are worse than the buyers. Johanna works through the half case herself (about SEK 22.8M released and SEK 5.7M a year) and asks for a proposal with one- and three-year options, warning she will ask for a better price. Proposal due 5 May; review call 19 May.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-roi"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 55,
+  "participants": [
+    {
+      "name": "Sofia Lindgren",
+      "title": "Senior Account Executive",
+      "side": "seller",
+      "personId": "tm-sofia"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Johanna Berglund",
+      "title": "CFO",
+      "side": "prospect",
+      "personId": "p-22"
+    },
+    {
+      "name": "Mattias Nord",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "s-22-1"
+    },
+    {
+      "name": "Nadia Larsson",
+      "title": "Purchasing Lead",
+      "side": "prospect",
+      "personId": "s-22-3"
+    }
+  ],
+  "agenda": [
+    "Method",
+    "Accuracy by volume and value, and bias",
+    "Where Tideline is worse",
+    "Inventory, fill rate, chilled waste and freezer capacity",
+    "The half case, and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)"
+  },
+  "transcript": [
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:00:03",
+      "text": "Hi everyone. Mattias, I think you're on mute."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:00:45",
+      "text": "Sorry. Now? I'm in the car park, the office was full of auditors. [laughter]"
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:01:39",
+      "text": "My auditors. They're very nice. Let's start, I have them again at three."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:02:32",
+      "text": "Then straight in. Recording as usual. Priya has the results, and I'd suggest we keep questions as we go. Priya."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:38",
+      "text": "Thank you. First the method, briefly, because Johanna will ask. [laughter] Twelve months, April last year to March this year. All four thousand eight hundred items, both warehouses. We freeze the clock at a date, the model only sees data up to that day, it forecasts forward, and we compare with what actually sold. Then we move the clock one week and repeat. No peeking. For stock we replay the twelve months with Tideline's proposals, using your real suppliers, lead times, container sizes and minimums, and Kenneth's batch file for the chilled side."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:07:18",
+      "text": "And the comparison is against what we actually did, not against some simple method you chose?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:17",
+      "text": "Against what you actually did. Nadia's buyers' real orders and real stock. That's the honest baseline."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:09:15",
+      "text": "So we're being graded. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:51",
+      "text": "A little. And you do well in places. Accuracy first. Weighted MAPE at item, warehouse and week, shown as one minus MAPE. By volume, your current method is sixty-four percent, Tideline is eighty. By value, as Johanna asked, sixty-six versus seventy-nine. Bias: today you're on average six percent high, which is the buying-early-to-be-safe. Tideline is one percent high."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:12:17",
+      "text": "Six percent high on four thousand eight hundred items. That's the working capital, right there."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:13:14",
+      "text": "A lot of it. Now, where we're worse, as promised. About two hundred and ten items. Most are chilled items launched in the last six months, where there's very little history, and some catering items that one or two customers order irregularly. For those the buyers beat us. My recommendation is that for the first months the buyers keep their own numbers on those, and the system flags them."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:16:03",
+      "text": "Can I see the list? I bet I know half of them."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:16:53",
+      "text": "It's in the appendix, I'll send it after. And the worst weeks: the two weeks before midsummer, where our error was about twice the average. Your buyers were also wrong those weeks, slightly less. Safety stock would have covered it."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:18:42",
+      "text": "And the stock?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:14",
+      "text": "Average inventory in the replay is nineteen percent lower. At the same time fill rate on order lines goes from ninety-five and a half to ninety-seven point two. On chilled, waste is twenty-nine percent lower, mostly from ordering with the remaining shelf life and from smaller, more frequent orders on the short-dated lines. And the freezer: peak utilisation goes from ninety-nine to ninety-two percent. External pallet-weeks over the year fall by about seventy percent."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:22:13",
+      "text": "Ninety-two in the peak. Below ninety-four the pickers stop moving pallets to reach pallets. That alone is worth something."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:23:18",
+      "text": "And it gets there mostly by timing, not by buying less overall. In the replay the dairy containers for June and July are split eleven times over the summer, and the extra freight for the half loads is about a hundred and forty thousand kronor. Against that, the external storage you don't rent is about two point eight million. So the system pays the freight."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:25:59",
+      "text": "Eleven split containers. My buyers will complain about the paperwork."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:26:45",
+      "text": "The proposals come into SAP as drafts, so it's one click per order. But I hear you, we'll look at it together in the parallel run."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:28:05",
+      "text": "The chilled waste. Twenty-nine percent sounds high to me. Where does it come from?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:59",
+      "text": "About two thirds from not reordering when there's already a batch with enough days left, which the buyers can't see today because the dates sit in the WMS. The rest from smaller, more frequent orders with fourteen short-dated suppliers. The top fifty items are listed; fresh pasta and dairy desserts are a third of it."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:31:19",
+      "text": "Good. That I can explain to the board, and to the sustainability report."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:32:12",
+      "text": "Now the half case. Let me do it myself, and you tell me if I'm wrong. Half of nineteen percent is nine and a half percent of two hundred and forty million: about twenty-two point eight million released, once. At ten percent carrying cost that's about two point three million a year. Half of twenty-nine percent of fourteen million in chilled waste: about two million a year. Half of seventy percent of four million in external storage: one point four million. So about five point seven million kronor a year, recurring, at half."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:35:51",
+      "text": "That's exactly my slide. [laughter] You did it faster."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:36:35",
+      "text": "I was an auditor for eleven years. And against that, your eighty-four thousand euros is about nine hundred and sixty thousand kronor a year, plus implementation once. So at half, it pays back in about three months after go-live. And at a quarter, it still pays inside the year."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:38:43",
+      "text": "And that's what the proposal will say. The half case as the base, the full result as an appendix, and the quarter case so Claes sees it too."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:40:07",
+      "text": "Good. Nadia, Mattias, anything that worries you?"
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:40:46",
+      "text": "The two hundred and ten items. And the training. My buyers are good, but two of them have used the same spreadsheet since 2008. They'll need time, not a webinar."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:42:14",
+      "text": "Weeks six to eight in the plan are running in parallel. Your buyers see our proposal next to their own every morning, for three weeks, before anything changes. That's usually when they decide they trust it, or tell us why not."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:44:05",
+      "text": "And go-live in early September still holds, with a June kickoff?"
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:44:53",
+      "text": "Holds, if we sign by early June. Kickoff the week of the fifteenth of June, the first weeks before your summer holidays, Kenneth's work done before July, parallel running in August, live early September, before you start filling the freezer for Christmas."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:46:46",
+      "text": "Then send me a proposal. One-year and three-year options. The half case as the base. And I'll tell you now, so it's not a surprise: I will ask for a better price than list."
+    },
+    {
+      "speaker": "Sofia Lindgren",
+      "timestamp": "00:48:22",
+      "text": "Noted, and thank you for saying it now. Proposal on the fifth of May, as in the plan. And I'd like a call on the nineteenth to go through it with you."
+    },
+    {
+      "speaker": "Johanna Berglund",
+      "timestamp": "00:49:54",
+      "text": "Book it. Ten o'clock. Now my auditors are waiting. Thank you, Priya, that was well done."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:50:53",
+      "text": "Thank you. I'll send the appendix with the two hundred and ten items and the method today."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:51:54",
+      "text": "And the frozen peas? [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:52:29",
+      "text": "Page fourteen. You were right about the peas, by the way. One of your buyers' overrides beat us in October."
+    },
+    {
+      "speaker": "Nadia Larsson",
+      "timestamp": "00:53:36",
+      "text": "I'll tell her. She'll be unbearable. Thank you."
+    },
+    {
+      "speaker": "Mattias Nord",
+      "timestamp": "00:54:18",
+      "text": "Thanks, all. Good work."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the PoV appendix: method, the 210 items where Tideline is worse, worst weeks, full results",
+      "due": "2026-04-21"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Send proposal with one-year and three-year options, business case on the half case, quarter case included",
+      "due": "2026-05-05"
+    },
+    {
+      "owner": "Sofia Lindgren",
+      "description": "Book proposal review call with Johanna on 19 May, 10:00",
+      "due": "2026-04-22"
+    },
+    {
+      "owner": "Nadia Larsson",
+      "description": "Review the list of 210 items with the buyers",
+      "due": "2026-05-05"
+    }
+  ],
+  "repNotes": "PoV landed. 64->80% (volume), 66->79% (value), bias +6% -> +1%. Inv -19%, fill 95.5->97.2, chilled waste -29%, freezer peak 99->92.\nShowed the 210 items where we're worse. Nadia appreciated it more than the good numbers.\nJohanna did the half case in her head: SEK 5.7M/yr. Payback ~3 months at half.\nShe will ask for a discount, said so up front. Plan: trade, not give. Proposal 5 May, call 19 May."
+}

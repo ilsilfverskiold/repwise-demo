@@ -1,0 +1,20 @@
+{
+  "id": "a-21-001",
+  "leadId": "lead-21",
+  "type": "email",
+  "date": "2026-05-05T09:47:00+02:00",
+  "title": "Website demo request from Kari Solheim (Fjordbygg)",
+  "ownerId": "tm-sofia",
+  "summary": "System notification of a demo request through the website form. Kari describes a building-supplies chain with 34 stores and a central warehouse, stale min/max levels after a Dynamics 365 migration and spring stockouts in paint and decking, and asks roughly what it costs before she goes to the CFO. The automatic fit check passes the SKU count.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [],
+  "threadId": "thr-21-web-form",
+  "direction": "inbound",
+  "from": { "name": "Tideline Website", "email": "no-reply@tideline.example" },
+  "to": [{ "name": "Sofia Lindgren", "email": "sofia.lindgren@tideline.example" }],
+  "cc": [],
+  "subject": "New demo request: Fjordbygg AS (Norway)",
+  "body": "A new demo request was submitted on tideline.example.\n\nName: Kari Solheim\nTitle: Category & Purchasing Director\nCompany: Fjordbygg AS\nEmail: kari.solheim@fjordbygg.example\nPhone: +47 400 00 134\nCountry: Norway\nCompany size: 1,001-5,000 employees\nAnnual revenue: EUR 250-500M\nNumber of active SKUs: 21,000\nLocations / warehouses: 34 stores + 1 central warehouse\nCurrent tools: Microsoft Dynamics 365 Finance & Operations, Excel, Power BI\nHow did you hear about us: Search engine\nPreferred contact: Video call\n\nMessage:\nHello. Fjordbygg is a building-supplies chain with 34 stores in Western Norway and a central warehouse in Bergen. We moved to Dynamics 365 last year and the min/max levels in our stores came across from the old system more or less untouched. This spring paint and decking ran out in half our stores while the central warehouse was full. I am looking at forecasting and replenishment tools for 2027 and would like a first conversation. It would also help to understand roughly what this costs before I take anything to our CFO. Kind regards, Kari Solheim\n\nRouting: Sofia Lindgren (Norway, mid-market)\nFit check (automatic): SKU count within ICP (1,000-100,000). Revenue band: high. OK to book.\n\nThis message was generated automatically. Do not reply to this address.",
+  "attachments": []
+}

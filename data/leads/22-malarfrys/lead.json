@@ -1,0 +1,468 @@
+{
+  "id": "lead-22",
+  "slug": "22-malarfrys",
+  "person": {
+    "id": "p-22",
+    "firstName": "Johanna",
+    "lastName": "Berglund",
+    "fullName": "Johanna Berglund",
+    "pronouns": "she/her",
+    "title": "CFO",
+    "department": "Finance",
+    "seniority": "C-level",
+    "email": "johanna.berglund@malarfrys.example",
+    "phone": "+46 70 174 06 64",
+    "location": "Södertälje, Sweden",
+    "timezone": "Europe/Stockholm",
+    "languages": [
+      "Swedish (native)",
+      "English (fluent)",
+      "German (good)"
+    ],
+    "ageRange": "45-50",
+    "buyingRole": "economic_buyer",
+    "budgetAuthority": "Approves recurring spend up to SEK 2M a year inside the approved budget. The planning-system line of SEK 1.2M a year was approved by the family board in December 2025. Agreements need two signatories: Johanna and the CEO, Claes Aronsson.",
+    "reportsTo": "Claes Aronsson, CEO and co-owner",
+    "communicationStyle": "Precise and calm. Reads everything and asks for the method and the downside case before the upside. Writes short emails with numbered questions. Decides once the numbers hold under a pessimistic case; dislikes 'typical results' slides and says so.",
+    "preferredChannel": "email",
+    "motivations": [
+      "Release working capital tied up in SEK 240M of frozen and chilled stock",
+      "Stop renting external freezer space in the summer and Christmas peaks (about SEK 4M a year)",
+      "Cut chilled waste, 4.1% of chilled purchases in 2025 (about SEK 14M)",
+      "A planning process that does not depend on a few buyers' spreadsheets",
+      "Food-waste figures she can put in the sustainability report"
+    ],
+    "concerns": [
+      "Business cases built on a vendor's best case",
+      "IT projects that grow: the 2023 WMS upgrade overran by four months",
+      "Price increases and lock-in over a multi-year term",
+      "Kenneth Aho's IT team of three taking on another integration"
+    ],
+    "rapportNotes": [
+      "Former auditor (Stockholm School of Economics, then eleven years in audit); still reads the footnotes first and says so.",
+      "Runs. Did the Stockholm Marathon in 3:52 in 2025 and is training for Lidingöloppet in September.",
+      "Two children, 12 and 15; the younger plays floorball and Johanna drives to away games on Sundays.",
+      "Watched the February webinar from her kitchen with a cold and still asked the question about the cost of freezer capacity.",
+      "Lives in Mariefred and takes the train to Södertälje; 'the only forty minutes nobody books'.",
+      "Brought Sofia and Priya into the freezer in borrowed jackets on 2026-03-31 and timed the visit: seven minutes at minus 25."
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/johanna-berglund",
+      "headline": "CFO at Mälarfrys | Working capital, cold chains and honest business cases",
+      "about": "I'm the CFO of Mälarfrys, a family-owned frozen and chilled food distributor in Södertälje. Before that I was a finance director in food wholesale and an auditor for eleven years, which explains why I read the footnotes first. I write about working capital, because in a freezer warehouse every pallet place has a rent even if you own the building. I like plans that still work at half the promised effect.",
+      "location": "Södertälje, Stockholm County, Sweden",
+      "connections": 2210,
+      "followers": 3470,
+      "experience": [
+        {
+          "title": "CFO",
+          "company": "Mälarfrys AB",
+          "location": "Södertälje, Sweden",
+          "start": "2020-02",
+          "end": null,
+          "description": "Finance and IT report to me. Refinanced the company in 2024, led the business case for the new chilled warehouse and now focus on working capital and food waste."
+        },
+        {
+          "title": "Finance Director",
+          "company": "Sörmlands Livsmedelsgrossist AB",
+          "location": "Eskilstuna, Sweden",
+          "start": "2014-09",
+          "end": "2020-01",
+          "description": "Finance and controlling for a regional food wholesaler; introduced monthly working-capital reviews with purchasing."
+        },
+        {
+          "title": "Audit Manager",
+          "company": "Lindqvist & Ek Revision AB",
+          "location": "Stockholm, Sweden",
+          "start": "2008-09",
+          "end": "2014-08",
+          "description": "Audits of family-owned companies in food, logistics and retail."
+        },
+        {
+          "title": "Auditor",
+          "company": "Lindqvist & Ek Revision AB",
+          "location": "Stockholm, Sweden",
+          "start": "2003-08",
+          "end": "2008-08",
+          "description": "Statutory audits; authorised public accountant from 2008."
+        }
+      ],
+      "education": [
+        {
+          "school": "Stockholm School of Economics",
+          "degree": "MSc",
+          "field": "Business and Economics (Accounting and Financial Management)",
+          "startYear": 1998,
+          "endYear": 2003
+        }
+      ],
+      "skills": [
+        "Working Capital Management",
+        "Financial Planning & Analysis",
+        "Business Cases",
+        "Controlling",
+        "Audit",
+        "Treasury",
+        "Food Distribution",
+        "Cold Chain",
+        "Procurement",
+        "Leadership"
+      ],
+      "certifications": [
+        "Authorised Public Accountant (auktoriserad revisor), 2008 (no longer practising)"
+      ],
+      "languages": [
+        "Swedish",
+        "English",
+        "German"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-02-13",
+          "type": "post",
+          "text": "Attended a webinar yesterday on planning fresh and frozen goods, cold and all. Best line: every pallet in the freezer has a rent, even if you own the freezer. Working capital is a planning problem dressed up as a finance problem.",
+          "reactions": 87,
+          "comments": 12
+        },
+        {
+          "date": "2026-04-28",
+          "type": "post",
+          "text": "My favourite question to any vendor: what does this look like if you only deliver half of what you promise? The good ones have already done the maths before you ask.",
+          "reactions": 156,
+          "comments": 31
+        },
+        {
+          "date": "2026-06-09",
+          "type": "post",
+          "text": "Signed a three-year agreement for a new planning system last week. The budget was approved in December; the real work was making sure the business case still held at half the promised effect. It did.",
+          "reactions": 203,
+          "comments": 27
+        },
+        {
+          "date": "2026-09-22",
+          "type": "post",
+          "text": "Two weeks live with the new planning system. Our buyers now start the morning with a list of exceptions instead of a spreadsheet. Too early for numbers, and I will not pretend otherwise.",
+          "reactions": 118,
+          "comments": 14
+        },
+        {
+          "date": "2026-11-24",
+          "type": "post",
+          "text": "Christmas peak in a frozen warehouse. Last December we rented 1,800 external pallet places. This December, about 400. Working capital is not glamorous, but it is cold.",
+          "reactions": 241,
+          "comments": 35
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Webinar registration and Q&A 2026-02-12",
+      "Discovery meeting (Teams) 2026-02-24",
+      "Qualification and technical session (Teams) 2026-03-10",
+      "Södertälje warehouse demo 2026-03-31 (transcript and voice memo)",
+      "PoV results meeting 2026-04-21",
+      "Negotiation call 2026-05-19"
+    ]
+  },
+  "company": {
+    "id": "c-22",
+    "name": "Mälarfrys AB",
+    "legalName": "Mälarfrys AB",
+    "domain": "malarfrys.example",
+    "website": "https://www.malarfrys.example",
+    "industry": "Food distribution",
+    "subIndustry": "Frozen and chilled food wholesale to grocery and foodservice",
+    "description": "Family-owned distributor of frozen and chilled food to grocery stores, restaurants and public kitchens in Mälardalen and the Stockholm region. Runs a frozen warehouse (about 14,000 pallet places at minus 25 °C) and a chilled warehouse in Södertälje, its own fleet of temperature-controlled trucks, and imports a large share of its range from suppliers in Europe.",
+    "founded": 1968,
+    "hq": {
+      "address": "Frysgatan 6",
+      "city": "Södertälje",
+      "country": "Sweden"
+    },
+    "locations": [
+      "Södertälje (HQ and frozen warehouse, about 14,000 pallet places at minus 25 °C)",
+      "Södertälje (chilled warehouse, 2-4 °C, next door)"
+    ],
+    "employees": 290,
+    "employeeGrowthYoY": 3,
+    "revenue": {
+      "amount": 1600000000,
+      "currency": "SEK",
+      "year": 2025
+    },
+    "ownership": "Family-owned, second generation (the Aronsson family). CEO Claes Aronsson.",
+    "fiscalYearEnd": "December 31",
+    "customers": "About 2,300 customers: grocery stores and chains' regional warehouses (about 55% of revenue) and restaurants, school and hospital kitchens and caterers (about 45%).",
+    "salesChannels": [
+      "Own delivery fleet of 38 temperature-controlled trucks",
+      "EDI with grocery chains",
+      "B2B webshop for foodservice customers",
+      "Key-account sales"
+    ],
+    "skuCount": 4800,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "SAP Business One (on SAP HANA)",
+      "wms": "WMS from a Swedish cold-chain specialist (batches and best-before dates are held here, not in the ERP)",
+      "ecommerce": "B2B webshop for foodservice customers",
+      "bi": "Power BI (finance) and Excel",
+      "planning": "Nadia Larsson's buyers plan in Excel from SAP Business One reorder points; peaks planned by two senior buyers",
+      "other": [
+        "EDI with grocery chains",
+        "Route planning tool for the truck fleet"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 240000000,
+        "currency": "SEK"
+      },
+      "turnsPerYear": 5.2,
+      "serviceLevel": "About 95.5% order-line fill rate; lower on ice cream and seasonal lines in the peaks",
+      "wasteOrObsolescence": "Chilled waste 4.1% of chilled purchases (about SEK 14M a year); frozen best-before write-offs about SEK 6M a year"
+    },
+    "painPoints": [
+      "Frozen warehouse at 97-99% utilisation in June-August and November-December; external cold storage costs about SEK 4M a year",
+      "Chilled waste 4.1% of chilled purchases, about SEK 14M a year",
+      "SEK 240M of inventory with interest costs now a board topic",
+      "Imports from Europe with 4-8 week lead times and full-container minimums",
+      "Planning depends on a few buyers' spreadsheets and SAP Business One reorder points",
+      "Best-before dates sit in the WMS, so nobody plans with remaining shelf life"
+    ],
+    "strategicInitiatives": [
+      "Working capital down SEK 40M by the end of 2027",
+      "No external freezer storage from summer 2027",
+      "Halve chilled waste and report it in the sustainability report",
+      "Grow foodservice in the Stockholm region"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-05",
+        "headline": "Mälarfrys rents extra freezer capacity for the third summer in a row",
+        "summary": "The Södertälje distributor says demand for frozen goods keeps outgrowing its own freezer warehouse in the summer and Christmas peaks.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-06-10",
+        "headline": "Mälarfrys invests in new demand planning to cut food waste",
+        "summary": "The family-owned distributor signs a three-year agreement for forecasting and replenishment with shelf-life planning, aiming to halve chilled waste.",
+        "source": "Company LinkedIn page"
+      },
+      {
+        "date": "2026-10-15",
+        "headline": "Frozen-food wholesalers prepare for record Christmas volumes",
+        "summary": "Distributors around Stockholm, including Mälarfrys, expect higher Christmas volumes in frozen ready meals and desserts.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/malarfrys",
+      "followers": 3100,
+      "employeesOnLinkedIn": 96,
+      "tagline": "Frozen and chilled food for Mälardalen since 1968"
+    },
+    "dataSources": [
+      "Company website",
+      "Company annual report 2025",
+      "Regional business press",
+      "Discovery meeting 2026-02-24",
+      "Data extract (24 months, all items, both warehouses) received 2026-03-13",
+      "WMS batch extract received 2026-04-02"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-22-1",
+      "fullName": "Mattias Nord",
+      "pronouns": "he/him",
+      "title": "Head of Supply Chain",
+      "email": "mattias.nord@malarfrys.example",
+      "buyingRole": "champion",
+      "attitude": "champion",
+      "influence": "high",
+      "notes": "Attended the February webinar with Johanna. Owns the freezer-capacity problem and the external storage bill. Sent the full 24-month extract three days after the technical session and led the warehouse tour. Project lead for the implementation."
+    },
+    {
+      "id": "s-22-2",
+      "fullName": "Kenneth Aho",
+      "pronouns": "he/him",
+      "title": "IT Manager",
+      "email": "kenneth.aho@malarfrys.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Runs an IT team of three. Wary after the 2023 WMS upgrade overran by four months; supportive after the technical session on 2026-03-10 ('the first vendor who asked to talk to me before the demo'). Reviewed the security overview and the DPA; pointed out that best-before dates live in the WMS."
+    },
+    {
+      "id": "s-22-3",
+      "fullName": "Nadia Larsson",
+      "pronouns": "she/her",
+      "title": "Purchasing Lead",
+      "email": "nadia.larsson@malarfrys.example",
+      "buyingRole": "user",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Leads five buyers. Worried at first that buyers would lose control of import orders; came round at the warehouse demo when Priya showed overrides with reasons and container building. Joined the PoV results meeting."
+    }
+  ],
+  "deal": {
+    "id": "deal-22",
+    "name": "Mälarfrys: Growth + Fresh",
+    "ownerId": "tm-sofia",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "closed_won",
+    "probability": 100,
+    "forecastCategory": "closed",
+    "createdAt": "2026-02-17",
+    "expectedCloseDate": "2026-05-29",
+    "closedAt": "2026-06-02",
+    "source": "inbound_webinar",
+    "sourceDetail": "Johanna Berglund and Mattias Nord attended Tideline's webinar 'Fresh and Frozen: Planning Perishables Without the Waste' on 2026-02-12. Johanna asked in the Q&A how to put a cost on freezer capacity. Sofia followed up on 2026-02-17.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "fresh",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 84000,
+      "implementation": 26000,
+      "termYears": 3,
+      "discountPercent": 8,
+      "tcv": 257840
+    },
+    "budget": {
+      "status": "approved",
+      "statedAmount": "\"1.2 million kronor a year\" (about EUR 105,000)",
+      "maxAnnualEur": 105000,
+      "statedBy": "Johanna Berglund (discovery meeting 2026-02-24)",
+      "fiscalTiming": "Calendar year. A planning-system line of SEK 1.2M a year was approved by the family board in the 2026 budget (December 2025).",
+      "notes": "Sofia checked items and locations (4,800 items, two warehouses) before giving a number: Growth EUR 72,000 plus Fresh EUR 12,000 = EUR 84,000 a year, comfortably inside the budget. Signed at EUR 77,280 a year (84,000 less 8%) for three years, plus EUR 26,000 implementation; the discount was traded for the three-year term, a case study and reference calls."
+    },
+    "meddic": {
+      "metrics": [
+        "Inventory SEK 240M, about 5.2 turns a year",
+        "Chilled waste 4.1% of chilled purchases (about SEK 14M a year)",
+        "External freezer storage about SEK 4M a year in the peaks",
+        "PoV (12-month backtest, all items): accuracy (1-MAPE) 64% to 80%; inventory 19% lower at fill rate 95.5% to 97.2%; chilled waste 29% lower; peak freezer utilisation 99% to 92%",
+        "Business case on half the PoV effect: about SEK 22.8M released and about SEK 5.7M a year recurring"
+      ],
+      "economicBuyer": "Johanna Berglund (CFO), co-signing with the CEO Claes Aronsson",
+      "decisionCriteria": [
+        "Business case that holds at half the PoV results",
+        "SAP Business One and WMS integration that Kenneth's team of three can carry",
+        "Shelf-life planning for chilled and short-dated frozen lines",
+        "Freezer capacity visible ahead of the peaks",
+        "Buyers stay in control of import orders",
+        "Live before the Christmas build-up in the autumn"
+      ],
+      "decisionProcess": "Mapped in the qualification meeting on 2026-03-10: Mattias and Kenneth sign off on fit and integration, Nadia on usability; Johanna decides within her mandate and co-signs with the CEO. Mutual action plan: demo 31 March, PoV results 21 April, proposal early May, decision end of May.",
+      "paperProcess": "Tideline order form, subscription agreement and DPA. No procurement department; Kenneth reviewed the security overview and DPA. E-signed by Johanna Berglund and Claes Aronsson on 2026-06-02.",
+      "identifiedPain": [
+        "Freezer warehouse full in the peaks; external storage",
+        "Chilled waste",
+        "Working capital in frozen stock",
+        "Spreadsheet planning and ERP reorder points",
+        "Best-before dates not used in planning"
+      ],
+      "champion": "Mattias Nord (Head of Supply Chain)",
+      "competition": [
+        "Status quo (Excel and SAP Business One reorder points)"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "Status quo (Excel and SAP Business One reorder points)",
+        "status": "eliminated",
+        "notes": "The external storage bill and the chilled waste figure made doing nothing the expensive option; Johanna's downside case settled it."
+      }
+    ],
+    "risks": [
+      "First Christmas peak on Tideline in 2026; buyers still building trust in the import proposals",
+      "Kenneth Aho's IT team of three owns the WMS batch file",
+      "Case study depends on results Johanna is willing to publish; she will not publish before the peak is over",
+      "Reference calls limited to two a year and not in peak weeks"
+    ],
+    "nextStep": {
+      "date": "2027-01-20",
+      "description": "Case-study interview with Johanna Berglund and Mattias Nord after the first Christmas peak on Tideline, as agreed in the order form; results against the PoV baseline.",
+      "ownerId": "tm-sofia"
+    },
+    "outcome": {
+      "result": "won",
+      "date": "2026-06-02",
+      "reason": "Economic buyer engaged from the first meeting, tier and budget checked before any price, IT and users in the process before the demo, and a business case the CFO could cut in half.",
+      "details": "From webinar follow-up to signature in 105 days. Johanna, the CFO, was the contact: she stated the budget ('1.2 million kronor a year') in discovery, after Sofia had asked for items and locations before giving a number. Kenneth Aho (IT) had his technical session before the demo and the decision process was mapped in the same meeting. Four people from Mälarfrys were in the room at the Södertälje demo. The PoV showed inventory 19% lower and chilled waste 29% lower; the proposal used half. Johanna asked for 12% on 2026-05-19; Sofia gave 8% for a three-year term, a case study and two reference calls a year. Signed at EUR 77,280 a year for three years plus EUR 26,000 implementation, TCV EUR 257,840. Kickoff 2026-06-16; live in September before the Christmas build-up.",
+      "lessons": [
+        "Check items and locations against the tier before saying any number: 4,800 items and two warehouses meant Growth + Fresh at EUR 84,000, and the number never moved",
+        "When the economic buyer is the contact, get the budget in the first meeting; Johanna put SEK 1.2M a year on the table as soon as price came up",
+        "Meet IT before the demo: the technical session turned a burned IT manager into a supporter and surfaced the WMS batch data early",
+        "Bring the users into the demo: four buyer-side people in the room, including the purchasing lead",
+        "Build the business case on half the PoV result when the CFO asks for a downside case; it made the decision easy",
+        "Trade discount for value: 8% for three years, a case study and reference calls, against a 12% ask"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-02-17",
+      "exitedAt": "2026-02-24",
+      "triggerActivityId": "a-22-001",
+      "changedBy": "tm-sofia",
+      "note": "Webinar follow-up to Johanna Berglund (CFO) and Mattias Nord after Johanna's Q&A question on freezer capacity."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-02-24",
+      "exitedAt": "2026-03-10",
+      "triggerActivityId": "a-22-002",
+      "changedBy": "tm-sofia",
+      "note": "Discovery with Johanna and Mattias. 4,800 items, two warehouses: Growth + Fresh, EUR 84,000. Budget SEK 1.2M a year approved. Technical session with IT booked before any demo."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-03-10",
+      "exitedAt": "2026-03-31",
+      "triggerActivityId": "a-22-003",
+      "changedBy": "tm-sofia",
+      "note": "Kenneth Aho satisfied on integration and security; decision and paper process mapped with Johanna; mutual action plan to a decision at the end of May."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-03-31",
+      "exitedAt": "2026-05-05",
+      "triggerActivityId": "a-22-004",
+      "changedBy": "tm-sofia",
+      "note": "Warehouse demo in Södertälje with Johanna, Mattias, Kenneth and Nadia; PoV agreed. PoV results on 2026-04-21; proposal requested."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-05-05",
+      "exitedAt": "2026-05-19",
+      "triggerActivityId": "a-22-006",
+      "changedBy": "tm-sofia",
+      "note": "Proposal sent: Growth + Fresh, EUR 84,000 a year, EUR 26,000 implementation; one-year or three-year options; business case on half the PoV."
+    },
+    {
+      "stage": "negotiation",
+      "enteredAt": "2026-05-19",
+      "exitedAt": "2026-06-02",
+      "triggerActivityId": "a-22-007",
+      "changedBy": "tm-sofia",
+      "note": "Johanna asked for 12%; agreed 8% for three years, a case study and reference calls."
+    },
+    {
+      "stage": "closed_won",
+      "enteredAt": "2026-06-02",
+      "exitedAt": null,
+      "triggerActivityId": "a-22-008",
+      "changedBy": "tm-sofia",
+      "note": "Order form e-signed by Johanna Berglund and Claes Aronsson: three years, 8% discount, TCV EUR 257,840."
+    }
+  ]
+}

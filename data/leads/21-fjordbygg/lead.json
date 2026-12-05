@@ -1,0 +1,457 @@
+{
+  "id": "lead-21",
+  "slug": "21-fjordbygg",
+  "person": {
+    "id": "p-21",
+    "firstName": "Kari",
+    "lastName": "Solheim",
+    "fullName": "Kari Solheim",
+    "pronouns": "she/her",
+    "title": "Category & Purchasing Director",
+    "department": "Category Management and Purchasing",
+    "seniority": "Director",
+    "email": "kari.solheim@fjordbygg.example",
+    "phone": "+47 400 00 134",
+    "location": "Bergen, Norway",
+    "timezone": "Europe/Oslo",
+    "languages": [
+      "Norwegian (native)",
+      "English (fluent)",
+      "Swedish (understands well)"
+    ],
+    "ageRange": "45-50",
+    "buyingRole": "champion",
+    "budgetAuthority": "None for a commitment of this size. She can propose spend inside the category and purchasing budget, but recurring software above NOK 500,000 a year needs the CFO, Øyvind Rasmussen, and goes into the budget the cooperative board approves in October.",
+    "reportsTo": "Geir Tveit, CEO (software spend above NOK 500,000 a year is owned by the CFO, Øyvind Rasmussen)",
+    "communicationStyle": "Analytical and careful. Asks for the method behind every number and writes her own summary before she forwards anything upstairs. Polite and a little formal on email, warmer on video. Protective of her credibility with the CFO: she will not take him a number that might move.",
+    "preferredChannel": "video",
+    "motivations": [
+      "Get 34 stores off min/max levels that were carried over from the old system at the 2025 Dynamics migration",
+      "Stop the spring pattern of stores outside Bergen running out of paint and decking while the central warehouse in Kokstad is full",
+      "Release working capital: about NOK 70M of stock has not sold in 12 months",
+      "Give her six category managers proposals they trust instead of Excel pre-buys",
+      "Take the CFO a planning project that pays back inside the 2027 budget year"
+    ],
+    "concerns": [
+      "Going back to the CFO with a number that has changed",
+      "Another long IT project straight after the 18-month Dynamics 365 roll-out",
+      "Whether forecasts hold for weather-driven categories on the west coast (paint, decking, snow and heating)",
+      "Store managers who see their shelves as their own"
+    ],
+    "rapportNotes": [
+      "Lives in Fana, south of Bergen. Walks the Vidden trail from Fløyen to Ulriken with her husband every September: 'you have not seen rain until you have done Vidden in September'.",
+      "Daughter Silje studies engineering at NTNU in Trondheim; son Eirik is in his last year of videregående and plays handball.",
+      "Old Labrador called Tufs, who barked his way into the discovery meeting on 2026-05-13.",
+      "Spends July at the family cabin in Sunnfjord, which is why the demo waited until after fellesferie.",
+      "Brought skillingsboller from the bakery downstairs to the Bergen demo on 2026-08-19 and offered Priya a lesson in brown cheese.",
+      "Studied at NHH; still has a December lutefisk dinner with her study group and claims to enjoy it."
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/kari-solheim",
+      "headline": "Category & Purchasing Director at Fjordbygg | Building supplies in Western Norway | Retail analytics",
+      "about": "I lead category management and central purchasing at Fjordbygg, the cooperative-owned building-supplies chain in Western Norway. Thirty-four stores, one central warehouse, about 21,000 items and a lot of weather. I came up through purchasing analysis and still like to see the method behind a number before I believe it. What I care about: the right goods in the right store, honest numbers, and store managers who trust the people in head office.",
+      "location": "Bergen, Vestland, Norway",
+      "connections": 1140,
+      "followers": 1290,
+      "experience": [
+        {
+          "title": "Category & Purchasing Director",
+          "company": "Fjordbygg AS",
+          "location": "Bergen, Norway",
+          "start": "2021-03",
+          "end": null,
+          "description": "Lead category management and central purchasing for 34 stores and the central warehouse in Kokstad: six category managers, about 21,000 active items and NOK 3.9bn of purchases a year. Business owner for purchasing in the Dynamics 365 migration (2024-2025)."
+        },
+        {
+          "title": "Category Manager, Building Materials and Timber",
+          "company": "Fjordbygg AS",
+          "location": "Bergen, Norway",
+          "start": "2015-08",
+          "end": "2021-02",
+          "description": "Responsible for timber, boards and insulation, the largest category. Moved the chain's timber purchasing to three framework suppliers."
+        },
+        {
+          "title": "Senior Purchasing Analyst",
+          "company": "Vestkyst Trelast AS",
+          "location": "Bergen, Norway",
+          "start": "2009-01",
+          "end": "2015-07",
+          "description": "Supplier analysis, price follow-up and stock reporting for a regional timber and building-materials wholesaler."
+        },
+        {
+          "title": "Supply Chain Analyst",
+          "company": "Nordhavn Dagligvare AS",
+          "location": "Oslo, Norway",
+          "start": "2004-09",
+          "end": "2008-12",
+          "description": "Forecast follow-up and store replenishment analysis for a grocery wholesaler."
+        }
+      ],
+      "education": [
+        {
+          "school": "NHH Norwegian School of Economics",
+          "degree": "MSc",
+          "field": "Economics and Business Administration",
+          "startYear": 1999,
+          "endYear": 2004
+        }
+      ],
+      "skills": [
+        "Category Management",
+        "Purchasing",
+        "Retail Analytics",
+        "Supplier Negotiation",
+        "Inventory Management",
+        "Assortment Planning",
+        "Demand Planning",
+        "Building Materials",
+        "Microsoft Dynamics 365",
+        "Power BI",
+        "Leadership"
+      ],
+      "certifications": [],
+      "languages": [
+        "Norwegian",
+        "English",
+        "Swedish"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-05-21",
+          "type": "post",
+          "text": "Spring came to Western Norway for eleven days this year. Paint and decking sold six weeks of volume in two. Every year I promise myself we will plan for the weather instead of being surprised by it.",
+          "reactions": 64,
+          "comments": 11
+        },
+        {
+          "date": "2026-08-26",
+          "type": "comment",
+          "text": "The forecast is the easy part. The hard part is the conversation with the store manager who has stocked the same thing for twenty years and is usually right.",
+          "reactions": 38,
+          "comments": 4
+        },
+        {
+          "date": "2026-10-14",
+          "type": "post",
+          "text": "An autumn lesson: before you take a number to your CFO, know exactly what it is built on. A number that moves costs more than a number that is high.",
+          "reactions": 112,
+          "comments": 19
+        },
+        {
+          "date": "2026-11-19",
+          "type": "repost",
+          "text": "Our 2027 store plan is out: two store renovations and click-and-collect lockers in twelve locations. Proud of the team.",
+          "reactions": 45,
+          "comments": 2
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Website demo form 2026-05-05",
+      "Discovery meeting (Teams) 2026-05-13",
+      "Qualification meeting (Teams) 2026-06-03",
+      "Bergen demo 2026-08-19 (transcript and voice memo)",
+      "Call with Kari 2026-09-16",
+      "Kari's email 2026-10-06"
+    ]
+  },
+  "company": {
+    "id": "c-21",
+    "name": "Fjordbygg AS",
+    "legalName": "Fjordbygg AS",
+    "domain": "fjordbygg.example",
+    "website": "https://www.fjordbygg.example",
+    "industry": "Building supplies retail",
+    "subIndustry": "Building materials, timber, tools, paint and garden for professional builders and private customers",
+    "description": "Cooperative-owned building-supplies chain with 34 stores across Western Norway, from Haugesund in the south to Ørsta in the north, and a central warehouse in Kokstad, Bergen. Sells timber, boards, insulation, tools, paint, garden and seasonal goods to professional builders (about 60% of revenue) and private customers. The store finder on the company website lists all 34 stores.",
+    "founded": 1961,
+    "hq": {
+      "address": "Kokstadflaten 22",
+      "city": "Bergen",
+      "country": "Norway"
+    },
+    "locations": [
+      "Bergen, Kokstad (HQ and central warehouse)",
+      "Bergen area: 9 stores",
+      "Hordaland outside Bergen: 10 stores (including Os, Voss, Odda and Stord)",
+      "Haugalandet and Sunnhordland: 6 stores (including Haugesund)",
+      "Sogn og Fjordane: 7 stores (including Førde, Florø and Sogndal)",
+      "Sunnmøre: 2 stores (Ørsta and Volda)"
+    ],
+    "employees": 1250,
+    "employeeGrowthYoY": 1,
+    "revenue": {
+      "amount": 5800000000,
+      "currency": "NOK",
+      "year": 2025
+    },
+    "ownership": "Cooperative-owned: 100% owned by Fjordbygg Samvirke SA, a cooperative of about 14,000 members (professional builders and households) in Western Norway. Surplus is returned as a member bonus; the board is elected by the members and approves the annual budget in October.",
+    "fiscalYearEnd": "December 31",
+    "customers": "About 9,000 professional trade accounts (builders, carpenters, installers) and private customers, many of them cooperative members.",
+    "salesChannels": [
+      "34 stores with trade counters",
+      "Webshop with click-and-collect",
+      "Trade app and phone orders for professional customers",
+      "Site deliveries from the central warehouse"
+    ],
+    "skuCount": 21000,
+    "warehouses": 1,
+    "stores": 34,
+    "techStack": {
+      "erp": "Microsoft Dynamics 365 Finance & Operations (live since 2025, after an 18-month project)",
+      "wms": "Dynamics 365 warehouse management for the Kokstad central warehouse",
+      "ecommerce": "Adobe Commerce (Magento) webshop with click-and-collect",
+      "bi": "Power BI",
+      "planning": "Store managers order from min/max levels in Dynamics, most of them carried over from the old system at the migration; category managers plan seasonal pre-buys in Excel",
+      "other": [
+        "Price and promotion planning in a separate tool",
+        "Store ordering app on handheld scanners"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 1050000000,
+        "currency": "NOK"
+      },
+      "turnsPerYear": 4.0,
+      "serviceLevel": "About 92% on the core range of 2,500 items in the stores; about 96% in the central warehouse",
+      "wasteOrObsolescence": "About NOK 70M of stock with no sale in 12 months, mostly in the smaller stores"
+    },
+    "painPoints": [
+      "Min/max levels for 21,000 items in 34 stores, most carried over unchanged from the old system at the 2025 Dynamics migration",
+      "Weather-driven categories: in spring 2026 paint and decking sold six weeks of volume in two, and stores outside Bergen ran out while Kokstad had stock",
+      "About NOK 70M of stock with no sale in 12 months",
+      "Service about 92% on the 2,500-item core range; trade customers go to a competitor when the basics are missing",
+      "Seasonal pre-buys (paint, garden, snow and heating) planned in Excel by six category managers",
+      "The central warehouse replenishes 34 stores without a view of store-level demand"
+    ],
+    "strategicInitiatives": [
+      "Working capital down NOK 100M by the end of 2027",
+      "One replenishment logic from the central warehouse to all 34 stores",
+      "Click-and-collect lockers in 12 stores in 2027",
+      "Get full value from the Dynamics 365 investment"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-03-12",
+        "headline": "Fjordbygg opens its 34th store, in Sogndal",
+        "summary": "The cooperative-owned chain's new store replaces a smaller member-run outlet and adds a drive-through timber hall.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-04-23",
+        "headline": "Fjordbygg Samvirke pays member bonus despite weaker building market",
+        "summary": "The cooperative returns NOK 46M to its members for 2025 and says it will focus on working capital and store efficiency in 2026 and 2027.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-09-10",
+        "headline": "Building-supplies sales in Western Norway down 5% in the first half",
+        "summary": "Regional chains, including Fjordbygg, report fewer new-build projects and more renovation work; several say inventory and working capital are now a board topic.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/fjordbygg",
+      "followers": 6400,
+      "employeesOnLinkedIn": 410,
+      "tagline": "Building supplies for Western Norway since 1961. 34 stores, one cooperative."
+    },
+    "dataSources": [
+      "Company website (store finder lists 34 stores)",
+      "Company annual report 2025",
+      "Regional business press",
+      "Website demo form 2026-05-05",
+      "Discovery meeting 2026-05-13",
+      "Data extract (24 months, six stores and the central warehouse) received 2026-06-19"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-21-1",
+      "fullName": "Øyvind Rasmussen",
+      "pronouns": "he/him",
+      "title": "CFO",
+      "email": "oyvind.rasmussen@fjordbygg.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "skeptical",
+      "influence": "high",
+      "notes": "Owns all software spend above NOK 500,000 a year. Never met: Kari preferred to 'take it to him when we have the numbers' and deferred Sofia's requests on 2026-05-13, 2026-06-03, 2026-08-19 and 2026-09-16. Earmarked NOK 800,000 a year on the strength of the EUR 72,000 Kari brought back from discovery, asked why 72 became 102, and declined on 2026-10-06."
+    },
+    {
+      "id": "s-21-2",
+      "fullName": "Torstein Haugland",
+      "pronouns": "he/him",
+      "title": "Category Manager, Building Materials and Timber",
+      "email": "torstein.haugland@fjordbygg.example",
+      "buyingRole": "user",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "Took over Kari's old category. Prepared the Dynamics extract for the demo with Priya. Liked the central-warehouse-to-store logic and the timber direct-delivery handling; asked at the demo whether it covered all 34 stores, which brought the location count into the open."
+    },
+    {
+      "id": "s-21-3",
+      "fullName": "Ingrid Mjelde",
+      "pronouns": "she/her",
+      "title": "Category Manager, Paint, Garden and Seasonal",
+      "email": "ingrid.mjelde@fjordbygg.example",
+      "buyingRole": "user",
+      "attitude": "supportive",
+      "influence": "low",
+      "notes": "Owns the weather-driven categories. Lit up at the paint example in the demo ('that is my May'). No influence on the budget."
+    }
+  ],
+  "deal": {
+    "id": "deal-21",
+    "name": "Fjordbygg: Growth + extra capacity (34 stores)",
+    "ownerId": "tm-sofia",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "closed_lost",
+    "probability": 0,
+    "forecastCategory": "omitted",
+    "createdAt": "2026-05-05",
+    "expectedCloseDate": "2026-10-30",
+    "closedAt": "2026-10-06",
+    "source": "inbound_website",
+    "sourceDetail": "Kari Solheim filled in the website demo form on 2026-05-05: 34 stores plus a central warehouse, about 21,000 active items, Dynamics 365. Her message asked roughly what it costs 'before I take anything to our CFO'. The automatic fit check only looked at the SKU count.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 102000,
+      "implementation": 30000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 132000
+    },
+    "budget": {
+      "status": "earmarked",
+      "statedAmount": "\"We've talked about 800,000 kroner a year\" (about EUR 68,000)",
+      "maxAnnualEur": 68000,
+      "statedBy": "Kari Solheim (qualification meeting 2026-06-03), after talking to Øyvind Rasmussen",
+      "fiscalTiming": "Calendar year. The 2027 budget went to the cooperative board in October 2026; the earmark was meant to fund a go-live before the spring 2027 season.",
+      "notes": "The earmark was anchored on Sofia's 'Growth starts at seventy-two thousand euros a year' in discovery (2026-05-13), given straight after Kari described 34 stores. Growth covers 10 locations; 34 stores plus the central warehouse is 35 locations, which needs five extra-capacity blocks at EUR 6,000. The proposal at EUR 102,000 a year (about NOK 1.2M) was 50% above the earmark; three years at 10% off (EUR 91,800, offered on 2026-09-16) was still 35% above."
+    },
+    "meddic": {
+      "metrics": [
+        "Inventory about NOK 1.05bn, about 4 turns a year",
+        "About NOK 70M of stock with no sale in 12 months",
+        "Service about 92% on the 2,500-item core range in the stores",
+        "Spring 2026: paint and decking sold six weeks of volume in two; stockouts outside Bergen while Kokstad had stock",
+        "Demo backtest (six stores and Kokstad, 12 months): accuracy (1-MAPE) 58% to 74%, inventory about 17% lower at core-range service of about 95%"
+      ],
+      "economicBuyer": "Øyvind Rasmussen (CFO); never met",
+      "decisionCriteria": [
+        "Fits the NOK 800,000 a year earmark",
+        "Works on top of Dynamics 365 without another large IT project",
+        "Handles weather-driven seasonal categories",
+        "Trusted by store managers and category managers",
+        "Live before the spring 2027 season"
+      ],
+      "decisionProcess": "Kari recommends; Øyvind Rasmussen decides on software above NOK 500,000 a year and puts it into the 2027 budget, which the cooperative board approves in October. Kari wanted to take a finished number to Øyvind herself; Sofia's requests to meet him were deferred each time.",
+      "paperProcess": "Not mapped beyond the CFO's budget approval. Kari mentioned Fjordbygg's standard IT supplier agreement and a DPA review with their Dynamics partner.",
+      "identifiedPain": [
+        "Stale min/max levels in 34 stores after the Dynamics migration",
+        "Weather-driven stockouts in the smaller stores while the central warehouse is full",
+        "NOK 70M of slow-moving stock",
+        "Seasonal pre-buys in Excel"
+      ],
+      "champion": "Kari Solheim (Category & Purchasing Director), whose credibility with the CFO was spent on the EUR 72,000 figure",
+      "competition": [
+        "ERP vendor's planning module (to be evaluated in 2027)",
+        "Status quo (Dynamics min/max and Excel)"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "ERP vendor's planning module",
+        "status": "chosen",
+        "notes": "Raised by Fjordbygg's Dynamics partner in June. On 2026-10-06 Øyvind Rasmussen decided to evaluate it in 2027 as part of the Dynamics roadmap rather than buy Tideline now. Nothing bought yet."
+      },
+      {
+        "name": "Status quo (Dynamics min/max and Excel)",
+        "status": "status_quo",
+        "notes": "Continues through the spring 2027 season."
+      }
+    ],
+    "risks": [
+      "Price anchor given in discovery ('Growth starts at seventy-two thousand') before checking 34 stores against Growth's 10-location limit",
+      "Proposal at EUR 102,000 a year, 50% above the CFO's NOK 800,000 earmark",
+      "Economic buyer never met; the champion carried every number to him",
+      "Kari's credibility with the CFO damaged by the change from 72 to 102",
+      "ERP vendor's planning module pitched by the Dynamics partner",
+      "Eleven weeks between qualification and demo over the Norwegian summer holiday"
+    ],
+    "nextStep": null,
+    "outcome": {
+      "result": "lost",
+      "date": "2026-10-06",
+      "reason": "Quote did not fit the company's size",
+      "details": "Kari Solheim came in through the website on 2026-05-05 with 34 stores and a central warehouse in the form. In discovery on 2026-05-13, straight after she described the 34 stores, Sofia answered her request for a ballpark with 'Growth starts at seventy-two thousand euros a year' without checking locations against the tier (Growth covers 10). Kari took the figure to the CFO, who earmarked NOK 800,000 a year (about EUR 68,000). The location maths only surfaced at the Bergen demo on 2026-08-19, when Torstein Haugland asked whether it covered all 34 stores. The proposal on 2026-09-02 came to EUR 102,000 a year (Growth plus five extra-capacity blocks for 35 locations) plus EUR 30,000 implementation. Øyvind Rasmussen asked why 72 became 102; a three-year option at 10% (EUR 91,800) did not close the gap, and he was never met. On 2026-10-06 he declined; Fjordbygg will look at its ERP vendor's planning module in 2027. Sofia plans to contact Kari again in spring 2027 with a correctly sized quote.",
+      "lessons": [
+        "Check SKUs and locations against the tier before giving any number: 34 stores plus a warehouse is 35 locations, and Growth covers 10",
+        "A 'starts at' price becomes the budget: the CFO earmarked NOK 800,000 a year on the strength of EUR 72,000",
+        "The location count was in the web form on day one and came up in every meeting; the automatic fit check only looked at SKUs",
+        "Meet the economic buyer before the proposal, especially when the champion says she will take it to him herself",
+        "If a number has to move, move it early and in person; a 40% jump four months after the anchor cost the champion her credibility with the CFO"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-05-05",
+      "exitedAt": "2026-05-13",
+      "triggerActivityId": "a-21-001",
+      "changedBy": "tm-sofia",
+      "note": "Website demo request from Kari Solheim: 34 stores and a central warehouse, about 21,000 items, Dynamics 365."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-05-13",
+      "exitedAt": "2026-06-03",
+      "triggerActivityId": "a-21-003",
+      "changedBy": "tm-sofia",
+      "note": "Discovery on Teams. Pain clear (stale min/max, spring stockouts, NOK 70M slow stock). Ballpark given: Growth from EUR 72,000 a year."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-06-03",
+      "exitedAt": "2026-08-19",
+      "triggerActivityId": "a-21-004",
+      "changedBy": "tm-sofia",
+      "note": "Kari: 'we've talked about 800,000 kroner a year' with the CFO. Data scoped with Torstein; demo in Bergen after fellesferie. CFO not available."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-08-19",
+      "exitedAt": "2026-09-02",
+      "triggerActivityId": "a-21-005",
+      "changedBy": "tm-sofia",
+      "note": "Demo in Bergen on six stores and Kokstad. Strong reception from the category managers. Location count (35) and extra capacity raised for the first time."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-09-02",
+      "exitedAt": "2026-10-06",
+      "triggerActivityId": "a-21-006",
+      "changedBy": "tm-sofia",
+      "note": "Proposal sent: Growth plus five extra-capacity blocks, EUR 102,000 a year, EUR 30,000 implementation (doc-21-proposal)."
+    },
+    {
+      "stage": "closed_lost",
+      "enteredAt": "2026-10-06",
+      "exitedAt": null,
+      "triggerActivityId": "a-21-008",
+      "changedBy": "tm-sofia",
+      "note": "CFO declined; Fjordbygg will evaluate its ERP vendor's planning module in 2027. Reason: quote did not fit the company's size."
+    }
+  ]
+}
