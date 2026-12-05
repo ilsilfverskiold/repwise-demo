@@ -1,0 +1,259 @@
+{
+  "id": "a-20-003",
+  "leadId": "lead-20",
+  "type": "online_meeting",
+  "date": "2026-04-15T14:00:00+02:00",
+  "title": "Deep-dive with Priya: data, process and integration",
+  "ownerId": "tm-hannah",
+  "summary": "Priya and Hannah go through Stefanie's process and a first data sample: weather and event effects, brewery lead times and the empties constraint. Hannah gives a price indication (Growth EUR 72,000 plus Scenario EUR 18,000 a year, implementation typically EUR 20,000-35,000), which fits the earmark. When Hannah proposes a short technical session with IT on the SAP connector, Stefanie declines for now because IT is busy with the S/4HANA project, saying she will bring IT in later and pull the sample from SAP BW herself. A demo in Augsburg is booked for 6 May.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-integrations",
+    "mat-pricing"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 58,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Stefanie Roth",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-20"
+    }
+  ],
+  "agenda": [
+    "Recap of discovery and goals for summer 2027",
+    "Walk-through of the planning process and Michael Brandl's beer Excel",
+    "Data: what Tideline needs for a sample and later a Proof of Value",
+    "Integration with SAP ECC and the S/4HANA timeline",
+    "Scope, price indication and next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:03",
+      "text": "Hallo Stefanie! Can you hear us? Priya is with me, she's in Stockholm, I'm in Berlin."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:00:55",
+      "text": "Hallo, hallo. Yes. Sorry, I'm, one second, I'm walking from the warehouse, the, the Wi-Fi in the stairway is, okay. Here. Hello Priya!"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:02:02",
+      "text": "Hi Stefanie, nice to meet you. Hannah says you want to see a heat wave."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:02:52",
+      "text": "[laughter] I want to see our heat wave. How was Easter? Here it was snow on Saturday and twenty degrees on Monday. Perfect for us, everybody confused."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:04:09",
+      "text": "[laughter] Quiet, thank you, I was at my parents' in Hanover. Okay, I have five points on the agenda, the last one is the important one, next steps. Can I hand to Priya straight away? You sent the sample on Friday, thank you."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:06:04",
+      "text": "Yes, Michael and I pulled it from BW. Three hundred articles, two years, by day and depot. And his beer Excel, but please don't laugh at the colours."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:23",
+      "text": "I would never laugh at a planner's Excel, honestly, they're usually the best documentation in the company. Okay. So first, thank you, the data is clean. Three hundred and four articles, January twenty-four to March twenty-six, three locations, daily. I've only had a first look, so no accuracy numbers today, that would be unfair to both of us. But I can show you what the data says. Let me share. Can you see a chart with a big spike in the middle?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:10:49",
+      "text": "Yes. Oh. That's July."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:11:13",
+      "text": "That's July twenty-five. Still water, one and a half litre PET, the crate of twelve, Augsburg. The dark line is what you shipped, and this grey area is what was ordered by customers but not delivered, I could reconstruct that from your order lines. So you can see, from the twenty-second to the thirtieth, the orders are three times a normal July week and the shipments flatten out. That flat line is the brewery, sorry, the spring, not being able to deliver."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:14:39",
+      "text": "Yes. That's exactly it. And on the twenty-fourth, we had a, the Plärrer finishing and two festivals."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:33",
+      "text": "Right, and that's the second thing I want to ask about. The weather we can bring in ourselves, regional, historical and forecast. Events I can't see in the data, I can only see spikes. Is there a list somewhere? Even a messy one?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:17:28",
+      "text": "The event team has a, uh, a calendar. In Outlook. And an Excel with what was delivered per event. Two years, I think, maybe three. I can get it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:50",
+      "text": "That would be gold. Third thing, the lead times. In the purchase orders I see the spring and two of the breweries going from three days to, here, eleven days in that week. Is that allocation? Or empties?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:20:33",
+      "text": "Both. Mostly empties. The crates are in the beer gardens, the brewery has no crates, so they fill what comes back. And then they allocate, everybody gets sixty percent of what they ordered."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:04",
+      "text": "Okay. So, that I'd model as a supplier capacity constraint that tightens in hot weeks. The important consequence is that the order has to go out earlier, before the heat wave, when the brewery still has capacity. Which means the forecast has to see it seven to ten days ahead, not two. That's the real test. Michael's Excel, I looked at it, he's doing exactly that by hand, five days ahead, for beer."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:25:09",
+      "text": "He'll be very happy you said that. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:25:42",
+      "text": "Can I come in for scope, then? From what Priya says and what you told me in March, Stefanie, I'd see two pieces. Forecast and Replenish, that's our core, for the daily ordering with the lead times and constraints. And Scenario, for the events and the summer pre-season, the what-if. That's Growth tier plus the Scenario add-on."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:28:09",
+      "text": "And what does that cost, roughly? I don't want to fall in love and then cry."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:29:01",
+      "text": "[laughter] Fair. List price, Growth is seventy-two thousand euros a year, Scenario eighteen thousand, so ninety thousand a year. Implementation is one-off and depends on the integration, for SAP ECC typically between twenty and thirty-five thousand. So inside the hundred thousand a year you mentioned, with the setup on top."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:31:12",
+      "text": "Okay. Good. That works. Thomas will ask about the one-off, but that works."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:31:56",
+      "text": "Then the integration. Priya, can you say in two sentences how we connect to ECC?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:46",
+      "text": "Sure. We read, we don't write. Sales, stock, open orders, master data, every night from ECC, either through our connector or as flat files over SFTP, and the order proposals go back as a file that your planners release in SAP. Typically it's five to eight days of work on the customer's IT side, mostly the extracts and authorisations. And when you go to S/4, we re-point the connector, that's part of our standard."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:35:53",
+      "text": "And that's why, uh, what I'd normally suggest now is a short technical session with your IT. One hour, Priya and your SAP people, before the demo, so that there are no surprises later. Who would that be, Herr Wagner? I saw his name on your website."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:37:57",
+      "text": "Bernd, yes. Hmm. Honestly? IT is buried in the S/4 project, let's not bother them yet, I'll bring them in when we're ready. They are in workshops every day, blueprint, test cycles, I don't know what. If I ask Bernd now for an hour for a new tool, he'll, he'll just sigh at me. The sample I can pull myself from BW, Michael and I have the rights."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:40:50",
+      "text": "Okay. Genau, for the sample that's absolutely fine. I just, uh, from my SAP years, I'd really like Herr Wagner to have seen the integration before we write a proposal. Even thirty minutes."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:42:22",
+      "text": "Before the proposal, yes, of course. Let's first see if it works at all. If your forecast can't do a heat wave, I don't need to bother Bernd at all. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:43:48",
+      "text": "That's fair. [laughter] Then let's make sure it can."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:44:24",
+      "text": "Okay. Then the demo. I'd love to do it in Augsburg, in person, with Michael and whoever else plans with him, on your sample, so you see your own articles and not our demo company. Priya would build a sandbox from the three hundred articles."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:46:23",
+      "text": "Yes! Come to Augsburg. I'll show you the empties yard, then you understand everything. Michael for sure. When?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:19",
+      "text": "I need about two weeks for the sandbox, plus the event list if you can send it. So from the fourth of May."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:48:27",
+      "text": "Sixth of May? Wednesday? Mornings are better, in the afternoon the trucks come back and it's chaos."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:49:21",
+      "text": "Sixth of May, half past nine, in Augsburg. Perfect. Let me just recap so I have it right, and please correct me. The goal is Sommer ohne Lücken for twenty-seven, no stockouts on the top three hundred, half the leftover stock, MHD minus thirty percent. Budget about a hundred thousand a year, earmarked, Thomas Kaltenbach signs. You'd want to decide by end of July and start in autumn. Scope Growth plus Scenario. Champion, that's you. [laughter] And IT before the proposal."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:52:45",
+      "text": "Correct. All correct. You're very thorough, Hannah."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:53:15",
+      "text": "I was an ERP consultant, it's a disease. [laughter] I'll send the invitation and the integration guide today, so you have it when you do talk to IT."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:54:35",
+      "text": "And Stefanie, the event list, and if Michael has the brewery allocation emails from last July, those too. They'd help me model the constraint."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:55:45",
+      "text": "I'll ask him. He keeps everything, he still has emails from twenty-fifteen. Okay, I have to go, the trucks. Thank you both, really. Bis zum sechsten!"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:57:00",
+      "text": "Bis dann, Stefanie, thank you!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the invitation for the demo in Augsburg on 6 May and the Integration Guide",
+      "due": "2026-04-15"
+    },
+    {
+      "owner": "Stefanie Roth",
+      "description": "Send the event calendar and delivery history per event, and Michael Brandl's brewery allocation emails from July 2025",
+      "due": "2026-04-22"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Build a sandbox from the 304-article sample with weather and events for the demo",
+      "due": "2026-05-04"
+    },
+    {
+      "owner": "Stefanie Roth",
+      "description": "Bring IT (Bernd Wagner) in for a short technical session before the proposal",
+      "due": "2026-06-15"
+    }
+  ],
+  "repNotes": "Qualified: pain, budget (~100k/yr earmarked), Thomas K. signs, decision by end July, champion = Stefanie.\nPrice indication given: 72k + 18k Scenario = 90k/yr + impl 20-35k. 'That works.'\nIT: asked for 1h tech session w Bernd Wagner. Stefanie: 'IT is buried in the S/4 project, let's not bother them yet.' Hmm. Don't love it. Got 'before the proposal' at least.\nSample from BW by Stefanie + Michael herself, no IT.\nDemo Augsburg 6 May 09:30, Priya builds sandbox."
+}

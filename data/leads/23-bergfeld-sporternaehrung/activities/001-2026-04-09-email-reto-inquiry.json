@@ -1,0 +1,22 @@
+{
+  "id": "a-23-001",
+  "leadId": "lead-23",
+  "type": "email",
+  "date": "2026-04-09T07:48:00+02:00",
+  "title": "Reto Ammann (CEO, Bergfeld) writes to the sales address",
+  "ownerId": "tm-hannah",
+  "summary": "Reto Ammann, CEO of Bergfeld Sporternährung, writes to Tideline's sales address (routed to Hannah) with copy to his COO Simone Gerber: bestsellers out of stock for three weeks in January, about CHF 1.4M a year lost to shelf life, planning in one person's Excel. He asks for a call next week with Simone and himself and says the budget exists.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [
+    "mat-case-norrlands"
+  ],
+  "relatedDocumentIds": [],
+  "threadId": "thr-23-inquiry",
+  "direction": "inbound",
+  "from": { "name": "Reto Ammann", "email": "reto.ammann@bergfeld-sport.example" },
+  "to": [{ "name": "Tideline Sales", "email": "sales@tideline.example" }],
+  "cc": [{ "name": "Simone Gerber", "email": "simone.gerber@bergfeld-sport.example" }],
+  "subject": "Planning for Bergfeld Sporternährung (Lucerne)",
+  "body": "Good morning,\n\nwe make sports nutrition in Lucerne, CHF 95M revenue, 1,600 SKUs, shelf life 12-24 months. In January our three bestsellers were sold out for three weeks, and every year we lose about CHF 1.4M because product falls below the shelf life our retailers accept. Our planning is one Excel file and one very good planner.\n\nMy COO Simone Gerber read your Norrlands case. We would like a call next week, Simone and me, 60 minutes, early morning if possible. Budget exists. If it fits, we decide fast.\n\nBest regards\nReto Ammann\n\nReto Ammann\nCEO\nBergfeld Sporternährung AG\nWerkstrasse 21, Lucerne\n+41 79 000 31 62",
+  "attachments": []
+}

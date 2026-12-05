@@ -1,0 +1,32 @@
+{
+  "id": "a-23-005",
+  "leadId": "lead-23",
+  "type": "email",
+  "date": "2026-06-10T16:05:00+02:00",
+  "title": "Hannah sends the proposal",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah sends Reto (cc Simone Gerber, Marco Steiner, Priya) the proposal for Growth + Fresh: EUR 84,000 a year (about CHF 79,200) plus EUR 24,000 implementation, 1-year term with an option to extend, business case in CHF from the PoV, and a separate paragraph on raw materials. She is open that the confirmed kickoff slot is 7 September (go-live 30 November) and that she is working on an earlier one.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [
+    "mat-security"
+  ],
+  "relatedDocumentIds": [
+    "doc-23-proposal"
+  ],
+  "threadId": "thr-23-proposal",
+  "direction": "outbound",
+  "from": { "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" },
+  "to": [{ "name": "Reto Ammann", "email": "reto.ammann@bergfeld-sport.example" }],
+  "cc": [
+    { "name": "Simone Gerber", "email": "simone.gerber@bergfeld-sport.example" },
+    { "name": "Marco Steiner", "email": "marco.steiner@zugwerk.example" },
+    { "name": "Priya Raman", "email": "priya.raman@tideline.example" }
+  ],
+  "subject": "Bergfeld x Tideline: proposal Growth + Fresh",
+  "body": "Grüezi Reto, liebe Simone, hallo Marco,\n\nas promised, attached is our proposal. The short version:\n\n1. Scope: Growth + Fresh for all 1,611 SKUs, webshop, retail and gyms, shelf-life rules 9/6/3 months per channel, batch allocation and near-expiry suggestions. Integration with Talwerk by SFTP as Marco described (his five to six days are in weeks 2-3), Shopify with our standard connector.\n\n2. Price: EUR 84,000 a year (about CHF 79,200) plus EUR 24,000 one-off implementation. 1-year term, with an option for Bergfeld to extend by two years at the same price (CPI adjustment only). Inside the CHF 100,000.\n\n3. Business case from the PoV, in francs and conservative: about CHF 450,000 a year less in shelf-life write-offs, about CHF 3.8M of working capital once, and most of the January margin you lost this year.\n\n4. Raw materials, Simone: section 3 has its own paragraph. The whey requirement from the recipes is in; the decision when to buy forward because of the price stays with purchasing.\n\n5. Timeline, and I want to be straight about this: the earliest confirmed kickoff today is 7 September, which means go-live on 30 November. I know that's too late for your January production. I'm working on an earlier slot and will come back to you on that this month.\n\nThe proposal is valid until 10 July. If you have questions, call me any time, also early. I know that's a real offer with you. :)\n\nHerzliche Grüsse\nHannah\n\nHannah Fischer\nAccount Executive DACH, Tideline\nTideline Technologies AB, Berlin office\n+49 151 0000 4471\nhannah.fischer@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Bergfeld_Sporternaehrung_2026-06-10.pdf", "documentId": "doc-23-proposal" },
+    { "fileName": "Bergfeld_Tideline_PoV_Business_Case_CHF.pdf" },
+    { "fileName": "Tideline_Security_Compliance_Overview.pdf", "materialId": "mat-security" }
+  ]
+}

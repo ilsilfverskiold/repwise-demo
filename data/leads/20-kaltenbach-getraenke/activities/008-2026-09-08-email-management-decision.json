@@ -1,0 +1,22 @@
+{
+  "id": "a-20-008",
+  "leadId": "lead-20",
+  "type": "email",
+  "date": "2026-09-08T08:52:00+02:00",
+  "title": "Stefanie: management decided to wait for S/4HANA",
+  "ownerId": "tm-hannah",
+  "summary": "Stefanie writes that Thomas Kaltenbach, following Bernd Wagner's written recommendation, has decided not to introduce a new planning system before S/4HANA is live and stable. Planning will be looked at again in autumn 2027, including the ERP vendor's own options, and she would like Tideline to be part of that evaluation. She takes responsibility for not involving IT earlier.",
+  "stageAtTime": "closed_lost",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-20-proposal"
+  ],
+  "threadId": "thr-20-proposal",
+  "direction": "inbound",
+  "from": { "name": "Stefanie Roth", "email": "stefanie.roth@kaltenbach-getraenke.example" },
+  "to": [{ "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" }],
+  "cc": [],
+  "subject": "Re: Kaltenbach x Tideline: proposal for Sommer ohne Lücken",
+  "body": "Hallo Hannah,\n\nsorry this took so long, August here was what August always is.\n\nI have news and it's not the news I wanted. I presented the PoV and the proposal to Thomas last Thursday, together with Bernd's recommendation. Thomas has decided that we will not introduce a new planning system before S/4HANA is live and stable. Go-live stays 1 April, then hypercare, and in autumn 2027 we will look at planning again, including what the ERP vendor offers in S/4. He said very clearly that it's not about Tideline or the money, it's about not putting the migration at risk.\n\nI'd really like you to be part of that evaluation next year, and I told Thomas so. Michael says the same, he has the PoV file pinned on his wall, I'm not joking.\n\nAnd honestly, that one is on me. You asked me in April to bring Bernd in and I said let's not bother him. If he had seen it in April we would at least have known about the freeze, and maybe we would have planned it differently. Lesson learned, the expensive way.\n\nThank you for everything, and to Priya too. Let's stay in touch, and if you are in Augsburg, the Brezen are on me.\n\nViele Grüße\nStefanie\n\nStefanie Roth\nHead of Supply Chain\nKaltenbach Getränke GmbH\nIndustriestraße 22, Augsburg\n+49 151 0000 2086\nstefanie.roth@kaltenbach-getraenke.example",
+  "attachments": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "doc-20-proposal",
+  "leadId": "lead-20",
+  "type": "proposal",
+  "title": "Proposal: Tideline Growth + Scenario for Kaltenbach Getränke GmbH",
+  "version": "1.0",
+  "date": "2026-06-24",
+  "authorId": "tm-hannah",
+  "status": "sent",
+  "summary": "Tideline Growth with the Scenario add-on for all 5,200 articles at Kaltenbach's three locations, implemented in 12 weeks on SAP ECC 6.0 with a read-only connector and a planned switch to S/4HANA after its go-live. EUR 90,000 a year (Growth EUR 72,000 plus Scenario EUR 18,000) plus EUR 30,000 implementation, 1-year term; TCV EUR 120,000. Kickoff 5 October 2026, go-live 15 January 2027, so the planners are ready before summer 2027. Assumes 5-8 days of Kaltenbach IT effort for the SAP extracts and authorisations. Valid until 31 July 2026.",
+  "sections": [
+    {
+      "heading": "1. Executive summary",
+      "body": "Kaltenbach Getränke wants a summer without gaps in 2027: no stockouts on the top 300 articles in heat waves, half the seasonal stock left over after the season, and 30% less written off for expired best-before dates. Today six planners work with SAP reorder points, reviewed twice a year, and their own Excel files; only beer uses weather forecasts, copied in by hand.\n\nThe Proof of Value presented on 2 June 2026 on all 5,211 articles showed that Tideline would have forecast the last twelve months considerably better than the current method: 79% accuracy against 64% overall, and 72% against 49% in the seven heat-wave weeks. In the simulation, still water would have been short for two days instead of nine in July 2025, seasonal stock after the summer would have been about 38% lower, and best-before write-offs about 25% lower.\n\nWe propose Tideline Growth with the Scenario add-on, live by mid-January 2027, so that the planners have the spring to work with it before the first hot week."
+    },
+    {
+      "heading": "2. Objectives",
+      "body": "Agreed with Stefanie Roth and Michael Brandl:\n- No stockouts of more than one day on the top 300 articles in summer 2027 (2025: up to nine days on still water, seven on Radler)\n- Seasonal and event stock above normal levels at the end of September down by at least 40% (2025: about EUR 2.1M)\n- Best-before write-offs down 25-30% (today about EUR 600,000 a year)\n- Forecast accuracy measured for the first time, target 75% or better (1-MAPE, volume-weighted, article-location-week)\n- Planning knowledge in a shared system rather than six private Excel files\n\nThe baseline will be fixed in the first two weeks of the project using Kaltenbach's own definitions, so that results in summer 2027 can be measured against it."
+    },
+    {
+      "heading": "3. Proposed solution",
+      "body": "Forecast: daily forecasts per article and location, with regional weather (historical and forecast), the event calendar, holidays, school holidays and promotions as drivers. Every forecast shows its drivers, so a planner can see why a number is high.\n\nReplenish: order proposals to breweries, springs and other suppliers based on the forecast, real lead times, MOQs, pallet and layer quantities, and a supplier capacity constraint that tightens in hot weeks, as modelled in the PoV from the July 2025 allocation emails. Planners approve proposals in an exceptions-first queue; overrides are logged with a reason code. As discussed in Augsburg, we will evaluate using the empties balance from SAP as an early warning in the first months after go-live.\n\nScenario: what-if planning for events (for example 32 degrees and a sold-out festival) and the summer pre-season (normal, hot or wet summer), with volumes per month and the inventory value in euros for management.\n\nConnect: a read-only connector to SAP ECC 6.0 (sales, stock, open orders, master data nightly) and order proposals returned as a file that planners release in SAP. After the S/4HANA go-live, the connector is re-pointed to S/4 at no extra licence cost."
+    },
+    {
+      "heading": "4. Scope and modules",
+      "body": "- Tier: Growth (up to 25,000 active SKUs and 10 locations)\n- Modules: Forecast, Replenish (full), Connect, Scenario add-on\n- Articles: all 5,200 active articles\n- Locations: central warehouse Augsburg, depot Kempten, depot Ingolstadt\n- Users: unlimited (no per-user fees); initially six planners, Stefanie Roth, and read-only access for the event team\n- Support: named Customer Success Manager, business-hours support with 4-hour response, 99.5% monthly availability, quarterly business reviews\n\nNot in scope: writing data back into SAP (proposals are released by the planners in SAP), route planning, and production of event equipment."
+    },
+    {
+      "heading": "5. Commercial terms",
+      "body": "- Growth tier: EUR 72,000 per year\n- Scenario add-on: EUR 18,000 per year\n- Annual subscription: EUR 90,000\n- Implementation (fixed price, including the SAP ECC connector, weather and event data, the brewery capacity model and planner training): EUR 30,000\n- Term: 1 year, renewing annually\n- Total contract value: EUR 90,000 + EUR 30,000 = EUR 120,000\n\nThe annual amount is within the EUR 100,000 earmark for the 'Sommer ohne Lücken' project. The re-pointing of the connector to S/4HANA after go-live is included.\n\nTerms: subscription billed annually in advance, net 30. Implementation invoiced 50% at kickoff and 50% at go-live. Annual price adjustment linked to CPI, capped at 5%. Prices exclude VAT. Kaltenbach can export all its data and forecast history at any time; on termination it receives a full export and confirmation of deletion within 30 days. Data is hosted in the EU only (Sweden, with disaster recovery in the Netherlands)."
+    },
+    {
+      "heading": "6. Implementation timeline",
+      "body": "12 weeks, with a pause over Christmas:\n- Week of 5 October 2026: kickoff in Augsburg; baseline and success measures agreed\n- Weeks 1-3: SAP ECC extracts and authorisations (Kaltenbach IT with Priya Raman), data validation with Michael Brandl\n- Weeks 4-6: configuration of forecast drivers, the brewery capacity model and order parameters\n- Weeks 7-9: parallel run, planners compare Tideline proposals with their own orders\n- Weeks 10-11: training for planners and the event team, Scenario set-up for the 2027 summer pre-season\n- 15 January 2027: go-live\n- February-April 2027: hypercare and tuning ahead of the first hot weeks\n\nThe timeline avoids the S/4HANA go-live (planned for April 2027); the connector is re-pointed after the migration in agreement with Kaltenbach IT."
+    },
+    {
+      "heading": "7. Assumptions",
+      "body": "- Kaltenbach IT provides read-only access to the required SAP ECC tables or nightly flat-file extracts, and the authorisations for the connector. Estimated effort on Kaltenbach's side: 5-8 IT days in weeks 1-3, plus about 2 days for the re-pointing to S/4HANA after the migration.\n- A technical session with Kaltenbach IT (Bernd Wagner) takes place before signature to confirm the integration approach and the timing relative to the S/4HANA project.\n- Two years of sales history, the event calendar and supplier lead times are available in the format used for the PoV.\n- Michael Brandl and one planner per category are available for about two days a week during weeks 4-9.\n- The event team provides its calendar at least weekly after go-live."
+    },
+    {
+      "heading": "8. Next steps and validity",
+      "body": "1. Proposal review on 14 July 2026, 11:00, with Stefanie Roth and, as agreed, Bernd Wagner (IT); ideally also Thomas Kaltenbach.\n2. Technical session with Kaltenbach IT on the SAP connector and the S/4HANA timeline.\n3. Order form and data processing agreement (AVV) for signature by end of July 2026.\n4. Kickoff in the week of 5 October 2026.\n\nThis proposal is valid until 31 July 2026.\n\nHannah Fischer, Account Executive DACH, Tideline\n+49 151 0000 4471, hannah.fischer@tideline.example"
+    }
+  ]
+}

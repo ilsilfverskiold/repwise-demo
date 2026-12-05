@@ -1,0 +1,28 @@
+{
+  "id": "a-23-007",
+  "leadId": "lead-23",
+  "type": "email",
+  "date": "2026-07-07T18:12:00+02:00",
+  "title": "Reto sends the signed order form",
+  "ownerId": "tm-hannah",
+  "summary": "Reto replies in the proposal thread with the signed order form and data processing agreement: Growth + Fresh, EUR 84,000 a year plus EUR 24,000 implementation, 1-year term with the option to extend, kickoff 3 August in Lucerne. Bergfeld's lawyer's change to Swiss law and Lucerne courts was accepted by Tideline legal.",
+  "stageAtTime": "closed_won",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-23-proposal"
+  ],
+  "threadId": "thr-23-proposal",
+  "direction": "inbound",
+  "from": { "name": "Reto Ammann", "email": "reto.ammann@bergfeld-sport.example" },
+  "to": [{ "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" }],
+  "cc": [
+    { "name": "Simone Gerber", "email": "simone.gerber@bergfeld-sport.example" },
+    { "name": "Marco Steiner", "email": "marco.steiner@zugwerk.example" }
+  ],
+  "subject": "Re: Bergfeld x Tideline: proposal Growth + Fresh",
+  "body": "Hannah,\n\nsigned, both documents attached. Our lawyer is happy with Swiss law and Lucerne, thank you for sorting that in two days.\n\nSee you on 3 August in Lucerne. Bring Priya and the hairnet.\n\nReto\n\nReto Ammann\nCEO\nBergfeld Sporternährung AG\nWerkstrasse 21, Lucerne\n+41 79 000 31 62",
+  "attachments": [
+    { "fileName": "Bergfeld_Tideline_Order_Form_signed_2026-07-07.pdf" },
+    { "fileName": "Bergfeld_Tideline_Data_Processing_Agreement_signed_2026-07-07.pdf" }
+  ]
+}

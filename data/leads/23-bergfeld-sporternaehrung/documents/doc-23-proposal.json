@@ -1,0 +1,45 @@
+{
+  "id": "doc-23-proposal",
+  "leadId": "lead-23",
+  "type": "proposal",
+  "title": "Proposal: Tideline Growth + Fresh for Bergfeld Sporternährung AG",
+  "version": "1.0",
+  "date": "2026-06-10",
+  "authorId": "tm-hannah",
+  "status": "accepted",
+  "summary": "Tideline Growth with the Fresh add-on for all 1,611 SKUs across the webshop, retail and gym channels, with shelf-life rules per channel, batch allocation and near-expiry suggestions. File-based integration with Talwerk ERP built with Zugwerk Informatik, plus the standard Shopify connector. EUR 84,000 a year (Growth EUR 72,000 plus Fresh EUR 12,000) plus EUR 24,000 implementation, 1-year term with an option to extend by two years at the same price; TCV EUR 108,000. Kickoff 7 September 2026 in this version (moved to 3 August in the signed order form). Valid until 10 July 2026.",
+  "sections": [
+    {
+      "heading": "1. Executive summary",
+      "body": "Bergfeld wants to go into January 2027 with its bestsellers in stock, and to stop losing about CHF 1.4M a year to products that fall below the remaining shelf life its retailers accept. Today one planner forecasts 1,600 SKUs monthly in Excel; production, warehouse and raw materials are planned from that file and a second one for whey.\n\nThe Proof of Value presented on 3 June 2026 on all 1,611 SKUs showed that Tideline would have forecast the last twelve months considerably better than the current method: 77% accuracy against 61% at SKU, channel and week. In the simulation the January service level on the top 50 SKUs rises from about 85% to 96%, shelf-life write-offs and discounted sell-offs fall by 32% (about CHF 450,000 a year), and inventory falls by about 18% (about CHF 3.8M of working capital) at the same or better service level.\n\nWe propose Tideline Growth with the Fresh add-on, live before Bergfeld's January production starts in November."
+    },
+    {
+      "heading": "2. Objectives",
+      "body": "Agreed with Reto Ammann, Simone Gerber and Luca Bianchi:\n- Top-50 service level in January 2027 of 95% or better (January 2026: about 85%)\n- Shelf-life write-offs and discounted sell-offs down at least 25% in the first 12 months (today about CHF 1.4M a year)\n- Finished-goods inventory down 10-15% by the end of 2027 at the same service level\n- Forecast accuracy measured monthly at SKU, channel and week (PoV baseline 61%)\n- Planning that does not depend on one person: forecast, drivers and overrides visible to Simone and the team\n\nThe baseline is the one used in the PoV and will be confirmed in the first week of the project."
+    },
+    {
+      "heading": "3. Proposed solution",
+      "body": "Forecast: weekly and daily forecasts per SKU and channel (webshop, retail by customer, gyms), with New Year seasonality, retail promotions (planned and confirmed), webshop campaigns and recent webshop trends as drivers. Every forecast shows its drivers so that Luca can explain any number.\n\nReplenish: production and purchase proposals respecting the two-tonne MOQ for powders, line capacity and changeover rules, plus replenishment of the third-party warehouse in Weil am Rhein. Luca approves in an exceptions-first queue; overrides are logged with a reason and their accuracy is tracked.\n\nFresh: remaining-shelf-life rules per channel (retail 9 months, gyms 6 months, webshop 3 months), first-expiry-first-out allocation by channel, near-expiry suggestions (re-allocation to gyms, webshop bundles) and production proposals that take expected leftover batches into account. Waste and write-off reporting for the sustainability report.\n\nConnect: nightly flat files over SFTP from Talwerk ERP (sales, stock by batch, open orders, master data, routings); proposals returned as a file that Talwerk imports as planned production orders and purchase proposals. Shopify Plus through Tideline's standard connector. Tideline never writes directly into the ERP.\n\nRaw materials: the monthly whey and ingredient requirement is calculated from the finished-goods forecast and Bergfeld's recipes and shown to purchasing. The decision when to buy forward because of market prices remains with Bergfeld's purchasing and is not part of this proposal."
+    },
+    {
+      "heading": "4. Scope and modules",
+      "body": "- Tier: Growth (up to 25,000 active SKUs and 10 locations)\n- Modules: Forecast, Replenish (full), Connect, Fresh add-on\n- SKUs: all 1,611 active SKUs\n- Locations: central warehouse Lucerne, third-party warehouse Weil am Rhein, co-packer Ticino (as a supply location for ready-to-drink products)\n- Users: unlimited (no per-user fees); initially Luca Bianchi, Simone Gerber, purchasing and two production planners\n- Support: named Customer Success Manager, business-hours support with 4-hour response, 99.5% monthly availability, quarterly business reviews\n\nNot in scope: price forecasting for raw materials, the Scenario add-on (can be added later), and changes inside Talwerk ERP other than the export and import jobs."
+    },
+    {
+      "heading": "5. Commercial terms",
+      "body": "- Growth tier: EUR 72,000 per year\n- Fresh add-on: EUR 12,000 per year\n- Annual subscription: EUR 84,000 (about CHF 79,200 at an exchange rate of 0.943)\n- Implementation (fixed price, including the SFTP integration with Talwerk ERP, the Shopify connector, shelf-life rules, data validation and training): EUR 24,000\n- Term: 1 year, with an option for Bergfeld to extend by two further years at the same annual price, subject only to the standard CPI adjustment\n- Total contract value: EUR 84,000 + EUR 24,000 = EUR 108,000\n\nThe annual amount is within Bergfeld's approved budget of CHF 100,000 a year. Zugwerk Informatik's work (estimated by Marco Steiner at five to six days) is contracted and invoiced by Zugwerk directly.\n\nTerms: invoiced in EUR, subscription billed annually in advance, net 30. Implementation invoiced 50% at kickoff and 50% at go-live. Annual price adjustment linked to CPI, capped at 5%. Prices exclude VAT. Data hosted in the EU only (Sweden, with disaster recovery in the Netherlands); data processing agreement compatible with the Swiss Federal Act on Data Protection. Bergfeld can export all its data at any time and receives a full export and confirmation of deletion within 30 days of termination."
+    },
+    {
+      "heading": "6. Implementation timeline",
+      "body": "12 weeks from kickoff:\n- Week of 7 September 2026: kickoff in Lucerne; baseline confirmed\n- Weeks 2-3: SFTP export and planned-order import with Zugwerk Informatik (Marco Steiner); Shopify connector\n- Weeks 3-5: data validation with Luca Bianchi, including the label-change mapping\n- Weeks 5-7: configuration of drivers, shelf-life rules and production constraints\n- Weeks 8-10: parallel run against Luca's Excel\n- Weeks 11-12: training and go-live, planned for 30 November 2026\n\nWe know that 30 November is tight for the January build-up, which starts in November. We are working on an earlier kickoff slot and will confirm it separately."
+    },
+    {
+      "heading": "7. Assumptions",
+      "body": "- Zugwerk Informatik sets up the nightly export, SFTP transfer and planned-order import in weeks 2-3 (five to six days).\n- Luca Bianchi is available about two days a week in weeks 3-10; a back-up user is named for the parallel run.\n- Bergfeld provides the label-change (successor) mapping for SKUs that changed EAN.\n- Retail promotions are entered as planned or confirmed in the promotion list at least monthly.\n- Recipes for raw-material requirements are exported from Talwerk in the format used for routings."
+    },
+    {
+      "heading": "8. Next steps and validity",
+      "body": "1. Questions and comments from Reto Ammann and Simone Gerber.\n2. Order form and data processing agreement for review by Bergfeld's lawyer.\n3. Signature by Reto Ammann.\n4. Kickoff in Lucerne.\n\nThis proposal is valid until 10 July 2026.\n\nHannah Fischer, Account Executive DACH, Tideline\n+49 151 0000 4471, hannah.fischer@tideline.example"
+    }
+  ]
+}

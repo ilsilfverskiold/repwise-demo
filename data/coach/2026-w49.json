@@ -91,10 +91,16 @@
         "lead-05",
         "lead-15"
       ],
-      "detect": "Demo",
+      "detect": "Qualified",
       "desc": "The champion kept IT out of the evaluation. IT raised its objections after the proposal, when there was no time left to answer them.",
       "fixNow": "Book a technical session with the IT owner on every open deal where they have not attended a meeting yet.",
-      "fixNext": "The technical evaluator attends at least one meeting before the demo."
+      "fixNext": "The technical evaluator attends at least one meeting before the demo.",
+      "evidence": {
+        "leadId": "lead-20",
+        "activityId": "a-20-003",
+        "quote": "IT is buried in the S/4 project, let's not bother them yet, I'll bring them in when we're ready",
+        "label": "Stefanie Roth, Head of Supply Chain, in the deep-dive meeting · Kaltenbach Getränke · 15 Apr"
+      }
     },
     {
       "id": "m3",
@@ -214,10 +220,16 @@
     },
     "lead-20": {
       "cause": "m5",
-      "warnStage": 4,
-      "reason": "Lost at proposal. IT raised objections after the proposal and the project was stopped.",
-      "signal": "'Let's not bother them yet': the champion kept IT out of the evaluation.",
-      "lesson": "Get the technical evaluator into a meeting before the demo, even when the champion says not yet."
+      "warnStage": 3,
+      "reason": "Head of IT Bernd Wagner first joined at the proposal review in July. The S/4HANA board had frozen new interfaces in January, so no planning system before the April 2027 go-live. The managing director, never met, followed IT.",
+      "signal": "At qualified, Stefanie asked to keep IT out until later, three months before IT first saw the project.",
+      "lesson": "Get the technical owner into a meeting before the demo, even when the champion says not yet.",
+      "evidence": {
+        "leadId": "lead-20",
+        "activityId": "a-20-003",
+        "quote": "IT is buried in the S/4 project, let's not bother them yet, I'll bring them in when we're ready",
+        "label": "Stefanie Roth, Head of Supply Chain, in the deep-dive meeting · Kaltenbach Getränke · 15 Apr"
+      }
     },
     "lead-21": {
       "cause": "m6",
@@ -579,7 +591,7 @@
       "id": "r4",
       "title": "IT in the room before the demo",
       "desc": "The technical evaluator attends at least one meeting",
-      "stage": "Demo",
+      "stage": "Qualified",
       "catches": [
         "lead-20"
       ]

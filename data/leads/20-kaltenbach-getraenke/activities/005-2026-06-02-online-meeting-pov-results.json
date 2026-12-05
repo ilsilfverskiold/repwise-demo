@@ -1,0 +1,290 @@
+{
+  "id": "a-20-005",
+  "leadId": "lead-20",
+  "type": "online_meeting",
+  "date": "2026-06-02T10:00:00+02:00",
+  "title": "Proof of Value results",
+  "ownerId": "tm-hannah",
+  "summary": "Priya presents the Proof of Value on all 5,200 articles: accuracy (1-MAPE, volume-weighted, SKU-location-week) 64% for the current method against 79% for Tideline, 49% against 72% in heat-wave weeks; simulated still-water stockout days in July 2025 down from nine to two, leftover stock after summer down 38% and best-before write-offs down about 25%. Stefanie asks for the proposal before the summer holidays. Hannah asks again for Bernd Wagner and Thomas Kaltenbach to join the proposal review; Stefanie promises to bring Bernd and to forward the integration guide herself.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-roi",
+    "mat-integrations"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 56,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Stefanie Roth",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-20"
+    },
+    {
+      "name": "Michael Brandl",
+      "title": "Senior Planner (Disponent), beer and water",
+      "side": "prospect",
+      "personId": "s-20-3"
+    }
+  ],
+  "agenda": [
+    "How the backtest was run",
+    "Results: accuracy overall and in heat-wave weeks",
+    "Simulation: stockouts, leftover stock after summer, best-before write-offs",
+    "Questions",
+    "Next steps: proposal and review"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:04",
+      "text": "Guten Morgen, Stefanie, Michael. Can you hear us?"
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:00:34",
+      "text": "Morgen. Yes. Stefanie is coming, she's on the phone with a brewery. It's twenty-nine degrees today, so, you know."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:27",
+      "text": "Oh no. The first hot week. Are you okay?"
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:01:59",
+      "text": "So far. Water is okay. Radler is, uh, we'll see on Thursday. [laughter]"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:02:40",
+      "text": "Sorry, sorry! The Lechtaler, they want to allocate already in June, can you imagine. Hallo zusammen. Okay. I'm here. Show me numbers."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:47",
+      "text": "[laughter] Okay. First the method, very quickly, because the method matters more than the number. You sent all fifty-two hundred and eleven articles, two years, three locations, plus events and the empties balances, thank you, Michael. We did a rolling backtest over the last twelve months, May twenty-five to April twenty-six. We stand on a Monday in the past, the model sees only what you knew that Monday, including the weather forecast as published that day, it forecasts the next weeks, then we move forward one week and do it again. Fifty-two times. And we score your current method on exactly the same weeks."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:08:12",
+      "text": "What is our current method? We don't have a forecast."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:51",
+      "text": "Good question. We reconstructed it from what your planners actually ordered, plus the reorder points. So it includes Michael's Excel, where Michael ordered. It's the honest comparison: the decisions you actually took. Okay. Accuracy. We measure as one minus MAPE, so the average percentage error turned around, higher is better, at article, location and week, weighted by volume so a bottle of rare gin doesn't dominate. Current method, sixty-four percent. Tideline, seventy-nine."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:11:59",
+      "text": "Fifteen points."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:18",
+      "text": "Fifteen points overall. And this is the one I think you care about. The heat-wave weeks, we defined them as weeks with three or more days above thirty degrees in the region, there were seven in the twelve months. Current method, forty-nine percent. Tideline, seventy-two."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:14:21",
+      "text": "And beer? Just beer?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:45",
+      "text": "[laughter] I knew you'd ask. Beer, in normal weeks, the current method is seventy-four, so you're good, Michael, and Tideline is seventy-nine. In heat-wave weeks, you're at sixty-one and Tideline at seventy-five. So you're the best planner in the building by some distance. The gap is in the other categories, soft drinks and water are where most of the difference comes from."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:17:29",
+      "text": "Yvonne will not like this slide. [laughter]"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:18:00",
+      "text": "Yvonne will love it, she hates her Excel. Go on. Stockouts."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:41",
+      "text": "So the simulation. We take the forecasts, run the replenishment logic with your real lead times, the brewery capacity constraint, MOQs and pallets, and replay the year. Still water in the July heat wave: you had nine days where you couldn't deliver in full from Augsburg. In the simulation, two. Not zero, I want to be honest. Two days where even ordering a week earlier, the spring was allocating. Radler, from seven days to one."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:21:56",
+      "text": "Two days instead of nine. I could live with two."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:22:35",
+      "text": "The leftover stock. At the end of September twenty-five you had about two point one million euros in seasonal and event articles above normal levels. In the simulation, one point three. So about thirty-eight percent less. And best-before write-offs, simulated, about twenty-five percent less, which on six hundred thousand is about a hundred and fifty thousand a year. Overall inventory, at the same or better service level, minus fourteen percent on average. I'd plan with a range, ten to fourteen."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:26:02",
+      "text": "And just to add, Stefanie, we put all of this into the ROI workbook, so it's in euros for Herr Kaltenbach, with the assumptions on one page. I'd rather he sees the conservative numbers."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:27:38",
+      "text": "He'll only look at one page anyway. [laughter] Okay. Questions. Michael?"
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:28:19",
+      "text": "The two days with water. Why can't it do better?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:58",
+      "text": "Because the spring was allocating from the twentieth, and the forecast saw the heat on the fourteenth. Ordering earlier than the fourteenth would have meant ordering on a forecast of nineteen degrees. The empties early warning we talked about in Augsburg might win you one more day. That's an honest maybe."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:31:15",
+      "text": "Okay. That's correct. On the fourteenth nobody knew. I didn't know."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "text": "And the events? The festivals were in the data. Did it help?",
+      "timestamp": "00:31:56"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "It did, but less than the weather. Event weeks, current method fifty-eight, Tideline seventy-one. The big festivals are easy, they're in the calendar. What's hard is the small ones the event team hears about on a Wednesday. For those, an event calendar that's updated every week after go-live matters more than any model. If the event team does that, I'd expect that number to go up.",
+      "timestamp": "00:32:39"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "text": "The event team. Hm. They live in Outlook. I'll talk to Jana.",
+      "timestamp": "00:35:33"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "And one thing that surprised me. Kempten. Kempten is the weakest location in the current method, fifty-five percent, because the Allgäu weather is different from Augsburg and the reorder points are the same. With regional weather Kempten goes to seventy-six. That's where I'd expect the quickest win.",
+      "timestamp": "00:36:16"
+    },
+    {
+      "speaker": "Michael Brandl",
+      "text": "Kempten always calls me on Friday afternoon. Now I know why. [laughter]",
+      "timestamp": "00:38:24"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "text": "And for Thomas. What do I say in one sentence? He gives me one sentence, maybe two.",
+      "timestamp": "00:39:07"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "text": "I'd say: on our own data, last summer would have had two days without water instead of nine, and about eight hundred thousand euros less leftover stock in September, for ninety thousand a year. And then the one-pager with the assumptions, if he wants more.",
+      "timestamp": "00:40:02"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "text": "That he understands. Okay. Good.",
+      "timestamp": "00:42:05"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:42:32",
+      "text": "Hannah. I want the proposal. Before the summer holidays, before the Plärrer, because in August nobody here will read anything. Can you do that?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:43:44",
+      "text": "Yes, of course. I'd send it in about three weeks, around the twenty-fourth, and then we review it together. And for the review, I'd really, really like Herr Wagner and Herr Kaltenbach to be there. The proposal has an integration part and assumptions about IT effort, five to eight days, and I don't want to write those without Herr Wagner having seen them."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:46:30",
+      "text": "Thomas, I'll ask, he's travelling a lot in June and July, the breweries, the trade fairs. Bernd, yes. I'll bring Bernd to the review. Now I have numbers, now I can go to him."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:48:06",
+      "text": "Should I send him the integration guide and the security overview beforehand? Directly? Then he has time to read."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:49:07",
+      "text": "No, no, let me do it. I'll forward it. Bernd gets nervous when vendors write to him directly, especially now. I know how to talk to him."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:50:26",
+      "text": "Okay. Then I'll send you both documents today, with a short note for him in German. And would the review work mid-July? Fourteenth?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:51:36",
+      "text": "Fourteenth is good. Morning. Eleven."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:52:02",
+      "text": "And I'll send you the full results deck and the article-level file, so Michael can check his favourite articles."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:53:03",
+      "text": "I will check all of them. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:34",
+      "text": "I'd expect nothing less."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:53:58",
+      "text": "Good. Thank you, both of you. Really. This is the first time somebody showed me July and didn't lie. Okay, I have to call the Lechtaler back. Tschüss!"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:55:20",
+      "text": "Tschüss, and good luck on Thursday with the Radler!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the PoV results deck and the article-level results file",
+      "due": "2026-06-03"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the Integration Guide, the Security & Compliance Overview and a German note for Bernd Wagner to Stefanie to forward",
+      "due": "2026-06-02"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the proposal with the ROI summary",
+      "due": "2026-06-24"
+    },
+    {
+      "owner": "Stefanie Roth",
+      "description": "Invite Bernd Wagner (and Thomas Kaltenbach if possible) to the proposal review on 14 July, 11:00",
+      "due": "2026-06-30"
+    }
+  ],
+  "repNotes": "PoV strong: 1-MAPE 64 -> 79, heat-wave wks 49 -> 72. Sim: water stockout days Jul 25 9 -> 2, Radler 7 -> 1, summer excess -38% (2.1M -> 1.3M), MHD ~-25%, inventory -10 to -14%.\nMichael convinced (his beer is 74 vs 79, he's proud).\nStefanie wants proposal before summer hols. Review 14 Jul 11:00.\nIT: 3rd time I asked. 'I'll bring Bernd to the review.' Docs go via Stefanie, not to Bernd directly (her wish). Thomas 'travelling'.\nProb 50. Want it higher, can't justify it without IT + EB."
+}

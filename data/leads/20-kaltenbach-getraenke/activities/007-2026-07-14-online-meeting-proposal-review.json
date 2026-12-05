@@ -1,0 +1,258 @@
+{
+  "id": "a-20-007",
+  "leadId": "lead-20",
+  "type": "online_meeting",
+  "date": "2026-07-14T11:00:00+02:00",
+  "title": "Proposal review: Bernd Wagner (IT) joins for the first time",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah and Priya review the proposal with Stefanie. Head of IT Bernd Wagner joins for the first time and states that there will be no new planning system before the S/4HANA go-live on 1 April 2027: the project board froze new ECC interfaces in January, his team of nine is fully booked, and after go-live comes hypercare and an evaluation of the ERP vendor's own planning options. He rejects flat-file and BW workarounds, says he would have explained this in March if asked, and will put his recommendation to Thomas Kaltenbach in writing. Thomas Kaltenbach does not attend. The meeting ends early.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [
+    "mat-integrations",
+    "mat-security"
+  ],
+  "relatedDocumentIds": [
+    "doc-20-proposal"
+  ],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 47,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Stefanie Roth",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-20"
+    },
+    {
+      "name": "Bernd Wagner",
+      "title": "Head of IT",
+      "side": "prospect",
+      "personId": "s-20-1",
+      "joinedLateMinutes": 4
+    }
+  ],
+  "agenda": [
+    "Objectives and PoV results (recap)",
+    "Solution, scope and timeline",
+    "Integration with SAP ECC and S/4HANA (Bernd Wagner)",
+    "Commercial terms",
+    "Next steps to signature"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:00:03",
+      "text": "Hallo Hannah, hallo Priya. Bernd is coming, he's in another call, the, the S/4 steering. Two, three minutes."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:01:10",
+      "text": "Hallo Stefanie, no problem at all. How was the weekend? I saw it was thirty-two in Augsburg."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:02:14",
+      "text": "Thirty-two and no gaps, Hannah. [laughter] Michael ordered a week early, like Priya showed him. He's insufferable now."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:20",
+      "text": "[laughter] That's the best thing I've heard all week."
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:04:02",
+      "text": "Grüß Gott. Wagner. Sorry. Can you hear me? I only have about forty minutes."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:04:45",
+      "text": "Grüß Gott, Herr Wagner, yes, perfectly. Hannah Fischer, and Priya Raman, our solutions engineer. Thank you for making the time, I know it's a busy year. I have a short agenda, five points, but maybe, since your time is short, should we start with the integration?"
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:06:37",
+      "text": "Yes. Let's start there. I read the proposal yesterday evening. Stefanie sent it to me on Friday."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:07:27",
+      "text": "Thank you. Priya, do you want to take it?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:59",
+      "text": "Sure. Very short, Herr Wagner. We read, we don't write. Sales, stock, open orders and master data from ECC, nightly, through our connector or as flat files over SFTP. The order proposals come back as a file the planners release in SAP. On your side we estimate five to eight days, mostly extracts and authorisations, in October and November. And after your S/4 go-live we re-point the connector, about two days for you, that's included in our price."
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:11:01",
+      "text": "Yes. That's what I read. I'll be very direct, because I think it saves everybody time. We go live with S/4HANA on the first of April. Since January there is a change freeze on ECC for new interfaces. The project board decided this, not me. Every new interface is a test case in the migration, and every test case is a risk to the go-live date."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:36",
+      "text": "I understand. I was an SAP consultant before, I've been on that side of a migration. Would a read-only extract without any..."
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:14:37",
+      "text": "A read-only extract is an interface. [crosstalk] It needs authorisations, it needs a job, it needs to be in the cutover plan, it needs to be tested in the mock migrations. And my team is nine people. Nine. They are in the migration until, realistically, the summer after go-live. Five to eight days I don't have. And it's not about days. It's about the freeze."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:17:10",
+      "text": "Bernd, Michael and I could pull the extracts from BW ourselves. Like for the PoV. Then IT doesn't need to do anything."
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:18:10",
+      "text": "From BW. Which we are also migrating, Stefanie. And then the order proposals come back how? Somebody types them into SAP? No. Not as a production process. For a test, fine, you did your test. For production, no."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:19:45",
+      "text": "But it's a planning tool, it doesn't touch the..."
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:20:18",
+      "text": "It touches purchasing. Purchasing is in SAP. Look, I'm not against the tool. The results Stefanie forwarded look good, really. I'm against the timing. So my position is simple: no new planning system before S/4 go-live. After go-live we have hypercare until the summer. And with S/4 there are planning functions from the ERP vendor that we have licensed in the bundle, and we need to look at those first. That's what I will tell Thomas."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:23:15",
+      "text": "Okay. Thank you for being so clear, honestly, that's helpful. Can I ask, when would be the earliest point you could imagine talking about an integration?"
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:24:24",
+      "text": "After hypercare. Autumn twenty-seven. And then together with the evaluation of the S/4 planning. I'm not promising more."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:25:16",
+      "text": "Autumn twenty-seven means summer twenty-eight, Bernd. Another two summers with Excel."
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:25:52",
+      "text": "I know. And I'm sorry about that. But I have to say it, Stefanie, and I say it with respect, also to Frau Fischer. I would have told you all of this in March. If anyone had asked me. This is the first time I see this project, and it's in the proposal stage, with my team's days already in it."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:28:17",
+      "text": "[pause] Yes. That's fair. That's on me. I didn't want to bother you during the blueprint."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:29:05",
+      "text": "It's on us too, Herr Wagner. I should have insisted on a technical session earlier, I wrote it in my notes in April and I didn't push. I'm sorry that it lands on your desk like this. Would it help if Priya wrote down an option with zero effort for your team until go-live? Just so it's on the table for Herr Kaltenbach?"
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:31:33",
+      "text": "You can write it. I'll read it. But I'll be honest, my recommendation to Thomas will be in writing, and it will be: wait until S/4 is live and stable. If he overrules me, fine, that's his decision, he's the Geschäftsführer. But I don't think he will, not this year."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:34",
+      "text": "Can I ask one technical thing, just so I understand? Is the freeze on everything, or on interfaces that write into SAP?"
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:34:35",
+      "text": "On everything new that reads or writes. We even stopped a new report for sales in March. Our auditors asked for it to be in the cutover plan, and the board said: nothing new. It's in the minutes from January."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:36:14",
+      "text": "Okay. Thank you, that's very clear."
+    },
+    {
+      "speaker": "Bernd Wagner",
+      "timestamp": "00:36:40",
+      "text": "I have to go back to the steering, I'm sorry. Frau Fischer, Frau Raman, thank you, and I mean it, the PoV is good work. Send me the security overview directly, please, then I have it when we evaluate next year. Stefanie, we talk this afternoon."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:38:42",
+      "text": "I'll send it today. Thank you, Herr Wagner."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:39:15",
+      "text": "[sigh] Okay. Well. That was Bernd."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:39:43",
+      "text": "Stefanie, how do you read it? Honestly. Is there a way with Thomas?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:40:27",
+      "text": "Honestly? Thomas listens to Bernd on everything IT. Since the S/4 project started, even more. If Bernd writes 'wait', Thomas waits. I'll try. I'll show him the PoV, the nine days, the two million. But I'm not, I'm not optimistic today."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:42:17",
+      "text": "Okay. Then let's do this. I'll extend the validity of the proposal to the end of September, so it's not a deadline problem. Priya writes the zero-effort option. And if Thomas wants to talk to us, any time, I'll come to Augsburg."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:44:10",
+      "text": "Thank you. And Hannah, I'm sorry. You asked me in April. You asked me three times. I should have listened."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:45:10",
+      "text": "And I should have asked a fourth time, and differently. Na ja. Let's see what Thomas says. And congratulations on the weekend, really, no gaps at thirty-two degrees."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:46:30",
+      "text": "[laughter] Michael's Excel and your PoV. Okay. I'll call you after I talk to Thomas. Tschüss."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the Security & Compliance Overview to Bernd Wagner directly",
+      "due": "2026-07-14"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Extend the proposal validity to 30 September 2026",
+      "due": "2026-07-15"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Write a one-page option with zero Kaltenbach IT effort until the S/4HANA go-live",
+      "due": "2026-07-21"
+    },
+    {
+      "owner": "Stefanie Roth",
+      "description": "Present the PoV and the proposal to Thomas Kaltenbach alongside Bernd Wagner's recommendation",
+      "due": "2026-08-31"
+    }
+  ],
+  "repNotes": "Bernd Wagner, first time ever, 4 min late, 'only 40 minutes'. 'No new planning system before S/4 go-live.' Change freeze on new ECC interfaces since JAN (project board minutes). Team of 9, booked until summer 27. Then hypercare + evaluate ERP vendor planning (licensed in the bundle!).\n'I would have told you this in March. If anyone had asked me.' Ouch. Fair.\nStefanie embarrassed, apologised. Thomas listens to Bernd on all IT.\nThis is on me too: 'let's not bother them yet' is in my own notes from 15 Apr. Asked 3x, accepted 'later' 3x. Should have made the IT session a condition for the demo.\nBergfeld: Marco in the room from day one. That's the difference.\nProb 60 -> 15. Validity extended to 30 Sep."
+}

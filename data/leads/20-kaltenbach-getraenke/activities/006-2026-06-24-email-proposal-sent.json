@@ -1,0 +1,30 @@
+{
+  "id": "a-20-006",
+  "leadId": "lead-20",
+  "type": "email",
+  "date": "2026-06-24T17:20:00+02:00",
+  "title": "Hannah sends the proposal and asks to confirm Bernd Wagner for the review",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah sends Stefanie the proposal for Growth + Scenario (EUR 90,000 a year plus EUR 30,000 implementation, 1-year term, go-live 15 January 2027) with an ROI summary based on the PoV. She points out that the proposal assumes 5-8 days of Kaltenbach IT effort and a technical session with Bernd Wagner before signature, and asks Stefanie to confirm that Bernd, and ideally Thomas Kaltenbach, will join the review on 14 July.",
+  "stageAtTime": "proposal",
+  "relatedMaterialIds": [
+    "mat-integrations",
+    "mat-security"
+  ],
+  "relatedDocumentIds": [
+    "doc-20-proposal"
+  ],
+  "threadId": "thr-20-proposal",
+  "direction": "outbound",
+  "from": { "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" },
+  "to": [{ "name": "Stefanie Roth", "email": "stefanie.roth@kaltenbach-getraenke.example" }],
+  "cc": [{ "name": "Priya Raman", "email": "priya.raman@tideline.example" }],
+  "subject": "Kaltenbach x Tideline: proposal for Sommer ohne Lücken",
+  "body": "Hallo Stefanie,\n\nas promised before the holidays: attached is our proposal, plus a one-page ROI summary based on the PoV for Thomas. The short version, so you don't have to search:\n\n1. Scope: Growth with the Scenario add-on, all 5,200 articles, Augsburg, Kempten and Ingolstadt, weather and events as drivers, the brewery capacity model from the PoV, and read-only access for the event team.\n\n2. Commercials: EUR 90,000 a year (Growth EUR 72,000 + Scenario EUR 18,000) plus EUR 30,000 one-off implementation, 1-year term. So within the EUR 100,000 earmark, with the setup on top as we discussed in April. The re-pointing to S/4HANA after your go-live is included.\n\n3. Timeline: kickoff in the week of 5 October, go-live 15 January 2027, then February to April to tune before the first hot week. We stay out of the way of the S/4 go-live in April.\n\n4. IT, and this is the part I'd like to be careful about: the proposal assumes 5-8 days of effort from Kaltenbach IT in October and November for the SAP extracts and authorisations, and a technical session with Herr Wagner before signature (section 7). I have written this without having spoken to him, so it really is an assumption. Could you confirm that Bernd will join on 14 July? If it helps, I've attached the integration guide and the security overview again, and I'm very happy to send him a short note in German myself, or to do a 30-minute call with him and Priya beforehand, whatever you think works best with him.\n\n5. Thomas: if he can join for even the first 20 minutes on the 14th, I'd keep it to the one-pager and his questions.\n\nThe proposal is valid until 31 July, which matches your plan to decide before the Plärrer.\n\nI hope the Radler held up last week! If anything is unclear, please call me, I'd much rather answer a question twice.\n\nViele Grüße\nHannah\n\nHannah Fischer\nAccount Executive DACH, Tideline\nTideline Technologies AB, Berlin office\n+49 151 0000 4471\nhannah.fischer@tideline.example",
+  "attachments": [
+    { "fileName": "Tideline_Proposal_Kaltenbach_Getraenke_2026-06-24.pdf", "documentId": "doc-20-proposal" },
+    { "fileName": "Kaltenbach_Tideline_ROI_Summary_PoV.pdf" },
+    { "fileName": "Tideline_Integration_Guide.pdf", "materialId": "mat-integrations" },
+    { "fileName": "Tideline_Security_Compliance_Overview.pdf", "materialId": "mat-security" }
+  ]
+}

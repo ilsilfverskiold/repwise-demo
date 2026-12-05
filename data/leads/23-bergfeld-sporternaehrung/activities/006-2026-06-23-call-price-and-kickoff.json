@@ -1,0 +1,164 @@
+{
+  "id": "a-23-006",
+  "leadId": "lead-23",
+  "type": "call",
+  "date": "2026-06-23T07:40:00+02:00",
+  "title": "Reto asks for 10%; Hannah holds price and offers an August kickoff",
+  "ownerId": "tm-hannah",
+  "summary": "Reto calls early and asks for 10% off, citing the exchange rate. Hannah holds the price and instead offers a kickoff on 3 August, which she has secured with the implementation team, moving go-live from 30 November to the week of 26 October, before Bergfeld's January production starts. Reto accepts on the spot; Simone will send the order form and data processing agreement to Bergfeld's lawyer, with signature planned for early July.",
+  "stageAtTime": "negotiation",
+  "relatedMaterialIds": [],
+  "relatedDocumentIds": [
+    "doc-23-proposal"
+  ],
+  "direction": "inbound",
+  "durationMinutes": 14,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Reto Ammann",
+      "title": "CEO",
+      "side": "prospect",
+      "personId": "p-23"
+    }
+  ],
+  "outcome": "Price held at list (EUR 84,000 a year plus EUR 24,000 implementation, no discount). Kickoff moved to 3 August, go-live in the week of 26 October. Reto agrees verbally; order form and DPA to Simone and Bergfeld's lawyer today, signature planned for the first week of July.",
+  "transcript": [
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:02",
+      "text": "Hannah Fischer, guten Morgen."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:00:12",
+      "text": "Hannah. Reto. Too early?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:23",
+      "text": "[laughter] No, no. I'm at my desk, first coffee. Were you on the lake already?"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:00:45",
+      "text": "Six to seven. Flat water, perfect. Okay. I read the proposal twice, Simone read it three times, Marco once, which for Marco is a lot. [laughter] It's good. Clear. The raw-material paragraph, Simone is happy. One point. The price."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:01:31",
+      "text": "Okay. Tell me."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:01:41",
+      "text": "Eighty-four thousand euros. We earn francs, the euro moved two percent against us since April, and I know your people can give ten percent without asking anybody. I'd like the ten. Then I sign this week."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:24",
+      "text": "That's direct. [laughter] I'll be direct back. You're right, I could give ten percent. I'd rather not, and let me tell you why, and then you decide. In the PoV meeting you said the only date that matters is January. And in my email I told you the confirmed kickoff was the seventh of September, go-live end of November, which you said is too late."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:03:38",
+      "text": "It is too late. The January production starts in November."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:03:55",
+      "text": "Exactly. So I spent last week with our implementation team. I can give you the third of August. Kickoff on the third of August in Lucerne, with Priya for the first two weeks, which is not normal, she's our solutions engineer, she usually doesn't do implementations. That puts go-live in the week of the twenty-sixth of October. So the November production for January runs on the new forecast, with the shelf-life rules, and you have four weeks of buffer if anything slips."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:05:26",
+      "text": "Third of August. Marco is on holiday until the tenth."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:43",
+      "text": "I know, I asked him on Friday. His part is in weeks two and three anyway, so from the tenth. He said that works, and he said, quote, tell Reto I'm not the bottleneck. [laughter]"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:06:25",
+      "text": "[laughter] Of course you asked him already. Okay. So no ten percent, but five weeks earlier."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:06:48",
+      "text": "Five weeks earlier, and Priya in the room for the first two weeks. If I give you ten percent, you save eight thousand four hundred euros a year. If you're live five weeks before the January build-up instead of three days before, the PoV says that's worth a lot more than eight thousand. And honestly, the price is the price we give everyone, I'd like to keep it that way."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:08:07",
+      "text": "[pause] Hm. In rowing you don't win the race in the last five hundred metres, you win it in the first. You're right. I'd rather have the start."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:08:43",
+      "text": "Thank you. Then I'll update the order form with the third of August and the go-live week, and the option to extend, as in the proposal."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:09:16",
+      "text": "The option stays? Two years at the same price?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:09:31",
+      "text": "The option stays. Same price, only the CPI adjustment, capped at five percent. If the first year delivers what the PoV says, you extend; if not, you don't. You carry no risk on the length."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:10:14",
+      "text": "Good. Send the order form and the data agreement to Simone today. She sends it to our lawyer in Lucerne, he's slow but he's careful. Signature first week of July. I sign alone, no board."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:10:57",
+      "text": "Today, before lunch. And if your lawyer has questions, he can call me or our legal team directly, in German."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:11:24",
+      "text": "He'll have questions. He always has questions. Mostly about Swiss law. Tell your legal Swiss law, Lucerne courts, then he's happy."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:11:52",
+      "text": "I'll check that with them today, I don't want to promise it on the phone. But I'll ask."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:12:17",
+      "text": "Good. You're tougher than you look on Teams, Hannah. [laughter] That's a compliment."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:12:36",
+      "text": "[laughter] I'll take it. Thank you, Reto. Really."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:12:51",
+      "text": "And the rowing club on the Wannsee, did you go?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:08",
+      "text": "Not yet. After the kickoff. Promised."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:13:20",
+      "text": "After the kickoff. Okay. Ciao."
+    }
+  ],
+  "repNotes": "Reto 07:40, after rowing. Asked 10% ('your people can give ten without asking'), cited FX -2%.\nHeld price. Traded: kickoff 3 Aug instead of 7 Sep (got the slot from delivery last week, Priya 2 wks onsite, Marco OK from 10 Aug). Go-live wk of 26 Oct.\nHe accepted in 1 min: 'I'd rather have the start.' Option to extend 2 yrs at same price stays.\nOrder form + DPA to Simone today -> their lawyer. He wants Swiss law / Lucerne courts: CHECK with legal, didn't promise.\nSignature 1st week of July. Prob 90.\nNote to self: didn't panic and give the 10. Remember this."
+}

@@ -1,0 +1,254 @@
+{
+  "id": "a-23-002",
+  "leadId": "lead-23",
+  "type": "online_meeting",
+  "date": "2026-04-16T08:00:00+02:00",
+  "title": "Discovery and qualification with Reto Ammann and Simone Gerber",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah runs discovery with CEO Reto Ammann and COO Simone Gerber. They quantify the January stockouts, about CHF 1.4M a year in shelf-life write-offs and the key-person risk on planner Luca Bianchi. Reto states an approved budget of CHF 100,000 a year, says he decides alone, and, when Hannah asks about IT, says the external IT partner Marco Steiner (Zugwerk Informatik) will be in every technical conversation from the start. A demo in Lucerne with all four is booked for 12 May; Marco will send a data sample beforehand.",
+  "stageAtTime": "qualified",
+  "relatedMaterialIds": [
+    "mat-case-norrlands",
+    "mat-fresh-module"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 54,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Reto Ammann",
+      "title": "CEO",
+      "side": "prospect",
+      "personId": "p-23"
+    },
+    {
+      "name": "Simone Gerber",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "s-23-1"
+    }
+  ],
+  "agenda": [
+    "Bergfeld today: channels, products, shelf life",
+    "January 2026 and the shelf-life write-offs",
+    "How planning works today",
+    "Budget, decision and who should be involved",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:00:02",
+      "text": "Grüezi, Frau Fischer. Ammann. Simone is here too, we're in my office."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:46",
+      "text": "Grüezi, Herr Ammann, Frau Gerber, good morning. Thank you for writing, and for the early slot, I have my second coffee already."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:01:55",
+      "text": "I've had three. I was on the lake at six. [laughter] Okay. We have an hour, Simone has production at nine. How do you want to do it?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:03:18",
+      "text": "Five short points, I sent them yesterday. Your business, January and the write-offs, how you plan, then budget and who decides, and next steps. I'll talk about Tideline only where it answers a question. Is it okay if I record? Only for my notes."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:05:21",
+      "text": "Record. Good. Simone, you start, you know the numbers better."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:06:00",
+      "text": "Okay. Good morning. So, we make powders and bars ourselves here in Lucerne, the drinks are co-packed in Ticino. Sixteen hundred SKUs, which sounds like a lot for a company our size, but it's flavours times sizes times labels. German, French, Italian for Switzerland, and an EU label for Germany and Austria. Channels: the webshop, that's about thirty percent, Swiss retail, supermarkets and drugstores and sports shops, about forty-five, and gyms, about twenty. And from September a German drugstore chain, four hundred stores."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:09:38",
+      "text": "Congratulations. And the shelf life, you wrote twelve to twenty-four months. What do the channels require?"
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:10:32",
+      "text": "That's exactly the problem. Retail wants at least nine months remaining when they receive it. Gyms, six. The webshop, we say three. So a whey that is made with eighteen months is only nine months sellable to retail. And when it drops under nine, we sell it to the gyms or in webshop bundles, or to a discounter at forty percent off, or we write it off. All together about one point four million francs a year."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:13:56",
+      "text": "One point four. On ninety-five revenue. That's a production line every two years."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:14:42",
+      "text": "And January? You wrote the bestsellers were out for three weeks."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:15:24",
+      "text": "Whey vanilla, chocolate, the nine-hundred-gram. And the salted-caramel bar. Three weeks, from the fifth of January. January is two point two times a normal month. Everybody makes a resolution. [laughter] And the supermarkets put us on promotion in January, which they tell us in November, sometimes in December."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:17:37",
+      "text": "And the irony is, in the same month we were writing off chocolate whey in the warehouse that was made too early in the autumn for the January peak and had fallen under nine months for retail. Too much of the old, too little of the new."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:19:47",
+      "text": "So too much and too little at the same time, on the same product, just different batches."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:20:43",
+      "text": "Exactly. Exactly that."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:21:05",
+      "text": "How does planning work today? Who does it, with what?"
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:21:44",
+      "text": "Luca. Luca Bianchi, our demand planner. He's very good, four years with us, he built an Excel that does the forecast by SKU and channel, monthly, and from that we plan production. Min-max in the ERP for the warehouse. And the raw materials, the whey protein, we buy forward because the price moves a lot, that's a second Excel, my purchasing colleague. The two don't really talk to each other."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:24:51",
+      "text": "And if Luca gets sick in December, we're blind. That's the honest version."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:25:37",
+      "text": "That's very honest, thank you. Which ERP do you use?"
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:26:17",
+      "text": "Talwerk, a Swiss ERP, on-premise, hosted by our IT partner in Zug. And Shopify for the webshop."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:27:13",
+      "text": "Okay. Talwerk we don't have a prebuilt connector for, so it would be flat files over SFTP or our API, which is common and works well. Which brings me to a question I'd like to ask early, honestly, because I've learned it matters. Who is your IT? Who would need to be involved for the integration, and when should they join?"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:29:57",
+      "text": "Marco. Marco Steiner, Zugwerk Informatik in Zug. He runs the ERP, the hosting, everything. He's in from the start. I don't want a project where IT hears about it at the end and then tells me why it can't work. I did that once, with the webshop, never again. If you come to Lucerne, Marco is in the room."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:32:37",
+      "text": "That's, honestly, that's music to my ears. Then I'd suggest Marco sends us a small export before the demo, so we show you your own products."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:33:55",
+      "text": "I'll ask him today. He's fast. What do you need?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:34:34",
+      "text": "Two years of sales by SKU, channel and week, ideally by customer for retail, current stock with batch and expiry date, and the shelf-life rules per channel. I'll send Marco a one-page spec. Now, the part I always ask, budget and decision. Is there a budget for this, and who decides?"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:36:54",
+      "text": "CHF 100,000 a year. Approved, by me, in January, after the stockouts. One-off costs for the setup on top, within reason. I decide. Simone recommends, Luca has to like it, Marco has to say it works. If those three say yes, I sign. I have single signature, no board, no committee. Above two hundred fifty thousand it goes to the board, but you won't be above two hundred fifty. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:40:01",
+      "text": "[laughter] No. From what I hear, I'd expect our Growth tier, that's seventy-two thousand euros a year list, and our Fresh module for the shelf-life rules, twelve thousand, so eighty-four thousand euros a year, plus a one-off implementation, I'd guess twenty to twenty-five thousand for a file-based integration. So inside your budget."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:42:23",
+      "text": "Euros. Hm. We earn francs. But okay. And when could it be live? January is the only date that matters to me."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:43:32",
+      "text": "Typically eight to twelve weeks from kickoff. So if you decide in early summer, you'd be live in the autumn, before the January build-up."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:44:45",
+      "text": "Good. Then let's not waste time. Demo in Lucerne. With Simone, Luca and Marco. On our products."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:45:42",
+      "text": "Not before the eleventh of May, Luca is on holiday until the eighth."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:46:28",
+      "text": "Twelfth of May? Tuesday? My colleague Priya Raman, our solutions engineer, would come too. She builds the demo from your data. Nine o'clock?"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:47:39",
+      "text": "Nine is late for me, but fine. [laughter] Twelfth of May, nine. Simone sends you the address. Frau Fischer, one question back. Why did you ask about IT so early? Most vendors ask at the end."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:49:22",
+      "text": "Honestly? Because I used to be an ERP consultant, and I've seen many projects die in the IT meeting that nobody planned. And because I'm in another project right now where I would like IT in the room and it isn't yet. So I'm, uh, practising. [laughter]"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:51:32",
+      "text": "[laughter] Good answer. In rowing we say, everyone in the boat from the first stroke. Okay. Simone has to go. Thank you. See you in Lucerne."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:52:51",
+      "text": "Thank you, Frau Fischer. I'll connect you with Marco today."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:53:30",
+      "text": "Thank you both. Bis am zwölften."
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Simone Gerber",
+      "description": "Introduce Hannah to Marco Steiner (Zugwerk Informatik) by email",
+      "due": "2026-04-16"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send Marco Steiner a one-page data specification for the demo sample",
+      "due": "2026-04-17"
+    },
+    {
+      "owner": "Marco Steiner",
+      "description": "Export two years of sales by SKU, channel and week, stock with batch and expiry dates, and shelf-life rules",
+      "due": "2026-04-28"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the Fresh product sheet and the invitation for the demo in Lucerne on 12 May, 09:00",
+      "due": "2026-04-16"
+    }
+  ],
+  "repNotes": "Clean. Reto = CEO, EB, decides alone (single signature), budget CHF 100k/yr approved in Jan. Simone = champion, Luca = user, Marco Steiner (Zugwerk, Zug) = IT, 'in from the start'. Asked about IT in min 5, he volunteered Marco for the demo. (After yesterday at Kaltenbach, what a relief.)\nPain: Jan stockouts 3 wks top whey, CHF 1.4M/yr shelf-life write-offs (retail 9 mo min, gyms 6, webshop 3). Too much old + too little new batches.\nTalwerk ERP, no connector -> SFTP/API. Shopify.\nPrice indication 84k EUR/yr + ~20-25k impl. 'We earn francs.' Deadline = January.\nDemo Lucerne 12 May 09:00 w all four."
+}

@@ -1,0 +1,382 @@
+{
+  "id": "a-20-004",
+  "leadId": "lead-20",
+  "type": "in_person_meeting",
+  "date": "2026-05-06T09:30:00+02:00",
+  "title": "Demo in Augsburg on Kaltenbach's own sample",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah and Priya demo Tideline in Augsburg to Stefanie Roth and senior planner Michael Brandl, on a sandbox built from Kaltenbach's 304-article sample. Priya replays the July 2025 heat wave with weather and events as drivers, models the brewery empties constraint and shows the event what-if in Scenario and the planner approval queue. Michael moves from skeptical to engaged. No one from IT attends; Stefanie says IT is in S/4HANA workshops and will be brought in once the PoV numbers are there. A free Proof of Value on the full range is agreed, with results on 2 June.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck",
+    "mat-integrations"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Kaltenbach Getränke, HQ and central warehouse",
+    "address": "Industriestraße 22",
+    "city": "Augsburg",
+    "country": "Germany"
+  },
+  "durationMinutes": 180,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Stefanie Roth",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-20"
+    },
+    {
+      "name": "Michael Brandl",
+      "title": "Senior Planner (Disponent), beer and water",
+      "side": "prospect",
+      "personId": "s-20-3"
+    }
+  ],
+  "agenda": [
+    "09:30 Welcome and goals for today (Stefanie Roth)",
+    "09:45 The July 2025 heat wave on Kaltenbach's data: weather, events, empties (Priya Raman)",
+    "10:30 Events and the summer pre-season in Scenario",
+    "11:00 Planner workflow: approval queue and overrides",
+    "11:15 Next steps: Proof of Value",
+    "11:30 Warehouse tour and empties yard",
+    "12:15 Brotzeit"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Hannah's phone with everyone's consent, in the meeting room only (09:30-11:30). The warehouse tour and the Brotzeit were not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:00:04",
+      "text": "So, come in, come in. Coffee is there, and these are Butterbrezen, from the bakery on the corner, the best in Augsburg, don't let anyone tell you otherwise. Michael, this is Hannah and Priya."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:00:36",
+      "text": "Grüß Gott. Brandl."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:43",
+      "text": "Grüß Gott, Herr Brandl, Hannah Fischer. Thank you for having us. And thank you for the Brezen, I came on the ICE last night and had a very sad sandwich."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:01:11",
+      "text": "Hi, Priya. I flew into Munich yesterday. It's my first Butterbreze, I think."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:01:26",
+      "text": "Then it's a good day already. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:01:36",
+      "text": "Before we start, I'm recording on my phone, as I wrote, only for our notes. Is that okay for both of you? And, uh, is anyone from IT joining us today? I wasn't sure from the invitation."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:02:10",
+      "text": "Recording is fine. IT, no. Bernd's people are in S/4 workshops all week, the, the blueprint something. Later. Today is for us planners. Michael, you can be honest, Priya said she likes honest."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:04:36",
+      "text": "I'm always honest. That's my problem. [laughter]"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:05:25",
+      "text": "Okay. Goals for today, very short. I want to see last July on our data. I want Michael to tell me if this is better than his Excel. And I want to know what comes next. That's it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:08:09",
+      "text": "Perfect, that's exactly my plan. So, this is a sandbox I built from your sample. Three hundred and four articles, two years, Augsburg, Kempten and the new Ingolstadt depot, plus the event list Stefanie sent, a hundred and ninety events in twenty-four and twenty-five, and the weather for the three regions. Everything you see is your data, nothing from our demo company. One warning: this is a sandbox, not a Proof of Value, so please don't put any number from today in front of Herr Kaltenbach."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:13:54",
+      "text": "Understood."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:14:20",
+      "text": "So. I'm going to do something a bit unusual. I've set the clock in the sandbox to Monday the fourteenth of July twenty-five. The model only knows what you knew that Monday, including the weather forecast as it was published that day, not the weather that actually came. That's important, otherwise we'd be cheating. And now, if I click into still water, one and a half litre, Augsburg... here."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:19:01",
+      "text": "That's the PET crate. The twelve."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:19:46",
+      "text": "Exactly. The dark line is what customers ordered, including what you couldn't deliver. The blue line is the forecast, as of that Monday, for the next three weeks. And you can see, it goes up from the twenty-first. Not as much as reality, but it goes up, by about a hundred and eighty percent in the week of the twenty-first. And if I click on the week, here, the drivers. Temperature forecast, plus a hundred and twelve percent. Events, the end of the Plärrer and two festivals, plus thirty-one. Summer holidays starting, plus fourteen. And this small minus is the price promotion that ended."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:26:38",
+      "text": "Mm. My Excel would have seen that too. I had thirty-three degrees in my sheet on that Monday."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:28:08",
+      "text": "You would, Michael, for beer, and I looked at your file, you're doing exactly the right thing, five days ahead. The difference is the model does it for all fifty-two hundred articles, every day, and it does it ten days ahead. Can I show you the Radler? Because I don't think the Radler is in your sheet."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:32:04",
+      "text": "Radler is soft drinks. That's Yvonne. Not my sheet."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:00",
+      "text": "Right. So here's the Radler, half litre, crate of twenty. Same Monday. The reorder point in SAP was at, let me see, four hundred and twenty crates. The forecast for the week of the twenty-first is two thousand one hundred. And the ordering, if I switch to Replenish, here. On that Monday, Tideline would have proposed an order of nineteen hundred crates to the brewery, on the fourteenth, so a week before. Your actual order went out on the twenty-second."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:38:22",
+      "text": "On the twenty-second the brewery was already allocating."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:39:14",
+      "text": "Yes. And that's the empties point. I modelled the brewery's capacity as a constraint that tightens when it's hot, from the allocation emails Michael sent, thank you for those. So the system knows: in a hot week, this supplier can only deliver sixty percent of a normal order, so if you want the crates you have to order before it gets hot. You see this little warning here, capacity risk, week thirty."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:44:06",
+      "text": "Hm. And if the brewery has no empties because the crates are with the customers? We have the empties in SAP, what's out, what's back."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:46:02",
+      "text": "Good question. Today I don't use your empties balance, only the brewery's behaviour. In a real project we could read the empties account and use it as an early warning, that's a few days of configuration. I'd rather not promise more than that today."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "00:49:10",
+      "text": "That's an honest answer. Okay."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:49:51",
+      "text": "That's his compliment, I think. [laughter]"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:50:36",
+      "text": "That's a big compliment from Michael. He told the last vendor to go home."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:51:51",
+      "text": "[laughter] Good to know. Okay. Then events. Stefanie, this is your festival problem. In Scenario I've loaded the event calendar. Each event has a size and a type. So if I take, let's say, the village festival in Bobingen, here, last year it ordered forty kegs on the Monday and ninety-one on the Thursday. In Scenario you can create a what-if: thirty-two degrees and the festival sells out. And it shows you, here, what you'd need in kegs and in cooling trailers, and which other customers in that region would be short if the brewery allocates."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:58:13",
+      "text": "Can the event team use this? Not the planners, the event team?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:59:20",
+      "text": "Yes, with a read-only role or a scenario role. We'd usually start with the planners and add the event team after go-live. Then the pre-season. Here's the summer build-up for twenty-six. You set the season assumptions, a normal summer, a hot one, a wet one, and it gives you the volumes per month and the money tied up in stock. That's the part for Herr Kaltenbach, because it's in euros."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "01:04:05",
+      "text": "And September? The two million?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:04:46",
+      "text": "So that's the other side of the same forecast. Here, in the sandbox, for the three hundred articles, the forecast after mid-August goes down faster than your orders did. Seasonal articles especially. But again, three hundred articles, one year. The Proof of Value would tell you properly."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "01:08:04",
+      "text": "What happens when I don't agree? I know things the computer doesn't. A brewery calls me and says, Michael, next week we have a, a problem with the filling line."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:10:19",
+      "text": "Then you override. Let me show you the approval queue, because that's where you'd live. Every morning you get the proposals, sorted exceptions first. Here, the Radler, the capacity warning. You change the number, you pick a reason, supplier problem, and you type a note. And we track whether your overrides make the forecast better or worse, over time. Not to check on you. To learn where your knowledge beats the model."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "01:15:11",
+      "text": "And if I'm better?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:15:49",
+      "text": "Then the report says so, and honestly that happens a lot with supplier information. [laughter] The model doesn't get calls from breweries."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "01:17:33",
+      "text": "Hm. Na gut."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "text": "One more thing before. Kempten and Ingolstadt. Today Kempten orders from Augsburg every day, and Michael's sheet doesn't know Kempten. Can it do that? The depots ordering from the central warehouse?",
+      "timestamp": "01:18:07"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "Yes, that's multi-echelon. The depots are locations that replenish from Augsburg, and Augsburg replenishes from the breweries. So the Augsburg order to the brewery already includes what Kempten will need next week. In the sandbox it's switched on, here, Kempten, still water, you see the daily transfer proposals, and the Augsburg forecast is the sum. And the Allgäu weather is different, so Kempten has its own weather driver.",
+      "timestamp": "01:20:26"
+    },
+    {
+      "speaker": "Michael Brandl",
+      "text": "Kempten always calls on Friday afternoon because they're empty. Every Friday.",
+      "timestamp": "01:25:03"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "[laughter] Then I'd love to see their Fridays in the Proof of Value.",
+      "timestamp": "01:26:06"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "text": "And how long until it's running? Really, not the brochure.",
+      "timestamp": "01:27:18"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "text": "Really, for your size, eight to twelve weeks from kickoff. The part that usually takes longest is the SAP side, the extracts and the authorisations, and the data checks with Michael. Which is why I keep asking about IT, sorry. [laughter]",
+      "timestamp": "01:28:18"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "text": "[laughter] I know, I know. Later.",
+      "timestamp": "01:31:14"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "01:31:58",
+      "text": "Michael, be honest. Better than the Excel or not?"
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "01:32:55",
+      "text": "For beer, I'm as good. For everything else, I'm not there. And Yvonne would be very happy. And I could go on holiday in July. Ten years I didn't have holiday in July."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "01:35:21",
+      "text": "[laughter] That's a yes. Okay. What's next? Hannah?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:36:13",
+      "text": "Next would be a Proof of Value. It's free, Priya runs it, about three to four weeks. We take all fifty-two hundred articles, two years, all three locations, and run the backtest properly: the same method you saw today, every week for the last twelve months, Tideline against your current method, on exactly the same weeks. And then we present the results, accuracy, stockouts, the leftover stock, MHD, in euros."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "01:40:58",
+      "text": "Yes. Let's do it. Full data, all fifty-two hundred, two years. I'll get it from BW with Michael. No IT needed, right?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:42:43",
+      "text": "For the PoV, a file is enough, same format as the sample. For production we'd connect properly to SAP, and that's where IT comes in."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "01:44:39",
+      "text": "Ja, ja. Later."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:45:12",
+      "text": "Could we plan that technical session in June, then? In parallel to the PoV? Then by the time you have the numbers, Herr Wagner has seen the integration, and the proposal is, uh, complete."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "01:47:42",
+      "text": "June is Bernd's big test cycle, I think. Let me see. I'll ask. Honestly, I'll bring him when we have the PoV numbers, then he can't say no. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:49:53",
+      "text": "[laughter] Okay. I'll send you the data specification today and the integration guide again, so you have it for him."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:51:31",
+      "text": "If I could have the data by the fifteenth, I'd present on the second of June."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "01:52:53",
+      "text": "Fifteenth. Michael?"
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "01:53:23",
+      "text": "Fifteenth is fine. If BW doesn't fall over."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "01:54:15",
+      "text": "Good. Then second of June, Teams, morning. And now, the empties yard. Hannah, you'll understand everything when you see four thousand crates of Radler bottles in the rain. And then Weißwurst."
+    },
+    {
+      "speaker": "Michael Brandl",
+      "timestamp": "01:56:34",
+      "text": "Weißwurst after twelve. My grandfather would be ashamed. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:57:30",
+      "text": "I'm from Hanover, I won't tell anyone. [laughter] Okay, I'll stop the recording."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-05-06T13:20:00+02:00",
+    "recordedBy": "tm-hannah",
+    "durationSeconds": 241,
+    "transcript": "Okay. Voice memo, Kaltenbach, demo in Augsburg, sixth of May. I'm on the platform at Augsburg Hauptbahnhof, ICE to Berlin at 13:52, it's raining, Priya went to the airport in a taxi. So. The good things first. Stefanie, very warm, very fast, she bought Butterbrezen, she showed us the empties yard herself, four thousand crates in the rain, I finally understand the Leergut thing. Michael Brandl, senior Disponent, started with arms crossed, 'my Excel would have seen that too', and at the end he said he could go on holiday in July for the first time in ten years. That's a yes from Michael, Stefanie says. Priya was brilliant with the heat wave, the clock set to the fourteenth of July, the Radler order a week earlier, the brewery capacity warning. PoV agreed, data by the fifteenth, results second of June. Weißwurst after twelve, Michael was scandalised, it was very good. Okay. Risks. One. We haven't met IT. At all. I asked in April, I asked again this morning, and both times, na ja, Stefanie says later. Bernd Wagner is in S/4 workshops, he will sigh at her, she'll bring him when the numbers are there so he can't say no. Hmm. I don't like 'can't say no'. That's not how IT works, at least not in my experience. Two. Thomas Kaltenbach, the Geschäftsführer, also not met. 'For the proposal.' Three. S/4 go-live in April. And I didn't ask if there's a change freeze on ECC, which, as a former SAP consultant, ach, I really should know better, every migration I ever did had one. Four. The PoV data comes from BW, from Stefanie and Michael, so IT doesn't see anything until the proposal. Follow-ups: data spec today. Integration guide again, to Stefanie for Bernd. And I'll write to her next week and ask for thirty minutes with Bernd in June, in writing, so it's on the record. Maybe I should write to Bernd directly? No. She would not like that, I think. Na ja. Did I push too much this morning? She looked a little annoyed the second time. Or I'm not pushing enough. I don't know. Demo stage, I'd say forty percent. Maybe that's too hopeful. Okay, train is coming. Ende."
+  },
+  "actionItems": [
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the PoV data specification and the Integration Guide (for Bernd Wagner) to Stefanie",
+      "due": "2026-05-06"
+    },
+    {
+      "owner": "Stefanie Roth",
+      "description": "Extract the full range (5,200 articles, 24 months, three locations) plus events and empties balances from SAP BW with Michael Brandl",
+      "due": "2026-05-15"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Run the Proof of Value backtest and present results",
+      "due": "2026-06-02"
+    },
+    {
+      "owner": "Stefanie Roth",
+      "description": "Ask Bernd Wagner for a technical session on the SAP integration in June",
+      "due": "2026-05-29"
+    }
+  ]
+}

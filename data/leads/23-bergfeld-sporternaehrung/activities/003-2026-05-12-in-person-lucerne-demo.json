@@ -1,0 +1,382 @@
+{
+  "id": "a-23-003",
+  "leadId": "lead-23",
+  "type": "in_person_meeting",
+  "date": "2026-05-12T09:00:00+02:00",
+  "title": "Demo in Lucerne with the CEO, COO, planner and IT partner",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah and Priya demo Tideline in Lucerne on a sandbox built from Bergfeld's full export, which Marco Steiner delivered in three days. Priya replays January 2026 from a November 2025 starting point, shows the Fresh rules for remaining shelf life per channel (retail 9 months, gyms 6, webshop 3) with batch allocation and near-expiry suggestions, and walks Luca Bianchi through drivers and overrides. Marco Steiner checks the SFTP integration, the return of proposals into the ERP, hosting and data protection, and estimates five to six days of effort on his side. Reto Ammann asks for price and timing (Growth + Fresh, EUR 84,000 a year, implementation about EUR 24,000, 12 weeks) and agrees to a Proof of Value with results on 3 June.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-demo-deck",
+    "mat-fresh-module",
+    "mat-integrations",
+    "mat-security"
+  ],
+  "relatedDocumentIds": [],
+  "location": {
+    "name": "Bergfeld Sporternährung, HQ and production",
+    "address": "Werkstrasse 21",
+    "city": "Lucerne",
+    "country": "Switzerland"
+  },
+  "durationMinutes": 210,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Reto Ammann",
+      "title": "CEO",
+      "side": "prospect",
+      "personId": "p-23"
+    },
+    {
+      "name": "Simone Gerber",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "s-23-1"
+    },
+    {
+      "name": "Luca Bianchi",
+      "title": "Demand Planner",
+      "side": "prospect",
+      "personId": "s-23-2"
+    },
+    {
+      "name": "Marco Steiner",
+      "title": "Partner, Zugwerk Informatik AG (IT partner)",
+      "side": "prospect",
+      "personId": "s-23-3"
+    }
+  ],
+  "agenda": [
+    "09:00 Goals for today (Reto Ammann)",
+    "09:10 January 2026 replayed on Bergfeld's data (Priya Raman)",
+    "09:50 Shelf life per channel, batches and near-expiry: Tideline Fresh",
+    "10:20 Luca's workflow: drivers, overrides, approval",
+    "10:35 Integration with Talwerk ERP and Shopify, hosting, data protection (with Marco Steiner)",
+    "10:50 Price, timeline, next steps",
+    "11:00 Production and warehouse tour",
+    "12:00 Lunch in the canteen"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Tideline Notes (automatic)",
+    "note": "Recorded on Hannah's phone with everyone's consent, in the meeting room only (09:00-11:00). The production tour and lunch were not recorded."
+  },
+  "transcript": [
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:00:03",
+      "text": "Come in, come in. You're early, good. Coffee is there, the machine is better than it looks. This is Luca, our planner, and Marco from Zugwerk, he came from Zug this morning."
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "00:02:15",
+      "text": "Grüezi. Steiner. We spoke on the phone, Frau Raman. Thank you for the spec, it was short. I like short."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:45",
+      "text": "Hi Marco, thank you for the export. Three days. Honestly, that's a record for me this year."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:05:05",
+      "text": "Buongiorno. Luca. I'm the Excel. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:05:47",
+      "text": "[laughter] Buongiorno, Luca. Hannah. And thank you, Herr Ammann, Frau Gerber, for having us. Before we start, I'm recording on my phone, only for our notes. Is that okay for everyone?"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:07:56",
+      "text": "Okay for everyone. And Hannah, Priya, in this house we say Du. Reto. Simone. Otherwise I feel like I'm at the bank. Okay. Goals. Three questions. Does it work on our products. Does Luca like it. Can Marco connect it without a project. And the price at the end. Go."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:11:10",
+      "text": "Perfect, that's my plan exactly. So, this sandbox is built from Marco's export. All sixteen hundred and eleven SKUs, two years by week and channel, retail by customer, stock with batch and expiry date, and Simone's shelf-life rules. Everything is your data. One warning: it's a sandbox, not a Proof of Value, so please don't take today's numbers to the bank. [laughter] I've set the clock to the third of November twenty-five. The model only knows what you knew that Monday. Then we watch January happen."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:16:30",
+      "text": "Good. Show me vanilla."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:17:05",
+      "text": "Whey vanilla, nine hundred grams, retail channel. The dark line is what retail ordered, including what you couldn't deliver, I reconstructed that from the order lines. The blue line is the forecast as of the third of November. You can see January, the week of the fifth, at about two point four times a normal week. Reality was two point six. And if I click on the week, the drivers: New Year seasonality, plus ninety-eight percent. The supermarket promotion from Luca's promo list, plus thirty-four. The webshop January campaign, plus eleven."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:22:42",
+      "text": "But the promotion was only confirmed on the second of December. On the third of November I didn't know it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:24:12",
+      "text": "Correct, and that's a good catch. On the third of November it's in the list as planned, not confirmed. So the model shows you two versions, here, with and without the promotion, and the production proposal is built on the one you choose. Even without the promotion it's at two point one times. Your Excel in November had one point six."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:28:05",
+      "text": "One point six. Yes. Because last year it was one point six. And this year everybody was in the gym."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:29:36",
+      "text": "And that's the trend the model picks up from the webshop in October and November, here, this driver, recent trend, plus eighteen. The webshop moves first, retail follows six weeks later. That's in your data, very clearly."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:32:05",
+      "text": "We always said the webshop is our early warning. We never used it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:33:11",
+      "text": "Now the production side. If I switch to Replenish: on the third of November the system would have proposed producing an extra batch of vanilla in the week of the first of December, and a second in the week of the fifteenth. With your MOQ of two tonnes and the line capacity that Marco's export had in the routing table."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:37:01",
+      "text": "And then I have three weeks of vanilla in January instead of three weeks without."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:38:14",
+      "text": "In the sandbox, five days short instead of twenty-one. Not zero. The salted-caramel bar is worse, because the line was full. But that's for the Proof of Value to answer properly."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:40:22",
+      "text": "Five days I accept. Next."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:41:00",
+      "text": "Shelf life. This is the part I think Simone cares about most. This is Tideline Fresh. Every batch has its expiry date, and every channel has a rule: retail needs nine months remaining, gyms six, webshop three. So this chocolate whey, nine hundred grams, batch made on the second of October, eighteen months shelf life. It stops being sellable to retail in the first week of January. And look at the forecast: retail wants it in January, but from the January batches, which are fresher. So this October batch would sit."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:46:38",
+      "text": "That's the one. That's exactly the batch we wrote off. Two thousand four hundred tubs."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:47:51",
+      "text": "So what Fresh does: in November it already sees that this batch won't make it to retail in time. It suggests allocating it to the gyms in December, here, and to a webshop bundle, here, and it lowers the next production proposal so you don't make the same mistake twice. And it ships first-expiry-first-out by channel, so retail always gets the freshest batches and the webshop the oldest that are still fine."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:52:22",
+      "text": "This I do by hand. With a filter in Excel. Every Friday. It takes me the whole afternoon."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:53:45",
+      "text": "Then this is your Friday afternoon back. [laughter]"
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:54:34",
+      "text": "But. If I don't agree with a number. I must be able to explain it to Simone. If I can't explain it, I don't use it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:56:25",
+      "text": "That's exactly right, and that's why every number has the drivers. You saw them for vanilla. And if you disagree, you override, here, with a reason. We track whether overrides make the forecast better or worse over time. Not to check on you, to learn where you know something the model doesn't. For promotions, honestly, planners often win."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "01:00:08",
+      "text": "So it can also say I'm right."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:00:53",
+      "text": "It says so quite often. [laughter] And it gives you a queue every Monday, exceptions first. You'd approve maybe sixty proposals, not sixteen hundred."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "01:02:37",
+      "text": "Okay. I like this more than I wanted to. [laughter]"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "01:03:33",
+      "text": "That's question two answered. Marco."
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "01:04:11",
+      "text": "Yes. Three things. First, how does the data go to you, and how does it come back? Talwerk has no connector to you, I checked your list."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:06:06",
+      "text": "Right. Nightly flat files over SFTP, in the same format as the export you already made, plus the open production and purchase orders. Shopify we connect directly with our standard connector. The proposals come back as a file that Talwerk imports as planned production orders and purchase proposals. Luca releases them in Talwerk as he does today. We never write into the ERP ourselves."
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "01:10:09",
+      "text": "Talwerk can import planned orders from a file. I've done it for another customer. Good. Second, hosting. Where is the data, and the Swiss data protection act?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:12:04",
+      "text": "EU only, primary in Sweden, disaster recovery in the Netherlands. ISO 27001 and SOC 2 Type II. We sign a data processing agreement. The data is mostly business data, sales by SKU and customer; webshop orders come aggregated per SKU and day, so no consumer names. The security overview is in the pack Hannah sent."
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "01:15:36",
+      "text": "Aggregated per day is good. Then for us it's simple. EU is adequate for the Swiss law. I'll read the overview properly. Third, effort. My estimate, from what I see: five, six days. The nightly export job, the SFTP, the import of the planned orders, a test. Not more."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:18:47",
+      "text": "That matches what we see with file-based integrations. And we'd put it in the plan with your name on it, in the first three weeks."
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "01:20:35",
+      "text": "Put it in the second and third week. In the first week I'm at another customer's go-live."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "01:21:54",
+      "text": "One more question from me. Raw materials. The whey. We buy forward because of the price. Can it plan that?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:23:25",
+      "text": "Honest answer: partly. From the finished-goods forecast and your recipes we can calculate how much whey you'll need per month, that's straightforward. When to buy forward because of the price, that stays a purchasing decision, and I wouldn't promise you a model for whey prices. I'd keep it out of phase one and show you the requirement, so your purchasing colleague has one number instead of a second Excel."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "01:27:46",
+      "text": "That's fair. One number would already help."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "text": "One question from me before the price. From September we're in four hundred drugstores in Germany. New channel, new customer, no history. What does the system do with that?",
+      "timestamp": "01:28:31"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "Two things. For shelf life, the drugstore chain becomes its own channel with its own rule. If they want twelve months remaining instead of nine, you change one number. For the forecast, without history we use look-alike items, your bars in Swiss drugstores, adjusted for the number of stores and the listing date. It will be rough for the first six to eight weeks, and the drivers panel tells Luca it's a look-alike forecast, so he knows to watch it.",
+      "timestamp": "01:30:32"
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "text": "And the EU-label bars are separate SKUs. So it doesn't take from the Swiss bars.",
+      "timestamp": "01:35:31"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "Right, separate SKUs, stocked in Weil am Rhein. But they share the bar line in Lucerne, so the production proposal sees both.",
+      "timestamp": "01:36:44"
+    },
+    {
+      "speaker": "Simone Gerber",
+      "text": "That's what worries me for the autumn. The bar line will be full with Germany and January at the same time.",
+      "timestamp": "01:38:22"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "Then that's what the capacity view is for. Here, bar line, October to December. These weeks in red are where the proposals are above capacity, and it pulls production forward into earlier weeks where the shelf life allows it, so the batches are still above nine months when retail gets them.",
+      "timestamp": "01:39:56"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "text": "Pulls forward where the shelf life allows. Okay. That's the sentence I wanted to hear.",
+      "timestamp": "01:43:14"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "01:44:27",
+      "text": "Okay. Hannah. Price and time."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:45:05",
+      "text": "Growth, seventy-two thousand euros a year, plus Fresh, twelve thousand. Eighty-four thousand a year, no per-user fees. Implementation one-off, with what Marco described and the Shopify connector, about twenty-four thousand euros, I'll confirm that in the proposal. Twelve weeks from kickoff to go-live."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "01:47:55",
+      "text": "Eighty-four thousand euros, that's about seventy-nine thousand francs. Inside the hundred. Live before January?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:49:05",
+      "text": "If we kick off in September, live in early December. Earlier kickoff, earlier go-live. Before that, I'd suggest a Proof of Value. It's free, Priya runs it, three weeks on your full data, every week of the last year backtested, your current method against Tideline, and the results in francs."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "01:52:19",
+      "text": "In francs. Good. Marco, the data?"
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "01:53:01",
+      "text": "It's the same export plus the planned orders. Friday next week at the latest."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "01:54:11",
+      "text": "Then results on the third of June."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "01:54:56",
+      "text": "Third of June. If the PoV shows what you showed today, we decide in June. Simone, Luca, anything else? No? Good. Now the tour. Hannah, you have to wear a hairnet, everybody does, also the CEO. [laughter] And then Älplermagronen, our canteen makes the best in Lucerne."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "01:58:00",
+      "text": "[laughter] I'll wear the hairnet with pride. Thank you all, this was, really, a very good morning. I'll stop the recording."
+    }
+  ],
+  "voiceMemo": {
+    "recordedAt": "2026-05-12T13:05:00+02:00",
+    "recordedBy": "tm-hannah",
+    "durationSeconds": 238,
+    "transcript": "Okay. Voice memo, Bergfeld, demo in Lucerne, twelfth of May. I'm sitting on a bench by the lake, the train to Zurich airport is at 13:35, it's sunny, the swans are aggressive. Priya stayed to call Stockholm. So. Honestly, first thing, I'm relieved. Really relieved. IT in the room from the start, the CEO decides. Marco Steiner came from Zug at seven, he had read the spec, he had the export done in three days, he asked about the file import into Talwerk, about hosting, about the Swiss data protection, and then he just said five, six days, not more, put it in weeks two and three. Genau. That's what a technical evaluation is supposed to look like. And so different from Augsburg last week, where after two months I still haven't met anyone from IT. I need to think about that. Who said what. Reto, Du from minute one, three questions, does it work, does Luca like it, can Marco connect it, and then price. He stood at the whiteboard the whole time, no chairs, very rowing. Simone, calm, the chocolate whey batch, she said that's exactly the one we wrote off, twenty-four hundred tubs. Luca was nervous at the start, 'I'm the Excel', and then the Friday afternoon filter, and then 'I like this more than I wanted to'. That's our user. Risks, because there are always risks. One. Euros versus francs, Reto mentioned it twice, I don't think it's a blocker but he'll use it in the negotiation. Two. Marco is one person at a small firm, if he's sick we have no IT. Three. January. Kickoff in September means live in early December, that's too tight for the January build-up, I said early December and I saw Simone frown. I should have offered an earlier start right there, na ja. Four. Raw materials, Simone wants more than we do, Priya handled it well, but I need to write it very clearly in the proposal. And, I think I said 'about twenty-four thousand' for the implementation before Priya had really scoped it. I hope that holds. Follow-ups: PoV data from Marco by the twenty-second, results third of June, proposal right after. Älplermagronen with apple sauce, very good, I had two portions. Gut feel, sixty percent. Maybe more. I'm usually too careful, so maybe sixty is right. Okay. Train. Ende."
+  },
+  "actionItems": [
+    {
+      "owner": "Marco Steiner",
+      "description": "Send the full export for the Proof of Value, including open production and purchase orders",
+      "due": "2026-05-22"
+    },
+    {
+      "owner": "Priya Raman",
+      "description": "Run the Proof of Value and present results in CHF",
+      "due": "2026-06-03"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send Marco Steiner the Integration Guide and the Security & Compliance Overview, and Simone a note on the raw-material requirement in phase one",
+      "due": "2026-05-13"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Check with Tideline delivery whether a kickoff before September is possible",
+      "due": "2026-05-20"
+    }
+  ]
+}

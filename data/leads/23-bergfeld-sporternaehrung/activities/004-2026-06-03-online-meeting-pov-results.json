@@ -1,0 +1,307 @@
+{
+  "id": "a-23-004",
+  "leadId": "lead-23",
+  "type": "online_meeting",
+  "date": "2026-06-03T14:00:00+02:00",
+  "title": "Proof of Value results",
+  "ownerId": "tm-hannah",
+  "summary": "Priya presents the Proof of Value on all 1,611 SKUs: accuracy (1-MAPE, volume-weighted, SKU-channel-week) 61% for the current method against 77% for Tideline; in the simulation the January top-50 service level rises from 85% to 96%, shelf-life write-offs fall by 32% (about CHF 450,000 a year) and inventory by about 18%. Luca and Marco check the method and the data. Reto joins after 30 minutes, asks what it means in francs and asks for the proposal by next week; Hannah flags that a September kickoff is tight for January.",
+  "stageAtTime": "demo",
+  "relatedMaterialIds": [
+    "mat-roi"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 60,
+  "durationMinutes": 55,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Priya Raman",
+      "title": "Senior Solutions Engineer",
+      "side": "seller",
+      "personId": "tm-priya"
+    },
+    {
+      "name": "Simone Gerber",
+      "title": "COO",
+      "side": "prospect",
+      "personId": "s-23-1"
+    },
+    {
+      "name": "Luca Bianchi",
+      "title": "Demand Planner",
+      "side": "prospect",
+      "personId": "s-23-2"
+    },
+    {
+      "name": "Marco Steiner",
+      "title": "Partner, Zugwerk Informatik AG (IT partner)",
+      "side": "prospect",
+      "personId": "s-23-3"
+    },
+    {
+      "name": "Reto Ammann",
+      "title": "CEO",
+      "side": "prospect",
+      "personId": "p-23",
+      "joinedLateMinutes": 30
+    }
+  ],
+  "agenda": [
+    "Method and data",
+    "Accuracy: overall, January, by channel",
+    "Simulation: January service level, shelf-life write-offs, inventory",
+    "What it means in CHF",
+    "Next steps: proposal and timeline"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:00:04",
+      "text": "Hallo zusammen. Luca is with me, Marco is, ah, there he is. Reto is in a meeting with the bank, he'll come at half past."
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "00:01:04",
+      "text": "Grüezi. I'm in the train, Zürich to Zug, so if I disappear, it's the tunnel."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:01:44",
+      "text": "Grüezi, hallo, no problem. Then Priya starts with the method, and when Reto comes we do the francs. Is that okay?"
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:02:37",
+      "text": "Perfect. Luca has been nervous all morning. [laughter]"
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:03:04",
+      "text": "Not nervous. Curious. [laughter]"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:03:23",
+      "text": "[laughter] Okay. Method first, because the method matters more than the number. Marco's export: sixteen hundred and eleven SKUs, two years, by week and channel, batches with expiry dates, production and purchase orders. Thank you again, Marco, it arrived a day early. We ran a rolling backtest over twelve months, June twenty-five to May twenty-six. We stand on a Monday in the past, the model sees only what you knew that Monday, it forecasts the next twelve weeks, then we move forward one week and do it again. Fifty-two times. And we score Luca's method, reconstructed from his monthly files and the production orders, on exactly the same weeks."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:07:05",
+      "text": "Twelve weeks ahead. Why twelve?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:07:26",
+      "text": "Because that's your production horizon for powders, from the production plan to a pallet in Weil am Rhein. A forecast two weeks ahead would look great and be useless for you. Okay. Accuracy, one minus MAPE, so the average percentage error turned around, higher is better, at SKU, channel and week, weighted by volume. Current method, sixty-one percent. Tideline, seventy-seven."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:09:34",
+      "text": "Sixty-one. Hm. I thought I'm at seventy."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:09:59",
+      "text": "At month and total level you are, seventy-three. At SKU, channel and week it drops, because the Excel is monthly and splits the month evenly over the weeks. That's not you, that's the format. Your top fifty are at sixty-nine, very decent. The long tail of flavours and label languages pulls it down."
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "00:11:53",
+      "text": "And the data, did you have to clean a lot? I want to know before production."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:12:35",
+      "text": "Two things. Forty-three SKUs had the same EAN as their predecessor after a label change, I linked them. And the gym channel had returns booked as negative sales in twenty-twenty-five, I took those out. Both are in the data notes. For production we'd want the label-change mapping from Talwerk, if there's a field."
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "00:14:29",
+      "text": "There's a successor field. Nobody fills it. [laughter] I'll talk to Luca."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:15:04",
+      "text": "Perfect. January. On the top fifty SKUs, January twenty-six, the service level was about eighty-five percent. In the simulation, with the forecast as of early November and your real line capacity, ninety-six. The vanilla and chocolate whey, five days short instead of three weeks. The salted-caramel bar still short for nine days, because the bar line was full in December, which no forecast can fix. That one is a capacity question."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:17:33",
+      "text": "The new bar line. That's next year. Good to have it in writing, actually."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:18:12",
+      "text": "Shelf life. Using the Fresh rules, nine months for retail, six for gyms, three for the webshop, with batch allocation and the near-expiry suggestions, the write-offs and discounted sell-offs go down thirty-two percent in the simulation. And inventory overall about eighteen percent lower at the same or better service level, mostly finished goods, because you'd produce smaller batches closer to the peak."
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:20:23",
+      "text": "Smaller batches means more changeovers. Production will not like it."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:20:54",
+      "text": "Good point, and I limited it. The simulation respects your MOQ of two tonnes and the changeover rules Marco sent from the routing table. If production can live with that today, it can live with the simulation."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:22:17",
+      "text": "Production is me. [laughter] I can live with it."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "text": "And by channel? I'm interested in the gyms, they drive me crazy.",
+      "timestamp": "00:22:46"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "By channel: webshop seventy-two for the current method, eighty-three for Tideline. Retail fifty-eight against seventy-five, that's where the promotions are. Gyms fifty-five against seventy. Gyms are the hardest, honestly. Six hundred customers who order irregularly and in small amounts. The model gets better, but I wouldn't promise miracles there.",
+      "timestamp": "00:23:21"
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "text": "The gyms order when the owner remembers. [laughter] Usually on the first of the month, after he did the invoices.",
+      "timestamp": "00:25:07"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "That's actually visible in the data, there's a first-of-the-month effect in the gym channel. It's one of the drivers now. You were right.",
+      "timestamp": "00:25:57"
+    },
+    {
+      "speaker": "Marco Steiner",
+      "text": "Can I ask, for production later. The weekly file you'd send back to Talwerk. Same structure as the PoV results file?",
+      "timestamp": "00:26:53"
+    },
+    {
+      "speaker": "Priya Raman",
+      "text": "Similar. Planned production orders and purchase proposals, one line per SKU, location and week, with a proposal number so Talwerk can match it when Luca releases it. I'll send you the format with the results today, so you can check it against the import before the proposal.",
+      "timestamp": "00:27:45"
+    },
+    {
+      "speaker": "Marco Steiner",
+      "text": "Good. Then I can say yes or no to the five, six days with the real format.",
+      "timestamp": "00:29:28"
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:30:12",
+      "text": "Sorry. The bank. Always the bank. Where are we? What is it in francs?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:31:17",
+      "text": "Hallo Reto. Perfect timing. Priya has just shown the results, Simone and Luca have the details. In francs, Priya?"
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:32:38",
+      "text": "In francs, conservatively. Shelf-life write-offs: thirty-two percent of one point four million, so about four hundred and fifty thousand francs a year. Inventory: eighteen percent of twenty-one million is about three point eight million francs of working capital, once. January: about two hundred and sixty thousand francs of margin you didn't make because of the stockouts, and the model would have recovered about two thirds of that. I'd plan with a range, not the top number."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:37:04",
+      "text": "Four hundred fifty thousand a year, for seventy-nine thousand a year. Plus the working capital. Okay. Luca, Marco. Do you believe it?"
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:38:35",
+      "text": "I checked thirty SKUs myself last night. The vanilla, the chocolate, the caramel, some small ones. It's correct. It's annoying, but it's correct. [laughter]"
+    },
+    {
+      "speaker": "Marco Steiner",
+      "timestamp": "00:40:13",
+      "text": "The data is our data, the method is clean. My five, six days stay five, six days."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:41:27",
+      "text": "Simone?"
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:41:50",
+      "text": "I recommend we do it."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:42:26",
+      "text": "Good. Hannah, send the proposal. Next week. And the timeline, I want January safe."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:43:31",
+      "text": "I'll send it by the tenth. And I'll be honest about the timeline: our next free kickoff slot for the implementation team is the seventh of September. That's live in early December, which is tight for January. I'm working on it, but I don't want to promise what I can't hold."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:46:36",
+      "text": "Early December is too late. The January production starts in November. Work on it."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:47:41",
+      "text": "Understood. I'll come back to you with it, with the proposal or before."
+    },
+    {
+      "speaker": "Simone Gerber",
+      "timestamp": "00:48:42",
+      "text": "And please put the raw-material point in clearly, what's in and what's not. I don't want a misunderstanding with purchasing."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:50:07",
+      "text": "Yes. It'll be its own paragraph: the whey requirement from the recipes is in, the forward buying on price is not."
+    },
+    {
+      "speaker": "Reto Ammann",
+      "timestamp": "00:51:34",
+      "text": "Good. Thank you, Priya, that was very clear. I have to go back to the bank. Tschüss zäme."
+    },
+    {
+      "speaker": "Priya Raman",
+      "timestamp": "00:52:52",
+      "text": "Thank you, Reto. Luca, I'll send you the SKU-level file, so you can check the other fifteen hundred and eighty-one. [laughter]"
+    },
+    {
+      "speaker": "Luca Bianchi",
+      "timestamp": "00:54:20",
+      "text": "Grazie. I will. [laughter]"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Priya Raman",
+      "description": "Send the PoV results deck, data notes and the SKU-level results file",
+      "due": "2026-06-04"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the proposal with the CHF business case and a clear raw-material scope paragraph",
+      "due": "2026-06-10"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Ask the implementation team for a kickoff slot earlier than 7 September",
+      "due": "2026-06-10"
+    },
+    {
+      "owner": "Marco Steiner",
+      "description": "Check the successor field for label changes in Talwerk with Luca Bianchi",
+      "due": "2026-06-30"
+    }
+  ],
+  "repNotes": "PoV: 1-MAPE 61 -> 77 (Luca 73 at month level, he took it well). Jan top-50 SL 85 -> 96. Shelf-life write-offs -32% (~CHF 450k/yr). Inventory -18% (~CHF 3.8M one-off).\nLuca checked 30 SKUs himself: 'annoying, but correct'. Marco: data + method clean, 5-6 days hold. Simone: 'I recommend we do it.'\nReto late (bank), asked 'in francs', then: proposal next week.\nPROBLEM: kickoff 7 Sep = live early Dec. Reto: 'too late'. Ask delivery for an August slot -> could be my trade if he asks for discount.\nProb 70."
+}

@@ -1,0 +1,463 @@
+{
+  "id": "lead-23",
+  "slug": "23-bergfeld-sporternaehrung",
+  "person": {
+    "id": "p-23",
+    "firstName": "Reto",
+    "lastName": "Ammann",
+    "fullName": "Reto Ammann",
+    "pronouns": "he/him",
+    "title": "CEO",
+    "department": "Executive management",
+    "seniority": "C-level",
+    "email": "reto.ammann@bergfeld-sport.example",
+    "phone": "+41 79 000 31 62",
+    "location": "Lucerne, Switzerland",
+    "timezone": "Europe/Zurich",
+    "languages": [
+      "German (Swiss German, native)",
+      "English (fluent)",
+      "French (good)",
+      "Italian (basic)"
+    ],
+    "ageRange": "50-55",
+    "buyingRole": "economic_buyer",
+    "budgetAuthority": "Full authority. Approved CHF 100,000 a year for planning software himself in the 2026 budget; anything above CHF 250,000 a year goes to the board of directors, which he chairs as majority shareholder.",
+    "reportsTo": "Board of directors (he is the founder and majority shareholder)",
+    "communicationStyle": "Direct, short and early. Writes three-line emails, often before 7 am, and decides in the room. Expects the same from others and dislikes slides without numbers. A former competitive rower who talks about crews, rhythm and 'everyone in the boat from the first stroke'. Switched to 'Du' at the demo in Lucerne.",
+    "preferredChannel": "phone",
+    "motivations": [
+      "Never again sell out of the bestsellers in January (three weeks out of stock on the top whey flavours in January 2026)",
+      "Cut the roughly CHF 1.4M a year lost to products falling below retailers' minimum remaining shelf life",
+      "Free working capital tied up in finished goods and forward-bought whey protein",
+      "Take planning out of one person's Excel before the expansion into German retail",
+      "Grow from CHF 95M to CHF 120M revenue without adding planners"
+    ],
+    "concerns": [
+      "Long IT projects that tie up the small external IT partner",
+      "Paying for features a company of 180 people does not need",
+      "Price in euros while the company earns mostly francs",
+      "Go-live after the January peak would waste a year"
+    ],
+    "rapportNotes": [
+      "Rowed lightweight double sculls for Switzerland in the 1990s; still rows on the Rotsee at 6 am three times a week",
+      "Founded Bergfeld in 2007 in a rented garage in Kriens with one protein powder and a used mixer",
+      "Two daughters; the older one studies in Lausanne",
+      "Asked Hannah about the rowing clubs on the Wannsee in Berlin and recommended one",
+      "Served Älplermagronen with apple sauce in the canteen after the demo and was proud of it",
+      "Drinks his espresso standing up; meetings in his office have no chairs at the whiteboard"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/reto-ammann",
+      "headline": "Founder & CEO, Bergfeld Sporternährung | Swiss sports nutrition | Former national-team rower",
+      "about": "I started Bergfeld in 2007 because as an athlete I could not find sports nutrition that I trusted and that tasted like something. Today 180 people in Lucerne make powders, bars and drinks for athletes, gyms and anyone who trains, and we sell them in Switzerland, Germany and Austria. I learned in a rowing boat that speed comes from everyone pulling at the same time, and I try to run the company the same way. Still on the water at six, three mornings a week.",
+      "location": "Lucerne, Switzerland",
+      "connections": 2310,
+      "followers": 4870,
+      "experience": [
+        {
+          "title": "Founder & CEO",
+          "company": "Bergfeld Sporternährung AG",
+          "location": "Lucerne, Switzerland",
+          "start": "2007-03",
+          "end": null,
+          "description": "Founded the company with one protein powder; today 180 employees, CHF 95M revenue, own production of powders and bars in Lucerne, sold D2C, in retail and to gyms in Switzerland, Germany and Austria."
+        },
+        {
+          "title": "Head of Marketing and Sales",
+          "company": "Vitalis Nährmittel AG",
+          "location": "Zurich, Switzerland",
+          "start": "2002-01",
+          "end": "2007-02",
+          "description": "Built the sports and wellness line of a mid-sized Swiss food manufacturer; responsible for retail key accounts."
+        },
+        {
+          "title": "Brand Manager",
+          "company": "Lémanic Foods SA",
+          "location": "Lausanne, Switzerland",
+          "start": "1998-04",
+          "end": "2001-12",
+          "description": "Brand management for breakfast cereals and snack bars in Switzerland and France."
+        }
+      ],
+      "education": [
+        {
+          "school": "University of St. Gallen (HSG)",
+          "degree": "lic. oec. HSG",
+          "field": "Business Administration",
+          "startYear": 1992,
+          "endYear": 1998
+        }
+      ],
+      "skills": [
+        "Entrepreneurship",
+        "Consumer Goods",
+        "Sports Nutrition",
+        "Brand Management",
+        "Retail Sales",
+        "Direct-to-Consumer",
+        "Leadership",
+        "Strategy",
+        "Product Development",
+        "Rowing"
+      ],
+      "certifications": [],
+      "languages": [
+        "German",
+        "English",
+        "French",
+        "Italian"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-04-02",
+          "type": "post",
+          "text": "January 2026: our three bestselling whey flavours sold out for three weeks. Exactly when half of Switzerland decided to get fit. Great problem, I was told. It is not. A customer who doesn't find you in January buys someone else in February. This year we fix the boring part.",
+          "reactions": 418,
+          "comments": 52
+        },
+        {
+          "date": "2026-07-08",
+          "type": "post",
+          "text": "Rowing taught me that the boat goes fastest when everyone pulls at the same time. Yesterday we signed with a planning partner after a process in which our COO, our planner and our IT partner were in the boat from the first stroke. Three months from first email to signature. No drama. That's how I like it.",
+          "reactions": 692,
+          "comments": 71
+        },
+        {
+          "date": "2026-09-15",
+          "type": "post",
+          "text": "From today our bars are in 400 drugstores in Germany. Eleven months of work by a small team in Lucerne. Thank you to everyone who believed a Swiss brand could do this.",
+          "reactions": 1240,
+          "comments": 133
+        },
+        {
+          "date": "2026-11-12",
+          "type": "post",
+          "text": "Three weeks after go-live of our new planning system, Luca says his Monday mornings are quiet for the first time in four years. January will be the real test. We'll know in eight weeks.",
+          "reactions": 356,
+          "comments": 38
+        },
+        {
+          "date": "2026-12-02",
+          "type": "comment",
+          "text": "Rotsee at 6 this morning: minus two degrees, flat water, nobody else out. Best office in Switzerland.",
+          "reactions": 211,
+          "comments": 17
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Email from Reto Ammann 2026-04-09",
+      "Discovery and qualification meeting 2026-04-16",
+      "Demo in Lucerne 2026-05-12",
+      "Voice memo 2026-05-12",
+      "Proof of Value results meeting 2026-06-03",
+      "Call with Reto Ammann 2026-06-23"
+    ]
+  },
+  "company": {
+    "id": "c-23",
+    "name": "Bergfeld Sporternährung",
+    "legalName": "Bergfeld Sporternährung AG",
+    "domain": "bergfeld-sport.example",
+    "website": "https://www.bergfeld-sport.example",
+    "industry": "Consumer goods manufacturing",
+    "subIndustry": "Sports nutrition (protein powders, bars, ready-to-drink)",
+    "description": "Founder-owned Swiss sports-nutrition maker, founded in 2007 by former rower Reto Ammann. Produces protein powders and bars in its own plant in Lucerne and has ready-to-drink products co-packed in Ticino. Sells direct to consumers through its webshop, through Swiss supermarket and drugstore chains and sports retailers, and to about 600 gyms; expanding into German and Austrian retail. About 1,600 SKUs (flavours, pack sizes and labels in German, French and Italian plus an EU label) with shelf lives of 12-24 months.",
+    "founded": 2007,
+    "hq": {
+      "address": "Werkstrasse 21",
+      "city": "Lucerne",
+      "country": "Switzerland"
+    },
+    "locations": [
+      "Lucerne (HQ, production of powders and bars, central warehouse)",
+      "Third-party warehouse in Weil am Rhein, Germany (EU webshop and retail)",
+      "Co-packer for ready-to-drink products in Ticino"
+    ],
+    "employees": 180,
+    "employeeGrowthYoY": 6,
+    "revenue": {
+      "amount": 95000000,
+      "currency": "CHF",
+      "year": 2025
+    },
+    "ownership": "Founder-owned (Reto Ammann majority; two co-founders hold minority stakes)",
+    "fiscalYearEnd": "31 December",
+    "customers": "Webshop customers in Switzerland, Germany and Austria; about 1,100 retail points of sale (Swiss supermarket and drugstore chains, sports retailers, from September 2026 a German drugstore chain); about 600 gyms and fitness studios; clubs and endurance athletes",
+    "salesChannels": [
+      "D2C webshop (CH, DE, AT)",
+      "Swiss retail chains and drugstores",
+      "Sports retailers",
+      "Gyms and fitness chains (B2B portal)",
+      "Marketplaces in Germany"
+    ],
+    "skuCount": 1600,
+    "warehouses": 2,
+    "techStack": {
+      "erp": "Talwerk ERP (Swiss mid-market ERP, on-premise, hosted and maintained by Zugwerk Informatik AG)",
+      "ecommerce": "Shopify Plus",
+      "bi": "Power BI",
+      "planning": "Excel workbook maintained by demand planner Luca Bianchi, with min/max levels in the ERP; raw materials planned in a separate Excel",
+      "other": [
+        "Zugwerk Informatik AG (Zug) as external IT partner for ERP, hosting and integrations",
+        "Batch and expiry-date tracking in the ERP"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 21000000,
+        "currency": "CHF"
+      },
+      "turnsPerYear": 3.2,
+      "serviceLevel": "About 93% of retail order lines on time and in full; about 85% for the top 50 SKUs in January",
+      "wasteOrObsolescence": "About CHF 1.4M a year written off or sold off at a discount because stock falls below retailers' minimum remaining shelf life (usually 9 months)"
+    },
+    "painPoints": [
+      "January peak sells 2.2 times a normal month; the top whey flavours were out of stock for up to three weeks in January 2026",
+      "About CHF 1.4M a year in write-offs and discounted sell-offs because products fall below the 9 months of remaining shelf life that retailers require",
+      "Whey protein bought forward in large lots because of price volatility; raw materials and finished goods planned in two separate Excel files",
+      "One demand planner (Luca Bianchi) owns the whole forecast; key-person risk",
+      "1,600 SKUs because of flavours, pack sizes and three label languages plus an EU label",
+      "Retail promotions announced at short notice; the German retail launch adds a new channel with its own shelf-life rules"
+    ],
+    "strategicInitiatives": [
+      "Expansion into German and Austrian retail (400 drugstores from September 2026)",
+      "Professional planning before reaching CHF 120M revenue",
+      "Halving write-offs as part of the sustainability report",
+      "New bar production line in Lucerne (2027)"
+    ],
+    "recentNews": [
+      {
+        "date": "2026-01-27",
+        "headline": "January rush leaves sports-nutrition shelves empty",
+        "summary": "Several Swiss sports-nutrition brands, Bergfeld among them, could not deliver bestselling protein powders for weeks in January as demand doubled after New Year.",
+        "source": "Trade press"
+      },
+      {
+        "date": "2026-03-03",
+        "headline": "Bergfeld Sporternährung grows 14% and plans a new bar line",
+        "summary": "The Lucerne company reported revenue of CHF 95M for 2025 and announced a second bar production line for 2027.",
+        "source": "Company press release"
+      },
+      {
+        "date": "2026-09-15",
+        "headline": "Bergfeld enters German drugstore retail",
+        "summary": "Bergfeld's protein bars are now listed in about 400 drugstores in southern Germany, supplied from a third-party warehouse in Weil am Rhein.",
+        "source": "Regional business press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/bergfeld-sporternaehrung",
+      "followers": 12400,
+      "employeesOnLinkedIn": 120,
+      "tagline": "Swiss sports nutrition. Made in Lucerne since 2007."
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Trade press",
+      "Email from Reto Ammann 2026-04-09",
+      "Discovery and qualification meeting 2026-04-16",
+      "Demo in Lucerne 2026-05-12"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-23-1",
+      "fullName": "Simone Gerber",
+      "pronouns": "she/her",
+      "title": "COO",
+      "email": "simone.gerber@bergfeld-sport.example",
+      "buyingRole": "champion",
+      "attitude": "champion",
+      "influence": "high",
+      "notes": "Runs production, supply chain and logistics. Found the Norrlands Dagligvaror case study and put Tideline on Reto's desk. Structured and calm; owns the project day to day and the success measures. Had the contract and data processing agreement reviewed by Bergfeld's lawyer in four days."
+    },
+    {
+      "id": "s-23-2",
+      "fullName": "Luca Bianchi",
+      "pronouns": "he/him",
+      "title": "Demand Planner",
+      "email": "luca.bianchi@bergfeld-sport.example",
+      "buyingRole": "user",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "From Ticino, 34. The only demand planner; built the forecast Excel over four years. Worried at first that the system would replace him, then saw the override tracking and the shelf-life rules as a way to stop firefighting. Main user and key person for the data validation."
+    },
+    {
+      "id": "s-23-3",
+      "fullName": "Marco Steiner",
+      "pronouns": "he/him",
+      "title": "Partner and Senior ERP Consultant, Zugwerk Informatik AG (Bergfeld's external IT partner)",
+      "email": "marco.steiner@zugwerk.example",
+      "buyingRole": "technical_evaluator",
+      "attitude": "supportive",
+      "influence": "high",
+      "notes": "Runs Bergfeld's ERP, hosting and integrations from Zug. Involved from the first week at Reto's insistence: delivered the PoV export from the ERP in three days, asked the right questions about batch data, hosting and the Swiss data protection act at the demo, and estimated his own effort at five to six days. Checked the ERP vendor's planning add-on in April and found no shelf-life logic."
+    }
+  ],
+  "deal": {
+    "id": "deal-23",
+    "name": "Bergfeld Sporternährung: Growth + Fresh, shelf-life and January peak planning",
+    "ownerId": "tm-hannah",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "closed_won",
+    "probability": 100,
+    "forecastCategory": "closed",
+    "createdAt": "2026-04-09",
+    "expectedCloseDate": "2026-07-15",
+    "closedAt": "2026-07-07",
+    "source": "inbound_website",
+    "sourceDetail": "Reto Ammann wrote to the sales address on tideline.example on 2026-04-09, after Simone Gerber found the Norrlands Dagligvaror case study on the website.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "fresh"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 84000,
+      "implementation": 24000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 108000
+    },
+    "budget": {
+      "status": "approved",
+      "statedAmount": "CHF 100,000 a year",
+      "maxAnnualEur": 106000,
+      "statedBy": "Reto Ammann (discovery and qualification meeting, 2026-04-16)",
+      "fiscalTiming": "2026 budget (calendar year), approved by Reto in January as part of the planning initiative; the implementation is paid from the 2026 project budget",
+      "notes": "Approved by the economic buyer himself. EUR 84,000 a year is about CHF 79,000 at the exchange rate used in the proposal, well inside the CHF 100,000 (about EUR 106,000) ceiling. Zugwerk's 5-6 days are billed by Zugwerk directly."
+    },
+    "meddic": {
+      "metrics": [
+        "Top whey flavours out of stock for up to three weeks in January 2026; top-50 service level about 85% in January",
+        "About CHF 1.4M a year in write-offs and discounted sell-offs below retailers' 9-month minimum remaining shelf life",
+        "Finished-goods and raw-material inventory CHF 21M",
+        "PoV (2026-06-03): accuracy (1-MAPE, volume-weighted, SKU-channel-week) 61% current method vs 77% Tideline; simulated January top-50 service level 85% to 96%; simulated shelf-life write-offs down 32% (about CHF 450,000 a year); inventory down about 18%"
+      ],
+      "economicBuyer": "Reto Ammann, CEO, founder and majority shareholder. In every meeting except part of the PoV review; decided on the call on 2026-06-23.",
+      "decisionCriteria": [
+        "Shelf-life rules per channel (retail 9 months, gyms 6, webshop 3) and FEFO",
+        "Live before the January peak",
+        "Low effort for Zugwerk and no change to the ERP",
+        "Forecast that Luca Bianchi can explain and override",
+        "Within CHF 100,000 a year"
+      ],
+      "decisionProcess": "Reto decides; Simone owns the recommendation and the success measures; Marco Steiner confirms the integration; Luca validates the PoV. Laid out by Reto in the first meeting and followed exactly.",
+      "paperProcess": "Order form and data processing agreement reviewed by Bergfeld's external lawyer (four days, minor change to the governing-law clause accepted); signed by Reto alone (single signature authority).",
+      "identifiedPain": [
+        "January stockouts on bestsellers",
+        "Shelf-life write-offs",
+        "Key-person risk in planning",
+        "Raw material and finished goods planned separately"
+      ],
+      "champion": "Simone Gerber, COO, with Reto Ammann as an engaged economic buyer.",
+      "competition": [
+        "Status quo: Luca's Excel and ERP min/max levels",
+        "The ERP vendor's planning add-on (checked by Marco Steiner in April, no shelf-life logic)"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "ERP vendor's own planning module",
+        "status": "eliminated",
+        "notes": "Marco Steiner looked at the Talwerk planning add-on in April: min/max and simple forecasting, no remaining-shelf-life rules per channel. Eliminated before the demo."
+      },
+      {
+        "name": "Status quo (Excel and ERP min/max)",
+        "status": "eliminated",
+        "notes": "Reto: 'We tried status quo in January. It cost us three weeks of bestsellers.'"
+      }
+    ],
+    "risks": [
+      "Go-live must be before the January peak; a September kickoff left little margin (resolved by moving kickoff to 3 August)",
+      "Zugwerk Informatik is a small partner; Marco Steiner is the single technical contact",
+      "Key-person risk on Luca Bianchi during the implementation",
+      "Contract in EUR while Bergfeld earns mostly CHF"
+    ],
+    "nextStep": {
+      "date": "2027-01-26",
+      "description": "First quarterly business review with Simone Gerber and Luca Bianchi: January peak results against the PoV baseline, shelf-life write-offs and override accuracy",
+      "ownerId": "tm-hannah"
+    },
+    "outcome": {
+      "result": "won",
+      "date": "2026-07-07",
+      "reason": "Economic buyer and IT partner involved from the first meeting; a PoV on Bergfeld's own data made the case in francs",
+      "details": "From first email to signature in 89 days. Reto Ammann, the CEO and economic buyer, stated an approved budget of CHF 100,000 a year in the first meeting, laid out the decision process and insisted that the external IT partner, Marco Steiner of Zugwerk Informatik, join from the start. All four Bergfeld people (Reto, COO Simone Gerber, planner Luca Bianchi and Marco) were at the demo in Lucerne on 2026-05-12; Marco delivered the PoV export in three days. The PoV showed accuracy rising from 61% to 77% and simulated shelf-life write-offs down 32%. On 2026-06-23 Reto asked for 10%; Hannah held the price and offered an earlier kickoff slot (3 August instead of 7 September) so the system would be live before the January peak. Signed on 2026-07-07: Growth + Fresh, EUR 84,000 a year plus EUR 24,000 implementation, 1-year term with an option to extend, no discount. Hannah's first win at Tideline.",
+      "lessons": [
+        "Get IT into the room before the demo: Marco Steiner was in from week one, so the integration was never a surprise and the PoV data arrived in three days",
+        "An economic buyer who states budget and process in the first meeting compresses every stage",
+        "Trade something the customer values instead of price: an earlier kickoff mattered more to Reto than 10%",
+        "Present the PoV in the customer's currency and in their peak (January in francs), not as an accuracy percentage alone",
+        "Four people on the buying side, each with a clear role (decides, owns, uses, connects), is what a clean deal looks like at this size"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-04-09",
+      "exitedAt": "2026-04-16",
+      "triggerActivityId": "a-23-001",
+      "changedBy": "tm-hannah",
+      "note": "Email from Reto Ammann (CEO) via the sales address: January stockouts and shelf-life write-offs."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-04-16",
+      "exitedAt": "2026-04-16",
+      "triggerActivityId": "a-23-002",
+      "changedBy": "tm-hannah",
+      "note": "Discovery with Reto and Simone Gerber."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-04-16",
+      "exitedAt": "2026-05-12",
+      "triggerActivityId": "a-23-002",
+      "changedBy": "tm-hannah",
+      "note": "Qualified in the same meeting: CHF 100,000 a year approved, Reto decides, Simone champion, IT partner Marco Steiner to join the demo in Lucerne on 12 May."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-05-12",
+      "exitedAt": "2026-06-10",
+      "triggerActivityId": "a-23-003",
+      "changedBy": "tm-hannah",
+      "note": "Demo in Lucerne with Reto, Simone, Luca Bianchi and Marco Steiner; PoV agreed."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-06-10",
+      "exitedAt": "2026-06-23",
+      "triggerActivityId": "a-23-005",
+      "changedBy": "tm-hannah",
+      "note": "Proposal sent: Growth + Fresh, EUR 84,000 a year plus EUR 24,000 implementation, 1-year term with an option to extend."
+    },
+    {
+      "stage": "negotiation",
+      "enteredAt": "2026-06-23",
+      "exitedAt": "2026-07-07",
+      "triggerActivityId": "a-23-006",
+      "changedBy": "tm-hannah",
+      "note": "Reto asks for 10%; Hannah holds the price and offers kickoff on 3 August instead of 7 September."
+    },
+    {
+      "stage": "closed_won",
+      "enteredAt": "2026-07-07",
+      "exitedAt": null,
+      "triggerActivityId": "a-23-007",
+      "changedBy": "tm-hannah",
+      "note": "Order form signed by Reto Ammann: EUR 84,000 a year plus EUR 24,000 implementation, no discount; TCV EUR 108,000."
+    }
+  ]
+}

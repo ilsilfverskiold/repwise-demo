@@ -1,0 +1,22 @@
+{
+  "id": "a-20-001",
+  "leadId": "lead-20",
+  "type": "email",
+  "date": "2026-03-11T14:37:00+01:00",
+  "title": "Website demo request from Stefanie Roth (Kaltenbach Getränke)",
+  "ownerId": "tm-hannah",
+  "summary": "System notification of a demo request through the website form. Stefanie describes nine days without still water in the July 2025 heat wave, about EUR 2M of leftover summer stock and planning in SAP reorder points plus Excel, and asks for a conversation before the beer-garden season.",
+  "stageAtTime": "new",
+  "relatedMaterialIds": [
+    "mat-ebook-distributors"
+  ],
+  "relatedDocumentIds": [],
+  "threadId": "thr-20-web-form",
+  "direction": "inbound",
+  "from": { "name": "Tideline Website", "email": "no-reply@tideline.example" },
+  "to": [{ "name": "Hannah Fischer", "email": "hannah.fischer@tideline.example" }],
+  "cc": [],
+  "subject": "New demo request: Kaltenbach Getränke GmbH (Germany)",
+  "body": "A new demo request was submitted on tideline.example.\n\nName: Stefanie Roth\nTitle: Head of Supply Chain\nCompany: Kaltenbach Getränke GmbH\nEmail: stefanie.roth@kaltenbach-getraenke.example\nPhone: +49 151 0000 2086\nCountry: Germany\nCompany size: 251-1,000 employees\nAnnual revenue: EUR 100-250M\nNumber of active SKUs: 5,200\nLocations / warehouses: 3\nCurrent tools: SAP ECC, Excel\nHow did you hear about us: E-book 'Inventory Planning for Distributors After the Boom'\nPreferred contact: Phone\n\nMessage:\nHello, we are a beverage wholesaler in Augsburg (beer, water, soft drinks, wine) for gastronomy, retail and about 300 events a year. Last July in the heat wave we had no still water for nine days and no Radler, and in September we sat on about 2 million euros of summer stock. Every year the same, too little at the peak and too much after it. We plan with SAP reorder points and one Excel per planner. I have a project for summer 2027 and a budget, and I would like to see if Tideline can do weather and events. Ideally we talk before the beer gardens open :) Please call me, email works too but I'm mostly in the warehouse. Viele Grüße, Stefanie Roth\n\nRouting: Hannah Fischer (DACH)\nFit check (automatic): SKU count and revenue within ICP. Suggested tier: Growth.\n\nThis message was generated automatically. Do not reply to this address.",
+  "attachments": []
+}

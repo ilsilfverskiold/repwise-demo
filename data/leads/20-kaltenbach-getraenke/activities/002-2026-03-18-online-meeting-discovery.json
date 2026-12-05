@@ -1,0 +1,267 @@
+{
+  "id": "a-20-002",
+  "leadId": "lead-20",
+  "type": "online_meeting",
+  "date": "2026-03-18T10:00:00+01:00",
+  "title": "Discovery with Stefanie Roth",
+  "ownerId": "tm-hannah",
+  "summary": "Hannah runs discovery with Stefanie. Stefanie quantifies the pain (nine days without still water in July 2025, about EUR 1.3M estimated lost sales, about EUR 2M of leftover summer stock, about EUR 600,000 a year in best-before write-offs), describes planning with SAP reorder points and six planners' Excel files, and states a budget of about EUR 100,000 a year, earmarked by Managing Director Thomas Kaltenbach, who signs above EUR 50,000. SAP ECC is being migrated to S/4HANA with go-live in spring 2027. A deep-dive with Priya is agreed for 15 April.",
+  "stageAtTime": "discovery",
+  "relatedMaterialIds": [
+    "mat-one-pager"
+  ],
+  "relatedDocumentIds": [],
+  "platform": "Microsoft Teams",
+  "scheduledMinutes": 45,
+  "durationMinutes": 47,
+  "participants": [
+    {
+      "name": "Hannah Fischer",
+      "title": "Account Executive, DACH",
+      "side": "seller",
+      "personId": "tm-hannah"
+    },
+    {
+      "name": "Stefanie Roth",
+      "title": "Head of Supply Chain",
+      "side": "prospect",
+      "personId": "p-20"
+    }
+  ],
+  "agenda": [
+    "Kaltenbach today and what happened in summer 2025",
+    "How planning works today",
+    "Goals for summer 2027, budget and decision",
+    "Tideline in five minutes (only if useful)",
+    "Next steps"
+  ],
+  "recording": {
+    "recorded": true,
+    "transcribedBy": "Microsoft Teams transcription"
+  },
+  "transcript": [
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:00:04",
+      "text": "Hallo? Hello? Can you hear me? I'm in our meeting room and the Teams here is always, ah. There. There you are."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:00:52",
+      "text": "Hallo Frau Roth, yes, I can hear you perfectly. Guten Morgen. And now I see you too."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:01:31",
+      "text": "Guten Morgen. Please, Stefanie. We're a drinks wholesaler, nobody here says Frau Roth except the tax office. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:02:11",
+      "text": "[laughter] Gladly. Hannah. And thank you for calling back so quickly last week. How is Augsburg? Berlin is grey, it's March, it's Berlin."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:03:00",
+      "text": "Sunny but cold. And our sales team says the beer gardens are already asking about the season, which is crazy, it's March. But that's our business. Everybody wants everything on the first warm Saturday."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:04:08",
+      "text": "That's actually the perfect start. I sent a short agenda yesterday, uh, three points. Your situation and last summer, how you plan today, and then goals, budget, who decides. And Tideline at the end, five minutes, only if it's useful. Is that okay? And is it okay if I record, only for my notes?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:05:50",
+      "text": "Yes, yes, record. Okay. So you read my message. Kaltenbach is a Getränkefachgroßhandel, a beverage wholesaler, family company since fifty-eight, Thomas Kaltenbach is the third generation. Two hundred and ten million revenue, four hundred eighty people, fifty-two hundred articles. We deliver to about twenty-three hundred gastronomy customers, restaurants, beer gardens, hotels, then about four hundred fifty drinks shops and supermarkets, and the events. Around three hundred a year. Village festivals, concerts, the Plärrer, football."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:08:06",
+      "text": "Three hundred events. Okay. And last July you wrote you ran out of water?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:08:40",
+      "text": "Nine days. Nine days, Hannah. Still water, in the heat wave, end of July. And Radler, and the lemonades. The breweries couldn't fill fast enough because everybody wanted the same thing at the same time, and our reorder points in SAP were set for a, for a normal July. So trucks went out half empty and the gastronomy was calling, and you know what a beer garden owner says when he has no Radler on a Saturday at thirty-four degrees?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:11:06",
+      "text": "I can imagine. Probably nothing I can write in the CRM."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:11:35",
+      "text": "[laughter] No. Our sales director calculated one point three million euros lost sales. Maybe a bit high, he likes big numbers, but more than a million for sure. And then September comes and we sit on two million euros of summer stuff. Radler, summer specials, kegs that were planned for festivals that, uh, that had rain."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:13:20",
+      "text": "So too little at the peak and too much after it."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:13:49",
+      "text": "Both. Every year. And then the best-before, the MHD. Juices, craft beer, the seasonal beers, Christmas beer that's still there in February. About six hundred thousand a year we write off."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:14:51",
+      "text": "Okay. Can I ask how planning works today, very concretely? Who orders what, and when?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:15:27",
+      "text": "Six planners, Disponenten, by category. Beer, water and soft drinks, juice and wine, spirits, and then one for the events and one for the depots, Kempten and now Ingolstadt. They work with the reorder points in SAP, ECC, and everyone has their own Excel. Michael, my senior planner, has a beautiful Excel for beer, with the weather forecast copied in by hand every morning. It's very good actually. But it's in Michael's head. And the reorder points we review twice a year. Twice."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:17:58",
+      "text": "And the weather, is it only Michael who uses it?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:18:25",
+      "text": "Michael, and the water colleague a bit. The others look out of the window. [laughter] No, that's unfair. But it's not systematic. And the events, the event team tells us two weeks before, sometimes two days. A village festival orders forty kegs on Monday and ninety on Thursday because the weather app changed."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:20:05",
+      "text": "And on the supply side, the breweries. What are the lead times, and does it change in summer?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:20:46",
+      "text": "Normally three days, from the regional breweries. In a hot week, eight, ten days, and then they allocate. And the empties, the Leergut. A brewery can only fill what it has crates and bottles for. So if the crates are all standing in beer gardens, uh, nobody gets anything. That's the part nobody outside the industry understands."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:22:33",
+      "text": "I didn't, until I read your message, honestly. Do you measure forecast accuracy today? Even roughly?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:23:10",
+      "text": "No. No idea. We measure service level, ninety-six percent on average, and in the heat wave it was down to eighty-eight. But forecast accuracy, no. Nobody has a forecast to measure. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:24:15",
+      "text": "That's more common than you'd think. Okay. And you mentioned a project for summer 2027. What does good look like for you?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:25:02",
+      "text": "The project is called Sommer ohne Lücken, summer without gaps. Three goals. No stockouts on the top three hundred articles in summer twenty-seven. The leftover stock after summer, half. And MHD write-offs, minus thirty percent. And, personally, my planners in a system, not in six Excel files. If Michael wins the lottery I'm finished. [laughter]"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:26:46",
+      "text": "Genau, that's the key-person risk, we hear it a lot. And on budget, is there money for this? Even a rough range helps me not to waste your time."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:27:45",
+      "text": "Yes. For a planning tool we have about a hundred thousand euros a year. Earmarked, Thomas agreed in the budget round in December. And a bit for one-off things, the setup. Not unlimited, but it's there."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:28:57",
+      "text": "That's very helpful. And who decides? Who signs?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:29:20",
+      "text": "I recommend, Thomas signs. Above fifty thousand a year it goes to him. He trusts me on supply chain, he's more a sales person, he's with the big customers and the breweries. I'll bring him for the proposal, he doesn't like long presentations."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:30:43",
+      "text": "Okay. And timing? When would a decision need to be made to be live for summer 2027?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:31:23",
+      "text": "Decision by summer this year, start in autumn. Then the planners have the winter to learn it, and in March, April we're ready. Is that realistic for you?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:32:20",
+      "text": "For a company your size, eight to twelve weeks from kickoff to go-live, so yes, very realistic. And on the systems, you said SAP ECC. Is anything planned there?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:33:20",
+      "text": "S/4HANA. Go-live is planned for spring next year, April I think. It was even in the newspaper, Thomas called it the biggest IT project in our history. [laughter] Everybody is talking about it."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:34:26",
+      "text": "Okay, noted. We connect to ECC today and move to S/4 later, that's quite standard for us, we have customers on both. I was an SAP consultant before Tideline, so I know the, the feeling of a migration year. [laughter] Shall I give you the five minutes on Tideline now?"
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:36:01",
+      "text": "Please. And then tell me if you can do weather."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:36:28",
+      "text": "Okay. Very short. Tideline is a Stockholm company, about a hundred forty people, two hundred and twelve customers, mostly wholesalers and retailers in your size. We forecast per article, location and day, and every forecast shows its drivers, so a planner like Michael can see, this number is high because of the weather, this one because of an event. Weather is one of the standard drivers, yes, we use historical and forecast weather per region. Events we can load as a calendar, and with the Scenario module you can play through, what if it's thirty-four degrees for a week, what if the festival is cancelled. And then Replenish turns that into order proposals with the lead times, pallets, MOQs, and the planner approves. The planners stay in control, that's quite important to us."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:40:24",
+      "text": "And the empties? The, the crate problem?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:40:46",
+      "text": "Honest answer, I'd like Priya, our solutions engineer, to answer that properly, because I'd only guess. She's very good with exactly this kind of constraint. What I'd suggest: a deep-dive with Priya, about an hour, where we look at your data and your process, and you send us a small sample beforehand. Then we know if it fits before anyone invests in a full demo."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:42:46",
+      "text": "Good. Yes. After Easter, the week before is holidays and half my team is at the lake. The fifteenth? Wednesday?"
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:43:30",
+      "text": "Fifteenth of April works. Two o'clock? I'll send the invitation and a short list of what data would help, nothing big, maybe a few hundred articles. And I'll send you our one-pager today."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:44:37",
+      "text": "Perfect. And Hannah, honestly, I've had two vendors before who showed me dashboards. I want to see a heat wave. Our heat wave. July twenty-five."
+    },
+    {
+      "speaker": "Hannah Fischer",
+      "timestamp": "00:45:29",
+      "text": "Then that's what we'll aim for. Thank you, Stefanie, this was really, really useful. Schönen Tag nach Augsburg."
+    },
+    {
+      "speaker": "Stefanie Roth",
+      "timestamp": "00:46:10",
+      "text": "Danke, dir auch. Tschüss!"
+    }
+  ],
+  "actionItems": [
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send the Tideline one-pager and the invitation for the deep-dive on 15 April with Priya",
+      "due": "2026-03-18"
+    },
+    {
+      "owner": "Hannah Fischer",
+      "description": "Send a short data list for a sample (about 300 articles, 24 months, depots, events, brewery lead times)",
+      "due": "2026-03-25"
+    },
+    {
+      "owner": "Stefanie Roth",
+      "description": "Prepare the sample data and an example of Michael Brandl's beer Excel",
+      "due": "2026-04-10"
+    }
+  ],
+  "repNotes": "Great energy, offered Du in minute one. Stefanie = clear champion.\nPain big + quantified: 9 days no still water Jul 25 (~EUR 1.3M lost sales, sales dir's number), ~EUR 2M summer stock left in Sept, ~EUR 600k MHD write-offs/yr. Accuracy never measured.\nBudget ~EUR 100k/yr earmarked (Dec budget round). Thomas K. signs >50k. Not met, 'for the proposal'.\nSAP ECC, S/4 go-live ~April 2027. Who is IT? Ask next time.\nWants to see THEIR heat wave. Deep-dive w Priya 15 Apr 14:00."
+}

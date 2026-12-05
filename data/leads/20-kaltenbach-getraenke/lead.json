@@ -1,0 +1,471 @@
+{
+  "id": "lead-20",
+  "slug": "20-kaltenbach-getraenke",
+  "person": {
+    "id": "p-20",
+    "firstName": "Stefanie",
+    "lastName": "Roth",
+    "fullName": "Stefanie Roth",
+    "pronouns": "she/her",
+    "title": "Head of Supply Chain",
+    "department": "Supply Chain",
+    "seniority": "Head",
+    "email": "stefanie.roth@kaltenbach-getraenke.example",
+    "phone": "+49 151 0000 2086",
+    "location": "Augsburg, Germany",
+    "timezone": "Europe/Berlin",
+    "languages": [
+      "German (native)",
+      "English (fluent)",
+      "Italian (conversational)"
+    ],
+    "ageRange": "40-45",
+    "buyingRole": "champion",
+    "budgetAuthority": "Owns the supply-chain budget, including about EUR 100,000 a year earmarked for a planning tool in her 'Sommer ohne Lücken' project. Contracts above EUR 50,000 a year need the signature of Managing Director Thomas Kaltenbach. In practice any system that touches SAP also needs the approval of the IT steering committee led by Bernd Wagner, which she did not mention until the proposal review on 2026-07-14.",
+    "reportsTo": "Thomas Kaltenbach, Managing Director",
+    "communicationStyle": "Energetic, fast and informal; offered first names in the first minute ('nobody here says Frau Roth except the tax office'). Thinks out loud, loves concrete examples and charts with real weeks on them. Promises to 'handle the internals' herself and avoided asking IT for anything during the S/4HANA project, which she called 'bothering IT'. Answers emails quickly, often from her phone.",
+    "preferredChannel": "phone",
+    "motivations": [
+      "No stockouts of water, Radler and soft drinks in the next heat wave (nine days without still water in July 2025)",
+      "Halve the roughly EUR 2M of seasonal and event stock left over after each summer",
+      "Cut best-before (MHD) write-offs of about EUR 600,000 a year",
+      "Get her six planners out of their private Excel files and make Michael Brandl's weather know-how part of the system",
+      "Show results before the S/4HANA migration absorbs the whole company in 2027"
+    ],
+    "concerns": [
+      "Waiting until after S/4HANA would mean, in her words, 'summer 2028 before anything changes'",
+      "Planners trusting a machine forecast over their own experience",
+      "Staying within the EUR 100,000 earmark",
+      "IT capacity during the S/4HANA project, which she tried to solve by not involving IT"
+    ],
+    "rapportNotes": [
+      "Sails a dinghy on the Ammersee with her husband's family most summer weekends",
+      "Two children, 9 and 12; the older one plays handball and she drives to tournaments all over Bavarian Swabia",
+      "FC Augsburg season-ticket holder; complained about the ticket prices and in the same sentence about the beer logistics at the stadium",
+      "Ran her first half marathon in April 2026 (posted about it on LinkedIn)",
+      "Brought Butterbrezen to the demo in Augsburg and insisted on Weißwurst afterwards, although it was already after twelve",
+      "Studied in Augsburg and has never wanted to live anywhere else"
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/in/stefanie-roth",
+      "headline": "Head of Supply Chain at Kaltenbach Getränke | Beverage logistics, demand planning, S&OP",
+      "about": "I make sure that the right drinks are in the right place when Bavaria is thirsty: in 2,300 restaurants and beer gardens, 450 shops and around 300 festivals a year. I have spent my whole career in beverages, first at a mineral spring, then at a brewery and now at a wholesaler, so I have seen the same summer from three sides. What I care about: planning that is ready before the heat wave and not after it, warehouses that are full of the right things, and planners who go home on time. In my free time I sail on the Ammersee and, since this year, run.",
+      "location": "Augsburg, Bavaria, Germany",
+      "connections": 1140,
+      "followers": 1420,
+      "experience": [
+        {
+          "title": "Head of Supply Chain",
+          "company": "Kaltenbach Getränke GmbH",
+          "location": "Augsburg, Germany",
+          "start": "2021-09",
+          "end": null,
+          "description": "Responsible for purchasing and planning (six planners), the central warehouse in Augsburg, the depots in Kempten and Ingolstadt and the event logistics. Leading the 'Sommer ohne Lücken' project to end summer stockouts."
+        },
+        {
+          "title": "Senior Manager Demand & Supply Planning",
+          "company": "Lechtaler Brauhaus AG",
+          "location": "Landsberg am Lech, Germany",
+          "start": "2015-03",
+          "end": "2021-08",
+          "description": "Demand planning and filling schedules for 140 beer and soft-drink articles; introduced a weekly S&OP meeting between sales, brewing and logistics."
+        },
+        {
+          "title": "Logistics Planner",
+          "company": "Allgäuer Quellwasser GmbH",
+          "location": "Kempten, Germany",
+          "start": "2010-10",
+          "end": "2015-02",
+          "description": "Planning of bottling, empties (returnable crates and bottles) and deliveries to wholesalers in southern Germany."
+        },
+        {
+          "title": "Trainee Logistics",
+          "company": "Merkur Handelslogistik GmbH",
+          "location": "Munich, Germany",
+          "start": "2008-09",
+          "end": "2010-09",
+          "description": "Rotation through warehouse, transport and purchasing for a food retail logistics provider."
+        }
+      ],
+      "education": [
+        {
+          "school": "Universität Augsburg",
+          "degree": "Diplom-Kauffrau",
+          "field": "Business Administration (Logistics and Operations Management)",
+          "startYear": 2003,
+          "endYear": 2008
+        }
+      ],
+      "skills": [
+        "Supply Chain Management",
+        "Demand Planning",
+        "Sales & Operations Planning (S&OP)",
+        "SAP MM",
+        "SAP SD",
+        "Inventory Management",
+        "Beverage Logistics",
+        "Warehouse Management",
+        "Event Logistics",
+        "Team Leadership",
+        "Change Management",
+        "Microsoft Excel"
+      ],
+      "certifications": [
+        "CPIM (2014)"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "Italian"
+      ],
+      "recentActivity": [
+        {
+          "date": "2026-04-27",
+          "type": "post",
+          "text": "21.1 km, 2:04:37, and a medal I will wear to the office tomorrow whether people like it or not. My first half marathon. Thank you to the water station at kilometre 14. Somebody planned that well.",
+          "reactions": 236,
+          "comments": 41
+        },
+        {
+          "date": "2026-06-30",
+          "type": "post",
+          "text": "First 33 degrees of the year and the phones have not stopped since 7 o'clock. Last July we ran out of still water for nine days. This July our planners are on it before the heat wave, not after it. Fingers crossed, and thank you to the warehouse team who started at 4.",
+          "reactions": 188,
+          "comments": 23
+        },
+        {
+          "date": "2026-08-24",
+          "type": "comment",
+          "text": "Event season is the best stress test for any supply chain. A village festival orders 40 kegs on Monday and 90 on Thursday because the weather app changed. You can't plan the weather, but you can plan for it.",
+          "reactions": 74,
+          "comments": 9
+        },
+        {
+          "date": "2026-10-14",
+          "type": "post",
+          "text": "Note to self for 2027: the best project is the one that everybody in the house has signed up to from the first meeting. Including IT. Especially IT. Learned that one the expensive way this year.",
+          "reactions": 311,
+          "comments": 47
+        },
+        {
+          "date": "2026-11-19",
+          "type": "repost",
+          "text": "Good read on ERP migrations. Our S/4 project is in full swing and I'm learning a lot about cutover plans. Planning will get its turn afterwards.",
+          "reactions": 52,
+          "comments": 6
+        }
+      ]
+    },
+    "dataSources": [
+      "LinkedIn profile",
+      "Website demo request 2026-03-11",
+      "Discovery meeting 2026-03-18",
+      "Deep-dive meeting 2026-04-15",
+      "Demo in Augsburg 2026-05-06",
+      "Voice memo 2026-05-06",
+      "Proof of Value results meeting 2026-06-02",
+      "Proposal review 2026-07-14",
+      "Email from Stefanie Roth 2026-09-08"
+    ]
+  },
+  "company": {
+    "id": "c-20",
+    "name": "Kaltenbach Getränke",
+    "legalName": "Kaltenbach Getränke GmbH",
+    "domain": "kaltenbach-getraenke.example",
+    "website": "https://www.kaltenbach-getraenke.example",
+    "industry": "Wholesale distribution",
+    "subIndustry": "Beverage wholesale (Getränkefachgroßhandel) for gastronomy, retail and events",
+    "description": "Third-generation family-owned beverage wholesaler founded in Augsburg in 1958. Supplies beer from regional breweries, mineral water, soft drinks, juices, wine and spirits to restaurants, beer gardens, hotels, beverage stores and supermarkets in Bavarian Swabia and Upper Bavaria, and runs an event service with rental equipment for around 300 festivals, concerts and sports events a year. Demand peaks sharply in hot summer weeks and around events; much of the range is in returnable crates and kegs.",
+    "founded": 1958,
+    "hq": {
+      "address": "Industriestraße 22",
+      "city": "Augsburg",
+      "country": "Germany"
+    },
+    "locations": [
+      "Augsburg (HQ and central warehouse, about 24,000 pallet spaces)",
+      "Depot Kempten (Allgäu)",
+      "Depot Ingolstadt (opened 2026)",
+      "Event service base, Augsburg-Lechhausen"
+    ],
+    "employees": 480,
+    "employeeGrowthYoY": 3,
+    "revenue": {
+      "amount": 210000000,
+      "currency": "EUR",
+      "year": 2025
+    },
+    "ownership": "Family-owned (Kaltenbach family, third generation)",
+    "fiscalYearEnd": "31 December",
+    "customers": "About 2,300 gastronomy customers (restaurants, beer gardens, hotels, clubs), about 450 retail customers (beverage stores and supermarkets) and around 300 events a year (village festivals, fairs, concerts, football)",
+    "salesChannels": [
+      "Field sales to gastronomy",
+      "Retail key accounts",
+      "B2B order portal for gastronomy customers",
+      "Event service with rental equipment (bars, cooling trailers, tap systems)"
+    ],
+    "skuCount": 5200,
+    "warehouses": 3,
+    "techStack": {
+      "erp": "SAP ECC 6.0 (S/4HANA migration with go-live planned for 1 April 2027)",
+      "wms": "SAP WM",
+      "bi": "SAP BW and Excel",
+      "planning": "SAP reorder points, reviewed twice a year, plus one Excel file per category maintained by six planners (Disponenten); weather forecasts copied in by hand for beer and water",
+      "other": [
+        "Empties (Leergut) management in SAP",
+        "Route planning software for about 85 delivery trucks",
+        "B2B order portal for gastronomy customers"
+      ]
+    },
+    "inventory": {
+      "value": {
+        "amount": 19000000,
+        "currency": "EUR"
+      },
+      "turnsPerYear": 8.5,
+      "serviceLevel": "About 96% of order lines delivered complete on average; drops to about 88% in heat-wave weeks",
+      "wasteOrObsolescence": "About EUR 600,000 a year written off for expired best-before dates (juices, craft beer, seasonal beers); about EUR 2M of seasonal and event stock left over after each summer"
+    },
+    "painPoints": [
+      "Heat wave in July 2025: still water, Radler and lemonades out of stock for up to nine days; sales director's estimate of lost sales EUR 1.3M",
+      "About EUR 2M of seasonal and event stock left over every September (Radler, summer specials, kegs for festivals that had rain)",
+      "About EUR 600,000 a year written off for expired best-before dates",
+      "Six planners work in private Excel files; reorder points in SAP are reviewed only twice a year and do not know about weather or events",
+      "Event demand (about 300 events a year) is planned on gut feel and phone calls with the event team, often two days before",
+      "Brewery lead times jump from 3 to up to 10 days in peak weeks, and breweries can only fill what they have empties for",
+      "Forecast accuracy has never been measured"
+    ],
+    "strategicInitiatives": [
+      "S/4HANA migration, go-live planned for 1 April 2027 (change freeze on new ECC interfaces since January 2026)",
+      "'Sommer ohne Lücken' (summer without gaps): Stefanie Roth's supply-chain project for summer 2027",
+      "Growing the event service",
+      "Reducing best-before write-offs and empties losses"
+    ],
+    "recentNews": [
+      {
+        "date": "2025-07-29",
+        "headline": "Heat wave empties shelves: Bavarian beverage wholesalers report water shortages",
+        "summary": "Several wholesalers in Bavarian Swabia, including Kaltenbach Getränke, could not deliver still water and some soft drinks for days during the late-July heat wave as breweries and springs ran out of empties and filling capacity.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-01-22",
+        "headline": "Kaltenbach Getränke starts S/4HANA migration",
+        "summary": "The family company has started a 15-month migration of its SAP system, with go-live planned for spring 2027. Managing Director Thomas Kaltenbach called it 'the biggest IT project in our history'.",
+        "source": "Regional business press"
+      },
+      {
+        "date": "2026-02-16",
+        "headline": "Kaltenbach opens depot in Ingolstadt",
+        "summary": "A new depot with 3,000 pallet spaces will supply gastronomy customers north of Munich and shorten delivery routes in the summer season.",
+        "source": "Trade press"
+      }
+    ],
+    "linkedin": {
+      "url": "https://www.linkedin.example/company/kaltenbach-getraenke",
+      "followers": 3200,
+      "employeesOnLinkedIn": 140,
+      "tagline": "Getränke für Bayerisch-Schwaben seit 1958. Drinks for gastronomy, retail and events."
+    },
+    "dataSources": [
+      "Company website",
+      "Company LinkedIn page",
+      "Regional business press",
+      "Website demo request 2026-03-11",
+      "Discovery meeting 2026-03-18",
+      "Demo in Augsburg 2026-05-06",
+      "Proposal review 2026-07-14"
+    ]
+  },
+  "stakeholders": [
+    {
+      "id": "s-20-1",
+      "fullName": "Bernd Wagner",
+      "pronouns": "he/him",
+      "title": "Head of IT",
+      "email": "bernd.wagner@kaltenbach-getraenke.example",
+      "buyingRole": "blocker",
+      "attitude": "blocker",
+      "influence": "high",
+      "notes": "Runs a team of nine and the S/4HANA migration (go-live 1 April 2027). First appeared at the proposal review on 2026-07-14, three months after Stefanie said 'let's not bother them yet'. Position: no new planning system before the S/4 go-live; the project board froze new ECC interfaces in January, and after go-live comes hypercare and an evaluation of the ERP vendor's own planning options. Not hostile, but annoyed that nobody had asked him: 'I would have told you this in March.' Has Thomas Kaltenbach's ear on everything IT."
+    },
+    {
+      "id": "s-20-2",
+      "fullName": "Thomas Kaltenbach",
+      "pronouns": "he/him",
+      "title": "Managing Director (Geschäftsführer)",
+      "email": "thomas.kaltenbach@kaltenbach-getraenke.example",
+      "buyingRole": "economic_buyer",
+      "attitude": "neutral",
+      "influence": "high",
+      "notes": "Third generation of the family; signs contracts above EUR 50,000 a year. A sales person by background who spends his time with large customers and breweries. Approved the EUR 100,000 earmark in December 2025 but never met Tideline: Stefanie wanted to bring him 'for the proposal', then he was travelling. Followed Bernd Wagner's recommendation to wait for S/4HANA (decision communicated 2026-09-08)."
+    },
+    {
+      "id": "s-20-3",
+      "fullName": "Michael Brandl",
+      "pronouns": "he/him",
+      "title": "Senior Planner (Disponent), beer and water",
+      "email": "michael.brandl@kaltenbach-getraenke.example",
+      "buyingRole": "user",
+      "attitude": "supportive",
+      "influence": "medium",
+      "notes": "22 years at Kaltenbach. Built the beer Excel with weather forecasts copied in by hand. Skeptical at the start of the demo ('my Excel would have seen that too'), won over by the heat-wave backtest and the empties constraint. Helped Stefanie pull the PoV data from SAP BW."
+    }
+  ],
+  "deal": {
+    "id": "deal-20",
+    "name": "Kaltenbach Getränke: Growth + Scenario, summer and event planning",
+    "ownerId": "tm-hannah",
+    "supportingTeam": [
+      "tm-priya"
+    ],
+    "stage": "closed_lost",
+    "probability": 0,
+    "forecastCategory": "omitted",
+    "createdAt": "2026-03-11",
+    "expectedCloseDate": "2026-07-31",
+    "closedAt": "2026-09-08",
+    "source": "inbound_website",
+    "sourceDetail": "Stefanie Roth filled in the demo request form on tideline.example on 2026-03-11 after downloading the e-book 'Inventory Planning for Distributors After the Boom'.",
+    "tier": "growth",
+    "modules": [
+      "forecast",
+      "replenish",
+      "connect",
+      "scenario"
+    ],
+    "amount": {
+      "currency": "EUR",
+      "annual": 90000,
+      "implementation": 30000,
+      "termYears": 1,
+      "discountPercent": 0,
+      "tcv": 120000
+    },
+    "budget": {
+      "status": "earmarked",
+      "statedAmount": "about 100,000 euros a year",
+      "maxAnnualEur": 100000,
+      "statedBy": "Stefanie Roth (discovery meeting, 2026-03-18)",
+      "fiscalTiming": "2026 supply-chain budget (calendar year), earmarked by Thomas Kaltenbach in the December 2025 budget round; the plan was to sign by end of July and go live before summer 2027",
+      "notes": "Earmarked for the 'Sommer ohne Lücken' project. The proposal (EUR 90,000 a year plus EUR 30,000 implementation) fitted. Money was never the problem; IT capacity and the S/4HANA change freeze were."
+    },
+    "meddic": {
+      "metrics": [
+        "Nine days without still water in the July 2025 heat wave; estimated lost sales EUR 1.3M",
+        "About EUR 2M of seasonal and event stock left over after each summer",
+        "Best-before write-offs about EUR 600,000 a year",
+        "PoV (2026-06-02): accuracy (1-MAPE, volume-weighted, SKU-location-week) 64% current method vs 79% Tideline; heat-wave weeks 49% vs 72%; simulated stockout days on water in July 2025 from 9 to 2; excess stock after summer down 38%; best-before write-offs down about 25%"
+      ],
+      "economicBuyer": "Thomas Kaltenbach, Managing Director. Never met. Signs above EUR 50,000 a year, but on anything touching SAP he follows Bernd Wagner.",
+      "decisionCriteria": [
+        "Handles heat waves and events better than the planners' Excel files",
+        "Fits the EUR 100,000 a year earmark",
+        "Live before summer 2027",
+        "Planners accept and understand the forecast",
+        "(Surfaced 2026-07-14) No new interface to SAP ECC during the S/4HANA project"
+      ],
+      "decisionProcess": "As described by Stefanie in discovery: she recommends, Thomas Kaltenbach signs. Real process, surfaced at the proposal review on 2026-07-14: every system that touches SAP needs the approval of the IT steering committee led by Bernd Wagner, and since January 2026 the S/4 project board has frozen new ECC interfaces until after go-live.",
+      "paperProcess": "Never reached. Expected: order form, data processing agreement (AVV) and an IT security review by Bernd Wagner's team.",
+      "identifiedPain": [
+        "Summer stockouts in heat waves",
+        "Excess seasonal and event stock after summer",
+        "Best-before write-offs",
+        "Planning knowledge locked in private Excel files"
+      ],
+      "champion": "Stefanie Roth, Head of Supply Chain. Committed and energetic, but kept IT and the managing director out of the process until the proposal review.",
+      "competition": [
+        "Wait for S/4HANA and then evaluate the ERP vendor's own planning options (Bernd Wagner's position, chosen)",
+        "Status quo: SAP reorder points and Excel"
+      ]
+    },
+    "competitors": [
+      {
+        "name": "ERP vendor's own planning module (after S/4HANA)",
+        "status": "chosen",
+        "notes": "Not bought yet: management decided to wait until S/4HANA is live and stable (go-live 1 April 2027, hypercare until summer) and then look at planning again, starting with what the ERP vendor offers. Tideline may be invited to that evaluation in autumn 2027."
+      },
+      {
+        "name": "Status quo (SAP reorder points and Excel)",
+        "status": "status_quo",
+        "notes": "Continues for summer 2027. Stefanie plans to build a simple weather-based Excel for water and Radler with Michael Brandl in the meantime."
+      }
+    ],
+    "risks": [
+      "IT never involved before the proposal: Stefanie said on 2026-04-15 'IT is buried in the S/4 project, let's not bother them yet, I'll bring them in when we're ready', and IT was still absent at the demo and the PoV",
+      "S/4HANA migration with go-live 1 April 2027 and a change freeze on new ECC interfaces since January 2026, discovered only at the proposal review",
+      "Economic buyer Thomas Kaltenbach never met",
+      "Decision process known only through the champion",
+      "PoV data pulled from SAP BW by Stefanie herself, so IT never saw the integration"
+    ],
+    "nextStep": {
+      "date": "2027-05-03",
+      "description": "Call Stefanie after the S/4HANA go-live to ask whether planning is back on the agenda for the autumn 2027 evaluation, and offer a technical session with Bernd Wagner first",
+      "ownerId": "tm-hannah"
+    },
+    "outcome": {
+      "result": "lost",
+      "date": "2026-09-08",
+      "reason": "IT blocker surfaced late: no new planning system before the S/4HANA go-live",
+      "details": "Stefanie Roth was a strong champion with real, quantified pain and an earmarked budget of about EUR 100,000 a year, and the PoV was convincing (accuracy 64% to 79%, heat-wave weeks 49% to 72%). But Head of IT Bernd Wagner first joined at the proposal review on 2026-07-14, three months after Stefanie said 'let's not bother them yet'. He explained that the S/4HANA project board had frozen new ECC interfaces in January and that no new planning system would come before the go-live on 1 April 2027. Managing Director Thomas Kaltenbach, whom Tideline never met, followed IT. On 2026-09-08 Stefanie wrote that management had decided to wait for S/4HANA and look at planning again in autumn 2027.",
+      "lessons": [
+        "Technical validation with IT before the demo: 'let's not bother them yet' (2026-04-15) was the warning, and it was repeated at the demo and the PoV",
+        "When an ERP migration is running, ask IT about change freezes and project-board rules in discovery, not at the proposal",
+        "A PoV built on data the champion pulls herself proves the forecast, not the integration",
+        "Meet the economic buyer before the proposal; a champion's description of the decision process is a hypothesis until someone else confirms it",
+        "Hannah asked for IT three times and accepted 'later' three times; make the IT session a condition for the next step"
+      ]
+    }
+  },
+  "stageHistory": [
+    {
+      "stage": "new",
+      "enteredAt": "2026-03-11",
+      "exitedAt": "2026-03-18",
+      "triggerActivityId": "a-20-001",
+      "changedBy": "tm-hannah",
+      "note": "Website demo request from Stefanie Roth: heat-wave stockouts and leftover summer stock."
+    },
+    {
+      "stage": "discovery",
+      "enteredAt": "2026-03-18",
+      "exitedAt": "2026-04-15",
+      "triggerActivityId": "a-20-002",
+      "changedBy": "tm-hannah",
+      "note": "Discovery with Stefanie. Pain quantified (9 days without water, EUR 2M excess, EUR 600k MHD write-offs); about EUR 100k a year earmarked; Thomas Kaltenbach signs above EUR 50k."
+    },
+    {
+      "stage": "qualified",
+      "enteredAt": "2026-04-15",
+      "exitedAt": "2026-05-06",
+      "triggerActivityId": "a-20-003",
+      "changedBy": "tm-hannah",
+      "note": "Deep-dive with Priya. Scope Growth + Scenario at about EUR 90k a year fits the earmark; demo in Augsburg booked for 6 May. IT not yet involved (Stefanie: later)."
+    },
+    {
+      "stage": "demo",
+      "enteredAt": "2026-05-06",
+      "exitedAt": "2026-06-24",
+      "triggerActivityId": "a-20-004",
+      "changedBy": "tm-hannah",
+      "note": "Demo in Augsburg on Kaltenbach's sample with Stefanie and Michael Brandl; Proof of Value agreed."
+    },
+    {
+      "stage": "proposal",
+      "enteredAt": "2026-06-24",
+      "exitedAt": "2026-09-08",
+      "triggerActivityId": "a-20-006",
+      "changedBy": "tm-hannah",
+      "note": "Proposal sent: Growth + Scenario, EUR 90,000 a year plus EUR 30,000 implementation, 1-year term."
+    },
+    {
+      "stage": "closed_lost",
+      "enteredAt": "2026-09-08",
+      "exitedAt": null,
+      "triggerActivityId": "a-20-008",
+      "changedBy": "tm-hannah",
+      "note": "Management decided to wait for the S/4HANA go-live (April 2027). IT (Bernd Wagner) blocked after joining only at the proposal review."
+    }
+  ]
+}
