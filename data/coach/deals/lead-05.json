@@ -1,0 +1,52 @@
+{
+  "verdict": "Real pain and a funded programme: Mikko owns a board-approved target to release €10–15M of inventory, and Riikka is a strong champion. The timing belongs to IT. Antti recommends starting after the Q3 2027 go-live, and Mikko says he listens to him on that. The 11 Dec demo has to show pre-buy value big enough for Mikko to own a phase 1 that needs no IT hours. Marcus’s ‘gut says 60%’ is well ahead of this; the 35% in the CRM is closer.",
+  "mainContact": { "attitude": "neutral", "influence": "high", "read": "Few words; ‘ok’ means he is following, not agreeing. Bring numbers on Rautakulma’s own data, by email." },
+  "reads": {
+    "s-05-1": "Champion. Wants the tool before the April winter pre-buy and her buyers out of Excel.",
+    "s-05-2": "Protects the D365 go-live. Recommends starting after Q3 2027 and likes Kinetiq as ‘one project’.",
+    "s-05-3": "Never met. Co-signs above €200k (year one is €220k). Follows the numbers and the store managers."
+  },
+  "linkedinRead": "His 3 September comment that most companies have ‘a forecasting problem that shows up in the balance sheet’ is the hook Elin used to open the deal. His 13 November joke that nobody says how long you sit in an ERP migration shows the D365 timeline weighs on him too, which a phase 1 that does not wait for it speaks to.",
+  "findings": [
+    {
+      "id": "f1", "sev": "problem", "rubric": "Technical validation", "type": "Process", "stage": "Qualified · 17 Nov",
+      "title": "The CIO has joined one of three meetings and wants to start after the Q3 2027 go-live",
+      "text": "Antti declined the 7 October meeting for a cutover rehearsal and missed the 29 October visit because of an AX incident. In the 17 November session he ruled out the AX route and said he will recommend to Mikko to start after go-live in Q3. Mikko said he listens to Antti on timing, so only a phase 1 with no IT hours keeps Riikka’s April pre-buy deadline in reach.",
+      "ev": [["a-05-005", "transcript", "Antti says sorry a lot this year."], ["a-05-008", "transcript", "My recommendation to Mikko will be: start after go-live in Q3."], ["a-05-006", "transcript", "If he says it puts the migration at risk, I listen to him."]],
+      "nowLabel": "Fix on this deal", "now": "Ask Mikko to bring Antti to the 11 Dec demo and put the IT timeline on the agenda: phase 1 on extracts, the finance-owned weekly extract and the item renumbering in September.",
+      "next": "Get the IT owner’s timeline before dates go into a mutual action plan, and plan around it, not around the champion’s deadline."
+    },
+    {
+      "id": "f2", "sev": "watch", "rubric": "Accuracy of claims", "type": "Process", "stage": "Store visit · 29 Oct",
+      "title": "A proof of value before Christmas was promised without checking with Priya",
+      "text": "In Tampere on 29 October Marcus told Riikka the proof of value could be done before Christmas. Priya said she would rather give Mikko a solid result in January, and his voice memo admits he had not checked with her. On 24 September he had also told Mikko the AX integration was ‘the easy part’; Antti has since ruled that route out. The 3 November draft plan moved the proof of value to January without saying the earlier promise was wrong.",
+      "ev": [["a-05-006", "transcript", "we could have the proof of value done before Christmas"], ["a-05-006", "voiceMemo", "I had not checked with Priya"], ["a-05-004", "transcript", "so honestly the integration is the easy part"]],
+      "nowLabel": "Fix on this deal", "now": "Write to Riikka this week that the proof of value runs in January with results on 10 February, as Priya planned, and that the before-Christmas promise was wrong.",
+      "next": "Check product, timeline and proof-of-value claims with Priya before making them, and don’t call anything IT owns ‘easy’."
+    },
+    {
+      "id": "f3", "sev": "watch", "rubric": "Economic buyer access", "type": "Personal data", "stage": "Store visit · 29 Oct",
+      "title": "The CEO co-signs at €220k and has not been met",
+      "text": "On 29 October Mikko said Juha Rautio also signs above €200,000; year one is €220,000. Marcus’s memo calls that ‘more of a formality’. Mikko said Juha will want to see it when there are numbers and that he likes the store managers, who Riikka says are ‘kings’ and will order by phone if they feel controlled.",
+      "ev": [["a-05-006", "transcript", "Over two hundred thousand, Juha signs also."], ["a-05-006", "voiceMemo", "I think that's more of a formality"], ["a-05-005", "transcript", "In Rautakulma the store managers are kings."]],
+      "nowLabel": "Fix on this deal", "now": "On 11 Dec, ask Mikko when Juha sees the business case, and plan to show him how store managers keep their overrides.",
+      "next": "When the price crosses a signing limit, plan the co-signer’s meeting together with the business case, not after it."
+    },
+    {
+      "id": "f4", "sev": "good", "rubric": "Objection handling", "type": "Personal data", "stage": "Discovery → technical session",
+      "title": "Honest technical answers kept Mikko and Antti engaged",
+      "text": "On 7 October Marcus admitted he could not answer Mikko’s weather question and brought Priya, who answered it on 29 October with a like-for-like backtest. On 17 November Priya dropped the AX route herself once Antti explained the freeze and the renumbering, and offered a phase 1 on extracts. Antti asked for a one-pager instead of saying no, and Riikka then moved the weekly extract to Mikko’s finance team.",
+      "ev": [["a-05-006", "transcript", "So the weather is identical for both."], ["a-05-008", "transcript", "When Antti says no, he does not ask for pages."], ["a-05-009", "body", "So it would be finance, not IT."]],
+      "nowLabel": "Keep doing", "now": "Ask Antti for the draft item-number mapping he offered, so Priya can show a September translation plan before he is asked to accept phase 1.",
+      "next": "When IT objects, let the solutions engineer name the routes that don’t work before the customer has to."
+    },
+    {
+      "id": "f5", "sev": "good", "rubric": "Lead fit", "type": "Process", "stage": "Discovery · 24 Sep",
+      "title": "The price was sized to 38 stores and said on the first call",
+      "text": "On 24 September Marcus placed Rautakulma in Enterprise, from about €140k a year, before Mikko asked. On 7 October Mikko worked out €220k for year one himself. He set it against the ten million he wants released, so price has not become the objection.",
+      "ev": [["a-05-004", "transcript", "I'd rather say that now than in three months."], ["a-05-004", "transcript", "Against ten million, that is a small number."], ["a-05-005", "transcript", "Two hundred and twenty the first year."]],
+      "nowLabel": "Keep doing", "now": "Build the 11 Dec demo around pre-buy money in the garden and winter categories, as Riikka asked, so the €220k sits next to a number Mikko believes.",
+      "next": "Check store and SKU counts against the tier and say the price on the first call, as here."
+    }
+  ]
+}

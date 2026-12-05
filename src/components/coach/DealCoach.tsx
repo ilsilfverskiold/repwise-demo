@@ -30,6 +30,7 @@ export default function DealCoach({ data }: { data: CoachData }) {
   const [state, setState] = useState<CoachState>(() => ({
     rep: "all",
     pmOpen: null,
+    winOpen: null,
     done: {},
     rules: Object.fromEntries(data.report.rules.map((r) => [r.id, true])),
   }));
@@ -39,6 +40,7 @@ export default function DealCoach({ data }: { data: CoachData }) {
   const setRep = (rep: string) => setState((st) => ({ ...st, rep }));
   const toggleDone = (id: string) => setState((st) => ({ ...st, done: { ...st.done, [id]: !st.done[id] } }));
   const openPm = (id: string | null) => setState((st) => ({ ...st, pmOpen: id }));
+  const openWin = (id: string | null) => setState((st) => ({ ...st, winOpen: id }));
   const toggleRule = (id: string) => setState((st) => ({ ...st, rules: { ...st.rules, [id]: !st.rules[id] } }));
 
   return (
@@ -89,7 +91,7 @@ export default function DealCoach({ data }: { data: CoachData }) {
         <ActNow view={view} onToggle={toggleDone} />
         <Mistakes view={view} onOpenPm={openPm} />
         <Postmortems view={view} pmOpen={state.pmOpen} onOpenPm={openPm} />
-        <Wins view={view} />
+        <Wins view={view} winOpen={state.winOpen} onOpenWin={openWin} />
         <Impact view={view} />
         <Reps view={view} />
         <NextRound view={view} onToggleRule={toggleRule} />
@@ -196,6 +198,10 @@ function ActNow({ view, onToggle }: { view: CoachView; onToggle: (id: string) =>
               </div>
               <div className={s.actFoot}>
                 <span className={s.pattern}>{a.pattern}</span>
+                <Link href={a.href} className={`${s.btn} ${s.btnPush}`}>
+                  <i className="ph ph-arrow-square-out" style={{ fontSize: 13 }} />
+                  Open deal
+                </Link>
                 <button
                   type="button"
                   onClick={() => onToggle(a.id)}

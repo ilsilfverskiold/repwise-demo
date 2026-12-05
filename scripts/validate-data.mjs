@@ -275,6 +275,7 @@ if (!onlySlugs.length && fs.existsSync(coachDir)) {
     for (const [id, wn] of Object.entries(r.wins ?? {})) {
       lead(id, `win ${id}`, "won");
       if (!mistakeIds.has(wn.avoided)) err(W, `win ${id}: unknown mistake ${wn.avoided}`);
+      if (!(wn.moveStage >= 1 && wn.moveStage <= 6)) err(W, `win ${id}: moveStage must be 1-6`);
       evidence(wn.evidence, `win ${id}`);
     }
     for (const l of leads) if (l.deal.stage === "closed_won" && !r.wins?.[l.id]) warn(W, `no win analysis for won ${l.id}`);

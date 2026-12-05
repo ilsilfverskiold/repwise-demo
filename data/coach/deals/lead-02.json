@@ -1,0 +1,44 @@
+{
+  "verdict": "Open, and carried by one person. Amira is a rigorous champion, and the Proof of Value on all 74 pharmacies reports on 15 Dec, with the method agreed before any results. But CFO Torbjørn Lie, who owns the budget, has never met Tideline and wants a comparison with SAP’s planning module before any budget, with an SAP partner session in January. If he sees SAP in a room and Tideline only in Amira’s summary, a good PoV may not be enough.",
+  "mainContact": { "attitude": "supportive", "influence": "high", "read": "Checks every number and rewards honesty; give her method and data, and keep asking for the CFO." },
+  "reads": {
+    "s-02-1": "Owns the budget and has never met us. Wants an SAP comparison first; cares about kroner, not accuracy.",
+    "s-02-2": "Happy with the written answers, but the chair’s ‘data sovereignty’ question could return in the DPA.",
+    "s-02-3": "A fan of the seasonal view (‘my whole June’). Good voice inside the chain, no budget influence."
+  },
+  "linkedinRead": "Her posts ask one question again and again: accuracy at what level, and how is it weighted. The 18 November repost on moving stock to where it sells, ‘exactly our discussion right now’, is the working-capital case her CFO wants to hear in kroner.",
+  "findings": [
+    {
+      "id": "f1", "sev": "problem", "rubric": "Multi-threading", "type": "Process", "stage": "Discovery → PoV · now",
+      "title": "The CFO who owns the budget has never met Tideline",
+      "text": "Amira kept Torbjørn Lie out from the first call: ‘Especially not Torbjørn.’ Elin and Sofia asked five times between 22 September and 2 December, and each time the answer was no or not yet. On 2 December Amira said he will not join the 15 December results and wants an SAP comparison before any budget. He may decide having seen SAP in a room and Tideline only in Amira’s summary.",
+      "ev": [["a-02-002", "transcript", "worth their time. Especially not Torbjørn"], ["a-02-006", "transcript", "If the results are good, he'll see them"], ["a-02-009", "transcript", "having seen SAP in a room"]],
+      "nowLabel": "Fix on this deal", "now": "By 10 Dec, ask Amira to bring Torbjørn Lie to the 15 Dec PoV results, or to book 20 minutes with him straight after. If he can’t come, move the presentation rather than run it without him. She gets the results file the evening before, so she still sees the numbers first.",
+      "next": "Require two engaged contacts, one of them the economic buyer, before a demo or a PoV is booked."
+    },
+    {
+      "id": "f2", "sev": "watch", "rubric": "Decision process", "type": "Process", "stage": "PoV → Q1 budget review",
+      "title": "The SAP comparison, the Q1 review and the DPA have no dates",
+      "text": "On 2 December Amira said Torbjørn wants a comparison with SAP’s planning module before any budget, and Kristin is setting up an SAP partner session for about mid-January. The budget goes to the Q1 review, the DPA still needs legal review, and the €165k price already sits at the top of Amira’s NOK 1.5–2 million range. Amira wants pharmacies live before the next cold season, which Sofia worked back to a signature by end of March.",
+      "ev": [["a-02-009", "transcript", "he wants a comparison with the SAP planning module"], ["a-02-009", "transcript", "End of March is the Q1 review"], ["a-02-008", "body", "please don't assume it's done"]],
+      "nowLabel": "Fix on this deal", "now": "On 15 Dec, agree dated steps with Amira, working back from a signature by end of March: the CFO meeting before the SAP session, the Q1 review, and the DPA review with Kristin and legal.",
+      "next": "When the buyer adds a comparison step, put it in a dated close plan that week and ask to present before the alternative."
+    },
+    {
+      "id": "f3", "sev": "watch", "rubric": "Technical validation", "type": "Personal data", "stage": "Workshop · 21 Oct → DPA review",
+      "title": "Data residency is answered, but the board may reopen it",
+      "text": "Kristin Aas raised data leaving Norway at the workshop on 21 October and had to ask again on 6 November before the written answers arrived on 9 November. She has since called them the clearest she has had from a vendor. But the new chair has asked the board about ‘data sovereignty’, Kristin has asked whether Tideline would ever host in Norway, and Sofia has said not today and not on any roadmap she can promise.",
+      "ev": [["a-02-005", "transcript", "not always a legal question"], ["a-02-006", "transcript", "I still don't have them in writing"], ["a-02-009", "transcript", "asked in a board meeting about data sovereignty"]],
+      "nowLabel": "Fix on this deal", "now": "Send Amira and Kristin the board-level security one-pager promised on 2 Dec before the DPA review starts, written so Kristin can hand it to the chair.",
+      "next": "Send written security and residency answers within a week of IT asking, on their own and not bundled with other material."
+    },
+    {
+      "id": "f4", "sev": "good", "rubric": "Accuracy of claims", "type": "Personal data", "stage": "Discovery → demo",
+      "title": "Honest numbers earned a demanding champion’s trust",
+      "text": "Sofia gave the Enterprise price range at discovery on 30 September, and Amira said she hates finding out the price in meeting five. When Amira challenged the 85% accuracy slide on 21 October, Sofia called it sloppy and Priya gave the method instead. On 6 November Priya refused to quote a headline number from 12 pharmacies, and Amira said it was the first time a vendor showed her Odda and didn’t pretend.",
+      "ev": [["a-02-003", "transcript", "I hate finding out the price in meeting five"], ["a-02-005", "transcript", "Fair enough. The slide was sloppy"], ["a-02-006", "transcript", "showed me Odda and didn't pretend"]],
+      "nowLabel": "Keep doing", "now": "Send the PoV results file on the evening of 14 Dec as promised, with every data fix written into the method and the stock effect in kroner by quarter.",
+      "next": "Never show a number without its level and weighting, and say what you don’t know before the buyer finds it."
+    }
+  ]
+}

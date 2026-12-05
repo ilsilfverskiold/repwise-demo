@@ -10,6 +10,7 @@ export const BAD_T = "var(--bad-text)";
 export interface CoachState {
   rep: string; // "all" or a team member id
   pmOpen: string | null;
+  winOpen: string | null;
   done: Record<string, boolean>;
   rules: Record<string, boolean>;
 }
@@ -237,6 +238,16 @@ export function buildCoachView(data: CoachData, state: CoachState) {
         const w = report.wins[d.id];
         const avoided = mistakeOf(w.avoided);
         const days = d.closedAt ? Math.round((Date.parse(d.closedAt) - Date.parse(d.createdAt)) / 86_400_000) : null;
+        const k = w.moveStage - 1;
+        const strip = PIPELINE_STAGES.map((s, i) => {
+          const [bg, fg, label] =
+            i === k
+              ? [GOOD, "oklch(0.45 0.09 160)", "Key move here"]
+              : i > k
+                ? ["oklch(0.86 0.06 160)", "var(--color-neutral-600)", "Carried through to signature"]
+                : ["var(--color-neutral-300)", "var(--color-neutral-600)", "Before the key move"];
+          return { name: s, bg, fg, title: `${s} · ${label}` };
+        });
         return {
           id: d.id,
           href: `/deals/${d.slug}`,
@@ -244,6 +255,8 @@ export function buildCoachView(data: CoachData, state: CoachState) {
           company: `${d.role} · ${d.company}`,
           rep: repName.get(d.repId) ?? d.repId,
           value: money(d.valueK),
+          open: state.winOpen === d.id,
+          strip,
           pattern: w.pattern,
           story: w.story,
           move: w.move,
@@ -252,8 +265,8 @@ export function buildCoachView(data: CoachData, state: CoachState) {
           facts: [
             ...(days === null ? [] : [{ value: String(days), label: "days to signature" }]),
             { value: String(d.contacts), label: "customer contacts" },
-            { value: d.ebEngaged ? "Yes" : "No", label: "economic buyer in a meeting" },
-            { value: d.discountPct ? `${d.discountPct}%` : "None", label: "discount" },
+            { value: d.ebEngaged ? "economic buyer" : "no economic buyer", label: "in a meeting" },
+            { value: d.discountPct ? `${d.discountPct}%` : "no", label: "discount" },
           ],
           repeatOn: (avoided?.open ?? [])
             .map((id) => byId.get(id))

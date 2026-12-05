@@ -75,6 +75,7 @@ export interface CoachPostmortem {
 export interface CoachWin {
   pattern: string; // what made it work, as a short title
   avoided: string; // mistake id
+  moveStage: number; // 1-based working stage where the key move happened
   story: string;
   move: string; // the move to repeat on open deals
   evidence?: CoachEvidence;

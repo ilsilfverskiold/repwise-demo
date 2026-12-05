@@ -279,6 +279,7 @@
     "lead-13": {
       "pattern": "Proposal review booked before the proposal went out",
       "avoided": "m3",
+      "moveStage": 4,
       "story": "Erik gave the budget and the decision path in the first meeting. The demo ran on Nyström's own data at the Västerås yard, and Sofia booked the review for 24 September while promising the proposal for the 10th. Camilla got a business case at the low end of the backtest, with the stockout margin left out for the board. The 8% discount was traded for a three-year term and a signature by 30 October.",
       "move": "Book the proposal walk-through before the proposal is sent, and give the finance contact a business case built on the low end of the results.",
       "evidence": {
@@ -291,6 +292,7 @@
     "lead-22": {
       "pattern": "IT signed off before the demo",
       "avoided": "m5",
+      "moveStage": 3,
       "story": "Sofia checked items and locations against the tier before quoting, and Johanna confirmed the approved budget in the first meeting. Kenneth, burned by a WMS upgrade, got a technical session three weeks before the demo, with his team's days written into the plan. All four people who could say no were at the demo, and the business case used half of the Proof of Value result, as the CFO asked. The 8% discount was traded for a three-year term, a case study and reference calls.",
       "move": "Run a technical session with IT before the demo, and give a price only after the tier is checked.",
       "evidence": {
@@ -303,6 +305,7 @@
     "lead-23": {
       "pattern": "Price held, earlier start traded instead",
       "avoided": "m7",
+      "moveStage": 6,
       "story": "Hannah asked about IT in the first meeting, and Reto brought his IT partner to the demo. When Reto asked for 10% off, she held the list price and offered a kickoff five weeks earlier with Priya on site, which put go-live before his January peak. He accepted on the call.",
       "move": "When a buyer asks for a discount, find out what a date or an outcome is worth to them, and trade that instead of price.",
       "evidence": {

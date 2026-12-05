@@ -1016,3 +1016,6 @@
 .openDeal:hover {
   color: var(--color-accent-800);
 }
+.btnPush {
+  margin-left: auto;
+}
